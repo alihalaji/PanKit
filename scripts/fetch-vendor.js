@@ -196,19 +196,44 @@ function checkAndWrite(dest, buf, url, expectedBytes, label) {
       warnings.push("heic2any: fetched copy differs from the repo copy assets/vendor/heic2any.min.js (upstream re-published 0.0.4?)");
   } catch (e) { warnings.push("heic2any: repo copy comparison skipped (" + e.message + ")"); }
 
-  /* ---- Google Fonts (all subsets, woff2) ---- */
+  /* ---- Google Fonts (all subsets, woff2) ----
+     The css2 response is not deterministic: some responses serve the
+     Inter blocks without woff2 URLs (observed 2026-12-12 in CI and
+     locally; the same request minutes later returns all 60 blocks with
+     woff2). Silently skipping those blocks produced a fonts.css missing
+     Inter and a G7 failure downstream. So: retry the CSS fetch until
+     every block carries a woff2 URL and every font file recorded in
+     vendor-hashes.json is present; fail loudly if it never completes. */
   try {
-    var css = (await fetchBuffer(FONTS_CSS_URL, { "User-Agent": CHROME_UA })).toString("utf8");
-    var blocks = css.match(/\/\* [a-z-]+ \*\/\s*@font-face\s*{[^}]*}/g) || [];
-    if (!blocks.length) throw new Error("no @font-face blocks parsed from css2 response");
-    var urls = {}, rewritten = [];
-    blocks.forEach(function (b) {
-      var m = b.match(/url\((https:[^)]+\.woff2)\)/);
-      if (!m) { warnings.push("fonts: @font-face block without woff2 URL skipped"); return; }
-      var file = path.basename(new URL(m[1]).pathname);
-      urls[file] = m[1];
-      rewritten.push(b.replace(m[1], file));
+    var recordedFonts = Object.keys(hashes.files).filter(function (k) {
+      return k.indexOf("fonts/") === 0 && k !== "fonts/fonts.css";
     });
+    var urls = {}, rewritten = [], complete = false, lastProblem = "";
+    for (var attempt = 1; attempt <= 5 && !complete; attempt++) {
+      var css = (await fetchBuffer(FONTS_CSS_URL, { "User-Agent": CHROME_UA })).toString("utf8");
+      var blocks = css.match(/\/\* [a-z0-9-]+ \*\/\s*@font-face\s*{[^}]*}/g) || [];
+      if (!blocks.length) { lastProblem = "no @font-face blocks parsed from css2 response"; continue; }
+      urls = {}; rewritten = [];
+      var noWoff2 = 0;
+      blocks.forEach(function (b) {
+        var m = b.match(/url\((https:[^)]+\.woff2)\)/);
+        if (!m) { noWoff2++; return; }
+        var file = path.basename(new URL(m[1]).pathname);
+        urls[file] = m[1];
+        rewritten.push(b.replace(m[1], file));
+      });
+      var missing = recordedFonts.filter(function (k) { return !urls[path.basename(k)]; });
+      if (noWoff2 === 0 && missing.length === 0) {
+        complete = true;
+      } else {
+        lastProblem = noWoff2 + " block(s) without woff2 URL, " +
+          missing.length + " recorded font file(s) absent";
+        console.log("fonts: css2 attempt " + attempt + " incomplete (" + lastProblem + ")" +
+          (attempt < 5 ? " — retrying" : ""));
+      }
+    }
+    if (!complete)
+      throw new Error("css2 response incomplete after 5 attempts (" + lastProblem + ")");
     var files = Object.keys(urls).sort();
     for (var j = 0; j < files.length; j++) {
       var fb = await fetchBuffer(urls[files[j]], { "User-Agent": CHROME_UA });

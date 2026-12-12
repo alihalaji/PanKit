@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T21:55:57.777Z",
+  "generated": "2026-12-12T20:28:51.793Z",
   "files": {
     "vendor/pdf-lib.min.js": {
       "url": "https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js",
@@ -233,8 +233,8 @@
     },
     "fonts/fonts.css": {
       "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap",
-      "sha256": "fe803d1c99c2ddae6167e062b0183e231c2a03d3d7342703f65e2f82193a5f69",
-      "bytes": 18733,
+      "sha256": "b258dbd9e4ced6156eb163bc6fdf2c122fd0d4c59d3fc77bb7404b1df802b22e",
+      "bytes": 19563,
       "note": "generated file — hash covers the rewritten css, not the upstream response"
     },
     "ocr/chi_sim.traineddata.gz": {
@@ -439,6 +439,21 @@
       "bytes": 3795323,
       "secondSource": "https://unpkg.com/@tesseract.js-data/fin/4.0.0_best_int/fin.traineddata.gz",
       "secondSourceSha256": "138c59f6a0bef68fd98d8baf565477f5cdb5198bfc4a68e558efd3b6a57acadd"
+    },
+    "fonts/-F63fjptAgt5VM-kVkqdyU8n1pUL8lJdhg.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1pUL8lJdhg.woff2",
+      "sha256": "afe2b708d2857614368aaa41aff592e2eac2395ca40efc101381741f141bc5be",
+      "bytes": 5340
+    },
+    "fonts/-F6qfjptAgt5VM-kVkqdyU8n3twJwupkp-8tFQ.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwupkp-8tFQ.woff2",
+      "sha256": "a0e4fc6b0fbad87effb4dcf57955b5b5112ab7c7c07c3722d47cb50b4f8f32ef",
+      "bytes": 5348
+    },
+    "fonts/-F6qfjptAgt5VM-kVkqdyU8n3vAOwupkp-8tFQ.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3vAOwupkp-8tFQ.woff2",
+      "sha256": "5cd1570b419f46b36069f21c1bab17f4db08c25f174dcf3f0f15e9b82e4f2488",
+      "bytes": 6100
     }
   },
   "note": "Pinned vendor URLs + SHA-256. Files fetched by scripts/fetch-vendor.js. OCR languages: all 31 UI languages (_int), same list as the LANGS selector in assets/js/tools/leap-ocr.js.",
