@@ -1,0 +1,462 @@
+{
+  "generated": "2026-12-12T20:28:51.793Z",
+  "files": {
+    "vendor/pdf-lib.min.js": {
+      "url": "https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js",
+      "sha256": "0f9a5cad07941f0826586c94e089d89b918c46e5c17cf2d5a3c6f666e3bc694f",
+      "bytes": 525099,
+      "secondSource": "https://unpkg.com/pdf-lib@1.17.1/dist/pdf-lib.min.js",
+      "secondSourceSha256": "0f9a5cad07941f0826586c94e089d89b918c46e5c17cf2d5a3c6f666e3bc694f"
+    },
+    "vendor/jszip.min.js": {
+      "url": "https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js",
+      "sha256": "acc7e41455a80765b5fd9c7ee1b8078a6d160bbbca455aeae854de65c947d59e",
+      "bytes": 97630,
+      "secondSource": "https://unpkg.com/jszip@3.10.1/dist/jszip.min.js",
+      "secondSourceSha256": "acc7e41455a80765b5fd9c7ee1b8078a6d160bbbca455aeae854de65c947d59e"
+    },
+    "vendor/qrcode.min.js": {
+      "url": "https://cdn.jsdelivr.net/npm/qrcode@1.4.4/build/qrcode.min.js",
+      "sha256": "0e1769a0feb8c5c87f16bcfc0a2050135d9e9f9e4d5fe46194f19183a2969b9b",
+      "bytes": 55131,
+      "secondSource": "https://unpkg.com/qrcode@1.4.4/build/qrcode.min.js",
+      "secondSourceSha256": "0e1769a0feb8c5c87f16bcfc0a2050135d9e9f9e4d5fe46194f19183a2969b9b"
+    },
+    "vendor/jsbarcode.min.js": {
+      "url": "https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js",
+      "sha256": "52e032534c3f98976ad95cb8c20baf80ed0cc83d42590602a8cf1db16e2e22ed",
+      "bytes": 60817,
+      "secondSource": "https://unpkg.com/jsbarcode@3.11.6/dist/JsBarcode.all.min.js",
+      "secondSourceSha256": "52e032534c3f98976ad95cb8c20baf80ed0cc83d42590602a8cf1db16e2e22ed"
+    },
+    "vendor/jsqr.min.js": {
+      "url": "https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js",
+      "sha256": "bc40c8a15196236b2314db0856f72ca0b49980cd5413b8c852a7349f5fee0859",
+      "bytes": 256885,
+      "secondSource": "https://unpkg.com/jsqr@1.4.0/dist/jsQR.js",
+      "secondSourceSha256": "bc40c8a15196236b2314db0856f72ca0b49980cd5413b8c852a7349f5fee0859"
+    },
+    "vendor/pdf.min.js": {
+      "url": "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js",
+      "sha256": "5b5799e6f8c680663207ac5b42ee14eed2a406fa7af48f50c154f0c0b1566946",
+      "bytes": 320004,
+      "secondSource": "https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.min.js",
+      "secondSourceSha256": "5b5799e6f8c680663207ac5b42ee14eed2a406fa7af48f50c154f0c0b1566946"
+    },
+    "vendor/pdf.worker.min.js": {
+      "url": "https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js",
+      "sha256": "feabdf309770ed24bba31a5467836cdc8cf639c705af27d52b585b041bb8527b",
+      "bytes": 1087212,
+      "secondSource": "https://unpkg.com/pdfjs-dist@3.11.174/build/pdf.worker.min.js",
+      "secondSourceSha256": "feabdf309770ed24bba31a5467836cdc8cf639c705af27d52b585b041bb8527b"
+    },
+    "vendor/heic2any.min.js": {
+      "url": "https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js",
+      "sha256": "0963cfa50e9e1e7e6af929a40a81e3e898a673f1270eafa6917dd137e4968164",
+      "bytes": 1351840,
+      "secondSource": "https://unpkg.com/heic2any@0.0.4/dist/heic2any.min.js",
+      "secondSourceSha256": "0963cfa50e9e1e7e6af929a40a81e3e898a673f1270eafa6917dd137e4968164"
+    },
+    "vendor/tesseract.min.js": {
+      "url": "https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js",
+      "sha256": "a8e29918d098b2b06e1012bdaeffb4aec0445c5d5654709023e0bd1f442a80e8",
+      "bytes": 66695,
+      "secondSource": "https://unpkg.com/tesseract.js@5.1.1/dist/tesseract.min.js",
+      "secondSourceSha256": "a8e29918d098b2b06e1012bdaeffb4aec0445c5d5654709023e0bd1f442a80e8"
+    },
+    "vendor/worker.min.js": {
+      "url": "https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/worker.min.js",
+      "sha256": "aca1229639fc9907d86f96e825955a2b7c5716d17f3bc3acd71f9c7ab66181fc",
+      "bytes": 123724,
+      "secondSource": "https://unpkg.com/tesseract.js@5.1.1/dist/worker.min.js",
+      "secondSourceSha256": "aca1229639fc9907d86f96e825955a2b7c5716d17f3bc3acd71f9c7ab66181fc"
+    },
+    "vendor/tesseract-core.wasm.js": {
+      "url": "https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1/tesseract-core.wasm.js",
+      "sha256": "2b8c8c92b8788807061fb4bb16c5acdf000c149e100255f879f78d2c58ca9969",
+      "bytes": 4734777,
+      "secondSource": "https://unpkg.com/tesseract.js-core@5.1.1/tesseract-core.wasm.js",
+      "secondSourceSha256": "2b8c8c92b8788807061fb4bb16c5acdf000c149e100255f879f78d2c58ca9969"
+    },
+    "vendor/tesseract-core.wasm": {
+      "url": "https://cdn.jsdelivr.net/npm/tesseract.js-core@5.1.1/tesseract-core.wasm",
+      "sha256": "b47a852b19181ae0999f9d970c368cd351135a320ea978b35bd38602d8bcc0bc",
+      "bytes": 3457035,
+      "secondSource": "https://unpkg.com/tesseract.js-core@5.1.1/tesseract-core.wasm",
+      "secondSourceSha256": "b47a852b19181ae0999f9d970c368cd351135a320ea978b35bd38602d8bcc0bc"
+    },
+    "ocr/eng.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/eng/4.0.0_best_int/eng.traineddata.gz",
+      "sha256": "45b4cb346724ac1774f1c36f42f182b887bcdb28ebe63e6fff90ac41f3fcff91",
+      "bytes": 2952873,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/eng/4.0.0_best_int/eng.traineddata.gz",
+      "secondSourceSha256": "45b4cb346724ac1774f1c36f42f182b887bcdb28ebe63e6fff90ac41f3fcff91"
+    },
+    "ocr/ara.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/ara/4.0.0_best_int/ara.traineddata.gz",
+      "sha256": "f4746c44b02342dd5b3d4f0198000f47d7c49f1a229e63e0f436c0592dcd9639",
+      "bytes": 1661906,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/ara/4.0.0_best_int/ara.traineddata.gz",
+      "secondSourceSha256": "f4746c44b02342dd5b3d4f0198000f47d7c49f1a229e63e0f436c0592dcd9639"
+    },
+    "fonts/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2",
+      "sha256": "7ced53420784c93cecccb7c27237594f0e41e5a7990581565f0aef8eda9e9d2f",
+      "bytes": 14648,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/-F63fjptAgt5VM-kVkqdyU8n1iAq129k.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1iAq129k.woff2",
+      "sha256": "aeaa5b49508dca08599d12f8782b5d24366418d8dfc57d391589458dbe8b0d77",
+      "bytes": 5852,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/-F63fjptAgt5VM-kVkqdyU8n1iEq129k.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1iEq129k.woff2",
+      "sha256": "7ba7a2b0f611cda114878d9412ed356481ee5232c7b188ac2fad4d01dd6c4263",
+      "bytes": 13356,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/-F63fjptAgt5VM-kVkqdyU8n1iIq129k.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1iIq129k.woff2",
+      "sha256": "f8c22ec1804bd6966b70f43ac7c327025645b4c09597117fca2a5a6c750106fe",
+      "bytes": 6912,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/-F63fjptAgt5VM-kVkqdyU8n1isq129k.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1isq129k.woff2",
+      "sha256": "1431edf60f08a3d3c88c83a2919cfce1b53149939375adb2ac4f587efeed80af",
+      "bytes": 8324,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/-F6qfjptAgt5VM-kVkqdyU8n3twJwl1FgtIU.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwl1FgtIU.woff2",
+      "sha256": "3febe5c7f22e4b07b4552738673c3dbe8bced2dc5f48b866edf7ccd9552d109a",
+      "bytes": 6972,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/-F6qfjptAgt5VM-kVkqdyU8n3twJwl5FgtIU.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwl5FgtIU.woff2",
+      "sha256": "18f641271b1393a07e1cc09e3528b1abcf4eb7294b454c8a3561d1455abb12c6",
+      "bytes": 13400,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/-F6qfjptAgt5VM-kVkqdyU8n3twJwl9FgtIU.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwl9FgtIU.woff2",
+      "sha256": "c634bd5a48b1b2891f1ceab494f4322229ca28a36ff2e49e75e88f0defb902be",
+      "bytes": 6012,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgg.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwlBFgg.woff2",
+      "sha256": "6e618344335cc436ffd25deba4f4cb5a60ca6c3a4832e67f236ca43922f74eea",
+      "bytes": 14904,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/-F6qfjptAgt5VM-kVkqdyU8n3twJwlRFgtIU.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwlRFgtIU.woff2",
+      "sha256": "ef2d8c602770429638da4674c489da3375542ec5c9b856d0623060025831b59c",
+      "bytes": 8456,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/-F6qfjptAgt5VM-kVkqdyU8n3vAOwl1FgtIU.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3vAOwl1FgtIU.woff2",
+      "sha256": "83109cdd4f8665b475dfc11d61bd44da328bf7e6eab3d3953d39c49b1b9f6015",
+      "bytes": 7692,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/-F6qfjptAgt5VM-kVkqdyU8n3vAOwl5FgtIU.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3vAOwl5FgtIU.woff2",
+      "sha256": "9203938fd230cf46d99e63f962b78fcdbe42dddf0937b64c69cb2c693916dc10",
+      "bytes": 14320,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/-F6qfjptAgt5VM-kVkqdyU8n3vAOwl9FgtIU.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3vAOwl9FgtIU.woff2",
+      "sha256": "858d2e209a29fc620bf146a897a76d48bb16ba77804da03029fc21ad0d385912",
+      "bytes": 6984,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/-F6qfjptAgt5VM-kVkqdyU8n3vAOwlBFgg.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3vAOwlBFgg.woff2",
+      "sha256": "cecb8f0bc58b996a828bc0a23e2814e4acec33f0f531adf565c0248e242061e1",
+      "bytes": 15588,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/-F6qfjptAgt5VM-kVkqdyU8n3vAOwlRFgtIU.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3vAOwlRFgtIU.woff2",
+      "sha256": "8789b11d9afc3f686c023ed7ff411f7f3bc838be0b0933685cfb278313cf7e78",
+      "bytes": 9380,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2": {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7SUc.woff2",
+      "sha256": "1edcfd00add24ab7d3d5615c581ebcfcb05f18490679092d25ed39551dba086c",
+      "bytes": 18780,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2": {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+      "sha256": "7607354f1c7c3affaa83d5efbc70b35528d5f4a9d2976f5537c21a5ffc9caa90",
+      "bytes": 48368,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2": {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1pL7SUc.woff2",
+      "sha256": "3200c2fa36ae1ea9bf3090889e9c3fb97cab4422df551400eb46c2dca3c93ae3",
+      "bytes": 18908,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2": {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+      "sha256": "8bfb02595f5ea5b0869793008207c2b3cd9f8bebb4760c53f761c23c5d80b110",
+      "bytes": 85164,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2": {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2JL7SUc.woff2",
+      "sha256": "3dbdfc81234bd786067d769931f1d0906c68d28680f642b5a3f2de7b46abb0fe",
+      "bytes": 25988,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2": {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2ZL7SUc.woff2",
+      "sha256": "9f4d457df581f97116a801ebbb317f42fd18c15362ac63622dcd783d757de798",
+      "bytes": 11332,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2": {
+      "url": "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa2pL7SUc.woff2",
+      "sha256": "b3d4ae8f6a279afbc6693def1554dfdd725aa35e3fef0ded09e227c644a858be",
+      "bytes": 10300,
+      "secondSource": "(none — no byte-identical independent origin for Google Fonts woff2; re-fetched from fonts.gstatic.com, hash matches)"
+    },
+    "fonts/fonts.css": {
+      "url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap",
+      "sha256": "b258dbd9e4ced6156eb163bc6fdf2c122fd0d4c59d3fc77bb7404b1df802b22e",
+      "bytes": 19563,
+      "note": "generated file — hash covers the rewritten css, not the upstream response"
+    },
+    "ocr/chi_sim.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/chi_sim/4.0.0_best_int/chi_sim.traineddata.gz",
+      "sha256": "b8a23f10c7de500891eb458a8adc9cc58ab7f242f08b7d149f5e9aea4ad5db7c",
+      "bytes": 1718768,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/chi_sim/4.0.0_best_int/chi_sim.traineddata.gz",
+      "secondSourceSha256": "b8a23f10c7de500891eb458a8adc9cc58ab7f242f08b7d149f5e9aea4ad5db7c"
+    },
+    "ocr/chi_tra.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/chi_tra/4.0.0_best_int/chi_tra.traineddata.gz",
+      "sha256": "11fe2610dab05d8a880d02f193ce70203f4c4bbe061b987d5529a2c038a22743",
+      "bytes": 1656239,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/chi_tra/4.0.0_best_int/chi_tra.traineddata.gz",
+      "secondSourceSha256": "11fe2610dab05d8a880d02f193ce70203f4c4bbe061b987d5529a2c038a22743"
+    },
+    "ocr/deu.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/deu/4.0.0_best_int/deu.traineddata.gz",
+      "sha256": "306c4280d0cbed46fbff727486bd43b92730181bae80f56941a091f363bdf28b",
+      "bytes": 1333102,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/deu/4.0.0_best_int/deu.traineddata.gz",
+      "secondSourceSha256": "306c4280d0cbed46fbff727486bd43b92730181bae80f56941a091f363bdf28b"
+    },
+    "ocr/fra.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/fra/4.0.0_best_int/fra.traineddata.gz",
+      "sha256": "d611139672b3752c7097e671e4a1d9209dfd37f2aeb081ef6487fba3351e9255",
+      "bytes": 707406,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/fra/4.0.0_best_int/fra.traineddata.gz",
+      "secondSourceSha256": "d611139672b3752c7097e671e4a1d9209dfd37f2aeb081ef6487fba3351e9255"
+    },
+    "ocr/spa.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/spa/4.0.0_best_int/spa.traineddata.gz",
+      "sha256": "40be52f97b5d4eb7460073dc1f94cd546b27150333c0bf854ed7e7132db6bceb",
+      "bytes": 2100190,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/spa/4.0.0_best_int/spa.traineddata.gz",
+      "secondSourceSha256": "40be52f97b5d4eb7460073dc1f94cd546b27150333c0bf854ed7e7132db6bceb"
+    },
+    "ocr/ita.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/ita/4.0.0_best_int/ita.traineddata.gz",
+      "sha256": "f702fcfad297ce028ede3626d1467b67939f23ff23595f9badd54681cf25a4d3",
+      "bytes": 1660998,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/ita/4.0.0_best_int/ita.traineddata.gz",
+      "secondSourceSha256": "f702fcfad297ce028ede3626d1467b67939f23ff23595f9badd54681cf25a4d3"
+    },
+    "ocr/por.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/por/4.0.0_best_int/por.traineddata.gz",
+      "sha256": "dacebc1386ddaaf8389f81094236cca0d690897cde693d48cbdaa881c86e2b4c",
+      "bytes": 1392239,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/por/4.0.0_best_int/por.traineddata.gz",
+      "secondSourceSha256": "dacebc1386ddaaf8389f81094236cca0d690897cde693d48cbdaa881c86e2b4c"
+    },
+    "ocr/rus.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/rus/4.0.0_best_int/rus.traineddata.gz",
+      "sha256": "f51f5edc992249ff9b70a227b22f242dfa47b2b1bbc7ae0ea74908640c101f6a",
+      "bytes": 2679598,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/rus/4.0.0_best_int/rus.traineddata.gz",
+      "secondSourceSha256": "f51f5edc992249ff9b70a227b22f242dfa47b2b1bbc7ae0ea74908640c101f6a"
+    },
+    "ocr/ukr.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/ukr/4.0.0_best_int/ukr.traineddata.gz",
+      "sha256": "ea2789a0ad99ff84bfd252a7410a1e8661a7bc5acaa41573d23b54b71446aa4c",
+      "bytes": 2114206,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/ukr/4.0.0_best_int/ukr.traineddata.gz",
+      "secondSourceSha256": "ea2789a0ad99ff84bfd252a7410a1e8661a7bc5acaa41573d23b54b71446aa4c"
+    },
+    "ocr/pol.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/pol/4.0.0_best_int/pol.traineddata.gz",
+      "sha256": "a20fdec4ff99d8f8e84c708da3e42a4e935c26863055a0ed88aef5c66a59b91b",
+      "bytes": 2642356,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/pol/4.0.0_best_int/pol.traineddata.gz",
+      "secondSourceSha256": "a20fdec4ff99d8f8e84c708da3e42a4e935c26863055a0ed88aef5c66a59b91b"
+    },
+    "ocr/ces.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/ces/4.0.0_best_int/ces.traineddata.gz",
+      "sha256": "1ea33a8b6f9a9c18a6aae44a71eda06bbfdc206fe53cf1fc8121fb74def99166",
+      "bytes": 2225029,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/ces/4.0.0_best_int/ces.traineddata.gz",
+      "secondSourceSha256": "1ea33a8b6f9a9c18a6aae44a71eda06bbfdc206fe53cf1fc8121fb74def99166"
+    },
+    "ocr/ell.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/ell/4.0.0_best_int/ell.traineddata.gz",
+      "sha256": "e8a293abb398ec479176c1575aef24e2bacb0611c713f3fa996f97f0cd996fb3",
+      "bytes": 1324749,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/ell/4.0.0_best_int/ell.traineddata.gz",
+      "secondSourceSha256": "e8a293abb398ec479176c1575aef24e2bacb0611c713f3fa996f97f0cd996fb3"
+    },
+    "ocr/tur.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/tur/4.0.0_best_int/tur.traineddata.gz",
+      "sha256": "384ba0dc28040451b7818d7d60e0a88df0d3003fa5a01d713a468779bc3d8c04",
+      "bytes": 2141291,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/tur/4.0.0_best_int/tur.traineddata.gz",
+      "secondSourceSha256": "384ba0dc28040451b7818d7d60e0a88df0d3003fa5a01d713a468779bc3d8c04"
+    },
+    "ocr/fas.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/fas/4.0.0_best_int/fas.traineddata.gz",
+      "sha256": "b5847360e25f646c55449f1fe93eee57d53e406a265ead2374e7320bf0b82025",
+      "bytes": 424507,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/fas/4.0.0_best_int/fas.traineddata.gz",
+      "secondSourceSha256": "b5847360e25f646c55449f1fe93eee57d53e406a265ead2374e7320bf0b82025"
+    },
+    "ocr/heb.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/heb/4.0.0_best_int/heb.traineddata.gz",
+      "sha256": "9c70b524200dae77fb25e3567566eee600ccbcae9aeb89722990ccae0e84e805",
+      "bytes": 580576,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/heb/4.0.0_best_int/heb.traineddata.gz",
+      "secondSourceSha256": "9c70b524200dae77fb25e3567566eee600ccbcae9aeb89722990ccae0e84e805"
+    },
+    "ocr/hin.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/hin/4.0.0_best_int/hin.traineddata.gz",
+      "sha256": "f3b6a0d320df38d886178cdd727b90dbf9df3db053adb32bd9cf73f0463cda07",
+      "bytes": 1389692,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/hin/4.0.0_best_int/hin.traineddata.gz",
+      "secondSourceSha256": "f3b6a0d320df38d886178cdd727b90dbf9df3db053adb32bd9cf73f0463cda07"
+    },
+    "ocr/ben.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/ben/4.0.0_best_int/ben.traineddata.gz",
+      "sha256": "a7c1fd170b796d6b8d01b401d4bfcc54409f47b313a200e9e3756ce20d742725",
+      "bytes": 1373429,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/ben/4.0.0_best_int/ben.traineddata.gz",
+      "secondSourceSha256": "a7c1fd170b796d6b8d01b401d4bfcc54409f47b313a200e9e3756ce20d742725"
+    },
+    "ocr/tam.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/tam/4.0.0_best_int/tam.traineddata.gz",
+      "sha256": "2c4b255ede87931cb56c20a5b2b8e2cda4913e34fb3e4957f9b9e04ea069ff21",
+      "bytes": 1446167,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/tam/4.0.0_best_int/tam.traineddata.gz",
+      "secondSourceSha256": "2c4b255ede87931cb56c20a5b2b8e2cda4913e34fb3e4957f9b9e04ea069ff21"
+    },
+    "ocr/urd.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/urd/4.0.0_best_int/urd.traineddata.gz",
+      "sha256": "9e1860440339543c935fca7cee2ce5ac742b1d1249c4ba5982385ce19d23096f",
+      "bytes": 1023740,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/urd/4.0.0_best_int/urd.traineddata.gz",
+      "secondSourceSha256": "9e1860440339543c935fca7cee2ce5ac742b1d1249c4ba5982385ce19d23096f"
+    },
+    "ocr/jpn.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/jpn/4.0.0_best_int/jpn.traineddata.gz",
+      "sha256": "2b63ebfbf1484de4a08ce53b29ef98a1c17658a93cbd38acb665d7d316d0be88",
+      "bytes": 2030256,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/jpn/4.0.0_best_int/jpn.traineddata.gz",
+      "secondSourceSha256": "2b63ebfbf1484de4a08ce53b29ef98a1c17658a93cbd38acb665d7d316d0be88"
+    },
+    "ocr/kor.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/kor/4.0.0_best_int/kor.traineddata.gz",
+      "sha256": "78c21276ab14c9bb734d83be1055d9fe5469a4e7e977c51ad385be5737e61126",
+      "bytes": 1572336,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/kor/4.0.0_best_int/kor.traineddata.gz",
+      "secondSourceSha256": "78c21276ab14c9bb734d83be1055d9fe5469a4e7e977c51ad385be5737e61126"
+    },
+    "ocr/vie.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/vie/4.0.0_best_int/vie.traineddata.gz",
+      "sha256": "2284f610f262a1b19ec8df9f196b9ff6ce38ddb4a66329e998941df4b8961c8d",
+      "bytes": 1423003,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/vie/4.0.0_best_int/vie.traineddata.gz",
+      "secondSourceSha256": "2284f610f262a1b19ec8df9f196b9ff6ce38ddb4a66329e998941df4b8961c8d"
+    },
+    "ocr/tha.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/tha/4.0.0_best_int/tha.traineddata.gz",
+      "sha256": "4550a5505184d1b79cf10416d5b19e643001d95411d5e717954dd26feef3ae74",
+      "bytes": 896631,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/tha/4.0.0_best_int/tha.traineddata.gz",
+      "secondSourceSha256": "4550a5505184d1b79cf10416d5b19e643001d95411d5e717954dd26feef3ae74"
+    },
+    "ocr/ind.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/ind/4.0.0_best_int/ind.traineddata.gz",
+      "sha256": "a8896d2f584a5baae73d658b86b765acc7b15b7ba05e014f62b1a2a23b699a91",
+      "bytes": 1194182,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/ind/4.0.0_best_int/ind.traineddata.gz",
+      "secondSourceSha256": "a8896d2f584a5baae73d658b86b765acc7b15b7ba05e014f62b1a2a23b699a91"
+    },
+    "ocr/nld.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/nld/4.0.0_best_int/nld.traineddata.gz",
+      "sha256": "a2d904b6ddc4feb0d31ecfcd7361a554102e7aa2e278c54f4fc029e0d0815571",
+      "bytes": 3005696,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/nld/4.0.0_best_int/nld.traineddata.gz",
+      "secondSourceSha256": "a2d904b6ddc4feb0d31ecfcd7361a554102e7aa2e278c54f4fc029e0d0815571"
+    },
+    "ocr/swe.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/swe/4.0.0_best_int/swe.traineddata.gz",
+      "sha256": "b60d9fea7e570d11d6fdf26c8d0ef1d63b49222313773ce66777ed08fa20dc5a",
+      "bytes": 2503095,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/swe/4.0.0_best_int/swe.traineddata.gz",
+      "secondSourceSha256": "b60d9fea7e570d11d6fdf26c8d0ef1d63b49222313773ce66777ed08fa20dc5a"
+    },
+    "ocr/nor.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/nor/4.0.0_best_int/nor.traineddata.gz",
+      "sha256": "6c5d91a5b684da387bfcf16b38bae8d94771812dc9ef706b413c728ca1d37c93",
+      "bytes": 2490241,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/nor/4.0.0_best_int/nor.traineddata.gz",
+      "secondSourceSha256": "6c5d91a5b684da387bfcf16b38bae8d94771812dc9ef706b413c728ca1d37c93"
+    },
+    "ocr/dan.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/dan/4.0.0_best_int/dan.traineddata.gz",
+      "sha256": "6af1a07c22894b728ebc75f0fd0c8519eca002cfab6da903eb4d62e24f163abc",
+      "bytes": 1845116,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/dan/4.0.0_best_int/dan.traineddata.gz",
+      "secondSourceSha256": "6af1a07c22894b728ebc75f0fd0c8519eca002cfab6da903eb4d62e24f163abc"
+    },
+    "ocr/fin.traineddata.gz": {
+      "url": "https://cdn.jsdelivr.net/npm/@tesseract.js-data/fin/4.0.0_best_int/fin.traineddata.gz",
+      "sha256": "138c59f6a0bef68fd98d8baf565477f5cdb5198bfc4a68e558efd3b6a57acadd",
+      "bytes": 3795323,
+      "secondSource": "https://unpkg.com/@tesseract.js-data/fin/4.0.0_best_int/fin.traineddata.gz",
+      "secondSourceSha256": "138c59f6a0bef68fd98d8baf565477f5cdb5198bfc4a68e558efd3b6a57acadd"
+    },
+    "fonts/-F63fjptAgt5VM-kVkqdyU8n1pUL8lJdhg.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F63fjptAgt5VM-kVkqdyU8n1pUL8lJdhg.woff2",
+      "sha256": "afe2b708d2857614368aaa41aff592e2eac2395ca40efc101381741f141bc5be",
+      "bytes": 5340
+    },
+    "fonts/-F6qfjptAgt5VM-kVkqdyU8n3twJwupkp-8tFQ.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3twJwupkp-8tFQ.woff2",
+      "sha256": "a0e4fc6b0fbad87effb4dcf57955b5b5112ab7c7c07c3722d47cb50b4f8f32ef",
+      "bytes": 5348
+    },
+    "fonts/-F6qfjptAgt5VM-kVkqdyU8n3vAOwupkp-8tFQ.woff2": {
+      "url": "https://fonts.gstatic.com/s/ibmplexmono/v23/-F6qfjptAgt5VM-kVkqdyU8n3vAOwupkp-8tFQ.woff2",
+      "sha256": "5cd1570b419f46b36069f21c1bab17f4db08c25f174dcf3f0f15e9b82e4f2488",
+      "bytes": 6100
+    }
+  },
+  "note": "Pinned vendor URLs + SHA-256. Files fetched by scripts/fetch-vendor.js. OCR languages: all 31 UI languages (_int), same list as the LANGS selector in assets/js/tools/leap-ocr.js.",
+  "secondSourceVerified": "2026-12-09T20:41:00Z",
+  "secondSourceNote": "14 npm assets re-fetched from unpkg.com (independent of jsDelivr/cdnjs) — SHA-256 and byte size match the recorded hashes exactly (0 mismatches). 22 font woff2 files have no byte-identical independent origin; each was re-fetched from fonts.gstatic.com and matches. fonts.css is generated locally and has no upstream to compare. 29 OCR _int language files (all except eng/ara, already recorded above) re-fetched from unpkg.com on 2026-12-10 — SHA-256 and byte size match the recorded hashes exactly (0 mismatches)."
+}

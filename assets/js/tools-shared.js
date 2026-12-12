@@ -2078,11 +2078,25 @@ function p6PngChunks(buf){
   return out;
 }
 
+/* Site base for local vendor paths (Phase 3, fix 6): the site lives at
+   /Toolnest/ on GitHub Pages and at / on a local root dev server, so a
+   relative "assets/…" URL breaks on prerendered pages at depth. Derive
+   the base from the first path segment, mirroring the SW registration
+   in app.js. On file:// fall back to a relative base. */
+function siteBase(){
+  if(location.protocol==="file:") return ".";
+  var seg=(location.pathname||"/").split("/").filter(Boolean);
+  return (seg.length && seg[0]==="Toolnest") ? "/Toolnest" : "";
+}
+
 function p6LoadPdfJs(cb){
+  /* pdf.js is self-hosted (assets/vendor/pdf.min.js + pdf.worker.min.js,
+     populated at build time by scripts/fetch-vendor.js) and lazy-loaded
+     on first use only — no CDN fetch at tool-use time. */
   if(window.pdfjsLib){ cb(window.pdfjsLib); return; }
   var s=document.createElement("script");
-  s.src="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js";
-  s.onload=function(){ try{ window.pdfjsLib.GlobalWorkerOptions.workerSrc="https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js"; }catch(e){} cb(window.pdfjsLib); };
+  s.src=siteBase()+"/assets/vendor/pdf.min.js";
+  s.onload=function(){ try{ window.pdfjsLib.GlobalWorkerOptions.workerSrc=siteBase()+"/assets/vendor/pdf.worker.min.js"; }catch(e){} cb(window.pdfjsLib); };
   s.onerror=function(){ cb(null); };
   document.head.appendChild(s);
 }

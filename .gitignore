@@ -1,0 +1,4 @@
+# Prerendered build output (generated in CI, never committed).
+dist/
+# Local vendor fetch output (fetched in CI, never committed).
+vendor-out/

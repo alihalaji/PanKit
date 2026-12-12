@@ -1,0 +1,4003 @@
+{
+  "_meta": {
+    "language": "ko",
+    "version": "full",
+    "source": "data/i18n/tm-pilot2.json",
+    "engine": "llm-direct",
+    "tools": 375
+  },
+  "_languageFlags": {
+    "bho": {
+      "noindex": true,
+      "canonicalTo": "hi",
+      "inSitemap": false,
+      "note": "Publish noindex + canonical to hi until a native speaker reviews; excluded from sitemap until then."
+    },
+    "mai": {
+      "noindex": true,
+      "canonicalTo": "hi",
+      "inSitemap": false,
+      "note": "Publish noindex + canonical to hi until a native speaker reviews; excluded from sitemap until then."
+    }
+  },
+  "templates": {
+    "business": {
+      "steps": [
+        "세부 정보를 입력하세요.",
+        "실시간 합계와 미리보기를 확인하세요.",
+        "문서를 다운로드하세요."
+      ],
+      "srcHash": "b07926982d0251e2328735c638c6560dc843d2339ed1e11a33858106b56a66bf",
+      "engine": "llm-direct"
+    },
+    "data": {
+      "steps": [
+        "데이터를 붙여넣거나, 파일을 여기로 드래그하거나 선택하세요.",
+        "작업과 옵션을 선택하세요.",
+        "결과를 복사하거나 다운로드하세요."
+      ],
+      "srcHash": "c00c7d46debb08c092451cd62602ad5316c6bd0a91fbb79e7a5768afbfe95339",
+      "engine": "llm-direct"
+    },
+    "design": {
+      "steps": [
+        "색상이나 값을 선택하세요.",
+        "컨트롤을 조정하고 실시간으로 미리보세요.",
+        "CSS를 복사하거나 이미지를 다운로드하세요."
+      ],
+      "srcHash": "5e4449d8cc4ff2db69d87f59ad88736a642ad43f45ede289f0d57bd76064aa39",
+      "engine": "llm-direct"
+    },
+    "developer": {
+      "steps": [
+        "코드나 텍스트를 붙여넣으세요.",
+        "형식을 선택하고 옵션을 조정하세요.",
+        "결과를 복사하거나 다운로드하세요."
+      ],
+      "srcHash": "0833d213c05c546cf6de6fff9d994e6adb82d33e6b5716f74d2200e51aefe250",
+      "engine": "llm-direct"
+    },
+    "files": {
+      "steps": [
+        "파일을 여기로 드래그하거나 선택하세요.",
+        "파일로 할 작업을 선택하세요.",
+        "결과를 다운로드하세요."
+      ],
+      "srcHash": "e42d3a0bef7d3de67e52cf6bc9cea834072ed0adadb5f8faaef21cd36fe72a17",
+      "engine": "llm-direct"
+    },
+    "images": {
+      "steps": [
+        "이미지를 여기로 드래그하거나 선택하세요.",
+        "설정을 조정하고 결과를 미리보세요.",
+        "완성된 이미지를 다운로드하세요."
+      ],
+      "srcHash": "ee6cc9f6b4a58a4f4d213a19f2a52985515fb92ac21039889bbd50828bc35514",
+      "engine": "llm-direct"
+    },
+    "media": {
+      "steps": [
+        "오디오 또는 비디오 파일을 여기로 드래그하거나 선택하세요.",
+        "자르거나 설정을 조정하세요.",
+        "결과를 내보내고 다운로드하세요."
+      ],
+      "srcHash": "ce46e011a39f0b8e4ebce0bf432ee3b3eb321416884c7212be260d22e6a4f7de",
+      "engine": "llm-direct"
+    },
+    "pdf": {
+      "steps": [
+        "PDF를 여기로 드래그하거나 선택하세요.",
+        "페이지와 옵션을 선택하세요.",
+        "완성된 PDF를 다운로드하세요."
+      ],
+      "srcHash": "082753d3e8f55addcc46d1baa3bb233c765b6e5eb2e246cad9e22e61ccd3efd6",
+      "engine": "llm-direct"
+    },
+    "security": {
+      "steps": [
+        "옵션을 설정하거나, 검사할 값을 붙여넣으세요.",
+        "생성하거나, 바로 여기서 확인하세요.",
+        "값을 복사하거나 정리된 파일을 다운로드하세요."
+      ],
+      "srcHash": "01e9dde80479864f699021a71f29b3220994430eb27e81e399523a31b573c698",
+      "engine": "llm-direct"
+    },
+    "social": {
+      "steps": [
+        "사진을 여기로 드래그하거나 선택하고 헤드라인을 추가하세요.",
+        "플랫폼과 크기를 선택하세요.",
+        "완성된 이미지를 다운로드하세요."
+      ],
+      "srcHash": "916e5337577946d50eec372b22ab775e11fbcf9677a04723172171a3ba9fc041",
+      "engine": "llm-direct"
+    },
+    "text": {
+      "steps": [
+        "텍스트를 붙여넣으세요.",
+        "작업을 선택하세요.",
+        "결과를 복사하세요."
+      ],
+      "srcHash": "945d043e035a1d6154e64ed68cfd9e183f0011b1ba4beac4f48b3f774945b800",
+      "engine": "llm-direct"
+    },
+    "utilities": {
+      "steps": [
+        "값을 입력하세요.",
+        "단위나 옵션을 조정하세요.",
+        "답을 확인하거나 복사 및 다운로드하세요."
+      ],
+      "srcHash": "09871a0930cabc5ad8615ea70a80bf13c5a56c356a40395c547e8877bdc0ea94",
+      "engine": "llm-direct"
+    },
+    "text-in-text-out": {
+      "steps": [
+        "텍스트를 붙여넣으세요.",
+        "옵션을 선택하세요.",
+        "결과를 복사하세요."
+      ],
+      "srcHash": "79b2646d38f9fca99f8ad00650628d12a9fcd4ead22850e66aaa3729d9c0c7ec",
+      "engine": "llm-direct"
+    },
+    "file-in-text-out": {
+      "steps": [
+        "파일을 여기로 드래그하거나 선택하세요.",
+        "옵션을 선택하세요.",
+        "결과를 복사하거나 다운로드하세요."
+      ],
+      "srcHash": "c2d82401492ac4280e016b6799b835bd3a90e54062229bd2619f0133c6a2bde9",
+      "engine": "llm-direct"
+    },
+    "inspect-analyze": {
+      "steps": [
+        "파일을 여기로 드래그하거나 선택하세요.",
+        "분석이 완료될 때까지 기다리세요.",
+        "결과를 확인하세요."
+      ],
+      "srcHash": "45b7b38dd4e4996ae6bda851679f2db9461bcf6ad726bb45b90efa34821353d8",
+      "engine": "llm-direct"
+    },
+    "generate-from-options": {
+      "steps": [
+        "옵션을 설정하세요.",
+        "생성하고 결과를 미리보세요.",
+        "복사하거나 다운로드하세요."
+      ],
+      "srcHash": "43fb1a10b43bf9d35b2654507d5b7db937d9507db828a4036110cb6e0ea8f427",
+      "engine": "llm-direct"
+    },
+    "generate-from-content": {
+      "steps": [
+        "콘텐츠를 입력하고 옵션을 설정하세요.",
+        "생성하고 결과를 미리보세요.",
+        "복사하거나 다운로드하세요."
+      ],
+      "srcHash": "4a2757ce02bc7671ac745d197ec40d912650c529818ad16ff7d97115b267836c",
+      "engine": "llm-direct"
+    },
+    "record": {
+      "steps": [
+        "브라우저가 액세스를 요청하면 허용하세요.",
+        "녹음·녹화를 시작한 후 중지하세요.",
+        "결과를 다운로드하세요."
+      ],
+      "srcHash": "dd11add2e8dfcf91ce6e565c10707d5414d5f65548fe855547ffecaa195305b1",
+      "engine": "llm-direct"
+    },
+    "take-photo": {
+      "steps": [
+        "브라우저가 액세스를 요청하면 허용하세요.",
+        "사진을 찍으세요.",
+        "이미지를 다운로드하세요."
+      ],
+      "srcHash": "59da2afba41462d906ae4bdcd7c593e60e292e23640f1842f7e787e5edfc4294",
+      "engine": "llm-direct"
+    },
+    "calculator": {
+      "steps": [
+        "값을 입력하세요.",
+        "실시간 합계를 확인하세요.",
+        "결과를 확인하세요."
+      ],
+      "srcHash": "0f67ad7cc4ff088108be9bdb746073880795b586787f76cb44e44c897ce13f75",
+      "engine": "llm-direct"
+    },
+    "convert-to-pdf": {
+      "steps": [
+        "내용을 추가하거나 파일을 여기로 드래그하세요.",
+        "옵션을 선택하세요.",
+        "PDF를 다운로드하세요."
+      ],
+      "srcHash": "3d09641c8d52a0cc542c328cbab5ee11b47fbf3c2794bacf9444a01789ddeae2",
+      "engine": "llm-direct"
+    },
+    "file-in-file-out": {
+      "steps": [
+        "파일을 여기로 드래그하거나 선택하세요.",
+        "옵션을 선택하세요.",
+        "결과를 다운로드하세요."
+      ],
+      "srcHash": "c142b20252e77d1c32527e4a4524e6aba40af365d10b2fa248c1d8f90e68448f",
+      "engine": "llm-direct"
+    },
+    "scan": {
+      "steps": [
+        "카메라 액세스를 허용하거나 이미지를 여기로 드래그하세요.",
+        "코드가 디코딩될 때까지 기다리세요.",
+        "디코딩된 텍스트를 복사하세요."
+      ],
+      "srcHash": "6f3cdde36f8fa064d313de6bc613230d31f65380128b387957593d46d583f790",
+      "engine": "llm-direct"
+    },
+    "text-in-image-out": {
+      "steps": [
+        "코드나 텍스트를 붙여넣으세요.",
+        "스타일을 적용하고 결과를 미리보세요.",
+        "이미지를 다운로드하세요."
+      ],
+      "srcHash": "c9edf0b1d92730b765aee00771ad930f07957178a17f6ca66f6722e00ec7c660",
+      "engine": "llm-direct"
+    }
+  },
+  "privacyLines": {
+    "standard": {
+      "text": "파일은 사용자의 기기를 떠나지 않습니다.",
+      "srcHash": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b",
+      "engine": "llm-direct"
+    },
+    "httpClient": {
+      "text": "파일은 기기에 그대로 있습니다. 이 도구는 사용자가 작성한 요청을 전송합니다.",
+      "srcHash": "246f1089ca846dd4e4b2486b93b71814feae0a4dc4321d618cf1df23199194fe",
+      "engine": "llm-direct"
+    }
+  },
+  "photo-editor": {
+    "desc": "밝기, 대비, 채도, 색조, 회전, 뒤집기, 필터를 한 캔버스에서 조정하세요.",
+    "srcHash": "aebc78214e8151d29a4ba28d6fabe1d4c9beab92cd053ad4a47e5fac09de78f7",
+    "srcHashes": {
+      "desc": "aebc78214e8151d29a4ba28d6fabe1d4c9beab92cd053ad4a47e5fac09de78f7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-compress": {
+    "desc": "품질 슬라이더와 실시간 전/후 크기로 JPG, PNG, WebP를 줄이세요.",
+    "srcHash": "fba6c502d2a2bb4b0854fa46118f7263d10c03738a137090d55559dbeb848fe6",
+    "srcHashes": {
+      "desc": "fba6c502d2a2bb4b0854fa46118f7263d10c03738a137090d55559dbeb848fe6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "ocr-text": {
+    "desc": "이미지와 스캔한 PDF에서 편집 가능한 텍스트를 바로 브라우저에서 추출하세요. 검색 가능한 PDF 내보내기 옵션 포함.",
+    "srcHash": "9d52cf5e3588911453e441363fa1a25223ea9f6c0ae37cb6ecce3b6242af7195",
+    "srcHashes": {
+      "desc": "9d52cf5e3588911453e441363fa1a25223ea9f6c0ae37cb6ecce3b6242af7195",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-convert": {
+    "desc": "PNG, JPEG, WebP 사이에서 이미지를 한 번의 클릭으로 변환하세요.",
+    "srcHash": "9566184ea9ef1c56cdc1973111691e1880badd63768d179092d153d37e956b00",
+    "srcHashes": {
+      "desc": "9566184ea9ef1c56cdc1973111691e1880badd63768d179092d153d37e956b00",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-crop": {
+    "desc": "자유 영역이나 사전 설정된 종횡비로 자르세요 — 1:1, 4:3, 16:9 등.",
+    "srcHash": "623ce2c49331951746af0fd48eb9a18b7fc0d8cb4b0eacb279f2aa2c60dce2f8",
+    "srcHashes": {
+      "desc": "623ce2c49331951746af0fd48eb9a18b7fc0d8cb4b0eacb279f2aa2c60dce2f8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-resize": {
+    "desc": "픽셀 또는 백분율로 크기를 조정하세요 — 종횡비 고정과 크기 예상 포함.",
+    "srcHash": "b25f9eb71a80eac00eb896c666db1d7ab4686c98d08e9efe6a186bbf592df883",
+    "srcHashes": {
+      "desc": "b25f9eb71a80eac00eb896c666db1d7ab4686c98d08e9efe6a186bbf592df883",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-merge": {
+    "desc": "여러 PDF를 원하는 순서대로 하나의 파일로 합치세요.",
+    "srcHash": "882f564097f549d8b58982a43e7f4bac9a9f90e07b635df44b64238833e3ab4f",
+    "srcHashes": {
+      "desc": "882f564097f549d8b58982a43e7f4bac9a9f90e07b635df44b64238833e3ab4f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-split": {
+    "desc": "페이지 범위를 추출하거나 PDF를 여러 파일로 나누어 ZIP으로 다운로드하세요.",
+    "srcHash": "b2c1be82809c20d5d91a14cd1182fe1d957692dcd14a346c04258037009cc937",
+    "srcHashes": {
+      "desc": "b2c1be82809c20d5d91a14cd1182fe1d957692dcd14a346c04258037009cc937",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-compress": {
+    "desc": "스트림 압축으로 PDF를 다시 만들고 절약량을 보고하세요.",
+    "srcHash": "c9358b3e14e892caec6763c83587c9890317a3a0e4b1edbba95ea4e36b3d2c62",
+    "srcHashes": {
+      "desc": "c9358b3e14e892caec6763c83587c9890317a3a0e4b1edbba95ea4e36b3d2c62",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-editor": {
+    "desc": "어떤 페이지에든 텍스트를 추가하고, 페이지를 회전·삭제한 뒤 다운로드하세요.",
+    "srcHash": "35465f41395b42c3f1aaaa9072e412a5f4028a85e5f63c037407fb0c352284e4",
+    "srcHashes": {
+      "desc": "35465f41395b42c3f1aaaa9072e412a5f4028a85e5f63c037407fb0c352284e4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "csv-studio": {
+    "desc": "CSV를 열고 표로 살펴보고, 정렬·필터·정리한 뒤 내보내세요.",
+    "srcHash": "c065b3ca9262dcaabd04499481cc45e3f87509c95be6fca644456d3f1a48f060",
+    "srcHashes": {
+      "desc": "c065b3ca9262dcaabd04499481cc45e3f87509c95be6fca644456d3f1a48f060",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "csv-to-json": {
+    "desc": "CSV를 JSON 객체 배열로 변환하세요 — 구분자와 헤더 옵션 포함.",
+    "srcHash": "6ff5479a3c3788c09636b846e91d896f273fbd92445b8300397abc40652da6ee",
+    "srcHashes": {
+      "desc": "6ff5479a3c3788c09636b846e91d896f273fbd92445b8300397abc40652da6ee",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "json-formatter": {
+    "desc": "들여쓰기를 직접 조절하며 JSON을 서식 지정하거나, 뷰티파이하거나, 미니파이하세요.",
+    "srcHash": "915dbcdd881775e5da239424e2091723f5f25644da0c6ccd6f51799fac9995dd",
+    "srcHashes": {
+      "desc": "915dbcdd881775e5da239424e2091723f5f25644da0c6ccd6f51799fac9995dd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "json-validator": {
+    "desc": "JSON의 유효성을 검사하고 오류가 있는 정확한 줄과 열을 찾으세요.",
+    "srcHash": "c4b166e75a33a579a87c93bfe759136fc88196d51be517717e23985ab494ddb5",
+    "srcHashes": {
+      "desc": "c4b166e75a33a579a87c93bfe759136fc88196d51be517717e23985ab494ddb5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "regex-tester": {
+    "desc": "정규식을 실시간으로 테스트하세요 — 강조된 일치 항목과 캡처 그룹 표시.",
+    "srcHash": "4bb97483f972172c17c03577fa364bfbae47f8d8c6e5487b2a93dcfcdbbae491",
+    "srcHashes": {
+      "desc": "4bb97483f972172c17c03577fa364bfbae47f8d8c6e5487b2a93dcfcdbbae491",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "base64": {
+    "desc": "텍스트와 파일의 Base64 인코딩과 디코딩 — URL 안전 옵션 포함.",
+    "srcHash": "6a5485d3bd472f9f4a120d0e39fe79dcd79c27890abb4f26007692931527d61d",
+    "srcHashes": {
+      "desc": "6a5485d3bd472f9f4a120d0e39fe79dcd79c27890abb4f26007692931527d61d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "password-generator": {
+    "desc": "Web Crypto API로 강력한 무작위 비밀번호를 생성하고 강도 측정기로 확인하세요.",
+    "srcHash": "68bec932e54a0fd87eabdc8828744debdc0dad80d993bf1b290fd5f834052eb9",
+    "srcHashes": {
+      "desc": "68bec932e54a0fd87eabdc8828744debdc0dad80d993bf1b290fd5f834052eb9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "qr-generator": {
+    "desc": "어떤 텍스트나 링크든 QR 코드로 바꾸고 PNG로 다운로드하세요.",
+    "srcHash": "31345993813f1dd0bc91b9305f8f712c30fcf15d31564301699c37ca98078e1f",
+    "srcHashes": {
+      "desc": "31345993813f1dd0bc91b9305f8f712c30fcf15d31564301699c37ca98078e1f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "word-counter": {
+    "desc": "단어, 글자, 문장, 문단, 읽기 시간, 최다 단어를 확인하세요.",
+    "srcHash": "f9fa70356cb938179429adef3e9ab4b06f5eb83e72fcb8c9e9653b5288b572f1",
+    "srcHashes": {
+      "desc": "f9fa70356cb938179429adef3e9ab4b06f5eb83e72fcb8c9e9653b5288b572f1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "unit-converter": {
+    "desc": "길이, 무게, 온도, 속도, 면적, 부피, 데이터 — 즉시 변환하세요.",
+    "srcHash": "e1ba25ccbb47ba20c0faeb16074add41c257732d0aaa61a035604058205ecdde",
+    "srcHashes": {
+      "desc": "e1ba25ccbb47ba20c0faeb16074add41c257732d0aaa61a035604058205ecdde",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "timestamp-converter": {
+    "desc": "Unix 타임스탬프를 날짜로, 날짜를 타임스탬프로 변환하세요 — 초 또는 밀리초 단위.",
+    "srcHash": "6670e5cd2d66fd7b5da5bb8f4a7b640826d1934e03782f22862631b737ce7edb",
+    "srcHashes": {
+      "desc": "6670e5cd2d66fd7b5da5bb8f4a7b640826d1934e03782f22862631b737ce7edb",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "uuid-generator": {
+    "desc": "무작위 UUID v4 값을 대량으로 생성하고 한 번의 클릭으로 모두 복사하세요.",
+    "srcHash": "7cff3b4f917605b1b552233d57470e0de43b7286ba9e69eca6885bb735d2469f",
+    "srcHashes": {
+      "desc": "7cff3b4f917605b1b552233d57470e0de43b7286ba9e69eca6885bb735d2469f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "color-tools": {
+    "desc": "색상을 선택하고 HEX / RGB / HSL을 변환하며, 명도를 만들고 대비를 확인하세요.",
+    "srcHash": "fdafcc9cd969ce66e00247f93fdace186dc8cdc34b7a6daadf45753b60e8308e",
+    "srcHashes": {
+      "desc": "fdafcc9cd969ce66e00247f93fdace186dc8cdc34b7a6daadf45753b60e8308e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "markdown-editor": {
+    "desc": "실시간 미리보기, 단어 수, HTML 내보내기를 나란히 보며 마크다운을 작성하세요.",
+    "srcHash": "670d4b1620c210a1555e5fca559ce9e6fef0d5b26c033dea99ac1257fd987bac",
+    "srcHashes": {
+      "desc": "670d4b1620c210a1555e5fca559ce9e6fef0d5b26c033dea99ac1257fd987bac",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "text-cleaner": {
+    "desc": "여분의 공백, 빈 줄, 중복 줄, 줄 끝 공백을 한 번에 제거하세요.",
+    "srcHash": "410b19a1b41fdb8d5d2a887ffe26e36d81cb65ce466ad0827d52ae3720362305",
+    "srcHashes": {
+      "desc": "410b19a1b41fdb8d5d2a887ffe26e36d81cb65ce466ad0827d52ae3720362305",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "text-analyzer": {
+    "desc": "심층 통계: 가독성, 평균 단어 길이, 가장 긴 단어, 문장 길이, 밀도.",
+    "srcHash": "0d987d16cb56c9486d62638c403444ce85dd5b62b266f983133c6086f105dbf2",
+    "srcHashes": {
+      "desc": "0d987d16cb56c9486d62638c403444ce85dd5b62b266f983133c6086f105dbf2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "character-counter": {
+    "desc": "공백 포함/제외 글자 수, 바이트, 줄 수, X·LinkedIn 등의 제한을 확인하세요.",
+    "srcHash": "b33d6956889c73fc0ebedd482ef77432a875fa3f76f7120049ea03622d3e7e60",
+    "srcHashes": {
+      "desc": "b33d6956889c73fc0ebedd482ef77432a875fa3f76f7120049ea03622d3e7e60",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "remove-duplicate-lines": {
+    "desc": "중복 줄을 제거하세요 — 처음 또는 마지막 항목 유지, 대소문자 무시 옵션 포함.",
+    "srcHash": "2bd44df9b52c375c4f33174f231efb38586cddd540c6a37984f74717340424a6",
+    "srcHashes": {
+      "desc": "2bd44df9b52c375c4f33174f231efb38586cddd540c6a37984f74717340424a6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "sort-lines": {
+    "desc": "줄을 A–Z, Z–A, 길이순, 숫자순으로 정렬하세요 — 대소문자와 자연 정렬 옵션 포함.",
+    "srcHash": "32109fe88c3fa7b397e1b5443360c69b041db6a03f7f44338c96f63d6e3dbf9c",
+    "srcHashes": {
+      "desc": "32109fe88c3fa7b397e1b5443360c69b041db6a03f7f44338c96f63d6e3dbf9c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "reverse-lines": {
+    "desc": "줄의 순서를 뒤집거나, 모든 줄과 모든 문자를 거꾸로 바꾸세요.",
+    "srcHash": "8663a4f5a0136eb33c0ac7dabc16aa4fd2764145e2049b9447ff237944ca5a80",
+    "srcHashes": {
+      "desc": "8663a4f5a0136eb33c0ac7dabc16aa4fd2764145e2049b9447ff237944ca5a80",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "remove-empty-lines": {
+    "desc": "빈 줄과 공백만 있는 줄을 제거하거나, 여러 빈 줄을 하나로 합치세요.",
+    "srcHash": "bda2c507332b85b5ac989f19a936a7b1fbee4cde2bc04c4995417bb03d3246b6",
+    "srcHashes": {
+      "desc": "bda2c507332b85b5ac989f19a936a7b1fbee4cde2bc04c4995417bb03d3246b6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "case-converter": {
+    "desc": "대문자, 소문자, Title, Sentence, aLtErNaTiNg 등 다양한 대소문자 스타일로 한 번의 클릭으로 변환하세요.",
+    "srcHash": "a2b680f655cd19a43bb85107200102af6a735c35eeb832de916bdf6d91d16c22",
+    "srcHashes": {
+      "desc": "a2b680f655cd19a43bb85107200102af6a735c35eeb832de916bdf6d91d16c22",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "slug-generator": {
+    "desc": "제목을 깔끔한 URL 슬러그로 바꾸세요 — 음역, 소문자, 하이픈 처리.",
+    "srcHash": "e9fd4ec20a77d3fb8106cc0220ef319c7c4409505a3312b1164bff09e8f1c01f",
+    "srcHashes": {
+      "desc": "e9fd4ec20a77d3fb8106cc0220ef319c7c4409505a3312b1164bff09e8f1c01f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "lorem-ipsum": {
+    "desc": "플레이스홀더 문단, 문장, 단어를 생성하세요 — 클래식 또는 힙스터 없는 일반 스타일.",
+    "srcHash": "283184823e90f78721b77521fe38ece2cfb9567d1d438477ad4187d57ea33b8b",
+    "srcHashes": {
+      "desc": "283184823e90f78721b77521fe38ece2cfb9567d1d438477ad4187d57ea33b8b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "text-diff": {
+    "desc": "두 텍스트의 단어별·줄별 차이를 강조 표시하세요.",
+    "srcHash": "fc600913186007f533a2ecb2b316ccb53c6e251a2b3d814cf504f428d2faf52a",
+    "srcHashes": {
+      "desc": "fc600913186007f533a2ecb2b316ccb53c6e251a2b3d814cf504f428d2faf52a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "find-replace": {
+    "desc": "일반, regex, 대소문자 구분, 전체 단어 모드로 텍스트를 찾아 바꾸세요.",
+    "srcHash": "ba23b082e2aa4e2e7288ee53280d618653b26c183bbbcaa026b62fd22bad6782",
+    "srcHashes": {
+      "desc": "ba23b082e2aa4e2e7288ee53280d618653b26c183bbbcaa026b62fd22bad6782",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "line-numbers": {
+    "desc": "모든 줄에 번호를 매기세요 — 시작 번호, 채움, 구분자 사용자 지정 — 또는 번호를 제거하세요.",
+    "srcHash": "52098a51ba27d82551065d46e2e5d518a39176b3f2aa77a5267986e2bf5b3da4",
+    "srcHashes": {
+      "desc": "52098a51ba27d82551065d46e2e5d518a39176b3f2aa77a5267986e2bf5b3da4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "whitespace-visualizer": {
+    "desc": "공백, 탭, 줄 바꿈을 기호로 보이게 해 서식 버그가 드러나게 하세요.",
+    "srcHash": "3a71213595effd86a32830f607c63c969f6a2b51fb2c9a65fee897464b63aa85",
+    "srcHashes": {
+      "desc": "3a71213595effd86a32830f607c63c969f6a2b51fb2c9a65fee897464b63aa85",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "html-to-markdown": {
+    "desc": "HTML을 읽기 쉬운 마크다운으로 다시 변환하세요 — 제목, 링크, 목록, 강조 포함.",
+    "srcHash": "d1558868f7b1f15a2b70b327f8dc965706cc82dcf156a1621f12b1a4bdc4bf28",
+    "srcHashes": {
+      "desc": "d1558868f7b1f15a2b70b327f8dc965706cc82dcf156a1621f12b1a4bdc4bf28",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "markdown-toc": {
+    "desc": "마크다운 제목에서 링크가 있는 목차를 만드세요.",
+    "srcHash": "1ca084a5f035d2a63d505285f69aea05bdeaf5359203ff29157c7a456e2aa215",
+    "srcHashes": {
+      "desc": "1ca084a5f035d2a63d505285f69aea05bdeaf5359203ff29157c7a456e2aa215",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "markdown-link-extractor": {
+    "desc": "마크다운 파일의 모든 링크를 텍스트, URL, 제목과 함께 나열하세요.",
+    "srcHash": "1b64cc384c55ce916754058d658cc70976255046287b884c88aa70811fa2a206",
+    "srcHashes": {
+      "desc": "1b64cc384c55ce916754058d658cc70976255046287b884c88aa70811fa2a206",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "markdown-formatter": {
+    "desc": "마크다운을 정리하세요: 일관된 제목, 목록, 간격, 줄 끝 개행.",
+    "srcHash": "e3ae6a7bf871b823339e807c4284b379898a72d20c139e019c2eaffa510678c5",
+    "srcHashes": {
+      "desc": "e3ae6a7bf871b823339e807c4284b379898a72d20c139e019c2eaffa510678c5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "shuffle-lines": {
+    "desc": "제대로 된 Fisher–Yates 셔플로 줄의 순서를 무작위로 섞으세요.",
+    "srcHash": "887eeec70b93d9082b22c30cd4dc624cdd465ac7ca47e04b78b9ff92e1bbc2e9",
+    "srcHashes": {
+      "desc": "887eeec70b93d9082b22c30cd4dc624cdd465ac7ca47e04b78b9ff92e1bbc2e9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "trim-whitespace": {
+    "desc": "모든 줄 또는 전체 텍스트의 앞뒤 공백을 다듬으세요.",
+    "srcHash": "b2c66213c724e07ce4d58b57656ee31d75f3f621ac9be33d6141688853381061",
+    "srcHashes": {
+      "desc": "b2c66213c724e07ce4d58b57656ee31d75f3f621ac9be33d6141688853381061",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "remove-extra-spaces": {
+    "desc": "여러 개의 공백과 탭을 줄마다 하나의 공백으로 합치세요.",
+    "srcHash": "c1bca1d44cedd3adec704337dfbaff3120a107215ac0bbf20f6e1f3fbee37cd2",
+    "srcHashes": {
+      "desc": "c1bca1d44cedd3adec704337dfbaff3120a107215ac0bbf20f6e1f3fbee37cd2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "strip-html-tags": {
+    "desc": "모든 HTML 태그를 제거하고 엔티티를 디코딩해 읽기 쉬운 일반 텍스트만 남기세요.",
+    "srcHash": "59ab84a81cae4b9f732d8eae084ce024006ee83763417642aecd9b58f1cc1f2d",
+    "srcHashes": {
+      "desc": "59ab84a81cae4b9f732d8eae084ce024006ee83763417642aecd9b58f1cc1f2d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "smart-quotes": {
+    "desc": "곧은 따옴표를 곡선 인용 부호, 대시, 줄임표로 바꾸세요.",
+    "srcHash": "869dfe2b28165bdc801de01929c78ba8e602dea0397382fb80f6c64fcb4e09c7",
+    "srcHashes": {
+      "desc": "869dfe2b28165bdc801de01929c78ba8e602dea0397382fb80f6c64fcb4e09c7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "fancy-text-generator": {
+    "desc": "바이오와 게시물용 굵은 글씨, 기울임, 스크립트, 버블 등 10가지 이상의 Unicode 스타일을 생성하세요.",
+    "srcHash": "d85e34329aa2c1ea2fdd0ca10e96e340c57cf816f34f6daca4a0255277b732d6",
+    "srcHashes": {
+      "desc": "d85e34329aa2c1ea2fdd0ca10e96e340c57cf816f34f6daca4a0255277b732d6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "fancy-to-plain-text": {
+    "desc": "Unicode 화려한 글꼴을 검색하고 정렬할 수 있는 일반 ASCII 텍스트로 되돌리세요.",
+    "srcHash": "e21fe03048e506f20b333440c3f56a5fb7375d5d709c9356618481935509d2c8",
+    "srcHashes": {
+      "desc": "e21fe03048e506f20b333440c3f56a5fb7375d5d709c9356618481935509d2c8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "unicode-inspector": {
+    "desc": "모든 문자를 검사하세요: 코드 포인트, UTF-8 / UTF-16 바이트, 블록, 범주.",
+    "srcHash": "6e4cb77e72bc0555d4635343852c3ccd0b719c59099a1c994ee44cabe20a6663",
+    "srcHashes": {
+      "desc": "6e4cb77e72bc0555d4635343852c3ccd0b719c59099a1c994ee44cabe20a6663",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-to-ascii": {
+    "desc": "어떤 이미지든 ASCII 아트로 바꾸세요 — 너비와 문자 농도 단계 조절 가능.",
+    "srcHash": "f1b22c9e97464df475cc78e6d0737dd311a0d914d3f6649238d02ef44b5f66ff",
+    "srcHashes": {
+      "desc": "f1b22c9e97464df475cc78e6d0737dd311a0d914d3f6649238d02ef44b5f66ff",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-to-text": {
+    "desc": "PDF 파일에서 읽을 수 있는 텍스트 문자열을 추출하세요 — 전적으로 브라우저 안에서.",
+    "srcHash": "6b65927da2b5e612b18337f2491318c08a13f6fa9647771dd5f72218ed7446e4",
+    "srcHashes": {
+      "desc": "6b65927da2b5e612b18337f2491318c08a13f6fa9647771dd5f72218ed7446e4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "text-to-pdf": {
+    "desc": "일반 텍스트를 깔끔하고 페이지가 나뉜 PDF로 바꾸세요 — 자동 줄 바꿈과 페이지 번호 포함.",
+    "srcHash": "4ad2df59f2e2b12504b1aad866a7407e8c912220c484c152e12348e6ff24b9ce",
+    "srcHashes": {
+      "desc": "4ad2df59f2e2b12504b1aad866a7407e8c912220c484c152e12348e6ff24b9ce",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "markdown-to-pdf": {
+    "desc": "마크다운을 서식이 있는 PDF로 렌더링하세요 — 제목 크기, 목록 들여쓰기, 코드 고정폭 글꼴.",
+    "srcHash": "fdfca9da913190ea673fe8769c348a569abdc7b114e348a60464060ac0789784",
+    "srcHashes": {
+      "desc": "fdfca9da913190ea673fe8769c348a569abdc7b114e348a60464060ac0789784",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "text-redactor": {
+    "desc": "공유하기 전에 텍스트에서 이메일, 전화번호, URL, 카드 번호, 이름을 가리세요.",
+    "srcHash": "ef1a0005663ef64cbb7f554fd4bf6a501ae853acaffe9ef7629cf03e0d6d117d",
+    "srcHashes": {
+      "desc": "ef1a0005663ef64cbb7f554fd4bf6a501ae853acaffe9ef7629cf03e0d6d117d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "encrypt-text": {
+    "desc": "비밀번호로 텍스트를 암호화하세요(XOR 스트림 + Base64) — 같은 비밀번호로 복호화하세요.",
+    "srcHash": "cb4cb3618f6c7f4897dabae03f04d61f2c8eb6a57252e12bac21411bf1434011",
+    "srcHashes": {
+      "desc": "cb4cb3618f6c7f4897dabae03f04d61f2c8eb6a57252e12bac21411bf1434011",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "decrypt-text": {
+    "desc": "Toolnest Encrypt Text로 암호화한 텍스트를 같은 비밀번호로 복호화하세요.",
+    "srcHash": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
+    "srcHashes": {
+      "desc": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "csv-analyzer": {
+    "desc": "모든 열을 프로파일링하세요 — 유형, 결측값, 고유값, 숫자 범위, 최다값.",
+    "srcHash": "d3bd3b6a5a93703d0e2d1c7530bd51a3c2106ca3752cc8af07214c948543d89e",
+    "srcHashes": {
+      "desc": "d3bd3b6a5a93703d0e2d1c7530bd51a3c2106ca3752cc8af07214c948543d89e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "csv-chart": {
+    "desc": "CSV 열을 막대, 선, 원형 차트(SVG)로 바꾸고 다운로드하세요.",
+    "srcHash": "a71fd1dcf21fa7b8972712ea0d3b339627db46229f9cc9d52e2026a873e32d15",
+    "srcHashes": {
+      "desc": "a71fd1dcf21fa7b8972712ea0d3b339627db46229f9cc9d52e2026a873e32d15",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "csv-cleaner": {
+    "desc": "셀을 다듬고, 빈 행과 중복 행을 제거하고, 헤더를 정규화하고, 빈칸을 채우세요.",
+    "srcHash": "00a32dedc77b63374d87a5cffa3321dd21ccf527a93b40656f001599b9bed2fa",
+    "srcHashes": {
+      "desc": "00a32dedc77b63374d87a5cffa3321dd21ccf527a93b40656f001599b9bed2fa",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "csv-duplicates": {
+    "desc": "중복 행 또는 특정 열 기준 중복을 개수와 함께 찾으세요.",
+    "srcHash": "f73bf412dd3f9ae01fb38d342f784d9dad96c79579d85a4bf985cee7962655dc",
+    "srcHashes": {
+      "desc": "f73bf412dd3f9ae01fb38d342f784d9dad96c79579d85a4bf985cee7962655dc",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "csv-formatter": {
+    "desc": "구분자, 따옴표, 다듬기 옵션을 선택해 CSV를 다시 출력하세요.",
+    "srcHash": "774dddf787f06510de1392ca8ed8f6fc039fef808cb0c280ee5b65c44e07a5ab",
+    "srcHashes": {
+      "desc": "774dddf787f06510de1392ca8ed8f6fc039fef808cb0c280ee5b65c44e07a5ab",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "csv-merge-columns": {
+    "desc": "두 열을 원하는 구분자로 새 열 하나로 합치세요.",
+    "srcHash": "5265c2520973d6f9487dc84e7d81752796c1780f6aafedfcec8c3cbc511c717a",
+    "srcHashes": {
+      "desc": "5265c2520973d6f9487dc84e7d81752796c1780f6aafedfcec8c3cbc511c717a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "csv-missing": {
+    "desc": "정리하기 전에 열별·행별 결측값과 빈 값을 확인하세요.",
+    "srcHash": "237cd3a5d97a962f3588941c987058b5f2bcba1388c40957f7f9f5ddb644bb52",
+    "srcHashes": {
+      "desc": "237cd3a5d97a962f3588941c987058b5f2bcba1388c40957f7f9f5ddb644bb52",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "csv-split-column": {
+    "desc": "한 열을 구분자로 여러 열로 나누세요 — 미리보기와 내보내기 지원.",
+    "srcHash": "22336c201e8f1956dfabcdbfd552322c0101b9fd88aba9c5d63b9171ccc7a508",
+    "srcHashes": {
+      "desc": "22336c201e8f1956dfabcdbfd552322c0101b9fd88aba9c5d63b9171ccc7a508",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "csv-to-sql": {
+    "desc": "CSV 데이터로 CREATE TABLE 및 INSERT 문을 생성하세요.",
+    "srcHash": "783b605b104d817d9713e5bc1cbc72332cf73d5043f620335311f80058a22afd",
+    "srcHashes": {
+      "desc": "783b605b104d817d9713e5bc1cbc72332cf73d5043f620335311f80058a22afd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "csv-validator": {
+    "desc": "구조를 검사하세요: 들쭉날쭉한 행, 중복 헤더, 빈 행, 누락된 셀.",
+    "srcHash": "26de32213999c15b58f917944e6d06b66cdb136f99c467b91e4ca380bbe2fefd",
+    "srcHashes": {
+      "desc": "26de32213999c15b58f917944e6d06b66cdb136f99c467b91e4ca380bbe2fefd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "json-diff": {
+    "desc": "두 JSON 문서의 구조적 차이 — 추가, 삭제, 변경된 경로.",
+    "srcHash": "276d086bbcdfd5839279d4277d73ac77eef69f256fd73d5212de1e5fdb61d96e",
+    "srcHashes": {
+      "desc": "276d086bbcdfd5839279d4277d73ac77eef69f256fd73d5212de1e5fdb61d96e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "json-escape": {
+    "desc": "문자열에 삽입할 수 있도록 JSON을 이스케이프하세요 — 따옴표, 백슬래시, 제어 문자.",
+    "srcHash": "7904eb71b3e23ff809e47a83c015c032ceb8562c978773e874de0588781f34f6",
+    "srcHashes": {
+      "desc": "7904eb71b3e23ff809e47a83c015c032ceb8562c978773e874de0588781f34f6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "json-unescape": {
+    "desc": "이스케이프된 JSON 문자열을 다시 읽기 쉬운 예쁜 JSON으로 되돌리세요.",
+    "srcHash": "7f3e3cd1d4c1f178be735b81ab6b8534a148be22095e227e251aa6d903308c11",
+    "srcHashes": {
+      "desc": "7f3e3cd1d4c1f178be735b81ab6b8534a148be22095e227e251aa6d903308c11",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "json-flatten": {
+    "desc": "중첩된 JSON을 user.address.city 같은 점 표기법 키로 펼치세요.",
+    "srcHash": "f01161d66021883ae6bd72cdca6d754cebd7dfc0289862f434a9ee41673917a1",
+    "srcHashes": {
+      "desc": "f01161d66021883ae6bd72cdca6d754cebd7dfc0289862f434a9ee41673917a1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "json-unflatten": {
+    "desc": "평탄화된 점 표기법 키에서 중첩 객체와 배열을 다시 만드세요.",
+    "srcHash": "26fa717254b9feb7df74106b8bee417e7ac748468b349a45e8914b252b31417d",
+    "srcHashes": {
+      "desc": "26fa717254b9feb7df74106b8bee417e7ac748468b349a45e8914b252b31417d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "json-path": {
+    "desc": "$.users[0].name 같은 경로로 JSON을 조회하세요 — 전체 경로 색인 포함.",
+    "srcHash": "e4c555a7dc90124b7a5b7c606969d0b712893c0599139b457bc81d166ad0af69",
+    "srcHashes": {
+      "desc": "e4c555a7dc90124b7a5b7c606969d0b712893c0599139b457bc81d166ad0af69",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "json-schema": {
+    "desc": "샘플 문서에서 JSON Schema(draft-07 스타일)를 생성하세요.",
+    "srcHash": "0e1ab6b33e6a34551c335996609e9ad228b9857f9b49bb5cb0d4fc5c2616e361",
+    "srcHashes": {
+      "desc": "0e1ab6b33e6a34551c335996609e9ad228b9857f9b49bb5cb0d4fc5c2616e361",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "json-studio": {
+    "desc": "서식 지정, 유효성 검사, 통계 확인, 트리 탐색 — JSON 올인원.",
+    "srcHash": "d298e851c12a76e6b2854b81e4655aa6f8fbdc7ae6cea158e58076e15ffe45be",
+    "srcHashes": {
+      "desc": "d298e851c12a76e6b2854b81e4655aa6f8fbdc7ae6cea158e58076e15ffe45be",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "json-to-csv": {
+    "desc": "JSON 객체 배열을 모든 키의 합집합으로 CSV로 변환하세요.",
+    "srcHash": "c0a1fc651a6a6a92808b5abd24bf562aae78ac055156cc1b0175072bd5fad99a",
+    "srcHashes": {
+      "desc": "c0a1fc651a6a6a92808b5abd24bf562aae78ac055156cc1b0175072bd5fad99a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "json-to-sql": {
+    "desc": "JSON 배열에서 CREATE TABLE 및 INSERT 문을 생성하세요.",
+    "srcHash": "15c3fbe99c0aa6a95e2ec6254376bda08b933483eee1041cb6031affa2317145",
+    "srcHashes": {
+      "desc": "15c3fbe99c0aa6a95e2ec6254376bda08b933483eee1041cb6031affa2317145",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "json-to-typescript": {
+    "desc": "샘플 JSON에서 TypeScript 인터페이스를 추론하세요 — 중첩 유형 포함.",
+    "srcHash": "8221c8ad33124a91caf136b91f4e1008c0580770cc2e37ddd75c6884b2401e7c",
+    "srcHashes": {
+      "desc": "8221c8ad33124a91caf136b91f4e1008c0580770cc2e37ddd75c6884b2401e7c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "mock-data-generator": {
+    "desc": "필드별로 모의 데이터셋을 만들고 CSV 또는 JSON으로 내보내세요.",
+    "srcHash": "caea61dc7eaf52d073929e67fba68e8d398198c026fb1e5e33f1206bd4ef8c13",
+    "srcHashes": {
+      "desc": "caea61dc7eaf52d073929e67fba68e8d398198c026fb1e5e33f1206bd4ef8c13",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "percentile-calculator": {
+    "desc": "최근접 순위법과 보간법으로 백분위수를 계산하세요 — 사분위수와 IQR 포함.",
+    "srcHash": "5aaa6c5187f3b99cb0c51c79592b0ca1ea30a276caa940ff219322dd3ec40bff",
+    "srcHashes": {
+      "desc": "5aaa6c5187f3b99cb0c51c79592b0ca1ea30a276caa940ff219322dd3ec40bff",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "standard-deviation": {
+    "desc": "모집단 및 표본 표준편차를 단계별 표와 함께 계산하세요.",
+    "srcHash": "44d7b2413888ea3e75069383385665bc92abbe67db1b64985022d004a3dbd13d",
+    "srcHashes": {
+      "desc": "44d7b2413888ea3e75069383385665bc92abbe67db1b64985022d004a3dbd13d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "statistics-calculator": {
+    "desc": "숫자 목록의 평균, 중앙값, 최빈값, 분산, 사분위수 등을 계산하세요.",
+    "srcHash": "c07de9c56cd573224bce830e1b1505ca536ac51d8ace8ff0dc5cfb8d9faba5d8",
+    "srcHashes": {
+      "desc": "c07de9c56cd573224bce830e1b1505ca536ac51d8ace8ff0dc5cfb8d9faba5d8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "yaml-json": {
+    "desc": "YAML을 JSON으로, JSON을 YAML로 변환하세요 — 완전히 로컬에서 실행됩니다.",
+    "srcHash": "a5a8e52e806fde7ffbf76ebea7e7f9da9517d28d3d72dac8e0da5d044cf03bec",
+    "srcHashes": {
+      "desc": "a5a8e52e806fde7ffbf76ebea7e7f9da9517d28d3d72dac8e0da5d044cf03bec",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "regex-library": {
+    "desc": "실전에서 테스트된 regex 패턴을 검색할 수 있는 라이브러리 — 이메일, URL, 날짜, IP 등, 바로 복사 가능.",
+    "srcHash": "5a997f568f9bb9e9a97ecf1de23f9d940920caababcd29d164d7b04adaaa3cdd",
+    "srcHashes": {
+      "desc": "5a997f568f9bb9e9a97ecf1de23f9d940920caababcd29d164d7b04adaaa3cdd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "url-encoder": {
+    "desc": "URL이나 단일 구성 요소를 퍼센트 인코딩해 링크가 복사, 붙여넣기, 전송 중에도 살아남게 하세요.",
+    "srcHash": "9397ecd090f49009ebf8178b7b68d504af38435b94331ebaae75362388fe6e9a",
+    "srcHashes": {
+      "desc": "9397ecd090f49009ebf8178b7b68d504af38435b94331ebaae75362388fe6e9a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "html-entities": {
+    "desc": "텍스트를 HTML 엔티티로 인코딩하세요 — 이름, 10진수, 16진수 참조.",
+    "srcHash": "79dc760f607a0206b3e5ac1c627b5f86ecd42923feb1f0d3327d3834a8fc89f0",
+    "srcHashes": {
+      "desc": "79dc760f607a0206b3e5ac1c627b5f86ecd42923feb1f0d3327d3834a8fc89f0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "hash-generator": {
+    "desc": "어떤 텍스트든 MD5, SHA-1, SHA-256, SHA-384, SHA-512 해시 — 로컬에서 계산.",
+    "srcHash": "ca1043e52702c808e4a8fa9ffad47546bd21ec6bf89c522927e862f20c19f121",
+    "srcHashes": {
+      "desc": "ca1043e52702c808e4a8fa9ffad47546bd21ec6bf89c522927e862f20c19f121",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "nanoid-generator": {
+    "desc": "사용자 지정 길이와 알파벳으로 작고 URL 친화적인 고유 ID를 생성하세요.",
+    "srcHash": "879b57b6c4bc65eca25c57528465a7a405d41d7f550f0c0bfedd327243c3a794",
+    "srcHashes": {
+      "desc": "879b57b6c4bc65eca25c57528465a7a405d41d7f550f0c0bfedd327243c3a794",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "unix-timestamp": {
+    "desc": "현재 Unix 시간 — 실시간으로 업데이트 — 어떤 타임스탬프든 모든 날짜 형식으로 변환하세요.",
+    "srcHash": "503c510e1af5147155ee609ef070b5a255998b28365ebb0a8e692e22423ef65c",
+    "srcHashes": {
+      "desc": "503c510e1af5147155ee609ef070b5a255998b28365ebb0a8e692e22423ef65c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "sql-formatter": {
+    "desc": "SQL을 정리하세요 — 대문자 키워드, 절마다 한 줄로 가독성 향상.",
+    "srcHash": "7b1f77cf3227f57ca0cafa97f42dc6d8d69dbecc75828a4b5a9d227b07a3971f",
+    "srcHashes": {
+      "desc": "7b1f77cf3227f57ca0cafa97f42dc6d8d69dbecc75828a4b5a9d227b07a3971f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "yaml-formatter": {
+    "desc": "YAML을 다시 출력하세요 — 일관된 2칸 들여쓰기와 깔끔한 구조.",
+    "srcHash": "ae7b1053c1f31b3817327bbf74f9cd1565b4f811ace4e5982beeaa0caddb03dc",
+    "srcHashes": {
+      "desc": "ae7b1053c1f31b3817327bbf74f9cd1565b4f811ace4e5982beeaa0caddb03dc",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "xml-formatter": {
+    "desc": "XML을 예쁘게 정리하세요 — 제대로 된 들여쓰기, 잘못된 마크업은 잡아냅니다.",
+    "srcHash": "473710534846893924b496cfa26f86de8574d23319e6195dfff02f6a600fa9dd",
+    "srcHashes": {
+      "desc": "473710534846893924b496cfa26f86de8574d23319e6195dfff02f6a600fa9dd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "xml-validator": {
+    "desc": "XML의 올바른 형식을 검증하고 파서의 오류 위치를 정확히 짚으세요.",
+    "srcHash": "8414f722734f3f3a2d0d1ef1977d20643ce7fa719ca70fa10fe6841b2fe65713",
+    "srcHashes": {
+      "desc": "8414f722734f3f3a2d0d1ef1977d20643ce7fa719ca70fa10fe6841b2fe65713",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "cron-helper": {
+    "desc": "cron 식을 만들고, 쉬운 영어로 읽고, 다음 실행을 미리보세요.",
+    "srcHash": "6c9c1df2bf326021d74abfe2de5f1ee1ac185cefaaeee749b0a01867106bc439",
+    "srcHashes": {
+      "desc": "6c9c1df2bf326021d74abfe2de5f1ee1ac185cefaaeee749b0a01867106bc439",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "http-status": {
+    "desc": "HTTP 상태 코드를 검색할 수 있는 참조 자료 — 각 코드의 의미와 사용 시기.",
+    "srcHash": "6bde912081910966f267cbe99707b76550fa2fe55e3f329a978854720cdedf1f",
+    "srcHashes": {
+      "desc": "6bde912081910966f267cbe99707b76550fa2fe55e3f329a978854720cdedf1f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "mime-lookup": {
+    "desc": "파일 확장자로 MIME 유형을 찾거나, MIME 유형에 맞는 확장자를 찾으세요.",
+    "srcHash": "f4b3c6c26867c643caa4f529aa7c4740eab2a95709c0e6bd379841810d4fffc1",
+    "srcHashes": {
+      "desc": "f4b3c6c26867c643caa4f529aa7c4740eab2a95709c0e6bd379841810d4fffc1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "user-agent": {
+    "desc": "자신의 user agent를 분석해 보거나, 어떤 UA 문자열이든 붙여넣어 분석하세요.",
+    "srcHash": "2ec0bb9e154015af6979390d9a01e971aea3e31ba33715da0c87f43fa5039f7c",
+    "srcHashes": {
+      "desc": "2ec0bb9e154015af6979390d9a01e971aea3e31ba33715da0c87f43fa5039f7c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "browser-info": {
+    "desc": "브라우저, 화면, 창, 언어, 시간대, 하드웨어 — 모두 최신 상태로 한 표에.",
+    "srcHash": "c75533796ed55a51a346d5aeea7b52c605e371d64eab4567959bed547cbbe03d",
+    "srcHashes": {
+      "desc": "c75533796ed55a51a346d5aeea7b52c605e371d64eab4567959bed547cbbe03d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "keyboard-tester": {
+    "desc": "아무 키나 눌러 key, code, keyCode 값을 확인하세요 — 누른 기록 포함.",
+    "srcHash": "6b64da106517a4d2b0a55e6d9a45ee1ad2abfa63217d87b588323fe82ebde2da",
+    "srcHashes": {
+      "desc": "6b64da106517a4d2b0a55e6d9a45ee1ad2abfa63217d87b588323fe82ebde2da",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "hex-encoder": {
+    "desc": "텍스트를 16진수 바이트로 인코딩하세요 — 간격과 대소문자 옵션 포함.",
+    "srcHash": "c0b73e98b91aaa1e485ef2790fbdd11b2e9eb621b2922ef406d4afda251db800",
+    "srcHashes": {
+      "desc": "c0b73e98b91aaa1e485ef2790fbdd11b2e9eb621b2922ef406d4afda251db800",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "binary-converter": {
+    "desc": "텍스트를 이진수로 바꾸고 다시 되돌리거나, 숫자를 이진수로 변환하세요.",
+    "srcHash": "85ae61915b1437e9bc6a65c6f51177307ac5fb98848f5962a98e31ae6b9454a3",
+    "srcHashes": {
+      "desc": "85ae61915b1437e9bc6a65c6f51177307ac5fb98848f5962a98e31ae6b9454a3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "ascii-converter": {
+    "desc": "텍스트를 ASCII 코드(10진수 또는 16진수)로 변환하고, 코드를 다시 텍스트로 바꾸세요.",
+    "srcHash": "ae0721cfef4d968b775192ad3da73c7e3eec15d41043f368aaf2e2d0a92dda8f",
+    "srcHashes": {
+      "desc": "ae0721cfef4d968b775192ad3da73c7e3eec15d41043f368aaf2e2d0a92dda8f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "octal-converter": {
+    "desc": "텍스트를 8진수 바이트 코드로 바꾸고 다시 되돌리세요.",
+    "srcHash": "db924b474d8429f9771ffab3ddee6a92cb5a48d4654b9e163e3831bdb4c995af",
+    "srcHashes": {
+      "desc": "db924b474d8429f9771ffab3ddee6a92cb5a48d4654b9e163e3831bdb4c995af",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "unicode-converter": {
+    "desc": "텍스트를 \\uXXXX 시퀀스로 이스케이프하고 다시 문자로 되돌리세요.",
+    "srcHash": "606ec2c82d66966e437494822537c709073ba9b602e6b6156825a4aa50a1055d",
+    "srcHashes": {
+      "desc": "606ec2c82d66966e437494822537c709073ba9b602e6b6156825a4aa50a1055d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "code-point-converter": {
+    "desc": "모든 문자의 Unicode 코드 포인트를 나열하거나, 코드 포인트로 텍스트를 만드세요.",
+    "srcHash": "5c69164cd05a8749c2fa2e23d8a4ff20368d5aa913eba166f6cb2fd83bd6e014",
+    "srcHashes": {
+      "desc": "5c69164cd05a8749c2fa2e23d8a4ff20368d5aa913eba166f6cb2fd83bd6e014",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "base32-encoder": {
+    "desc": "RFC 4648 Base32를 인코딩하고 디코딩하세요 — TOTP 비밀키의 기반이 되는 알파벳.",
+    "srcHash": "1773214326e872e6cb19e1ddc975cee2b67512bb2c2cd8d5e82ecd72fee1f807",
+    "srcHashes": {
+      "desc": "1773214326e872e6cb19e1ddc975cee2b67512bb2c2cd8d5e82ecd72fee1f807",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "rot13": {
+    "desc": "텍스트에 ROT13(또는 어떤 ROT-N 이동이든)을 적용하세요 — 인코딩과 디코딩이 같은 단계입니다.",
+    "srcHash": "eea0a19fd87c4ec4b847838b319c147740670dc84309dcc147fce4a1cbcfd8de",
+    "srcHashes": {
+      "desc": "eea0a19fd87c4ec4b847838b319c147740670dc84309dcc147fce4a1cbcfd8de",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "morse-code": {
+    "desc": "텍스트를 모스 부호로, 모스 부호를 텍스트로 바꾸세요 — 간격 옵션 포함.",
+    "srcHash": "f3944633154459f7af0be1c126155a080335bc679883fa2d67ac6d4d43bf9777",
+    "srcHashes": {
+      "desc": "f3944633154459f7af0be1c126155a080335bc679883fa2d67ac6d4d43bf9777",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "url-parser": {
+    "desc": "URL을 프로토콜, 호스트, 포트, 경로, 쿼리 매개변수, 해시로 나누세요.",
+    "srcHash": "4e76ce57890e5b6a919a3a8a57d5b4bfefbf058ddd969a391a2074b3e6e22898",
+    "srcHashes": {
+      "desc": "4e76ce57890e5b6a919a3a8a57d5b4bfefbf058ddd969a391a2074b3e6e22898",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "url-cleaner": {
+    "desc": "링크에서 추적 매개변수를 제거하세요 — utm, fbclid, gclid 등.",
+    "srcHash": "2e2b5898f105e88ec88a5f1a4a79cb40d10b8b0be4b07730882b647b7498fe53",
+    "srcHashes": {
+      "desc": "2e2b5898f105e88ec88a5f1a4a79cb40d10b8b0be4b07730882b647b7498fe53",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "utm-cleaner": {
+    "desc": "URL에서 utm_* 매개변수만 제거하고 나머지는 그대로 두세요.",
+    "srcHash": "6d9525799973d43140c347295ef5b6e7073af5b70cc937268da5eba8c5593aaa",
+    "srcHashes": {
+      "desc": "6d9525799973d43140c347295ef5b6e7073af5b70cc937268da5eba8c5593aaa",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "query-string-builder": {
+    "desc": "키/값 쌍으로 쿼리 문자열을 만드세요 — 제대로 퍼센트 인코딩됩니다.",
+    "srcHash": "d74b4bd7dc4b3e9d4c01a21e7a0313037309812aac66b126c42e348517293400",
+    "srcHashes": {
+      "desc": "d74b4bd7dc4b3e9d4c01a21e7a0313037309812aac66b126c42e348517293400",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "query-string-parser": {
+    "desc": "쿼리 문자열이나 URL을 깔끔한 표와 JSON으로 분석하세요.",
+    "srcHash": "1e748a1475d6f953a9d5a3968498ac13d482952f2253a4b568af4c7af40d06c8",
+    "srcHashes": {
+      "desc": "1e748a1475d6f953a9d5a3968498ac13d482952f2253a4b568af4c7af40d06c8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "utm-builder": {
+    "desc": "utm_source, medium, campaign, term, content로 캠페인 URL을 만드세요.",
+    "srcHash": "ea96aaeb3addb1d2c8753766fde51901f7128b9b26c254144274789bed2411b4",
+    "srcHashes": {
+      "desc": "ea96aaeb3addb1d2c8753766fde51901f7128b9b26c254144274789bed2411b4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "http-client": {
+    "desc": "브라우저에서 진짜 HTTP 요청을 보내고 상태, 헤더, 본문을 검사하세요.",
+    "srcHash": "1706f6a2d0cb4adbf98230755d64f5ec520a1ff371da18ad204ff3039842b030",
+    "srcHashes": {
+      "desc": "1706f6a2d0cb4adbf98230755d64f5ec520a1ff371da18ad204ff3039842b030",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "http-headers-reference": {
+    "desc": "일반적인 HTTP 요청·응답 헤더를 검색할 수 있는 참조 자료.",
+    "srcHash": "26d1e0abdfbf8c88dde9e81a4d9b3eaf27d9f7d1784b9b264116955afa43f69a",
+    "srcHashes": {
+      "desc": "26d1e0abdfbf8c88dde9e81a4d9b3eaf27d9f7d1784b9b264116955afa43f69a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "git-commands": {
+    "desc": "검색 가능한 Git 치트 시트 — 쉬운 영어로 설명된 일상 명령어.",
+    "srcHash": "d4c650f08b447bb4a94a09bd8d2ff24a6f379b9947e425442c354d160f6e4d56",
+    "srcHashes": {
+      "desc": "d4c650f08b447bb4a94a09bd8d2ff24a6f379b9947e425442c354d160f6e4d56",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "ascii-table": {
+    "desc": "데이터 행을 깔끔한 ASCII / Markdown 표로 바꾸세요.",
+    "srcHash": "0aedc9d49020a93ed72c8068fbd0dd6d06b44929fddb23d34f1c6e7f4af19ede",
+    "srcHashes": {
+      "desc": "0aedc9d49020a93ed72c8068fbd0dd6d06b44929fddb23d34f1c6e7f4af19ede",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "gitignore-generator": {
+    "desc": "Node, Python, Go, Rust 등의 템플릿으로 .gitignore를 만드세요.",
+    "srcHash": "598f5b786d0c863a2e1472ec8b066cd9c1b15adfd279d7415695f3674ffa1aa5",
+    "srcHashes": {
+      "desc": "598f5b786d0c863a2e1472ec8b066cd9c1b15adfd279d7415695f3674ffa1aa5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "conventional-commit": {
+    "desc": "Conventional Commits 메시지를 만드세요 — 유형, 범위, 파괴적 변경, 본문.",
+    "srcHash": "bf7c90575292aaf1931550331dee9e41ab07bb89b26c98823b54365793c6dedd",
+    "srcHashes": {
+      "desc": "bf7c90575292aaf1931550331dee9e41ab07bb89b26c98823b54365793c6dedd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "git-branch-name": {
+    "desc": "작업 설명을 유형 접두사가 있는 깔끔한 브랜치 이름으로 바꾸세요.",
+    "srcHash": "e00eac8aa078a51564a4c280c97191406d74794d27ed960bba745def7159c7f3",
+    "srcHashes": {
+      "desc": "e00eac8aa078a51564a4c280c97191406d74794d27ed960bba745def7159c7f3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "semver-calculator": {
+    "desc": "시맨틱 버전을 올리세요 — major, minor, patch, prerelease — 모든 결과를 확인하세요.",
+    "srcHash": "ada8acb1394395a0338c4a0bf548062d2aef9fcac0f23ff4f4c33b9433f104f6",
+    "srcHashes": {
+      "desc": "ada8acb1394395a0338c4a0bf548062d2aef9fcac0f23ff4f4c33b9433f104f6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "semver-parser": {
+    "desc": "시맨틱 버전을 분석하고 구성 요소로 검증하세요.",
+    "srcHash": "de7976d342bb2c2c3f8631394b16150a3d24047619ce95c7eb9116b5377939ef",
+    "srcHashes": {
+      "desc": "de7976d342bb2c2c3f8631394b16150a3d24047619ce95c7eb9116b5377939ef",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "github-url-parser": {
+    "desc": "GitHub URL을 소유자, 저장소, 브랜치, 경로, 페이지 유형으로 나누세요.",
+    "srcHash": "fc2287f8912370c36f0a4cf0a0058bbed88c307de368dd8d1bc16e7391db3067",
+    "srcHashes": {
+      "desc": "fc2287f8912370c36f0a4cf0a0058bbed88c307de368dd8d1bc16e7391db3067",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "sql-in-clause": {
+    "desc": "값 목록을 따옴표로 묶고 청크로 나눈 SQL IN (...) 절로 바꾸세요.",
+    "srcHash": "84697bc6b1d2e313c5bf0fcec0b3bc8163237db00884c80eeff5a88190fa1336",
+    "srcHashes": {
+      "desc": "84697bc6b1d2e313c5bf0fcec0b3bc8163237db00884c80eeff5a88190fa1336",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "mock-json": {
+    "desc": "간단한 필드 목록으로 현실적인 모의 JSON을 생성하세요 — 이름, 이메일, 숫자 등.",
+    "srcHash": "76af34032bfe4cb153a6fb29e4e9da6416cf8b50bd21d50db427d0e1a29e1f26",
+    "srcHashes": {
+      "desc": "76af34032bfe4cb153a6fb29e4e9da6416cf8b50bd21d50db427d0e1a29e1f26",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "html-formatter": {
+    "desc": "HTML을 예쁘게 정리하세요 — 요소와 텍스트의 일관된 들여쓰기.",
+    "srcHash": "8944699cdae128d44f480e3e84a4a59260be2cbfc2313fa8826a65e0a9e29861",
+    "srcHashes": {
+      "desc": "8944699cdae128d44f480e3e84a4a59260be2cbfc2313fa8826a65e0a9e29861",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "css-formatter": {
+    "desc": "CSS를 예쁘게 정리하세요 — 한 줄에 하나의 선언, 깔끔한 선택자.",
+    "srcHash": "d5dd0b654bff0e9df129d3c6e8495a1b900ba55276b65367a89b200ce8e2e8da",
+    "srcHashes": {
+      "desc": "d5dd0b654bff0e9df129d3c6e8495a1b900ba55276b65367a89b200ce8e2e8da",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "html-playground": {
+    "desc": "HTML, CSS, JS를 하나의 파일에 작성하고 샌드박스 프레임에서 실시간으로 미리보세요.",
+    "srcHash": "aa8bbc4d9111461e3443456d854829b769e3fcce01ed3a2aad8b432b1d2caf90",
+    "srcHashes": {
+      "desc": "aa8bbc4d9111461e3443456d854829b769e3fcce01ed3a2aad8b432b1d2caf90",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "javascript-playground": {
+    "desc": "샌드박스 프레임에서 JavaScript를 실행하고 콘솔 출력을 확인하세요.",
+    "srcHash": "191539c9a8c8855ec57efc5338d78036dd337db77d495107a44a9386e3f8ae3c",
+    "srcHashes": {
+      "desc": "191539c9a8c8855ec57efc5338d78036dd337db77d495107a44a9386e3f8ae3c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "regex-escape": {
+    "desc": "텍스트를 이스케이프해 regex에서 문자 그대로 일치하게 하세요 — 또는 이스케이프된 문자열을 되돌리세요.",
+    "srcHash": "5737f175d8d422aa16c2bf64a474be2602bff1d1cfc175a8fa767e31682bd8c1",
+    "srcHashes": {
+      "desc": "5737f175d8d422aa16c2bf64a474be2602bff1d1cfc175a8fa767e31682bd8c1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "regex-splitter": {
+    "desc": "정규식으로 텍스트를 나누고 조각을 한 줄에 하나씩 확인하세요.",
+    "srcHash": "4ae1c862dc636510576077e7f863ab5c5c4221608cfde0ed54d4b38f644592fe",
+    "srcHashes": {
+      "desc": "4ae1c862dc636510576077e7f863ab5c5c4221608cfde0ed54d4b38f644592fe",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "regex-match-extractor": {
+    "desc": "텍스트에서 모든 regex 일치 항목 — 전체 일치 또는 캡처 그룹 — 을 추출하세요.",
+    "srcHash": "22dbe377d9ea2f0f63f03784542aff1729a4efd10ed5f5de43790266e81187dd",
+    "srcHashes": {
+      "desc": "22dbe377d9ea2f0f63f03784542aff1729a4efd10ed5f5de43790266e81187dd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "jwt-generator": {
+    "desc": "자신의 비밀키로 HS256 JSON Web Token을 만들고 서명하세요 — 로컬에서.",
+    "srcHash": "6af270f19582bb4485e6a5def975a23f4a95a415180eb9c2b75a73f77d71c673",
+    "srcHashes": {
+      "desc": "6af270f19582bb4485e6a5def975a23f4a95a415180eb9c2b75a73f77d71c673",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "subnet-calculator": {
+    "desc": "어떤 IPv4 주소와 접두사든 네트워크, 브로드캐스트, 호스트 범위, 개수를 계산하세요.",
+    "srcHash": "6ba3efbcd3c404c1a4936050651eef95f949b10994786ea74375947dd42f3854",
+    "srcHashes": {
+      "desc": "6ba3efbcd3c404c1a4936050651eef95f949b10994786ea74375947dd42f3854",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "cidr-splitter": {
+    "desc": "새로운 접두사 길이를 선택해 네트워크를 더 작은 서브넷으로 나누세요.",
+    "srcHash": "9c32158312a73d91897d555d71216b9ae2e093cfd6780ef487e92a3ffb8b35e0",
+    "srcHashes": {
+      "desc": "9c32158312a73d91897d555d71216b9ae2e093cfd6780ef487e92a3ffb8b35e0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "ip-range-to-cidr": {
+    "desc": "IP 범위를 그 범위를 커버하는 가장 작은 CIDR 블록 집합으로 변환하세요.",
+    "srcHash": "808fa53f2455934387c784b9bbc7902f192190fed43628204d2c4d60cbec3f8a",
+    "srcHashes": {
+      "desc": "808fa53f2455934387c784b9bbc7902f192190fed43628204d2c4d60cbec3f8a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "ipv6-calculator": {
+    "desc": "IPv6 주소를 확장, 압축, 검증하세요 — 주소 유형 검사 포함.",
+    "srcHash": "d7e6fbfb91c36934ef28e1a680e541b2536df159e533c2e7f29d556d1e26c3fa",
+    "srcHashes": {
+      "desc": "d7e6fbfb91c36934ef28e1a680e541b2536df159e533c2e7f29d556d1e26c3fa",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "ip-converter": {
+    "desc": "IPv4 주소를 정수, 16진수, 이진수, 8진수 형태로 변환하세요 — 반대 방향도 가능.",
+    "srcHash": "c6821cdbbb4d3b8eb2dd72fc8fd29e2462389d1984b88e15339356b8fea8ea8c",
+    "srcHashes": {
+      "desc": "c6821cdbbb4d3b8eb2dd72fc8fd29e2462389d1984b88e15339356b8fea8ea8c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "chmod-calculator": {
+    "desc": "Unix 권한을 시각적으로 만드세요 — 기호식과 8진수가 함께 업데이트됩니다.",
+    "srcHash": "d81c7ce9be70ab97efb3e8d46f23b1731cbdd6b05fce1bba93c3d8d6de626e3a",
+    "srcHashes": {
+      "desc": "d81c7ce9be70ab97efb3e8d46f23b1731cbdd6b05fce1bba93c3d8d6de626e3a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "code-to-image": {
+    "desc": "코드 스니펫을 창 장식과 테마가 있는 깔끔한 PNG로 바꾸세요.",
+    "srcHash": "8a4fd5e2fa0bdb496b129c85f95f335117d38f89280dcfe4d5fadd62f131523f",
+    "srcHashes": {
+      "desc": "8a4fd5e2fa0bdb496b129c85f95f335117d38f89280dcfe4d5fadd62f131523f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "contrast-checker": {
+    "desc": "두 색상 사이의 WCAG 대비율 — 텍스트용 AA / AAA 통과 수준 표시.",
+    "srcHash": "6e785d3d3434cd03262adf682c5a087607b4193cc33a061b64fddc03e0046e7d",
+    "srcHashes": {
+      "desc": "6e785d3d3434cd03262adf682c5a087607b4193cc33a061b64fddc03e0046e7d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "clamp-generator": {
+    "desc": "최소/최대 크기와 뷰포트 너비로 유동적인 크기 clamp() CSS를 생성하세요.",
+    "srcHash": "50b3c75429ee4fb6c2ba7a25bedf8a8fd56c7f19236ebc9cd44affe7ef605797",
+    "srcHashes": {
+      "desc": "50b3c75429ee4fb6c2ba7a25bedf8a8fd56c7f19236ebc9cd44affe7ef605797",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "hex-viewer": {
+    "desc": "어떤 파일이든 열어 클래식한 16진수 덤프를 보세요 — 오프셋, 바이트, ASCII.",
+    "srcHash": "260cfd284b938fea88a769c49eff29c3bcc545a44408f0a4f23356c65aa68474",
+    "srcHashes": {
+      "desc": "260cfd284b938fea88a769c49eff29c3bcc545a44408f0a4f23356c65aa68474",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "px-to-rem": {
+    "desc": "어떤 루트 글꼴 크기든 픽셀을 rem으로(그리고 반대로) 변환하세요 — 표 포함.",
+    "srcHash": "58d0c58449a0433ee3530706d88b5560601d667f39ae112193e655f7e8b5fbe5",
+    "srcHashes": {
+      "desc": "58d0c58449a0433ee3530706d88b5560601d667f39ae112193e655f7e8b5fbe5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "grid-calculator": {
+    "desc": "컨테이너 너비, 열 수, 간격으로 CSS 그리드 트랙을 계산하세요 — CSS 포함.",
+    "srcHash": "ad0ee7ca53d163da8d9903caf9337eba86a525ae48aaf9bb823cab2181149994",
+    "srcHashes": {
+      "desc": "ad0ee7ca53d163da8d9903caf9337eba86a525ae48aaf9bb823cab2181149994",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "golden-ratio": {
+    "desc": "황금비 수열과 어떤 시작 숫자에서든 φ 기반 타입 스케일.",
+    "srcHash": "78601e20583e7fbad96d25a198631d14557238ea40d19981b0c2ee3d3ca8d66b",
+    "srcHashes": {
+      "desc": "78601e20583e7fbad96d25a198631d14557238ea40d19981b0c2ee3d3ca8d66b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "number-base-converter": {
+    "desc": "2진수, 8진수, 10진수, 16진수와 2~36진수 사이에서 숫자를 변환하세요.",
+    "srcHash": "6ceedceead50d8b9320ba066082ed0b98b75ca6e0132763908ff5227264b02d3",
+    "srcHashes": {
+      "desc": "6ceedceead50d8b9320ba066082ed0b98b75ca6e0132763908ff5227264b02d3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "random-string": {
+    "desc": "원하는 문자 집합과 길이로 무작위 문자열을 생성하세요.",
+    "srcHash": "9cb818d9755bfd9a40648a32fff8ab5b6cc72023840a1b476c3c30a5dde63525",
+    "srcHashes": {
+      "desc": "9cb818d9755bfd9a40648a32fff8ab5b6cc72023840a1b476c3c30a5dde63525",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "secret-generator": {
+    "desc": "필요한 바이트 길이로 16진수 또는 Base64 형식의 API 비밀키와 토큰을 생성하세요.",
+    "srcHash": "5f0f66fd1cee847866ad6d33194d844dec49b1fcccf9f4c4460740b1391a8ac7",
+    "srcHashes": {
+      "desc": "5f0f66fd1cee847866ad6d33194d844dec49b1fcccf9f4c4460740b1391a8ac7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "file-hash": {
+    "desc": "어떤 파일이든 SHA와 MD5 체크섬 — 로컬에서 계산되며 파일은 업로드되지 않습니다.",
+    "srcHash": "5329e0dbd2a1c4531f9a6f8ba39a7063d01dbc7541d27147a511513df5464aac",
+    "srcHashes": {
+      "desc": "5329e0dbd2a1c4531f9a6f8ba39a7063d01dbc7541d27147a511513df5464aac",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "totp-generator": {
+    "desc": "Base32 비밀키에서 현재 TOTP 코드를 생성하세요 — 인증 앱처럼.",
+    "srcHash": "69dbb138a809cf912cd65fe5bf547757d714230c6e4489b5a28ac7e0bc3e18d4",
+    "srcHashes": {
+      "desc": "69dbb138a809cf912cd65fe5bf547757d714230c6e4489b5a28ac7e0bc3e18d4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "key-pair-generator": {
+    "desc": "Web Crypto로 ECDSA 또는 RSA 키 쌍을 생성하세요 — PEM과 JWK 내보내기.",
+    "srcHash": "c770532e2a6f743afb6310c95e45a0b4b01459c027f6edcb03227121490b29a8",
+    "srcHashes": {
+      "desc": "c770532e2a6f743afb6310c95e45a0b4b01459c027f6edcb03227121490b29a8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "ssh-key-generator": {
+    "desc": "SSH 키 쌍을 생성하세요 — OpenSSH 공개키 한 줄과 PEM 개인키.",
+    "srcHash": "1c2da1ccaf7ec41b47fbe231250b78ceff4af2520b74c0eca8b4dd6306924bb2",
+    "srcHashes": {
+      "desc": "1c2da1ccaf7ec41b47fbe231250b78ceff4af2520b74c0eca8b4dd6306924bb2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "favicon-generator": {
+    "desc": "문자 마크와 색상으로 파비콘 PNG와 진짜 favicon.ico를 생성하세요.",
+    "srcHash": "a92540d5dee61f31f0f216b82e2caf7dc443c0369ce0038642fe77658086fabf",
+    "srcHashes": {
+      "desc": "a92540d5dee61f31f0f216b82e2caf7dc443c0369ce0038642fe77658086fabf",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "app-icon-generator": {
+    "desc": "iOS와 Android가 요구하는 크기의 앱 아이콘 PNG를 생성하세요.",
+    "srcHash": "f497a913c4af99d116468312faf249d5fbfe2a3a489ead898ac33564666688d5",
+    "srcHashes": {
+      "desc": "f497a913c4af99d116468312faf249d5fbfe2a3a489ead898ac33564666688d5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "sprite-sheet-generator": {
+    "desc": "이미지를 하나의 스프라이트 시트로 합치고 CSS 위치를 받으세요.",
+    "srcHash": "9dbeaad82eb588ca2c5c372801e3ee10ec5c0911159b21259df72647722042a5",
+    "srcHashes": {
+      "desc": "9dbeaad82eb588ca2c5c372801e3ee10ec5c0911159b21259df72647722042a5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "placeholder-image": {
+    "desc": "어떤 크기든 원하는 색상과 라벨로 플레이스홀더 이미지를 만드세요.",
+    "srcHash": "d6b87a4edfcad08cb76378c43fc0395652630aa52e3589acf53e0be16fb0bace",
+    "srcHashes": {
+      "desc": "d6b87a4edfcad08cb76378c43fc0395652630aa52e3589acf53e0be16fb0bace",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-to-base64": {
+    "desc": "이미지 파일을 Base64 데이터 URL로 변환하세요 — img와 CSS 스니펫 포함.",
+    "srcHash": "5b86391abed85a5d81358ce5145c953270a6ce626eb391161b182ffd8fba5957",
+    "srcHashes": {
+      "desc": "5b86391abed85a5d81358ce5145c953270a6ce626eb391161b182ffd8fba5957",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "html-to-pdf": {
+    "desc": "HTML을 페이지가 나뉜 PDF로 변환하세요 — 제목, 목록, 텍스트 구조 유지.",
+    "srcHash": "c3abbf29251e7a117d2d47e786da9ca73961369f35831d07bf6c237871de7087",
+    "srcHashes": {
+      "desc": "c3abbf29251e7a117d2d47e786da9ca73961369f35831d07bf6c237871de7087",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "og-image-maker": {
+    "desc": "캔버스에서 1200×630 Open Graph 이미지를 디자인하고 PNG로 다운로드하세요.",
+    "srcHash": "e850a97b70e8c173ed4e0c600226c0e30a299e0ab9bea8118de3f606221b0bd9",
+    "srcHashes": {
+      "desc": "e850a97b70e8c173ed4e0c600226c0e30a299e0ab9bea8118de3f606221b0bd9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "aspect-ratio": {
+    "desc": "종횡비를 계산하고, W:H를 가장 간단한 형태로 줄이고, 크기를 비례적으로 조정하세요.",
+    "srcHash": "1584b0d76fb16c54d02e87b4c26ce7099198396ff37ed910450331a654084367",
+    "srcHashes": {
+      "desc": "1584b0d76fb16c54d02e87b4c26ce7099198396ff37ed910450331a654084367",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "resolution-calculator": {
+    "desc": "어떤 해상도든 픽셀, 메가픽셀, 종횡비, 통용 명칭 — 크기 조정된 크기 포함.",
+    "srcHash": "73098d88376c54202d700623f0b2a5fcf0e6935d85d712ecceba2aa0bb276f72",
+    "srcHashes": {
+      "desc": "73098d88376c54202d700623f0b2a5fcf0e6935d85d712ecceba2aa0bb276f72",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "scientific-calculator": {
+    "desc": "진짜 수식 계산기: 삼각함수, 로그, 제곱근, 거듭제곱, 팩토리얼, 백분율, DEG 또는 RAD.",
+    "srcHash": "b2e40f08f263b9e46ab9853996cfe1af62393751f2a0f57f714b5e0222e23a75",
+    "srcHashes": {
+      "desc": "b2e40f08f263b9e46ab9853996cfe1af62393751f2a0f57f714b5e0222e23a75",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "percentage-calculator": {
+    "desc": "세 가지 백분율 질문을 한 번에: % 구하기, %로 나타내기, 역 백분율.",
+    "srcHash": "449dfb3cbdfc8a4cb51651d36d3ed8fcb7726d1247a512247b58ae6f494b4ec3",
+    "srcHashes": {
+      "desc": "449dfb3cbdfc8a4cb51651d36d3ed8fcb7726d1247a512247b58ae6f494b4ec3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "percentage-change": {
+    "desc": "두 값 사이의 변화를 백분율로 — 배율과 역방향 확인 포함.",
+    "srcHash": "a6711e11ec4eb8b90c86e769801f4b8fdb0cc18aa6509dbdb37d596d43c895a4",
+    "srcHashes": {
+      "desc": "a6711e11ec4eb8b90c86e769801f4b8fdb0cc18aa6509dbdb37d596d43c895a4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "ratio-calculator": {
+    "desc": "비율을 약분하고, 전체에서의 몫을 보고, 비율을 원하는 합계로 조정하세요.",
+    "srcHash": "07a942781e2297b6ae511ff06aad493a548856f922023fe8643e1b0dd9d3399d",
+    "srcHashes": {
+      "desc": "07a942781e2297b6ae511ff06aad493a548856f922023fe8643e1b0dd9d3399d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "proportion-calculator": {
+    "desc": "A : B = C : D에서 빠진 값을 풀어주세요 — 외항의 곱 확인 포함.",
+    "srcHash": "1b005bcef3c81a5c52f375f706992857bd5bd0edc7a0f06c2ad777081ad19703",
+    "srcHashes": {
+      "desc": "1b005bcef3c81a5c52f375f706992857bd5bd0edc7a0f06c2ad777081ad19703",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "weighted-average": {
+    "desc": "값–가중치 쌍으로 가중 평균을 구하고 일반 평균과 비교하세요.",
+    "srcHash": "49781e01fc9b7e4690d25ae0aa4427f835b58a2ca8116949979ad622876dc196",
+    "srcHashes": {
+      "desc": "49781e01fc9b7e4690d25ae0aa4427f835b58a2ca8116949979ad622876dc196",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "prime-checker": {
+    "desc": "소수인가요? 완전한 인수분해, 모든 약수, 다음·이전 소수.",
+    "srcHash": "0c515fa1307345ea799de948bf265cf164c200fde4bf4b4c69857aa666c7b84e",
+    "srcHashes": {
+      "desc": "0c515fa1307345ea799de948bf265cf164c200fde4bf4b4c69857aa666c7b84e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "gcd-lcm": {
+    "desc": "두 개 이상의 수에 대한 최대공약수와 최소공배수.",
+    "srcHash": "e1ebc6c862e3525d1d257893f5a1bc5640b3415c03eda26a66c52a3254b80e2e",
+    "srcHashes": {
+      "desc": "e1ebc6c862e3525d1d257893f5a1bc5640b3415c03eda26a66c52a3254b80e2e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "factorial-calculator": {
+    "desc": "BigInt로 정확한 팩토리얼 — 자릿수, 끝의 0 개수, 5000!까지의 전체 값.",
+    "srcHash": "688a30ad9f65ed947b1345eee127963462286bb39e80b3290d7a444c86aa8e27",
+    "srcHashes": {
+      "desc": "688a30ad9f65ed947b1345eee127963462286bb39e80b3290d7a444c86aa8e27",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "exponent-calculator": {
+    "desc": "어떤 밑과 지수든 거듭제곱 — 제곱, 세제곱, 제곱근, 거듭제곱 표 포함.",
+    "srcHash": "ba157d941eb70e9dfd9aa83d782077e4934414fefbbfbe2ba9efce61c9d99f79",
+    "srcHashes": {
+      "desc": "ba157d941eb70e9dfd9aa83d782077e4934414fefbbfbe2ba9efce61c9d99f79",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "logarithm-calculator": {
+    "desc": "어떤 밑이든 로그 — ln, log10, log2 함께.",
+    "srcHash": "9a4f35c05fb64569999b81e77d42f71438581ac62a9b2f9d52a087f4160f6908",
+    "srcHashes": {
+      "desc": "9a4f35c05fb64569999b81e77d42f71438581ac62a9b2f9d52a087f4160f6908",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "modulo-calculator": {
+    "desc": "나머지 연산을 제대로 — floor mod와 truncated remainder의 차이 설명 포함.",
+    "srcHash": "5d39e346f254e4b7721082b5fa7c3bfa29dcf59ef4b3fc784d89834d25db9dd0",
+    "srcHashes": {
+      "desc": "5d39e346f254e4b7721082b5fa7c3bfa29dcf59ef4b3fc784d89834d25db9dd0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "quadratic-solver": {
+    "desc": "ax² + bx + c 풀기: 실수 또는 복소수 근, 판별식, 꼭짓점, 절편.",
+    "srcHash": "d659f9cff5764e6ed069470c47c90ee861d41a2d5575d169f5012defebb46500",
+    "srcHashes": {
+      "desc": "d659f9cff5764e6ed069470c47c90ee861d41a2d5575d169f5012defebb46500",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "fraction-calculator": {
+    "desc": "분수의 덧셈, 뺄셈, 곱셈, 나눗셈, 약분 — 대분수와 소수 포함.",
+    "srcHash": "d062f563061d02f6b2fa2ddd08cc905ef07417b47907b2a124666408ca42d4b3",
+    "srcHashes": {
+      "desc": "d062f563061d02f6b2fa2ddd08cc905ef07417b47907b2a124666408ca42d4b3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "simple-interest": {
+    "desc": "원금에만 붙는 이자: I = P × r × t, 연도별·월별 내역 포함.",
+    "srcHash": "9d54d7215ab319dc75c8397c6219387b79cfb80873f2fe94418b97f9fdcebcdd",
+    "srcHashes": {
+      "desc": "9d54d7215ab319dc75c8397c6219387b79cfb80873f2fe94418b97f9fdcebcdd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "compound-interest": {
+    "desc": "연 단위부터 일 단위까지의 복리 성장 — 선택적 월 납입, 연도별 표 포함.",
+    "srcHash": "87c70047c19389e14a89be0a7541def3e39b9d8689e0b22b4b9a0b7fbfb41ce4",
+    "srcHashes": {
+      "desc": "87c70047c19389e14a89be0a7541def3e39b9d8689e0b22b4b9a0b7fbfb41ce4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "cagr-calculator": {
+    "desc": "두 값 사이의 연평균 성장률 — 총 성장률과 두 배가 되는 시간 포함.",
+    "srcHash": "3f03117f3f4ca4029c53a7988eccdf239715928ad903c0a96fb9cefa5b6d38cf",
+    "srcHashes": {
+      "desc": "3f03117f3f4ca4029c53a7988eccdf239715928ad903c0a96fb9cefa5b6d38cf",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "loan-calculator": {
+    "desc": "어떤 대출이든 월 납부액, 총 이자, 연도별 잔액을 계산하세요.",
+    "srcHash": "a211755ffb6ec99105ba0afbfe11772559248a434371b5515ec4df88ffadd862",
+    "srcHashes": {
+      "desc": "a211755ffb6ec99105ba0afbfe11772559248a434371b5515ec4df88ffadd862",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "emi-calculator": {
+    "desc": "월 균등 할부금 — 총 납부액과 첫 달의 이자 내역 포함.",
+    "srcHash": "7d3abdf3ee6a9fdc585b3a2737afdf6cd12ebd02cd36e2b96590b6a48e616cd7",
+    "srcHashes": {
+      "desc": "7d3abdf3ee6a9fdc585b3a2737afdf6cd12ebd02cd36e2b96590b6a48e616cd7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "mortgage-calculator": {
+    "desc": "월 납부의 전체 모습: 원금과 이자, 재산세, 보험 포함.",
+    "srcHash": "23275d94ecddd4700bf180fba4bb7db21852481bd736be9cb0c06d9d08d8db90",
+    "srcHashes": {
+      "desc": "23275d94ecddd4700bf180fba4bb7db21852481bd736be9cb0c06d9d08d8db90",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "discount-calculator": {
+    "desc": "할인율, 누적 추가 할인, 할인 후 세금 — 실효 할인율을 확인하세요.",
+    "srcHash": "5d7a165c15c4a24bd7eff5be9d80cbd66943d8752f622801f3329ff8c5b6cdf5",
+    "srcHashes": {
+      "desc": "5d7a165c15c4a24bd7eff5be9d80cbd66943d8752f622801f3329ff8c5b6cdf5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "split-bill": {
+    "desc": "세금과 팁을 포함해 청구서를 공정하게 나누세요 — 인당 금액 표시.",
+    "srcHash": "92169d68e0361fc4afb77b7604e8827d445f50cdc476dc43fd9abaf0b11c7bd3",
+    "srcHashes": {
+      "desc": "92169d68e0361fc4afb77b7604e8827d445f50cdc476dc43fd9abaf0b11c7bd3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "vat-calculator": {
+    "desc": "순가격에 VAT를 더하거나 총가격에서 VAT를 빼세요 — 어떤 세율이든.",
+    "srcHash": "d44bde81f2bfdbef39553aba2921395e6ba7caa80f1f8b3000f15d4a4617127f",
+    "srcHashes": {
+      "desc": "d44bde81f2bfdbef39553aba2921395e6ba7caa80f1f8b3000f15d4a4617127f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "unit-price": {
+    "desc": "두 포장 크기를 진짜 단가로 비교하고 어느 쪽이 정말 이득인지 확인하세요.",
+    "srcHash": "9c7af2097a23c42e6e9953edb62451ccc5bd11dc94c4e4ee0ca8047ed07619a7",
+    "srcHashes": {
+      "desc": "9c7af2097a23c42e6e9953edb62451ccc5bd11dc94c4e4ee0ca8047ed07619a7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "sip-calculator": {
+    "desc": "선택적 연 단위 증액과 함께 월 적립 복리 — 연도별 표 포함.",
+    "srcHash": "7f2883325714122f1e19d77c2ad363284e75886a5d7bedc055467a1c2e91733f",
+    "srcHashes": {
+      "desc": "7f2883325714122f1e19d77c2ad363284e75886a5d7bedc055467a1c2e91733f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "inflation-calculator": {
+    "desc": "오늘의 돈이 인플레이션 이후 얼마가 될지 — 그리고 놀고 있는 현금이 얼마가 될지 확인하세요.",
+    "srcHash": "e404406ab6a2e97b0cecc0da7f900645a4efc8620ffeaee330e9a257fc078190",
+    "srcHashes": {
+      "desc": "e404406ab6a2e97b0cecc0da7f900645a4efc8620ffeaee330e9a257fc078190",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "savings-goal": {
+    "desc": "이미 가진 돈의 성장을 포함해 목표에 도달하는 데 필요한 정확한 월 저축액.",
+    "srcHash": "711055ffc0653eab05452397889318bf22ed044fb4e80271ad43c1c81cd0b023",
+    "srcHashes": {
+      "desc": "711055ffc0653eab05452397889318bf22ed044fb4e80271ad43c1c81cd0b023",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "rule-of-72": {
+    "desc": "어떤 수익률이든 돈이 두 배가 되는 속도 — 72 법칙과 정확한 로그 비교, 114와 144도 포함.",
+    "srcHash": "bcfd585ae8190e0db306e9528b5f576642aa26e3d594cbb05b97b75979331bf2",
+    "srcHashes": {
+      "desc": "bcfd585ae8190e0db306e9528b5f576642aa26e3d594cbb05b97b75979331bf2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "salary-calculator": {
+    "desc": "시간당, 일당, 주당, 월당, 연봉 사이에서 급여를 변환하세요 — 세후 금액 표시 포함.",
+    "srcHash": "9534427fbcc6ee3728ab692bc6e0e5a221bd7bf8e9ecdda0bc4e02e2850c4517",
+    "srcHashes": {
+      "desc": "9534427fbcc6ee3728ab692bc6e0e5a221bd7bf8e9ecdda0bc4e02e2850c4517",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "roi-calculator": {
+    "desc": "투자수익률을 백분율, 얻은 금액, 연환산 수익률로 확인하세요.",
+    "srcHash": "ce44610fbc05ae7700525d527df96782028e48960a0b7e211240cbfc2cce9777",
+    "srcHashes": {
+      "desc": "ce44610fbc05ae7700525d527df96782028e48960a0b7e211240cbfc2cce9777",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "freelance-rate-calculator": {
+    "desc": "세금과 경비를 뺀 뒤 목표 수입에 실제로 도달하는 시간당·일당 요금을 계산하세요.",
+    "srcHash": "d66ff35e4c382e76fe49025b83c0431e3f76102461a427893253e9f3d3286714",
+    "srcHashes": {
+      "desc": "d66ff35e4c382e76fe49025b83c0431e3f76102461a427893253e9f3d3286714",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "fuel-cost-calculator": {
+    "desc": "거리와 연비로 여행 연료비를 계산하세요 — L/100km, MPG(미국·영국), km/L.",
+    "srcHash": "0c1cdf33e7b5cb1cef548fb9f52eb7bb01b9f56415c8c956cb1c7403ef7c89eb",
+    "srcHashes": {
+      "desc": "0c1cdf33e7b5cb1cef548fb9f52eb7bb01b9f56415c8c956cb1c7403ef7c89eb",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "electricity-cost-calculator": {
+    "desc": "와트, 사용 시간, kWh 요금으로 어떤 가전제품이든 하루, 한 달, 일 년 비용을 계산하세요.",
+    "srcHash": "5511ede2d4fe7756cf5c02d13edf759fddd8b79aada70bb3f582ceda03679cd9",
+    "srcHashes": {
+      "desc": "5511ede2d4fe7756cf5c02d13edf759fddd8b79aada70bb3f582ceda03679cd9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "add-days": {
+    "desc": "어떤 날짜에든 달력일 또는 영업일을 더하거나 빼세요.",
+    "srcHash": "d63082d8fbaaa8d01714f13154b73b500a539988651d8f5390a9d929aeefee7a",
+    "srcHashes": {
+      "desc": "d63082d8fbaaa8d01714f13154b73b500a539988651d8f5390a9d929aeefee7a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "working-days": {
+    "desc": "두 날짜 사이의 영업일 — 주말과 직접 정한 휴일 제외.",
+    "srcHash": "e2eb6edd94c9cf49c0316e3d2d369458666f0bdbdbb2b24d1e88c96c0682061a",
+    "srcHashes": {
+      "desc": "e2eb6edd94c9cf49c0316e3d2d369458666f0bdbdbb2b24d1e88c96c0682061a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "duration-calculator": {
+    "desc": "두 날짜·시간 사이의 정확한 기간 — 특정 순간에 시간과 분을 더하는 기능 포함.",
+    "srcHash": "3cd846e53b3199303249522186583565ac86460a623278face1728219f9f9f60",
+    "srcHashes": {
+      "desc": "3cd846e53b3199303249522186583565ac86460a623278face1728219f9f9f60",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "time-calculator": {
+    "desc": "시간을 더하고, 빼고, 크기를 조정하거나, 두 시각 사이의 간격을 찾으세요.",
+    "srcHash": "4847a838da70ebea02915fc41153ecba9f3897f20b4101a08a445705261c1923",
+    "srcHashes": {
+      "desc": "4847a838da70ebea02915fc41153ecba9f3897f20b4101a08a445705261c1923",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "timezone-converter": {
+    "desc": "23개 시간대 사이에서 날짜와 시간을 변환하세요 — 전 세계 어디서든 같은 순간.",
+    "srcHash": "8a24d9205a045260c295610402e21c6623ea71677cfdb91532c2c2cdef14963b",
+    "srcHashes": {
+      "desc": "8a24d9205a045260c295610402e21c6623ea71677cfdb91532c2c2cdef14963b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "world-clock": {
+    "desc": "23개 도시와 사용자의 기기에 대한 실시간 시계 — 매초 업데이트.",
+    "srcHash": "5b252e4b2c203cd4d583b3721c3becbf84cb6a4ae2e929245398bd6258ab2d0e",
+    "srcHashes": {
+      "desc": "5b252e4b2c203cd4d583b3721c3becbf84cb6a4ae2e929245398bd6258ab2d0e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "week-number": {
+    "desc": "ISO 주차, 분기, 연중 일수 등 — 원하는 ISO 주차의 날짜도 확인하세요.",
+    "srcHash": "998a3a425f61587b0cb72b2b0db6ff50f28f56c6c4e39abd9c7855cdce8379c8",
+    "srcHashes": {
+      "desc": "998a3a425f61587b0cb72b2b0db6ff50f28f56c6c4e39abd9c7855cdce8379c8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "iso-8601-formatter": {
+    "desc": "한 순간을 모든 표준 형식으로: ISO, 주차 날짜, 서수 날짜, RFC 2822, Unix.",
+    "srcHash": "3fe95f70bd5a0256d07537ccf4dced05ce6b132911177812e11ebc0d76110894",
+    "srcHashes": {
+      "desc": "3fe95f70bd5a0256d07537ccf4dced05ce6b132911177812e11ebc0d76110894",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "relative-time": {
+    "desc": "어떤 순간이든 얼마나 전인지 — 또는 앞으로 얼마나 남았는지 — 말과 정확한 합계로.",
+    "srcHash": "019c5a0bb2a7c8e3dae971e4f27b12cc3784eb11f00a5a5fa1467e8b3a3fc894",
+    "srcHashes": {
+      "desc": "019c5a0bb2a7c8e3dae971e4f27b12cc3784eb11f00a5a5fa1467e8b3a3fc894",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "qr-scanner": {
+    "desc": "이미지나 카메라에서 QR 코드를 디코딩하세요 — 모든 처리는 기기 안에서.",
+    "srcHash": "e9ec7b52304cefa5819a40ec09382f6439067afa817ec8ed464de62f5cd8b42e",
+    "srcHashes": {
+      "desc": "e9ec7b52304cefa5819a40ec09382f6439067afa817ec8ed464de62f5cd8b42e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "barcode-generator": {
+    "desc": "Code 128, Code 39, EAN-13, EAN-8, UPC-A, ITF-14, MSI, Pharmacode 바코드를 PNG로 생성하세요.",
+    "srcHash": "a56462d32f12a51d73aa9346a22ef7bf0c4a4f085c666b6d64a9e8d0332500ca",
+    "srcHashes": {
+      "desc": "a56462d32f12a51d73aa9346a22ef7bf0c4a4f085c666b6d64a9e8d0332500ca",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "random-number": {
+    "desc": "암호학적으로 안전한 무작위 숫자 — 범위, 개수, 중복 없는 뽑기, 소수 포함.",
+    "srcHash": "4e64181de8565c2e33e2a0ed9f7fbb30f3427036e38fa3245860bfef767db768",
+    "srcHashes": {
+      "desc": "4e64181de8565c2e33e2a0ed9f7fbb30f3427036e38fa3245860bfef767db768",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "random-color": {
+    "desc": "HEX, RGB, 명도와 함께 클릭 가능한 색상 견본으로 무작위 색상을 뽑으세요.",
+    "srcHash": "f14cfce0aa55b666e4f70e5156a629fd66099302992b3135b15cfab9e35083c6",
+    "srcHashes": {
+      "desc": "f14cfce0aa55b666e4f70e5156a629fd66099302992b3135b15cfab9e35083c6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "random-name": {
+    "desc": "무작위 사람 이름, 사용자 이름, 비즈니스 이름, 팀 이름.",
+    "srcHash": "8e8ab20d96bf1fcb6c5cb8b7ddd48c1b933ffa09feccab93c700123d557063ee",
+    "srcHashes": {
+      "desc": "8e8ab20d96bf1fcb6c5cb8b7ddd48c1b933ffa09feccab93c700123d557063ee",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "random-picker": {
+    "desc": "목록에서 공정한 당첨자 — 한 명 또는 여러 명 — 를 뽑거나 전체 목록을 섞으세요.",
+    "srcHash": "6c454cbb84432f5ed4fafd10d22b096713c1d18cc00625262de08967043f3093",
+    "srcHashes": {
+      "desc": "6c454cbb84432f5ed4fafd10d22b096713c1d18cc00625262de08967043f3093",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "dice-roller": {
+    "desc": "d4부터 d100까지 주사위를 굴리세요 — 수정치, 합계, 최고/최저 포함.",
+    "srcHash": "6421af19643f3fe772ca7d10957f8b9051256297069d90f4491f16c24e9257cd",
+    "srcHashes": {
+      "desc": "6421af19643f3fe772ca7d10957f8b9051256297069d90f4491f16c24e9257cd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "roman-numerals": {
+    "desc": "숫자를 로마 숫자로, 로마 숫자를 숫자로 변환하세요 — 유효성 검사 포함.",
+    "srcHash": "b88e8bb936799cb522a78a024e014401d64c06e130ed78ce8cb8ef5458aaf58a",
+    "srcHashes": {
+      "desc": "b88e8bb936799cb522a78a024e014401d64c06e130ed78ce8cb8ef5458aaf58a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "number-to-words": {
+    "desc": "어떤 숫자든 영어로 풀어 쓰세요 — 기수 또는 서수, 소수 포함.",
+    "srcHash": "248bd9f3ee9cbdb7a9bd95c6bb908a426a2646ec6ad8bda021df294812bd93af",
+    "srcHashes": {
+      "desc": "248bd9f3ee9cbdb7a9bd95c6bb908a426a2646ec6ad8bda021df294812bd93af",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "amount-in-words": {
+    "desc": "수표, 송장, 계약서용 금액을 8개 통화로 문자로 써 주세요.",
+    "srcHash": "f0962f4cbb4b000f5f00d522c0d36678479ab74cf36f798e581eb4f2204abb3f",
+    "srcHashes": {
+      "desc": "f0962f4cbb4b000f5f00d522c0d36678479ab74cf36f798e581eb4f2204abb3f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "bmi-calculator": {
+    "desc": "키와 몸무게로 체질량지수를 계산하세요 — 미터법 또는 야드파운드법, 건강 범위 표시.",
+    "srcHash": "11893cf21058a3b8a8e646f963685a058e8803f5ca994adfc6362dc4fef2b703",
+    "srcHashes": {
+      "desc": "11893cf21058a3b8a8e646f963685a058e8803f5ca994adfc6362dc4fef2b703",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "calorie-calculator": {
+    "desc": "활동 수준별 BMR과 하루 칼로리 필요량(Mifflin–St Jeor) — 체중 감량·증량 목표 포함.",
+    "srcHash": "072b4a59545ea13f2599c245c267aa4fa1a46904e3d4ef880ab9e4a60590e97d",
+    "srcHashes": {
+      "desc": "072b4a59545ea13f2599c245c267aa4fa1a46904e3d4ef880ab9e4a60590e97d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "age-calculator": {
+    "desc": "정확한 나이를 연, 월, 일로 — 살아온 총 일수와 다음 생일까지의 카운트다운 포함.",
+    "srcHash": "f341a349cf6347cf1c460db46ab9e4e1284f02778554cbc866d6eda74763d4ab",
+    "srcHashes": {
+      "desc": "f341a349cf6347cf1c460db46ab9e4e1284f02778554cbc866d6eda74763d4ab",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pace-calculator": {
+    "desc": "달리기 페이스, 완주 시간, 거리 — 5K, 10K, 하프, 풀 마라톤 스플릿 포함.",
+    "srcHash": "25d48c2ab7e98bac8606df165655bbaff1ef8bd3951b0c41e3d0ed75f066dbd6",
+    "srcHashes": {
+      "desc": "25d48c2ab7e98bac8606df165655bbaff1ef8bd3951b0c41e3d0ed75f066dbd6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "tone-generator": {
+    "desc": "20 Hz부터 20 kHz까지 테스트 톤을 재생하세요 — 네 가지 파형, 음이름, 센트.",
+    "srcHash": "c7e81d91bf1aff24e3dddfe95ca39966c2b6652cf461075d89637f20e288568a",
+    "srcHashes": {
+      "desc": "c7e81d91bf1aff24e3dddfe95ca39966c2b6652cf461075d89637f20e288568a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "noise-generator": {
+    "desc": "집중, 수면, 마스킹용 백색, 분홍, 갈색 노이즈 — Web Audio로 실시간 생성.",
+    "srcHash": "1e4e00b1ad5fc54dfdf2b66863301371d83cbe2491091139b39a8dd66fba3db7",
+    "srcHashes": {
+      "desc": "1e4e00b1ad5fc54dfdf2b66863301371d83cbe2491091139b39a8dd66fba3db7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "metronome": {
+    "desc": "안정적인 Web Audio 메트로놈, 30–240 BPM, 강세 박자와 탭 템포.",
+    "srcHash": "bb4f5d1ead18335488e39e6cdf1384dc4fea3b8df5944d1a18d115e9eb053178",
+    "srcHashes": {
+      "desc": "bb4f5d1ead18335488e39e6cdf1384dc4fea3b8df5944d1a18d115e9eb053178",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "screenshot-studio": {
+    "desc": "스크린샷을 꾸미세요: 여백, 그라데이션 배경, 둥근 모서리, 부드러운 그림자.",
+    "srcHash": "00ef0d8b55070e508186e3a1c7be6fef5b0951fd0634cefb91efaac56f9f8d7d",
+    "srcHashes": {
+      "desc": "00ef0d8b55070e508186e3a1c7be6fef5b0951fd0634cefb91efaac56f9f8d7d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-metadata": {
+    "desc": "크기, 형식, 내장 EXIF를 확인하세요 — 카메라, 렌즈, 노출, GPS(있는 경우).",
+    "srcHash": "44af0f41e1067d37b6b449c9ca3f3d011b31146ca31a23b8a65b49cff5bf1a80",
+    "srcHashes": {
+      "desc": "44af0f41e1067d37b6b449c9ca3f3d011b31146ca31a23b8a65b49cff5bf1a80",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "remove-metadata": {
+    "desc": "사진을 다시 인코딩해 EXIF와 모든 내장 메타데이터를 제거하세요 — 위치 정보는 비공개로 유지됩니다.",
+    "srcHash": "a34f30995fc5bf721cdbcbe91497d413563e357362ecd5c88bca1741376b9a41",
+    "srcHashes": {
+      "desc": "a34f30995fc5bf721cdbcbe91497d413563e357362ecd5c88bca1741376b9a41",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "batch-images": {
+    "desc": "이미지 묶음을 한 번에 크기 조정, 변환, 압축하고 ZIP으로 다운로드하세요.",
+    "srcHash": "0dd1ca94d66a6d5d72cd1584351c87b00e8d284adfeed173036a1e6f9b590e94",
+    "srcHashes": {
+      "desc": "0dd1ca94d66a6d5d72cd1584351c87b00e8d284adfeed173036a1e6f9b590e94",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-redact": {
+    "desc": "사진을 공유하기 전에 얼굴, 번호판, 개인정보 위에 검은 상자를 드래그하세요.",
+    "srcHash": "c0a8f859918fc68847dc884524cfe57cb814b48b4bd442ec6e783c07cce6325e",
+    "srcHashes": {
+      "desc": "c0a8f859918fc68847dc884524cfe57cb814b48b4bd442ec6e783c07cce6325e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-pixelate": {
+    "desc": "이미지 전체 또는 일부 영역을 픽셀화하세요 — 클래식 모자이크 검열 또는 픽셀 스타일.",
+    "srcHash": "4f4861e88c0552dec64271536f0649cf22458a63dde9ddf9ed429a6c8bc24ad2",
+    "srcHashes": {
+      "desc": "4f4861e88c0552dec64271536f0649cf22458a63dde9ddf9ed429a6c8bc24ad2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-split": {
+    "desc": "이미지를 격자 타일로 나누세요 — Instagram 캐러셀과 퍼즐에 딱 맞습니다.",
+    "srcHash": "ac0fffca0e40771c1f141abad32248e4dd9dcaf732eea48a1c703b3a33f62b08",
+    "srcHashes": {
+      "desc": "ac0fffca0e40771c1f141abad32248e4dd9dcaf732eea48a1c703b3a33f62b08",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-combine": {
+    "desc": "두 장 이상의 이미지를 나란히 또는 위아래로 합치세요 — 간격과 배경 설정 포함.",
+    "srcHash": "277bc3bc41cf1e0add47fccd1102c25dc86dd9e320097ba0249e5f748ff9d2c9",
+    "srcHashes": {
+      "desc": "277bc3bc41cf1e0add47fccd1102c25dc86dd9e320097ba0249e5f748ff9d2c9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "contact-sheet": {
+    "desc": "많은 사진을 파일명과 함께 한 장에 배치하세요 — 사진작가의 콘택트 시트, 즉시 완성.",
+    "srcHash": "5f75a8ef3996c5e94ecf27f131f28b942fd17b3231320ac09b26a5766cc844d7",
+    "srcHashes": {
+      "desc": "5f75a8ef3996c5e94ecf27f131f28b942fd17b3231320ac09b26a5766cc844d7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "color-extractor": {
+    "desc": "아무 픽셀이나 클릭해 색상을 확인하고, 이미지의 주요 색상을 HEX, RGB, HSL로 보세요.",
+    "srcHash": "34e58cd87adf084dfd469692caba6acb42e021d1d10abb416097025b65a00f6c",
+    "srcHashes": {
+      "desc": "34e58cd87adf084dfd469692caba6acb42e021d1d10abb416097025b65a00f6c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-compare": {
+    "desc": "드래그 가능한 와이프 슬라이더로 두 이미지를 비교하고, 차이 강조 모드도 사용하세요.",
+    "srcHash": "0278d5908926ab1721a1ebe993a263a40cca4e2d1444f89f28816452de5f6b13",
+    "srcHashes": {
+      "desc": "0278d5908926ab1721a1ebe993a263a40cca4e2d1444f89f28816452de5f6b13",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-watermark": {
+    "desc": "이미지 위에 텍스트를 겹치세요 — 모서리 또는 타일 방식 — 불투명도, 크기, 색상 조절.",
+    "srcHash": "77c9314d532e9aefdd518618fd14666370ce2791547e3902b4df2f1ee7051e07",
+    "srcHashes": {
+      "desc": "77c9314d532e9aefdd518618fd14666370ce2791547e3902b4df2f1ee7051e07",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "images-to-pdf": {
+    "desc": "이미지 묶음을 하나의 PDF로 만드세요 — 페이지 맞춤 또는 A4 / Letter 페이지.",
+    "srcHash": "4632fb0e266193498627b404111ff1b9c4cd164759b6bb6e6934f2d015786c2c",
+    "srcHashes": {
+      "desc": "4632fb0e266193498627b404111ff1b9c4cd164759b6bb6e6934f2d015786c2c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-filters": {
+    "desc": "한 번의 클릭으로 적용하는 12가지 스타일 — Vintage, Noir, Vivid, Fade, Chrome 등 — 강도 조절 포함.",
+    "srcHash": "c15c9e8395e47984afb607b21b0ed9410825ff6913b59e4db1027dbd2f5ec7f8",
+    "srcHashes": {
+      "desc": "c15c9e8395e47984afb607b21b0ed9410825ff6913b59e4db1027dbd2f5ec7f8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-effects": {
+    "desc": "온도, 색조, 페이드, 그레인, 비네트, 선명도를 하나의 효과 패널에서 조합하세요.",
+    "srcHash": "7c9a710f5651660d99bde231a60f5a224e0780bff4fb866d93a697ac298e227c",
+    "srcHashes": {
+      "desc": "7c9a710f5651660d99bde231a60f5a224e0780bff4fb866d93a697ac298e227c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-viewer": {
+    "desc": "이미지를 크게 여세요: 확대, 이동, 실제 크기, 핵심 정보 표시.",
+    "srcHash": "846d4cc8c5c2ec0135563d2d4d00e18981075849565294f448bcf03b2865bfc6",
+    "srcHashes": {
+      "desc": "846d4cc8c5c2ec0135563d2d4d00e18981075849565294f448bcf03b2865bfc6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-transform": {
+    "desc": "크기 조정, 회전, 뒤집기를 한 도구에서 하고 어떤 형식으로든 내보내세요.",
+    "srcHash": "850bfb4c639cc5ec1dad68a3d3679249909adfc06ff8f24c0a6b186b74d04389",
+    "srcHashes": {
+      "desc": "850bfb4c639cc5ec1dad68a3d3679249909adfc06ff8f24c0a6b186b74d04389",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "batch-rotate": {
+    "desc": "이미지 묶음을 같은 방식으로 회전하거나 뒤집고 ZIP으로 다운로드하세요.",
+    "srcHash": "2045d0d2b03a8b48841844201d4da58e47227ca788ba4263acebab2ed19d4865",
+    "srcHashes": {
+      "desc": "2045d0d2b03a8b48841844201d4da58e47227ca788ba4263acebab2ed19d4865",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "batch-crop": {
+    "desc": "같은 상대 크롭 — 또는 중앙 정사각형 — 을 이미지 묶음에 적용하고 ZIP으로 받으세요.",
+    "srcHash": "671549bb237f9f1094e3f5f4cadc9d80a60bd3db3b2e2292e8cb056ee315b66e",
+    "srcHashes": {
+      "desc": "671549bb237f9f1094e3f5f4cadc9d80a60bd3db3b2e2292e8cb056ee315b66e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-border": {
+    "desc": "어떤 너비와 색상의 테두리든 추가하세요 — 둥근 모서리와 이중 프레임 옵션 포함.",
+    "srcHash": "93c78643cd20e9b7b86a20dac075f9433f368a17d4dbdcfa5e7ce5a4cade2922",
+    "srcHashes": {
+      "desc": "93c78643cd20e9b7b86a20dac075f9433f368a17d4dbdcfa5e7ce5a4cade2922",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "rounded-corners": {
+    "desc": "이미지 모서리를 픽셀 또는 백분율로 둥글게 만드세요 — 투명 PNG 또는 채워진 배경.",
+    "srcHash": "0572438b349bd924076de44c3240aa65b344f88f34c7621907ffdd620709e37f",
+    "srcHashes": {
+      "desc": "0572438b349bd924076de44c3240aa65b344f88f34c7621907ffdd620709e37f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "gif-maker": {
+    "desc": "이미지 순서로 움직이는 GIF를 만드세요 — 지연 시간, 크기, 반복 설정.",
+    "srcHash": "dbd35584b2468f3dabf11d79e25734753a8f8d1a24a079ea3d2223ff5abd2e50",
+    "srcHashes": {
+      "desc": "dbd35584b2468f3dabf11d79e25734753a8f8d1a24a079ea3d2223ff5abd2e50",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "image-to-ico": {
+    "desc": "어떤 이미지든 다중 크기 Windows .ico 파일(16, 32, 48, 256)로 변환하세요.",
+    "srcHash": "e0d5a2c972093bf31add1fcb59b177da7da48acc02f7a52384c05b7cebb7d4ba",
+    "srcHashes": {
+      "desc": "e0d5a2c972093bf31add1fcb59b177da7da48acc02f7a52384c05b7cebb7d4ba",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "remove-background": {
+    "desc": "가장자리에서 플러드 필로 평범한 배경을 제거하세요 — 단색 배경에 가장 좋습니다. AI 없음, 업로드 없음.",
+    "srcHash": "62eedb0e7e5192213c2c4281431ec93f390fd88b1330a8f03498b49ff95bac12",
+    "srcHashes": {
+      "desc": "62eedb0e7e5192213c2c4281431ec93f390fd88b1330a8f03498b49ff95bac12",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "signature-extractor": {
+    "desc": "종이 위의 손글씨 서명을 떼어내세요: 잉크 부분만 자르고 종이를 투명하게 만드세요.",
+    "srcHash": "dd3f07235b535daecfea0a67d71aafea472380ba2629686babfb22fd23b62c5f",
+    "srcHashes": {
+      "desc": "dd3f07235b535daecfea0a67d71aafea472380ba2629686babfb22fd23b62c5f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "green-screen-remover": {
+    "desc": "어떤 색상이든 크로마 키로 제거하세요 — 키 색상을 선택하고 유사도와 번짐을 조정하세요.",
+    "srcHash": "665e313d6ab9e5422dfa2ca8c0e3a64ea015ce386dfdb36970174e14785e0788",
+    "srcHashes": {
+      "desc": "665e313d6ab9e5422dfa2ca8c0e3a64ea015ce386dfdb36970174e14785e0788",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "add-caption": {
+    "desc": "이미지 위나 아래에 깔끔한 캡션 바를 추가하세요 — 클래식한 캡션 사진 스타일.",
+    "srcHash": "f0309817a87ba12e0ac2560c86eb0324edced78cd5afb469b315be2c51d5ad35",
+    "srcHashes": {
+      "desc": "f0309817a87ba12e0ac2560c86eb0324edced78cd5afb469b315be2c51d5ad35",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "add-text-to-image": {
+    "desc": "이미지 어디에든 텍스트를 배치하세요 — 위치, 크기, 색상, 윤곽선, 불투명도.",
+    "srcHash": "4cec282ce48f61550b2a7bbfb4b1ab4d794a281ea527ef8d7602be1d53756d5d",
+    "srcHashes": {
+      "desc": "4cec282ce48f61550b2a7bbfb4b1ab4d794a281ea527ef8d7602be1d53756d5d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-to-images": {
+    "desc": "모든 PDF 페이지를 인쇄용 해상도의 PNG(또는 JPEG)로 렌더링하고 ZIP으로 다운로드하세요.",
+    "srcHash": "a5e3994bc484a5fb558dbc4a6550a11e1f9f035049ef253ae577218328d2ea00",
+    "srcHashes": {
+      "desc": "a5e3994bc484a5fb558dbc4a6550a11e1f9f035049ef253ae577218328d2ea00",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-images": {
+    "desc": "PDF에 내장된 원본 이미지를 추출하세요 — 사진과 그래픽을 원래 품질 그대로.",
+    "srcHash": "29557d171b4c4dfc1e5cb91b1d6ecd6f6833721cdadedeb7da4e1db49b7d7ea6",
+    "srcHashes": {
+      "desc": "29557d171b4c4dfc1e5cb91b1d6ecd6f6833721cdadedeb7da4e1db49b7d7ea6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "svg-to-png": {
+    "desc": "SVG 파일이나 붙여넣은 마크업을 어떤 너비든 PNG로 래스터화하세요 — 투명 또는 색상 배경.",
+    "srcHash": "bf9225e5f831fe02066494d519f63532e620d2708639c82c5c7ae4394f8df98d",
+    "srcHashes": {
+      "desc": "bf9225e5f831fe02066494d519f63532e620d2708639c82c5c7ae4394f8df98d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "color-blindness-simulator": {
+    "desc": "여덟 가지 색각 시뮬레이션을 나란히 비교 — 모든 사람이 디자인을 읽기 쉽게 유지하세요.",
+    "srcHash": "b38142cd199d7c91efad024f4144171bf5d05cd07a286ff835879c7969214440",
+    "srcHashes": {
+      "desc": "b38142cd199d7c91efad024f4144171bf5d05cd07a286ff835879c7969214440",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "mesh-gradient-generator": {
+    "desc": "엄선된 팔레트로 부드럽고 몽글몽글한 메시 그라데이션을 만드세요 — 마음에 들 때까지 다시 생성하고 다운로드하세요.",
+    "srcHash": "4dd17de7473be1ec7a20af3747b1f8b3e2b435a8da7db9617fcd969cbb5342d7",
+    "srcHashes": {
+      "desc": "4dd17de7473be1ec7a20af3747b1f8b3e2b435a8da7db9617fcd969cbb5342d7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pattern-generator": {
+    "desc": "매끄럽게 이어지는 패턴 — 점, 격자, 선, 십자, 지그재그 — 타일 또는 전체 시트로.",
+    "srcHash": "47d92b5aed5d47b9d85211c22be1cda87627efc7aa152902f1db249840af1dd6",
+    "srcHashes": {
+      "desc": "47d92b5aed5d47b9d85211c22be1cda87627efc7aa152902f1db249840af1dd6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "noise-texture-generator": {
+    "desc": "어떤 크기든 필름 그레인과 노이즈 텍스처 — 단색 또는 컬러, 은은하게 또는 강하게.",
+    "srcHash": "d4c6b0b1fe4b3460eb2520bfc2ff996e17d530cec4370bd4a7a0734efa137452",
+    "srcHashes": {
+      "desc": "d4c6b0b1fe4b3460eb2520bfc2ff996e17d530cec4370bd4a7a0734efa137452",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "gif-frames": {
+    "desc": "움직이는 GIF를 개별 프레임으로 나누세요 — 각 프레임을 미리보고 모두 ZIP으로 다운로드하세요.",
+    "srcHash": "ae49f8d47f5774362c281567c24808207223206e653e2c19bcbda7ce5f74efb9",
+    "srcHashes": {
+      "desc": "ae49f8d47f5774362c281567c24808207223206e653e2c19bcbda7ce5f74efb9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "webcam-photo": {
+    "desc": "여기서 카메라로 사진을 찍으세요 — 필터 포함, 기기 밖으로 나가지 않습니다.",
+    "srcHash": "33a50b2a9fd9fd9bca067cc841dc2c239721c22e8a1d13e160230c2099a3b9a2",
+    "srcHashes": {
+      "desc": "33a50b2a9fd9fd9bca067cc841dc2c239721c22e8a1d13e160230c2099a3b9a2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-studio": {
+    "desc": "하나의 PDF 작업대: 페이지 순서 변경, 회전, 삭제, 빈 페이지 추가, 메타데이터 설정.",
+    "srcHash": "8f9db9e32b7e3a0717eddb28fcc4012195aeec74a969e543d2133a0488b994b6",
+    "srcHashes": {
+      "desc": "8f9db9e32b7e3a0717eddb28fcc4012195aeec74a969e543d2133a0488b994b6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-viewer": {
+    "desc": "여기서 PDF를 읽으세요 — 페이지별 렌더링과 확대, 업로드도 플러그인도 필요 없습니다.",
+    "srcHash": "adb0256bfe8c0954a3317f23ded078c98be0621250c69029bf58ed92b3e28d42",
+    "srcHashes": {
+      "desc": "adb0256bfe8c0954a3317f23ded078c98be0621250c69029bf58ed92b3e28d42",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-reorder": {
+    "desc": "순서가 맞을 때까지 페이지를 위아래로 이동하고 재배열된 PDF를 저장하세요.",
+    "srcHash": "4e8341dba97c4c9bbae38f374a4780e6515761839b2b893ccf7b4f0e8e48138c",
+    "srcHashes": {
+      "desc": "4e8341dba97c4c9bbae38f374a4780e6515761839b2b893ccf7b4f0e8e48138c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-annotate": {
+    "desc": "어떤 페이지에든 메모, 하이라이트, 상자, 선을 추가하세요 — 포인트 단위로 배치.",
+    "srcHash": "ceaaf928b3868d08ea962142a20498f063e5916588ffa5fcdac353bf4ecfa0cc",
+    "srcHashes": {
+      "desc": "ceaaf928b3868d08ea962142a20498f063e5916588ffa5fcdac353bf4ecfa0cc",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-sign": {
+    "desc": "서명을 그리거나 이름을 입력해 페이지에 배치하고 서명된 PDF를 다운로드하세요.",
+    "srcHash": "815fdef0d2f9b335ffd8fbebf57dbdf0f72e20ef6b4feebf8c45b49463f4d162",
+    "srcHashes": {
+      "desc": "815fdef0d2f9b335ffd8fbebf57dbdf0f72e20ef6b4feebf8c45b49463f4d162",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-remove-metadata": {
+    "desc": "공유하기 전에 PDF에서 제목, 작성자, 주제, 키워드, 제작자, 생성자를 제거하세요.",
+    "srcHash": "eca49cb7ce66664d8683e904f1a0a592fc6ea841c58b8ea656920fbb96fe67a8",
+    "srcHashes": {
+      "desc": "eca49cb7ce66664d8683e904f1a0a592fc6ea841c58b8ea656920fbb96fe67a8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-size-analyzer": {
+    "desc": "어떤 페이지가 가장 무거운지 확인하세요 — 페이지별 크기, 합계, 바이트 분포.",
+    "srcHash": "a1cabd2a28b5e0d636068830afdeef95f3a14832697e72ba4c8552ab913bc94b",
+    "srcHashes": {
+      "desc": "a1cabd2a28b5e0d636068830afdeef95f3a14832697e72ba4c8552ab913bc94b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-screenshot": {
+    "desc": "선택한 한 페이지를 원하는 배율의 선명한 PNG로 렌더링하고 다운로드하세요.",
+    "srcHash": "291a4b208ea3439f30f655ce525dcb80a367c174f647289aa496594aefb7356b",
+    "srcHashes": {
+      "desc": "291a4b208ea3439f30f655ce525dcb80a367c174f647289aa496594aefb7356b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-delete-blank": {
+    "desc": "텍스트도 이미지도 없는 빈 페이지를 찾아 자동으로 제거하세요.",
+    "srcHash": "86930ebfc1b8bd057a3958e3c3e2bf77661ac6672db0030070e55d7594c07050",
+    "srcHashes": {
+      "desc": "86930ebfc1b8bd057a3958e3c3e2bf77661ac6672db0030070e55d7594c07050",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-compare": {
+    "desc": "두 PDF를 페이지별로 비교하세요 — 텍스트 차이가 강조되고 페이지별 판정이 표시됩니다.",
+    "srcHash": "a9d97a84307f92f2c6a32cd1e247f02aaa7d74bb673e3c3883660d26340ea1e4",
+    "srcHashes": {
+      "desc": "a9d97a84307f92f2c6a32cd1e247f02aaa7d74bb673e3c3883660d26340ea1e4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-redact": {
+    "desc": "PDF 텍스트 레이어 전체에서 단어 또는 구가 등장하는 모든 곳을 검게 가리세요.",
+    "srcHash": "15c0cf8728fa8b96b6ea0f2948c2a9ed63e199f892751719412b3ce51ef5a7f5",
+    "srcHashes": {
+      "desc": "15c0cf8728fa8b96b6ea0f2948c2a9ed63e199f892751719412b3ce51ef5a7f5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-flatten": {
+    "desc": "양식 필드를 페이지에 고정해 입력한 값이 수정되거나 사라지지 않게 하세요.",
+    "srcHash": "bc60cfe3b3709cd17cb85405593b7c7a18b505c10978750eedf1e859c8a5d4e5",
+    "srcHashes": {
+      "desc": "bc60cfe3b3709cd17cb85405593b7c7a18b505c10978750eedf1e859c8a5d4e5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-structure": {
+    "desc": "PDF의 해부도: 모든 페이지의 크기와 회전, 양식 필드, 문서 데이터.",
+    "srcHash": "49d7743b02891e55a7344e74f01fb4b2f6786a9ebbb0d5333b3b4b717ba8356b",
+    "srcHashes": {
+      "desc": "49d7743b02891e55a7344e74f01fb4b2f6786a9ebbb0d5333b3b4b717ba8356b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-page-counter": {
+    "desc": "하나의 PDF 또는 전체 묶음의 페이지 수를 세고 누적 합계를 확인하세요.",
+    "srcHash": "90e8cc62f8e6be4974e0afedc893d9bb91fc89e60a476bfd0d84d5ecae5214fe",
+    "srcHashes": {
+      "desc": "90e8cc62f8e6be4974e0afedc893d9bb91fc89e60a476bfd0d84d5ecae5214fe",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-fonts": {
+    "desc": "PDF가 실제로 사용하는 글꼴을 페이지별로 나열하세요.",
+    "srcHash": "f0f266d23da908932e7d8019df072e745c0f1f78b5adb7aadaa814109f517213",
+    "srcHashes": {
+      "desc": "f0f266d23da908932e7d8019df072e745c0f1f78b5adb7aadaa814109f517213",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-attachments": {
+    "desc": "PDF 안에 내장된 파일을 나열하고 원하는 파일을 다운로드하세요.",
+    "srcHash": "d3ac700dc2d7a4d25c68e87976009459f96911b77187579fc1de9b037edbe6ce",
+    "srcHashes": {
+      "desc": "d3ac700dc2d7a4d25c68e87976009459f96911b77187579fc1de9b037edbe6ce",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-color-space": {
+    "desc": "PDF가 사용하는 색 공간 — RGB, CMYK 또는 Gray — 을 페이지와 이미지에서 확인하세요.",
+    "srcHash": "febea1314bdcf288c5b23288e48ef9c5e914fbaa051179efa5cced87cdf34cad",
+    "srcHashes": {
+      "desc": "febea1314bdcf288c5b23288e48ef9c5e914fbaa051179efa5cced87cdf34cad",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "docx-to-pdf": {
+    "desc": "Word .docx를 깔끔한 PDF로 바꾸세요 — 제목, 굵은 글씨, 기울임, 목록이 그대로 이어집니다.",
+    "srcHash": "3fe2e9533b0daa0e639056283f108e2e10b2f3578eaf072a716f0d20c29b1301",
+    "srcHashes": {
+      "desc": "3fe2e9533b0daa0e639056283f108e2e10b2f3578eaf072a716f0d20c29b1301",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pptx-to-pdf": {
+    "desc": "PowerPoint 슬라이드를 PDF로 바꾸세요 — 슬라이드당 한 페이지, 텍스트 배치 유지.",
+    "srcHash": "23f7f0830560a6ef566944fd4e65eb479b1600f6649fc75a32e31330498a5539",
+    "srcHashes": {
+      "desc": "23f7f0830560a6ef566944fd4e65eb479b1600f6649fc75a32e31330498a5539",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-word-counter": {
+    "desc": "PDF의 단어와 글자 수를 전체 및 페이지별로 세고 읽기 시간을 확인하세요.",
+    "srcHash": "e132c1d0c005fd7443aee568dbb155f68c342774abe4ccbc89ff34ab3fca31b0",
+    "srcHashes": {
+      "desc": "e132c1d0c005fd7443aee568dbb155f68c342774abe4ccbc89ff34ab3fca31b0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-presentation": {
+    "desc": "PDF를 한 번에 한 페이지씩 발표하세요 — 화살표 키 탐색과 깔끔한 어두운 무대.",
+    "srcHash": "62e61e844244d2c6e90f495a6154946f6a9f7b7eef49636b760deea6ff8666a1",
+    "srcHashes": {
+      "desc": "62e61e844244d2c6e90f495a6154946f6a9f7b7eef49636b760deea6ff8666a1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-unlock": {
+    "desc": "권한이 제한된 PDF를 제한 없이 다시 저장하세요 — 자유롭게 열고 인쇄할 수 있습니다.",
+    "srcHash": "3657f0a5c8d132ae3a2a80d95c8c2dfa0e8ebc845f4b57929dd231843e9edb2e",
+    "srcHashes": {
+      "desc": "3657f0a5c8d132ae3a2a80d95c8c2dfa0e8ebc845f4b57929dd231843e9edb2e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-n-up": {
+    "desc": "한 장에 여러 페이지를 인쇄하세요 — 2, 4, 9, 16페이지, 크기에 맞게 축소.",
+    "srcHash": "af5a373240ea6690864694c695585415fc72457aa8672111fb8ea6afdd9fa0b4",
+    "srcHashes": {
+      "desc": "af5a373240ea6690864694c695585415fc72457aa8672111fb8ea6afdd9fa0b4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-booklet": {
+    "desc": "양면 인쇄와 접지를 위해 페이지를 책자 순서로 배치하세요.",
+    "srcHash": "93ddbb53523926489b44f3b4dbc1b6dcc2199f8230255dbf467cea9aa7a32663",
+    "srcHashes": {
+      "desc": "93ddbb53523926489b44f3b4dbc1b6dcc2199f8230255dbf467cea9aa7a32663",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-interleave": {
+    "desc": "두 PDF를 페이지별로 번갈아 엮으세요 — 앞뒤 스캔 묶음을 고치는 클래식한 방법.",
+    "srcHash": "6d77a34442c96d908109a73336bfef95ed978edba695233e084601d5e8ccc02e",
+    "srcHashes": {
+      "desc": "6d77a34442c96d908109a73336bfef95ed978edba695233e084601d5e8ccc02e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "batch-rename": {
+    "desc": "많은 파일의 이름을 한 번에 바꾸세요 — 찾기 및 바꾸기, 접두사, 번호 매기기 — 미리본 뒤 ZIP으로 받으세요.",
+    "srcHash": "de3cf95feb7a76c3fefb4fcc660f77ba82dc71da9e868e04b57811c69ae8e408",
+    "srcHashes": {
+      "desc": "de3cf95feb7a76c3fefb4fcc660f77ba82dc71da9e868e04b57811c69ae8e408",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "decrypt-file": {
+    "desc": "Toolnest .enc 파일을 비밀번호로 열고 원본 파일을 되찾으세요.",
+    "srcHash": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
+    "srcHashes": {
+      "desc": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "duplicate-files": {
+    "desc": "파일 묶음을 해시로 비교해 정확히 같은 중복 파일을 그룹으로 묶고, 낭비된 용량을 합산하세요.",
+    "srcHash": "1b7ab18e4f21cd834ee95d46de185ceda4735fb15b4be1175c4ecde21923c42e",
+    "srcHashes": {
+      "desc": "1b7ab18e4f21cd834ee95d46de185ceda4735fb15b4be1175c4ecde21923c42e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "encrypt-file": {
+    "desc": "어떤 파일이든 비밀번호로 암호화해(AES-256-GCM) .enc 파일로 만드세요 — 언제든 여기서 복호화할 수 있습니다.",
+    "srcHash": "5a2eb99f8ee47b4e9895293274e505026abf37e8da1a67aca12ebe542f62703c",
+    "srcHashes": {
+      "desc": "5a2eb99f8ee47b4e9895293274e505026abf37e8da1a67aca12ebe542f62703c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "file-compare": {
+    "desc": "두 파일이 동일한가요? 해시, 크기, 처음 다른 바이트 — 텍스트 diff도 함께.",
+    "srcHash": "ecf32a0872b5bbf4cf6b88fa3923a1ede51af4e5b70bfdf830a092aae0ecea3d",
+    "srcHashes": {
+      "desc": "ecf32a0872b5bbf4cf6b88fa3923a1ede51af4e5b70bfdf830a092aae0ecea3d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "file-inspector": {
+    "desc": "어떤 파일이든 깊이 살펴보세요: 바이트로 판별한 실제 형식, 해시, 날짜, 16진수 미리보기.",
+    "srcHash": "d758f4be721d5656223b06770ede829ccd3a7cf3ccbc1f64501ccef353359a38",
+    "srcHashes": {
+      "desc": "d758f4be721d5656223b06770ede829ccd3a7cf3ccbc1f64501ccef353359a38",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "file-size-analyzer": {
+    "desc": "파일 묶음을 분석하세요: 합계, 가장 큰 파일, 형식별 내역.",
+    "srcHash": "d9e0ce08b5bce13a6c3b3b0612c5cd8ea047dfe9b42af74b9ec1bbcd4bf74e4e",
+    "srcHashes": {
+      "desc": "d9e0ce08b5bce13a6c3b3b0612c5cd8ea047dfe9b42af74b9ec1bbcd4bf74e4e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "zip-tool": {
+    "desc": "ZIP을 한 곳에서 만들고, 열고, 편집하세요: 파일 추가, 항목 삭제, 다시 다운로드.",
+    "srcHash": "cebebd9393b6f7dc18b451f4528768a5ff68bcf83dd14364c6a4ecfc0e495924",
+    "srcHashes": {
+      "desc": "cebebd9393b6f7dc18b451f4528768a5ff68bcf83dd14364c6a4ecfc0e495924",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "palette-generator": {
+    "desc": "어떤 기준 색상에서든 조화로운 색상 팔레트를 만드세요 — 유사, 보색, 삼색 등.",
+    "srcHash": "b1de28c713772972943a9f92f69d0fd249763e34a67d9b8f1dffcef264f7da03",
+    "srcHashes": {
+      "desc": "b1de28c713772972943a9f92f69d0fd249763e34a67d9b8f1dffcef264f7da03",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "gradient-generator": {
+    "desc": "정지점, 각도, 바로 복사할 수 있는 코드로 선형 및 방사형 CSS 그라데이션을 디자인하세요.",
+    "srcHash": "9bede1f2e448e98b5b51b69c33d2863d5f4492d5ac70855ad755f62f650c6447",
+    "srcHashes": {
+      "desc": "9bede1f2e448e98b5b51b69c33d2863d5f4492d5ac70855ad755f62f650c6447",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "css-shadow": {
+    "desc": "오프셋, 흐림, 확산, 색상으로 box-shadow를 만드세요 — 실시간 미리보기와 CSS 제공.",
+    "srcHash": "2e6c33ac361d0c85dadca202c7fc710af25f9f705d71891802cb57f93dbc8fb8",
+    "srcHashes": {
+      "desc": "2e6c33ac361d0c85dadca202c7fc710af25f9f705d71891802cb57f93dbc8fb8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "border-radius": {
+    "desc": "각 모서리를 따로 설정하고, 모양을 미리보고, border-radius CSS를 복사하세요.",
+    "srcHash": "2ecb7639cd4b36c4c6da8d042c1b05b0034e0c9968df5d0ce0a934e83817aed2",
+    "srcHashes": {
+      "desc": "2ecb7639cd4b36c4c6da8d042c1b05b0034e0c9968df5d0ce0a934e83817aed2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "type-scale": {
+    "desc": "어떤 기준 크기와 비율에서든 모듈식 타입 스케일 — 인터랙티브 견본과 CSS 포함.",
+    "srcHash": "a9b1477b15ac67a4398dcb590f7a9c3d8484a2acc563c6d471d1ef083d754c3c",
+    "srcHashes": {
+      "desc": "a9b1477b15ac67a4398dcb590f7a9c3d8484a2acc563c6d471d1ef083d754c3c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "font-pairing": {
+    "desc": "엄선된 제목 + 본문 폰트 조합 — 자신의 문구로 시도할 수 있는 인터랙티브 견본 포함.",
+    "srcHash": "459b7d374bbbf0ab3ab6998f91876b83b9f6155f7bd7d0c2412ee17ab8b5ed0b",
+    "srcHashes": {
+      "desc": "459b7d374bbbf0ab3ab6998f91876b83b9f6155f7bd7d0c2412ee17ab8b5ed0b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "font-inspector": {
+    "desc": "모든 폰트 스택을 실시간으로 검사하세요: 크기, 굵기, 줄 높이와 이를 만드는 CSS.",
+    "srcHash": "6a14aa915babb63f55f98c5f48e65e24af9c393f485b360b6c3721f40c26fad7",
+    "srcHashes": {
+      "desc": "6a14aa915babb63f55f98c5f48e65e24af9c393f485b360b6c3721f40c26fad7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "svg-tools": {
+    "desc": "한 곳에서 SVG를 편집하세요: 색상 변경, 크기 조정, 라이트/다크 미리보기, SVG 또는 PNG 다운로드.",
+    "srcHash": "fce6ec311d6be1e4bfd2cf62497f45d2c5444fe7cd1e243e2945a3a80b3bf34c",
+    "srcHashes": {
+      "desc": "fce6ec311d6be1e4bfd2cf62497f45d2c5444fe7cd1e243e2945a3a80b3bf34c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "svg-optimizer": {
+    "desc": "SVG를 줄이세요 — 주석, 메타데이터, 공백을 제거하고 절약된 바이트를 확인하세요.",
+    "srcHash": "993a3e68f8c00aee39b7a0015519aa36c00a407140e02f5cd1810639950596d9",
+    "srcHashes": {
+      "desc": "993a3e68f8c00aee39b7a0015519aa36c00a407140e02f5cd1810639950596d9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "spacing-calculator": {
+    "desc": "일관된 간격 스케일(4pt / 8pt 시스템)을 토큰과 CSS 변수와 함께 생성하세요.",
+    "srcHash": "aab5e5dc62e353148bb0335a4ea524d8a02504f1ac06668ce7dc2ec4d77668c1",
+    "srcHashes": {
+      "desc": "aab5e5dc62e353148bb0335a4ea524d8a02504f1ac06668ce7dc2ec4d77668c1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "text-shadow-generator": {
+    "desc": "입체감, 윤곽선, 레트로 효과를 위한 text-shadow를 겹치세요 — 실시간 미리보기와 CSS 제공.",
+    "srcHash": "09cc4cf0a1f43cdcd1eaaca25657b88bd609905521e75059e07da264eccbe62d",
+    "srcHashes": {
+      "desc": "09cc4cf0a1f43cdcd1eaaca25657b88bd609905521e75059e07da264eccbe62d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "glassmorphism-generator": {
+    "desc": "프로스티드 글라스 카드: 흐림, 투명도, 테두리, 그림자 — 그라데이션 위에서 미리보고 CSS를 복사하세요.",
+    "srcHash": "2b3b1afc9c272fb324e58431c2783281fe8c208c71664c92b945f2dfb180899b",
+    "srcHashes": {
+      "desc": "2b3b1afc9c272fb324e58431c2783281fe8c208c71664c92b945f2dfb180899b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "neumorphism-generator": {
+    "desc": "표면 색상에서 만든 소프트 UI 뉴모픽 그림자 — 거리, 흐림, 강도, CSS 포함.",
+    "srcHash": "53d2d182b12045dc94e57889b5aa8db832c8b3cd46dd7d3859c0429ea98dc60b",
+    "srcHashes": {
+      "desc": "53d2d182b12045dc94e57889b5aa8db832c8b3cd46dd7d3859c0429ea98dc60b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "neo-brutalism-generator": {
+    "desc": "굵은 테두리, 강한 그림자, 강렬한 색상 — 브루탈리스트 카드나 버튼을 디자인하고 CSS를 복사하세요.",
+    "srcHash": "9e26a9b6933cf6aa538b36ad9660964ad7e7643be29f1714a5f65038b56b26ab",
+    "srcHashes": {
+      "desc": "9e26a9b6933cf6aa538b36ad9660964ad7e7643be29f1714a5f65038b56b26ab",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "css-button-generator": {
+    "desc": "버튼을 디자인하세요 — 패딩, 모서리, 색상, 그림자, 호버 상태 — 완성된 CSS를 복사하세요.",
+    "srcHash": "d87a65e71b0a5985bd7928d3337bed0ba8597377b421a997332785b0be6d2e9c",
+    "srcHashes": {
+      "desc": "d87a65e71b0a5985bd7928d3337bed0ba8597377b421a997332785b0be6d2e9c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "css-blob-generator": {
+    "desc": "border-radius 값으로 만든 유기적인 블롭 모양 — 무작위 생성, 미리보기, CSS 복사.",
+    "srcHash": "52419a74e40f697551b4aaa896c29e972070b9b34fdda323d8de4a7d55afcf1d",
+    "srcHashes": {
+      "desc": "52419a74e40f697551b4aaa896c29e972070b9b34fdda323d8de4a7d55afcf1d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "responsive-font-calculator": {
+    "desc": "clamp()로 유동적인 폰트 크기 — 뷰포트 너비별 최소/최대 크기와 수식 표시.",
+    "srcHash": "917c0051fdbcadc2a2fed56411abe93deea59e3e6b407faf3fa5fd8e8488f0ae",
+    "srcHashes": {
+      "desc": "917c0051fdbcadc2a2fed56411abe93deea59e3e6b407faf3fa5fd8e8488f0ae",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "invoice-generator": {
+    "desc": "항목, 세금, 실시간 합계가 포함된 인쇄용 송장 — 독립형 HTML 문서로 다운로드하세요.",
+    "srcHash": "bb1de92566ca7b03ebc5733fbc0e11aa09e5b975af0e63792fd732a7538ac288",
+    "srcHashes": {
+      "desc": "bb1de92566ca7b03ebc5733fbc0e11aa09e5b975af0e63792fd732a7538ac288",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "resume-builder": {
+    "desc": "깔끔하고 ATS 친화적인 이력서를 만들고 텍스트 선택이 가능한 PDF로 다운로드하세요.",
+    "srcHash": "20832e3bd512138988c5484909463100ce49c609bc6292eff27e09671ac27d50",
+    "srcHashes": {
+      "desc": "20832e3bd512138988c5484909463100ce49c609bc6292eff27e09671ac27d50",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "receipt-generator": {
+    "desc": "항목, 세금, 거스름돈이 포함된 깔끔한 매장 스타일 영수증 — 독립형 HTML 문서로 다운로드하세요.",
+    "srcHash": "8277b691952e04c23a61f0da7962bac2ce03236b2f1d6d91e4e6961918173ca3",
+    "srcHashes": {
+      "desc": "8277b691952e04c23a61f0da7962bac2ce03236b2f1d6d91e4e6961918173ca3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "quote-generator": {
+    "desc": "항목, 유효 기간, 조건이 포함된 전문적인 견적서 — 합계는 실시간으로 계산 — 독립형 HTML 문서로 다운로드하세요.",
+    "srcHash": "56160269fb5489c73fda3c9f8922643bb6734ddba2fabc2055560d2aa1b30547",
+    "srcHashes": {
+      "desc": "56160269fb5489c73fda3c9f8922643bb6734ddba2fabc2055560d2aa1b30547",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "expense-report": {
+    "desc": "날짜별 항목으로 만든 경비 보고서, 카테고리별 합계 포함 — 독립형 HTML 문서로 다운로드하세요.",
+    "srcHash": "5f56c18a15722a1f0498379600b6cd2b8815e2c423f10321c68c30a76cf6a5dd",
+    "srcHashes": {
+      "desc": "5f56c18a15722a1f0498379600b6cd2b8815e2c423f10321c68c30a76cf6a5dd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "packing-slip": {
+    "desc": "소포용 포장 명세서: 발송인, 수령인, 주문 번호, 품목 수량 — 독립형 HTML 문서로 다운로드하세요.",
+    "srcHash": "a598c3ef1b23ffe48025127d81101755a150a5d212863323f6d19eae87c7be45",
+    "srcHashes": {
+      "desc": "a598c3ef1b23ffe48025127d81101755a150a5d212863323f6d19eae87c7be45",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "profit-margin": {
+    "desc": "원가와 판매가로 마진, 마크업, 이익을 계산하세요 — 양방향 모두 실시간으로.",
+    "srcHash": "494393fa5267123e0f63f05fd9a626681b08eb6396bce88ac5ab4cb94209ea38",
+    "srcHashes": {
+      "desc": "494393fa5267123e0f63f05fd9a626681b08eb6396bce88ac5ab4cb94209ea38",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "break-even-calculator": {
+    "desc": "고정비와 변동비를 충당하는 데 필요한 판매 수량과 매출 — 공헌이익 포함.",
+    "srcHash": "aa66bc13b156cc31609d0d7a3b28683dd6ba4f1bc585004d071b2fe70adb28e6",
+    "srcHashes": {
+      "desc": "aa66bc13b156cc31609d0d7a3b28683dd6ba4f1bc585004d071b2fe70adb28e6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "revenue-calculator": {
+    "desc": "가격 × 수량으로 매출을 계산하고, 일/월/연 예상치와 성장률을 확인하세요.",
+    "srcHash": "52926be9329d96c67001508e3d26d3e2c9dcc0da30cc12b62abc00a4327f422a",
+    "srcHashes": {
+      "desc": "52926be9329d96c67001508e3d26d3e2c9dcc0da30cc12b62abc00a4327f422a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "commission-calculator": {
+    "desc": "판매 금액에 대한 정액, 구간별, 분할 수수료 — 모든 구간을 확인하세요.",
+    "srcHash": "d1ff62615a4e5468a546ad581aebf7e059323a8616fe8cba79e2de0451ebcc2f",
+    "srcHashes": {
+      "desc": "d1ff62615a4e5468a546ad581aebf7e059323a8616fe8cba79e2de0451ebcc2f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "invoice-hours": {
+    "desc": "시간 기록 세션을 시간당 요금으로 청구 가능한 시간과 송장 합계로 바꾸세요.",
+    "srcHash": "532ce2632e7ee0988d751d5044d80b2fcd90698dd38001ec783adba9d0cc4cf9",
+    "srcHashes": {
+      "desc": "532ce2632e7ee0988d751d5044d80b2fcd90698dd38001ec783adba9d0cc4cf9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "purchase-order": {
+    "desc": "공급업체, 배송 정보, 품목, 합계가 포함된 구매 주문서 — 독립형 HTML 문서로 다운로드하세요.",
+    "srcHash": "eae3eec6993ceafcdb08d6c6781d08330d3d3426dd746156d841d75d40040a0b",
+    "srcHashes": {
+      "desc": "eae3eec6993ceafcdb08d6c6781d08330d3d3426dd746156d841d75d40040a0b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "proforma-invoice": {
+    "desc": "견적 및 통관용 프로포마 인보이스 — 세금계산서가 아님을 명확히 표시 — 독립형 HTML 문서로 다운로드하세요.",
+    "srcHash": "f9369413388c47e6a17bbbe873c490111aeb6b3cfcb758477f34832c368d7d6f",
+    "srcHashes": {
+      "desc": "f9369413388c47e6a17bbbe873c490111aeb6b3cfcb758477f34832c368d7d6f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "credit-note": {
+    "desc": "사유와 환입 합계가 포함된 원본 송장에 대한 대변전표 — 독립형 HTML 문서로 다운로드하세요.",
+    "srcHash": "186eb5e6a68a30a70e83ae5ee01427a23f3dd7361b74123c761147d0949bf6f1",
+    "srcHashes": {
+      "desc": "186eb5e6a68a30a70e83ae5ee01427a23f3dd7361b74123c761147d0949bf6f1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "social-image-maker": {
+    "desc": "플랫폼 크기별 소셜 그래픽을 디자인하세요 — 배경 이미지, 헤드라인, 색상을 캔버스에서.",
+    "srcHash": "f6276625345ccafa0eef7f4ca35ae1967c9876430ba608d064eff8f783fe812c",
+    "srcHashes": {
+      "desc": "f6276625345ccafa0eef7f4ca35ae1967c9876430ba608d064eff8f783fe812c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "profile-picture-maker": {
+    "desc": "프로필 사진을 원형으로 자르고, 링과 배경을 추가해 정사각형 PNG로 내보내세요.",
+    "srcHash": "12bf4c5cd252a9db98c50f9be5eace202a04c46dd443c60510bef928abbc36ef",
+    "srcHashes": {
+      "desc": "12bf4c5cd252a9db98c50f9be5eace202a04c46dd443c60510bef928abbc36ef",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "social-character-counter": {
+    "desc": "X, Instagram, LinkedIn, TikTok, YouTube 제한에 대한 실시간 글자 수.",
+    "srcHash": "cdb7fc44669358948540c15dd07a776938b41c9962d41fd19b4923c7c44f5ac8",
+    "srcHashes": {
+      "desc": "cdb7fc44669358948540c15dd07a776938b41c9962d41fd19b4923c7c44f5ac8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "caption-formatter": {
+    "desc": "캡션을 정리하세요: 줄 바꿈 유지, 간격 정돈, 복사 가능한 결과.",
+    "srcHash": "abd68ee2795be1748702ba9d4480a08afc22eb9deb580e30647bd1c1c26b6870",
+    "srcHashes": {
+      "desc": "abd68ee2795be1748702ba9d4480a08afc22eb9deb580e30647bd1c1c26b6870",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "hashtag-formatter": {
+    "desc": "해시태그를 정리, 중복 제거, 정렬, 개수 세기 — 접근성을 위한 CamelCase 옵션 포함.",
+    "srcHash": "d14d816f32030396db91c80bbb32bb4a10cf579c4f9757c2f4fccfc4a350d69d",
+    "srcHashes": {
+      "desc": "d14d816f32030396db91c80bbb32bb4a10cf579c4f9757c2f4fccfc4a350d69d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "thread-splitter": {
+    "desc": "긴 글을 글자 수 제한에 맞는 번호 매긴 게시물로 나누세요 — 문장 단위로 끊습니다.",
+    "srcHash": "6ded482d0aa1ac2288a2d92eb3447d69ddb30b91440336c87f0794322b79eeb1",
+    "srcHashes": {
+      "desc": "6ded482d0aa1ac2288a2d92eb3447d69ddb30b91440336c87f0794322b79eeb1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "passphrase-generator": {
+    "desc": "실제 단어 목록으로 만든 기억하기 쉬운 패스프레이즈 — 모든 설정의 엔트로피 표시.",
+    "srcHash": "b68ecd393acf6f3b478e5dfc36dd4817591d2d5a5402adba90ee13f730fdae36",
+    "srcHashes": {
+      "desc": "b68ecd393acf6f3b478e5dfc36dd4817591d2d5a5402adba90ee13f730fdae36",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pin-generator": {
+    "desc": "4~12자리 무작위 PIN — 1234, 1111 같은 뻔한 패턴은 제외됩니다.",
+    "srcHash": "5a910914da84b25305f12c16ede8027960b1d6369ca190277133227b6db348cb",
+    "srcHashes": {
+      "desc": "5a910914da84b25305f12c16ede8027960b1d6369ca190277133227b6db348cb",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "jwt-inspect": {
+    "desc": "JWT를 디코딩하고 클레임과 만료를 감사하며 HS256 / HS384 / HS512 서명을 검증하세요.",
+    "srcHash": "5ee1b59e7f678d9d12c0ec697fda7565971d0db3b57d7aaedb3f505a2df8f680",
+    "srcHashes": {
+      "desc": "5ee1b59e7f678d9d12c0ec697fda7565971d0db3b57d7aaedb3f505a2df8f680",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "audio-inspector": {
+    "desc": "어떤 오디오 파일이든 재생 시간, 샘플링 속도, 채널, 피크, RMS, 클리핑, DC 오프셋을 확인하세요.",
+    "srcHash": "e78215c008e2c77097da91fd69da3ccafedb494b422e563ea55b6fb2ae400af6",
+    "srcHashes": {
+      "desc": "e78215c008e2c77097da91fd69da3ccafedb494b422e563ea55b6fb2ae400af6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "audio-waveform": {
+    "desc": "오디오를 원하는 색상의 파형 이미지로 렌더링하고 PNG로 다운로드하세요.",
+    "srcHash": "aeebb0666d68b1d648e360cfa49f1079d0e4c3722690b8b06a636e70135f552b",
+    "srcHashes": {
+      "desc": "aeebb0666d68b1d648e360cfa49f1079d0e4c3722690b8b06a636e70135f552b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "audio-spectrogram": {
+    "desc": "실제 FFT로 계산한 시간별 주파수 스펙트로그램 — PNG로 다운로드하세요.",
+    "srcHash": "3f3d9907ecb3854b4cdfe13c7b3d472da39d26cbaf2be12422a5b25b13acb3a0",
+    "srcHashes": {
+      "desc": "3f3d9907ecb3854b4cdfe13c7b3d472da39d26cbaf2be12422a5b25b13acb3a0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "audio-trimmer": {
+    "desc": "두 타임스탬프 사이로 오디오를 자르세요 — 선택적 페이드, WAV로 내보내기.",
+    "srcHash": "86686f719ed4425b189168b4307bea5dee5ad7d3fc9ab5c262a598d0559c85db",
+    "srcHashes": {
+      "desc": "86686f719ed4425b189168b4307bea5dee5ad7d3fc9ab5c262a598d0559c85db",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "audio-volume": {
+    "desc": "백분율이나 dB로 볼륨을 높이거나 낮추세요 — 선택적 안티 클립 리미터 포함.",
+    "srcHash": "5e3a1ba134fdc55a5bdeb8273cb967677e7b4beea026c5c7d9f4f388b14c8856",
+    "srcHashes": {
+      "desc": "5e3a1ba134fdc55a5bdeb8273cb967677e7b4beea026c5c7d9f4f388b14c8856",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "audio-fade": {
+    "desc": "오디오 파일의 시작과 끝에 선형, 부드러운, 또는 등파워 페이드를 추가하세요.",
+    "srcHash": "ca62e99b26545bcefb881833916215b80182870843383f80cf65a2c60ef962f4",
+    "srcHashes": {
+      "desc": "ca62e99b26545bcefb881833916215b80182870843383f80cf65a2c60ef962f4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "audio-speed": {
+    "desc": "오디오를 더 빠르거나 느리게 리샘플링하세요 — 테이프 방식이라 속도만큼 음높이도 바뀝니다.",
+    "srcHash": "100835179ae30a9e4c90502a3fbe9ea308cea6f2c4f215241ed1ecd3c9989a91",
+    "srcHashes": {
+      "desc": "100835179ae30a9e4c90502a3fbe9ea308cea6f2c4f215241ed1ecd3c9989a91",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "audio-tempo": {
+    "desc": "음높이는 정확히 그대로 두고 템포를 50%에서 200%까지 바꾸세요.",
+    "srcHash": "c5b12c1e93329ea95d8d52f657fb0d4ece1e8b88bb0e73fed6538fecf74ff072",
+    "srcHashes": {
+      "desc": "c5b12c1e93329ea95d8d52f657fb0d4ece1e8b88bb0e73fed6538fecf74ff072",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "audio-pitch": {
+    "desc": "재생 시간은 그대로 두고 음높이를 위아래로 최대 한 옥타브까지 바꾸세요.",
+    "srcHash": "8c85a442654471a8a80e846e0a6391bd090ea300e7f688ce029bac28002c5e15",
+    "srcHashes": {
+      "desc": "8c85a442654471a8a80e846e0a6391bd090ea300e7f688ce029bac28002c5e15",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "reverse-audio": {
+    "desc": "어떤 오디오든 거꾸로 재생하세요 — 모든 샘플이 끝에서 끝까지 뒤집혀 WAV로 내보내집니다.",
+    "srcHash": "b63704cfc8fe0972324ed8299006ba942fe2aa3cad5263b8574857da926185d2",
+    "srcHashes": {
+      "desc": "b63704cfc8fe0972324ed8299006ba942fe2aa3cad5263b8574857da926185d2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "normalize-audio": {
+    "desc": "피크 또는 RMS 정규화로 목표 레벨에 맞추세요 — 조용한 녹음도 큰 소리와 같은 수준으로.",
+    "srcHash": "4a19f13ff044e62f3d857f120e6cc073236598f723bff8054362409239a988b7",
+    "srcHashes": {
+      "desc": "4a19f13ff044e62f3d857f120e6cc073236598f723bff8054362409239a988b7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "remove-silence": {
+    "desc": "말소리의 무음 구간을 자동으로 감지해 제거하세요 — 임계값과 패딩 조절 가능.",
+    "srcHash": "f4740b0a2af72fe14b1ee7470d790899302bcb35ba8cc655ae58ce0f54e41583",
+    "srcHashes": {
+      "desc": "f4740b0a2af72fe14b1ee7470d790899302bcb35ba8cc655ae58ce0f54e41583",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "stereo-to-mono": {
+    "desc": "스테레오를 모노로 다운믹스하거나, 한 채널만 유지하거나, 왼쪽과 오른쪽을 바꾸세요.",
+    "srcHash": "e18659444a961c675f587347ad1c267383685b6efada181a667fbb99298edc93",
+    "srcHashes": {
+      "desc": "e18659444a961c675f587347ad1c267383685b6efada181a667fbb99298edc93",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "audio-converter": {
+    "desc": "MP3, OGG, M4A, FLAC 등을 디코딩한 뒤 원하는 샘플링 속도의 깨끗한 16비트 WAV로 내보내세요.",
+    "srcHash": "b76b172218bc7458a6bcb3c952a730cf3e7740804baaeafe78bd0ed02c204cc2",
+    "srcHashes": {
+      "desc": "b76b172218bc7458a6bcb3c952a730cf3e7740804baaeafe78bd0ed02c204cc2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "audio-joiner": {
+    "desc": "여러 오디오 파일을 선택적 간격과 함께 이어 붙여 하나의 WAV로 내보내세요.",
+    "srcHash": "8753454ea09042bda92bb6eb93003951488d70273415770e96ab90dc55a35662",
+    "srcHashes": {
+      "desc": "8753454ea09042bda92bb6eb93003951488d70273415770e96ab90dc55a35662",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "extract-audio": {
+    "desc": "MP4 또는 WebM 비디오에서 오디오 트랙을 추출해 WAV로 저장하세요.",
+    "srcHash": "27bb02e7b10269a86e60c9f13f34880f3a22bd452dc34180b5b412339eb84cd8",
+    "srcHashes": {
+      "desc": "27bb02e7b10269a86e60c9f13f34880f3a22bd452dc34180b5b412339eb84cd8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "frequency-sweep": {
+    "desc": "스피커, 헤드폰, 청력을 테스트하는 20 Hz–20 kHz 스윕 — 로그 또는 선형.",
+    "srcHash": "0438652f87bf216b8c876cd76e6875604adaa4c9572614671775e28207d28741",
+    "srcHashes": {
+      "desc": "0438652f87bf216b8c876cd76e6875604adaa4c9572614671775e28207d28741",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "binaural-beats": {
+    "desc": "귀마다 살짝 다른 두 톤 — 실시간 재생과 스테레오 WAV 내보내기.",
+    "srcHash": "6c673b8eda35ea8046bf63638300ad9983d61f0779929fb38a050bd348d16728",
+    "srcHashes": {
+      "desc": "6c673b8eda35ea8046bf63638300ad9983d61f0779929fb38a050bd348d16728",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "dtmf-generator": {
+    "desc": "전화 키패드 듀얼 톤: 패드를 눌러 시퀀스를 재생하고 WAV로 다운로드하세요.",
+    "srcHash": "9ad0044c9a46fd1ce23dab67a2d2a8b7af8eb3609d83dacca2229b4d7df20d37",
+    "srcHashes": {
+      "desc": "9ad0044c9a46fd1ce23dab67a2d2a8b7af8eb3609d83dacca2229b4d7df20d37",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "video-inspector": {
+    "desc": "어떤 비디오 파일이든 재생 시간, 크기, 종횡비, 포스터 프레임을 확인하세요.",
+    "srcHash": "2ef2e590357a5fd6a4a1f9ad9ad8d63499305f8b6c8e1bf5fe96d5fb10c1b447",
+    "srcHashes": {
+      "desc": "2ef2e590357a5fd6a4a1f9ad9ad8d63499305f8b6c8e1bf5fe96d5fb10c1b447",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "video-frames": {
+    "desc": "N초마다 또는 균등 간격으로 정지 프레임을 추출하세요 — 한 장씩 또는 모두 ZIP으로 저장.",
+    "srcHash": "7fe50c653de5f9a7591757f34efc288f37f83f4cf6295fd5791c8c84843330db",
+    "srcHashes": {
+      "desc": "7fe50c653de5f9a7591757f34efc288f37f83f4cf6295fd5791c8c84843330db",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "video-to-gif": {
+    "desc": "최대 12초 분량의 비디오 클립을 원하는 fps와 너비의 움직이는 GIF로 바꾸세요.",
+    "srcHash": "82d5d4804fc944add74c4b9311cc96699baa890f4609526af03c5287c5990770",
+    "srcHashes": {
+      "desc": "82d5d4804fc944add74c4b9311cc96699baa890f4609526af03c5287c5990770",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "video-trim": {
+    "desc": "비디오에서 구간을 제거하세요 — 오디오는 유지한 채 실시간으로 다시 인코딩.",
+    "srcHash": "716c87d26d3a838769ba97bf40c2d36594f810e5a1f4de91b3aa296523a17e5a",
+    "srcHashes": {
+      "desc": "716c87d26d3a838769ba97bf40c2d36594f810e5a1f4de91b3aa296523a17e5a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "video-crop": {
+    "desc": "실시간 미리보기 오버레이와 함께 비디오를 원하는 영역으로 자르세요 — 오디오와 함께 다시 인코딩.",
+    "srcHash": "19955a18ab0dac5cf295a8f49d754d581afd59aea59117af95e7670819968579",
+    "srcHashes": {
+      "desc": "19955a18ab0dac5cf295a8f49d754d581afd59aea59117af95e7670819968579",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "video-resize": {
+    "desc": "비디오를 720p, 480p 이하로 줄이세요 — 오디오와 함께 실시간으로 다시 인코딩.",
+    "srcHash": "67d5bfed05e5d3f46dd93c1c68a07c62d830f6387cf6a49f91f1eab10a56d579",
+    "srcHashes": {
+      "desc": "67d5bfed05e5d3f46dd93c1c68a07c62d830f6387cf6a49f91f1eab10a56d579",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "video-rotate": {
+    "desc": "비디오를 90°, 180°, 270° 회전하고 오디오와 함께 다시 인코딩하세요.",
+    "srcHash": "581cb5bfb7e54def1e71ab3750b00d3fbeae6dae70ead4b36017c2ca6a8e95ce",
+    "srcHashes": {
+      "desc": "581cb5bfb7e54def1e71ab3750b00d3fbeae6dae70ead4b36017c2ca6a8e95ce",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "video-compress": {
+    "desc": "더 낮은 비트레이트와 해상도로 다시 인코딩해 파일 크기를 줄이세요 — 크기 비교 표시.",
+    "srcHash": "d7cb28078f438e437ce9e723b1923afff6a53d8da074ec53d031be653838c617",
+    "srcHashes": {
+      "desc": "d7cb28078f438e437ce9e723b1923afff6a53d8da074ec53d031be653838c617",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "video-speed": {
+    "desc": "비디오를 최대 2배까지 빠르게, 또는 절반 속도로 늦추세요 — 오디오 음높이는 테이프처럼 바뀝니다.",
+    "srcHash": "4122c1c8413230075a168d611d3f4798dfd99c8034c33fbf4c008ea73f335fef",
+    "srcHashes": {
+      "desc": "4122c1c8413230075a168d611d3f4798dfd99c8034c33fbf4c008ea73f335fef",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "mute-video": {
+    "desc": "비디오의 오디오 트랙을 완전히 제거하세요 — 조용해지는 게 아니라 아예 없는 상태로.",
+    "srcHash": "8eaa5d5d6bbf18558f36e1f997e4d5d81800e79cdc32ef4413750a3708f52043",
+    "srcHashes": {
+      "desc": "8eaa5d5d6bbf18558f36e1f997e4d5d81800e79cdc32ef4413750a3708f52043",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "video-converter": {
+    "desc": "브라우저가 지원하면 MP4로, 그렇지 않으면 WebM으로 비디오를 다시 인코딩하세요.",
+    "srcHash": "327c402aa17fcac8ce34f456c7fd6dfcfa8c6b855e13c0da2c455b143848feab",
+    "srcHashes": {
+      "desc": "327c402aa17fcac8ce34f456c7fd6dfcfa8c6b855e13c0da2c455b143848feab",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "screen-recorder": {
+    "desc": "브라우저에서 탭, 창, 전체 화면을 녹화하세요 — 설치 불필요.",
+    "srcHash": "8dce397e618394030f1fa4b516851d3cd62fee0cc745366c8c954b8c728ea056",
+    "srcHashes": {
+      "desc": "8dce397e618394030f1fa4b516851d3cd62fee0cc745366c8c954b8c728ea056",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "webcam-recorder": {
+    "desc": "브라우저에서 웹캠과 마이크를 녹화하고 촬영본을 다운로드하세요.",
+    "srcHash": "77b9da5ee6a8ee829c5bdf50431b1e693a4e4a2ac6240a9325aa12bb87d2d8c8",
+    "srcHashes": {
+      "desc": "77b9da5ee6a8ee829c5bdf50431b1e693a4e4a2ac6240a9325aa12bb87d2d8c8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "voice-recorder": {
+    "desc": "실시간 레벨 미터와 함께 목소리를 녹음하고 다운로드하세요 — 녹음은 기기 안에만 있습니다.",
+    "srcHash": "fe487ec72190e29f9a35625187b6798fd12ea0ebeceaf66d94ce3fc4cc27c1b1",
+    "srcHashes": {
+      "desc": "fe487ec72190e29f9a35625187b6798fd12ea0ebeceaf66d94ce3fc4cc27c1b1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-stamp": {
+    "desc": "PDF에 사용자 지정 텍스트, 페이지 번호, 머리글, 바닥글, 날짜, Bates 번호를 추가하세요.",
+    "srcHash": "ba864bd6fc8d476bfb6ace91842405eeb3c137d1584a1bcffeaf8ecf147af9f5",
+    "srcHashes": {
+      "desc": "ba864bd6fc8d476bfb6ace91842405eeb3c137d1584a1bcffeaf8ecf147af9f5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "pdf-page-size": {
+    "desc": "PDF 페이지를 자르거나, 크기를 바꾸거나, 여백을 추가하세요 — 표준 크기 또는 사용자 지정 치수.",
+    "srcHash": "4be9fce781e09f02af968630c10eb7232beb97c9fbd0230721c19963b2fc8801",
+    "srcHashes": {
+      "desc": "4be9fce781e09f02af968630c10eb7232beb97c9fbd0230721c19963b2fc8801",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "heic-to-jpg": {
+    "desc": "iPhone HEIC 사진을 JPG 또는 PNG로 대량 변환하세요. 파일은 기기를 절대 떠나지 않습니다.",
+    "srcHash": "f31a72b913421348f4e66099d4752cd26d5bd6df2c87a9c586c83abf87c46a5a",
+    "srcHashes": {
+      "desc": "f31a72b913421348f4e66099d4752cd26d5bd6df2c87a9c586c83abf87c46a5a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "screenshot-mockup": {
+    "desc": "스크린샷을 브라우저, macOS, Windows, 휴대폰 또는 노트북 목업에 담으세요.",
+    "srcHash": "49c2ad6003b15c4f49a9e09f34b95be8b8c492f87733644f5080546275ece1cd",
+    "srcHashes": {
+      "desc": "49c2ad6003b15c4f49a9e09f34b95be8b8c492f87733644f5080546275ece1cd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "extract-text": {
+    "desc": "어떤 텍스트에서든 URL, 이메일, 해시태그, 멘션, 숫자, 전화번호를 추출하세요.",
+    "srcHash": "be44a473a4b212d6b4d84a33aaa9e72db18bf57107d3b4dc8fd1a9a07cb7849b",
+    "srcHashes": {
+      "desc": "be44a473a4b212d6b4d84a33aaa9e72db18bf57107d3b4dc8fd1a9a07cb7849b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "http-request-generator": {
+    "desc": "cURL, fetch, Axios, HTTPie 요청을 만들거나, cURL을 다시 코드로 변환하세요.",
+    "srcHash": "6ebd1044bfa1ad9b7215b48534ab326d65a8badf54fd41dbaf9d6e6a06e71503",
+    "srcHashes": {
+      "desc": "6ebd1044bfa1ad9b7215b48534ab326d65a8badf54fd41dbaf9d6e6a06e71503",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "repetition-finder": {
+    "desc": "반복되는 단어와 구(1~4단어 n-gram)를 빈도와 함께 찾으세요.",
+    "srcHash": "d143b0c7b13a1ebb87a62d054de7af21b9b2d511f5dbf5881a38839286824728",
+    "srcHashes": {
+      "desc": "d143b0c7b13a1ebb87a62d054de7af21b9b2d511f5dbf5881a38839286824728",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "timers": {
+    "desc": "스톱워치, 타이머, 카운트다운, 포모도로 — 네 가지 타이머를 한 도구에서.",
+    "srcHash": "17b299223722537ff1ff45b4af811a893a4f7b1f3f3e799fe83b6e066c62dff4",
+    "srcHashes": {
+      "desc": "17b299223722537ff1ff45b4af811a893a4f7b1f3f3e799fe83b6e066c62dff4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "batch-studio": {
+    "desc": "많은 파일에 한 번에 전체 레시피를 실행하세요 — 크기 조정, 압축, 워터마크, ZIP, 또는 PDF 병합을 한 번에.",
+    "srcHash": "6c57a30a0745c1fc88a3426e212b67869a8fcac64a0994e937794322fe3de5ec",
+    "srcHashes": {
+      "desc": "6c57a30a0745c1fc88a3426e212b67869a8fcac64a0994e937794322fe3de5ec",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  },
+  "marketing-rates": {
+    "desc": "전환율, CTR, CPM, CPC, ROAS — 지표를 선택하고 계산하세요.",
+    "srcHash": "8aa48ade08fbbcc79d2a867fd9eb4128c704ddd692cdd67fe4e36bfd3c208efd",
+    "srcHashes": {
+      "desc": "8aa48ade08fbbcc79d2a867fd9eb4128c704ddd692cdd67fe4e36bfd3c208efd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "파일은 사용자의 기기를 떠나지 않습니다.",
+    "engine": "llm-direct"
+  }
+}

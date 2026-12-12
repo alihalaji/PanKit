@@ -34,12 +34,14 @@
     "dirPh": "ابحث في كل الأدوات الـ375…",
     "allCats": "كل الفئات",
     "langT": "Toolnest بـ22 لغة",
-    "langD": "الإنجليزية بالإضافة إلى 21 ترجمة كاملة. تبديل اللغة يترجم الواجهة والفئات وأسماء الأدوات والبحث، وينقل كل صفحة إلى عنوانها بتلك اللغة. العربية والأردية يبدّلان التخطيط إلى من اليمين إلى اليسار.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12,586 عنوان URL — خريطة الموقع الكاملة",
-    "smD": "تكافؤ SEO: كل أداة وفئة وصفحة رئيسية بكل لغة، ولكل منها عنوان ووصف محليان ومجموعة hreflang من 22 اتجاهًا وبيانات منظمة JSON-LD — تُولَّد مباشرة من السجل نفسه الذي تعمل عليه الأدوات.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "لا طلبات إلى أطراف ثالثة: المكتبات البرمجية والخطوط تُقدَّم من هذا الموقع.",
     "back": "← كل الأدوات",
     "favBtn": "المفضلة",
     "freeLine": "مجاني · بلا رفع · بلا تسجيل",
+    "freeLineHttp": "ملفاتك تبقى على جهازك. هذه الأداة ترسل الطلبات التي تكتبها.",
     "related": "أدوات ذات صلة",
     "live": "مباشر",
     "openTool": "افتح الأداة ←",
@@ -132,5 +134,8 @@
     "merge": "دمج",
     "compress": "ضغط",
     "watermark": "علامة مائية"
+  },
+  "nameOverrides": {
+    "font-pairing": "أزواج الخطوط"
   }
 }

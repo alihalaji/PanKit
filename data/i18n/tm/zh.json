@@ -1,0 +1,4003 @@
+{
+  "_meta": {
+    "language": "zh",
+    "version": "full",
+    "source": "data/i18n/tm-pilot2.json",
+    "engine": "llm-direct",
+    "tools": 375
+  },
+  "_languageFlags": {
+    "bho": {
+      "noindex": true,
+      "canonicalTo": "hi",
+      "inSitemap": false,
+      "note": "Publish noindex + canonical to hi until a native speaker reviews; excluded from sitemap until then."
+    },
+    "mai": {
+      "noindex": true,
+      "canonicalTo": "hi",
+      "inSitemap": false,
+      "note": "Publish noindex + canonical to hi until a native speaker reviews; excluded from sitemap until then."
+    }
+  },
+  "templates": {
+    "business": {
+      "steps": [
+        "填写详细信息。",
+        "查看实时总计和预览。",
+        "下载您的文档。"
+      ],
+      "srcHash": "b07926982d0251e2328735c638c6560dc843d2339ed1e11a33858106b56a66bf",
+      "engine": "llm-direct"
+    },
+    "data": {
+      "steps": [
+        "粘贴您的数据，或将文件拖到此处——或选择一个文件。",
+        "选择操作和选项。",
+        "复制或下载结果。"
+      ],
+      "srcHash": "c00c7d46debb08c092451cd62602ad5316c6bd0a91fbb79e7a5768afbfe95339",
+      "engine": "llm-direct"
+    },
+    "design": {
+      "steps": [
+        "选择一种颜色或一个值。",
+        "调整控件并实时预览。",
+        "复制 CSS 或下载图片。"
+      ],
+      "srcHash": "5e4449d8cc4ff2db69d87f59ad88736a642ad43f45ede289f0d57bd76064aa39",
+      "engine": "llm-direct"
+    },
+    "developer": {
+      "steps": [
+        "粘贴您的代码或文本。",
+        "选择格式并调整选项。",
+        "复制或下载结果。"
+      ],
+      "srcHash": "0833d213c05c546cf6de6fff9d994e6adb82d33e6b5716f74d2200e51aefe250",
+      "engine": "llm-direct"
+    },
+    "files": {
+      "steps": [
+        "将文件拖到此处，或选择一个文件。",
+        "选择要对它们执行的操作。",
+        "下载结果。"
+      ],
+      "srcHash": "e42d3a0bef7d3de67e52cf6bc9cea834072ed0adadb5f8faaef21cd36fe72a17",
+      "engine": "llm-direct"
+    },
+    "images": {
+      "steps": [
+        "将图片拖到此处，或选择一个文件。",
+        "调整设置并预览结果。",
+        "下载完成的图片。"
+      ],
+      "srcHash": "ee6cc9f6b4a58a4f4d213a19f2a52985515fb92ac21039889bbd50828bc35514",
+      "engine": "llm-direct"
+    },
+    "media": {
+      "steps": [
+        "将音频或视频文件拖到此处，或选择一个文件。",
+        "修剪或调整设置。",
+        "导出并下载结果。"
+      ],
+      "srcHash": "ce46e011a39f0b8e4ebce0bf432ee3b3eb321416884c7212be260d22e6a4f7de",
+      "engine": "llm-direct"
+    },
+    "pdf": {
+      "steps": [
+        "将 PDF 拖到此处，或选择一个文件。",
+        "选择页面和选项。",
+        "下载完成的 PDF。"
+      ],
+      "srcHash": "082753d3e8f55addcc46d1baa3bb233c765b6e5eb2e246cad9e22e61ccd3efd6",
+      "engine": "llm-direct"
+    },
+    "security": {
+      "steps": [
+        "设置选项——或粘贴要检查的值。",
+        "生成，或直接在此检查。",
+        "复制该值，或下载已清理的文件。"
+      ],
+      "srcHash": "01e9dde80479864f699021a71f29b3220994430eb27e81e399523a31b573c698",
+      "engine": "llm-direct"
+    },
+    "social": {
+      "steps": [
+        "将照片拖到此处，或选择一个文件，并添加标题。",
+        "选择平台和尺寸。",
+        "下载完成的图片。"
+      ],
+      "srcHash": "916e5337577946d50eec372b22ab775e11fbcf9677a04723172171a3ba9fc041",
+      "engine": "llm-direct"
+    },
+    "text": {
+      "steps": [
+        "粘贴您的文本。",
+        "选择操作。",
+        "复制结果。"
+      ],
+      "srcHash": "945d043e035a1d6154e64ed68cfd9e183f0011b1ba4beac4f48b3f774945b800",
+      "engine": "llm-direct"
+    },
+    "utilities": {
+      "steps": [
+        "输入您的值。",
+        "调整单位或选项。",
+        "查看答案——或复制并下载。"
+      ],
+      "srcHash": "09871a0930cabc5ad8615ea70a80bf13c5a56c356a40395c547e8877bdc0ea94",
+      "engine": "llm-direct"
+    },
+    "text-in-text-out": {
+      "steps": [
+        "粘贴您的文本。",
+        "选择选项。",
+        "复制结果。"
+      ],
+      "srcHash": "79b2646d38f9fca99f8ad00650628d12a9fcd4ead22850e66aaa3729d9c0c7ec",
+      "engine": "llm-direct"
+    },
+    "file-in-text-out": {
+      "steps": [
+        "将文件拖到此处，或选择一个文件。",
+        "选择选项。",
+        "复制或下载结果。"
+      ],
+      "srcHash": "c2d82401492ac4280e016b6799b835bd3a90e54062229bd2619f0133c6a2bde9",
+      "engine": "llm-direct"
+    },
+    "inspect-analyze": {
+      "steps": [
+        "将文件拖到此处，或选择一个文件。",
+        "等待分析完成。",
+        "阅读结果。"
+      ],
+      "srcHash": "45b7b38dd4e4996ae6bda851679f2db9461bcf6ad726bb45b90efa34821353d8",
+      "engine": "llm-direct"
+    },
+    "generate-from-options": {
+      "steps": [
+        "设置选项。",
+        "生成并预览结果。",
+        "复制或下载它。"
+      ],
+      "srcHash": "43fb1a10b43bf9d35b2654507d5b7db937d9507db828a4036110cb6e0ea8f427",
+      "engine": "llm-direct"
+    },
+    "generate-from-content": {
+      "steps": [
+        "输入您的内容并设置选项。",
+        "生成并预览结果。",
+        "复制或下载它。"
+      ],
+      "srcHash": "4a2757ce02bc7671ac745d197ec40d912650c529818ad16ff7d97115b267836c",
+      "engine": "llm-direct"
+    },
+    "record": {
+      "steps": [
+        "当您的浏览器询问时，允许访问。",
+        "开始录制，然后停止。",
+        "下载结果。"
+      ],
+      "srcHash": "dd11add2e8dfcf91ce6e565c10707d5414d5f65548fe855547ffecaa195305b1",
+      "engine": "llm-direct"
+    },
+    "take-photo": {
+      "steps": [
+        "当您的浏览器询问时，允许访问。",
+        "拍照。",
+        "下载图片。"
+      ],
+      "srcHash": "59da2afba41462d906ae4bdcd7c593e60e292e23640f1842f7e787e5edfc4294",
+      "engine": "llm-direct"
+    },
+    "calculator": {
+      "steps": [
+        "输入您的数值。",
+        "查看实时总计。",
+        "阅读结果。"
+      ],
+      "srcHash": "0f67ad7cc4ff088108be9bdb746073880795b586787f76cb44e44c897ce13f75",
+      "engine": "llm-direct"
+    },
+    "convert-to-pdf": {
+      "steps": [
+        "添加您的内容，或将文件拖到此处。",
+        "选择选项。",
+        "下载 PDF。"
+      ],
+      "srcHash": "3d09641c8d52a0cc542c328cbab5ee11b47fbf3c2794bacf9444a01789ddeae2",
+      "engine": "llm-direct"
+    },
+    "file-in-file-out": {
+      "steps": [
+        "将文件拖到此处，或选择一个文件。",
+        "选择选项。",
+        "下载结果。"
+      ],
+      "srcHash": "c142b20252e77d1c32527e4a4524e6aba40af365d10b2fa248c1d8f90e68448f",
+      "engine": "llm-direct"
+    },
+    "scan": {
+      "steps": [
+        "允许访问相机，或将图片拖到此处。",
+        "等待 QR 码解码完成。",
+        "复制解码后的文本。"
+      ],
+      "srcHash": "6f3cdde36f8fa064d313de6bc613230d31f65380128b387957593d46d583f790",
+      "engine": "llm-direct"
+    },
+    "text-in-image-out": {
+      "steps": [
+        "粘贴您的代码或文本。",
+        "为它设置样式并预览结果。",
+        "下载图片。"
+      ],
+      "srcHash": "c9edf0b1d92730b765aee00771ad930f07957178a17f6ca66f6722e00ec7c660",
+      "engine": "llm-direct"
+    }
+  },
+  "privacyLines": {
+    "standard": {
+      "text": "您的文件不会离开您的设备。",
+      "srcHash": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b",
+      "engine": "llm-direct"
+    },
+    "httpClient": {
+      "text": "您的文件保留在您的设备上。本工具会发送您编写的请求。",
+      "srcHash": "246f1089ca846dd4e4b2486b93b71814feae0a4dc4321d618cf1df23199194fe",
+      "engine": "llm-direct"
+    }
+  },
+  "photo-editor": {
+    "desc": "亮度、对比度、饱和度、色相、旋转、翻转和滤镜，全部在一个画布上完成。",
+    "srcHash": "aebc78214e8151d29a4ba28d6fabe1d4c9beab92cd053ad4a47e5fac09de78f7",
+    "srcHashes": {
+      "desc": "aebc78214e8151d29a4ba28d6fabe1d4c9beab92cd053ad4a47e5fac09de78f7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-compress": {
+    "desc": "用质量滑块压缩 JPG、PNG 和 WebP，实时显示压缩前后的大小。",
+    "srcHash": "fba6c502d2a2bb4b0854fa46118f7263d10c03738a137090d55559dbeb848fe6",
+    "srcHashes": {
+      "desc": "fba6c502d2a2bb4b0854fa46118f7263d10c03738a137090d55559dbeb848fe6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "ocr-text": {
+    "desc": "直接在浏览器中从图片和扫描版 PDF 中提取可编辑文本。可选导出可搜索的 PDF。",
+    "srcHash": "9d52cf5e3588911453e441363fa1a25223ea9f6c0ae37cb6ecce3b6242af7195",
+    "srcHashes": {
+      "desc": "9d52cf5e3588911453e441363fa1a25223ea9f6c0ae37cb6ecce3b6242af7195",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-convert": {
+    "desc": "一键在 PNG、JPEG 和 WebP 之间转换图片。",
+    "srcHash": "9566184ea9ef1c56cdc1973111691e1880badd63768d179092d153d37e956b00",
+    "srcHashes": {
+      "desc": "9566184ea9ef1c56cdc1973111691e1880badd63768d179092d153d37e956b00",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-crop": {
+    "desc": "按自由区域或预设宽高比裁剪——1:1、4:3、16:9 等。",
+    "srcHash": "623ce2c49331951746af0fd48eb9a18b7fc0d8cb4b0eacb279f2aa2c60dce2f8",
+    "srcHashes": {
+      "desc": "623ce2c49331951746af0fd48eb9a18b7fc0d8cb4b0eacb279f2aa2c60dce2f8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-resize": {
+    "desc": "按像素或百分比调整大小，支持宽高比锁定和大小预估。",
+    "srcHash": "b25f9eb71a80eac00eb896c666db1d7ab4686c98d08e9efe6a186bbf592df883",
+    "srcHashes": {
+      "desc": "b25f9eb71a80eac00eb896c666db1d7ab4686c98d08e9efe6a186bbf592df883",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-merge": {
+    "desc": "按您选择的顺序将多个 PDF 合并为一个文件。",
+    "srcHash": "882f564097f549d8b58982a43e7f4bac9a9f90e07b635df44b64238833e3ab4f",
+    "srcHashes": {
+      "desc": "882f564097f549d8b58982a43e7f4bac9a9f90e07b635df44b64238833e3ab4f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-split": {
+    "desc": "提取页面范围，或将 PDF 拆分为单独的文件，打包为 ZIP 下载。",
+    "srcHash": "b2c1be82809c20d5d91a14cd1182fe1d957692dcd14a346c04258037009cc937",
+    "srcHashes": {
+      "desc": "b2c1be82809c20d5d91a14cd1182fe1d957692dcd14a346c04258037009cc937",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-compress": {
+    "desc": "使用流压缩重建 PDF 并报告节省的空间。",
+    "srcHash": "c9358b3e14e892caec6763c83587c9890317a3a0e4b1edbba95ea4e36b3d2c62",
+    "srcHashes": {
+      "desc": "c9358b3e14e892caec6763c83587c9890317a3a0e4b1edbba95ea4e36b3d2c62",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-editor": {
+    "desc": "在任意页面添加文字、旋转页面和删除页面，然后下载。",
+    "srcHash": "35465f41395b42c3f1aaaa9072e412a5f4028a85e5f63c037407fb0c352284e4",
+    "srcHashes": {
+      "desc": "35465f41395b42c3f1aaaa9072e412a5f4028a85e5f63c037407fb0c352284e4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "csv-studio": {
+    "desc": "打开 CSV，以表格形式查看、排序、筛选和清理，然后导出。",
+    "srcHash": "c065b3ca9262dcaabd04499481cc45e3f87509c95be6fca644456d3f1a48f060",
+    "srcHashes": {
+      "desc": "c065b3ca9262dcaabd04499481cc45e3f87509c95be6fca644456d3f1a48f060",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "csv-to-json": {
+    "desc": "将 CSV 转换为 JSON 对象数组，可设置分隔符和表头选项。",
+    "srcHash": "6ff5479a3c3788c09636b846e91d896f273fbd92445b8300397abc40652da6ee",
+    "srcHashes": {
+      "desc": "6ff5479a3c3788c09636b846e91d896f273fbd92445b8300397abc40652da6ee",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "json-formatter": {
+    "desc": "按您控制的缩进，格式化、美化或精简 JSON。",
+    "srcHash": "915dbcdd881775e5da239424e2091723f5f25644da0c6ccd6f51799fac9995dd",
+    "srcHashes": {
+      "desc": "915dbcdd881775e5da239424e2091723f5f25644da0c6ccd6f51799fac9995dd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "json-validator": {
+    "desc": "验证 JSON，并精确定位任何错误所在的行和列。",
+    "srcHash": "c4b166e75a33a579a87c93bfe759136fc88196d51be517717e23985ab494ddb5",
+    "srcHashes": {
+      "desc": "c4b166e75a33a579a87c93bfe759136fc88196d51be517717e23985ab494ddb5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "regex-tester": {
+    "desc": "实时测试正则表达式，突出显示匹配项和捕获组。",
+    "srcHash": "4bb97483f972172c17c03577fa364bfbae47f8d8c6e5487b2a93dcfcdbbae491",
+    "srcHashes": {
+      "desc": "4bb97483f972172c17c03577fa364bfbae47f8d8c6e5487b2a93dcfcdbbae491",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "base64": {
+    "desc": "对文本和文件进行 Base64 编码和解码，包含 URL 安全选项。",
+    "srcHash": "6a5485d3bd472f9f4a120d0e39fe79dcd79c27890abb4f26007692931527d61d",
+    "srcHashes": {
+      "desc": "6a5485d3bd472f9f4a120d0e39fe79dcd79c27890abb4f26007692931527d61d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "password-generator": {
+    "desc": "使用 Web Crypto API 生成高强度随机密码，附强度指示器。",
+    "srcHash": "68bec932e54a0fd87eabdc8828744debdc0dad80d993bf1b290fd5f834052eb9",
+    "srcHashes": {
+      "desc": "68bec932e54a0fd87eabdc8828744debdc0dad80d993bf1b290fd5f834052eb9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "qr-generator": {
+    "desc": "将任意文本或链接转换为 QR 码并下载为 PNG。",
+    "srcHash": "31345993813f1dd0bc91b9305f8f712c30fcf15d31564301699c37ca98078e1f",
+    "srcHashes": {
+      "desc": "31345993813f1dd0bc91b9305f8f712c30fcf15d31564301699c37ca98078e1f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "word-counter": {
+    "desc": "字数、字符数、句子数、段落数、阅读时间和高频词。",
+    "srcHash": "f9fa70356cb938179429adef3e9ab4b06f5eb83e72fcb8c9e9653b5288b572f1",
+    "srcHashes": {
+      "desc": "f9fa70356cb938179429adef3e9ab4b06f5eb83e72fcb8c9e9653b5288b572f1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "unit-converter": {
+    "desc": "长度、重量、温度、速度、面积、体积和数据——即时转换。",
+    "srcHash": "e1ba25ccbb47ba20c0faeb16074add41c257732d0aaa61a035604058205ecdde",
+    "srcHashes": {
+      "desc": "e1ba25ccbb47ba20c0faeb16074add41c257732d0aaa61a035604058205ecdde",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "timestamp-converter": {
+    "desc": "在 Unix 时间戳与日期之间互转，支持秒或毫秒。",
+    "srcHash": "6670e5cd2d66fd7b5da5bb8f4a7b640826d1934e03782f22862631b737ce7edb",
+    "srcHashes": {
+      "desc": "6670e5cd2d66fd7b5da5bb8f4a7b640826d1934e03782f22862631b737ce7edb",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "uuid-generator": {
+    "desc": "批量生成随机 UUID v4，一键复制。",
+    "srcHash": "7cff3b4f917605b1b552233d57470e0de43b7286ba9e69eca6885bb735d2469f",
+    "srcHashes": {
+      "desc": "7cff3b4f917605b1b552233d57470e0de43b7286ba9e69eca6885bb735d2469f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "color-tools": {
+    "desc": "选择颜色，转换 HEX / RGB / HSL，制作色阶并检查对比度。",
+    "srcHash": "fdafcc9cd969ce66e00247f93fdace186dc8cdc34b7a6daadf45753b60e8308e",
+    "srcHashes": {
+      "desc": "fdafcc9cd969ce66e00247f93fdace186dc8cdc34b7a6daadf45753b60e8308e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "markdown-editor": {
+    "desc": "编写 Markdown，实时预览、统计字数并并排导出 HTML。",
+    "srcHash": "670d4b1620c210a1555e5fca559ce9e6fef0d5b26c033dea99ac1257fd987bac",
+    "srcHashes": {
+      "desc": "670d4b1620c210a1555e5fca559ce9e6fef0d5b26c033dea99ac1257fd987bac",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "text-cleaner": {
+    "desc": "一次去除多余空格、空行、重复行和行尾空白。",
+    "srcHash": "410b19a1b41fdb8d5d2a887ffe26e36d81cb65ce466ad0827d52ae3720362305",
+    "srcHashes": {
+      "desc": "410b19a1b41fdb8d5d2a887ffe26e36d81cb65ce466ad0827d52ae3720362305",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "text-analyzer": {
+    "desc": "深度统计：可读性、平均词长、最长单词、句长和密度。",
+    "srcHash": "0d987d16cb56c9486d62638c403444ce85dd5b62b266f983133c6086f105dbf2",
+    "srcHashes": {
+      "desc": "0d987d16cb56c9486d62638c403444ce85dd5b62b266f983133c6086f105dbf2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "character-counter": {
+    "desc": "含空格与不含空格的字符数、字节数、行数，以及 X、LinkedIn 等平台的限制。",
+    "srcHash": "b33d6956889c73fc0ebedd482ef77432a875fa3f76f7120049ea03622d3e7e60",
+    "srcHashes": {
+      "desc": "b33d6956889c73fc0ebedd482ef77432a875fa3f76f7120049ea03622d3e7e60",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "remove-duplicate-lines": {
+    "desc": "去除重复行，保留首次或最后一次出现，可选忽略大小写。",
+    "srcHash": "2bd44df9b52c375c4f33174f231efb38586cddd540c6a37984f74717340424a6",
+    "srcHashes": {
+      "desc": "2bd44df9b52c375c4f33174f231efb38586cddd540c6a37984f74717340424a6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "sort-lines": {
+    "desc": "按 A–Z、Z–A、长度或数值排序行，可设置大小写和自然排序选项。",
+    "srcHash": "32109fe88c3fa7b397e1b5443360c69b041db6a03f7f44338c96f63d6e3dbf9c",
+    "srcHashes": {
+      "desc": "32109fe88c3fa7b397e1b5443360c69b041db6a03f7f44338c96f63d6e3dbf9c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "reverse-lines": {
+    "desc": "翻转行的顺序，或反转每一行和每个字符。",
+    "srcHash": "8663a4f5a0136eb33c0ac7dabc16aa4fd2764145e2049b9447ff237944ca5a80",
+    "srcHashes": {
+      "desc": "8663a4f5a0136eb33c0ac7dabc16aa4fd2764145e2049b9447ff237944ca5a80",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "remove-empty-lines": {
+    "desc": "删除空白行和仅含空白的行，或将多个空行合并为一个。",
+    "srcHash": "bda2c507332b85b5ac989f19a936a7b1fbee4cde2bc04c4995417bb03d3246b6",
+    "srcHashes": {
+      "desc": "bda2c507332b85b5ac989f19a936a7b1fbee4cde2bc04c4995417bb03d3246b6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "case-converter": {
+    "desc": "一键转换为全大写、全小写、标题式、句首大写、交替大小写等。",
+    "srcHash": "a2b680f655cd19a43bb85107200102af6a735c35eeb832de916bdf6d91d16c22",
+    "srcHashes": {
+      "desc": "a2b680f655cd19a43bb85107200102af6a735c35eeb832de916bdf6d91d16c22",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "slug-generator": {
+    "desc": "将标题转换为简洁的 URL 别名——音译、小写并用连字符连接。",
+    "srcHash": "e9fd4ec20a77d3fb8106cc0220ef319c7c4409505a3312b1164bff09e8f1c01f",
+    "srcHashes": {
+      "desc": "e9fd4ec20a77d3fb8106cc0220ef319c7c4409505a3312b1164bff09e8f1c01f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "lorem-ipsum": {
+    "desc": "生成占位段落、句子或单词——经典版或无嬉皮风格的简洁版。",
+    "srcHash": "283184823e90f78721b77521fe38ece2cfb9567d1d438477ad4187d57ea33b8b",
+    "srcHashes": {
+      "desc": "283184823e90f78721b77521fe38ece2cfb9567d1d438477ad4187d57ea33b8b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "text-diff": {
+    "desc": "逐词和逐行比较两段文本的差异并高亮显示。",
+    "srcHash": "fc600913186007f533a2ecb2b316ccb53c6e251a2b3d814cf504f428d2faf52a",
+    "srcHashes": {
+      "desc": "fc600913186007f533a2ecb2b316ccb53c6e251a2b3d814cf504f428d2faf52a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "find-replace": {
+    "desc": "查找和替换文本，支持纯文本、正则表达式、区分大小写和全词匹配模式。",
+    "srcHash": "ba23b082e2aa4e2e7288ee53280d618653b26c183bbbcaa026b62fd22bad6782",
+    "srcHashes": {
+      "desc": "ba23b082e2aa4e2e7288ee53280d618653b26c183bbbcaa026b62fd22bad6782",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "line-numbers": {
+    "desc": "为每一行编号，可自定义起始值、填充和分隔符——也可去除行号。",
+    "srcHash": "52098a51ba27d82551065d46e2e5d518a39176b3f2aa77a5267986e2bf5b3da4",
+    "srcHashes": {
+      "desc": "52098a51ba27d82551065d46e2e5d518a39176b3f2aa77a5267986e2bf5b3da4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "whitespace-visualizer": {
+    "desc": "用符号显示空格、制表符和换行，让格式错误一目了然。",
+    "srcHash": "3a71213595effd86a32830f607c63c969f6a2b51fb2c9a65fee897464b63aa85",
+    "srcHashes": {
+      "desc": "3a71213595effd86a32830f607c63c969f6a2b51fb2c9a65fee897464b63aa85",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "html-to-markdown": {
+    "desc": "将 HTML 转换回可读的 Markdown——标题、链接、列表和强调。",
+    "srcHash": "d1558868f7b1f15a2b70b327f8dc965706cc82dcf156a1621f12b1a4bdc4bf28",
+    "srcHashes": {
+      "desc": "d1558868f7b1f15a2b70b327f8dc965706cc82dcf156a1621f12b1a4bdc4bf28",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "markdown-toc": {
+    "desc": "根据 Markdown 标题构建带链接的目录。",
+    "srcHash": "1ca084a5f035d2a63d505285f69aea05bdeaf5359203ff29157c7a456e2aa215",
+    "srcHashes": {
+      "desc": "1ca084a5f035d2a63d505285f69aea05bdeaf5359203ff29157c7a456e2aa215",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "markdown-link-extractor": {
+    "desc": "列出 Markdown 文件中的每个链接及其文本、URL 和标题。",
+    "srcHash": "1b64cc384c55ce916754058d658cc70976255046287b884c88aa70811fa2a206",
+    "srcHashes": {
+      "desc": "1b64cc384c55ce916754058d658cc70976255046287b884c88aa70811fa2a206",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "markdown-formatter": {
+    "desc": "整理 Markdown：统一标题、列表、间距和行尾换行。",
+    "srcHash": "e3ae6a7bf871b823339e807c4284b379898a72d20c139e019c2eaffa510678c5",
+    "srcHashes": {
+      "desc": "e3ae6a7bf871b823339e807c4284b379898a72d20c139e019c2eaffa510678c5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "shuffle-lines": {
+    "desc": "使用标准的 Fisher–Yates 洗牌算法随机打乱行的顺序。",
+    "srcHash": "887eeec70b93d9082b22c30cd4dc624cdd465ac7ca47e04b78b9ff92e1bbc2e9",
+    "srcHashes": {
+      "desc": "887eeec70b93d9082b22c30cd4dc624cdd465ac7ca47e04b78b9ff92e1bbc2e9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "trim-whitespace": {
+    "desc": "修剪每一行或整段文本开头和结尾的空白。",
+    "srcHash": "b2c66213c724e07ce4d58b57656ee31d75f3f621ac9be33d6141688853381061",
+    "srcHashes": {
+      "desc": "b2c66213c724e07ce4d58b57656ee31d75f3f621ac9be33d6141688853381061",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "remove-extra-spaces": {
+    "desc": "逐行将多个空格和制表符合并为单个空格。",
+    "srcHash": "c1bca1d44cedd3adec704337dfbaff3120a107215ac0bbf20f6e1f3fbee37cd2",
+    "srcHashes": {
+      "desc": "c1bca1d44cedd3adec704337dfbaff3120a107215ac0bbf20f6e1f3fbee37cd2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "strip-html-tags": {
+    "desc": "删除所有 HTML 标签并解码实体，留下纯净的可读文本。",
+    "srcHash": "59ab84a81cae4b9f732d8eae084ce024006ee83763417642aecd9b58f1cc1f2d",
+    "srcHashes": {
+      "desc": "59ab84a81cae4b9f732d8eae084ce024006ee83763417642aecd9b58f1cc1f2d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "smart-quotes": {
+    "desc": "将直引号转换为弯引号、破折号和省略号等印刷符号。",
+    "srcHash": "869dfe2b28165bdc801de01929c78ba8e602dea0397382fb80f6c64fcb4e09c7",
+    "srcHashes": {
+      "desc": "869dfe2b28165bdc801de01929c78ba8e602dea0397382fb80f6c64fcb4e09c7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "fancy-text-generator": {
+    "desc": "生成粗体、斜体、手写体、气泡体等 10 多种 Unicode 样式，用于简介和帖子。",
+    "srcHash": "d85e34329aa2c1ea2fdd0ca10e96e340c57cf816f34f6daca4a0255277b732d6",
+    "srcHashes": {
+      "desc": "d85e34329aa2c1ea2fdd0ca10e96e340c57cf816f34f6daca4a0255277b732d6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "fancy-to-plain-text": {
+    "desc": "将 Unicode 花体字还原为纯 ASCII 文本，便于搜索和排序。",
+    "srcHash": "e21fe03048e506f20b333440c3f56a5fb7375d5d709c9356618481935509d2c8",
+    "srcHashes": {
+      "desc": "e21fe03048e506f20b333440c3f56a5fb7375d5d709c9356618481935509d2c8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "unicode-inspector": {
+    "desc": "检查每个字符：码位、UTF-8 / UTF-16 字节、区块和类别。",
+    "srcHash": "6e4cb77e72bc0555d4635343852c3ccd0b719c59099a1c994ee44cabe20a6663",
+    "srcHashes": {
+      "desc": "6e4cb77e72bc0555d4635343852c3ccd0b719c59099a1c994ee44cabe20a6663",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-to-ascii": {
+    "desc": "将任意图片转换为 ASCII 艺术，可调整宽度和字符渐变。",
+    "srcHash": "f1b22c9e97464df475cc78e6d0737dd311a0d914d3f6649238d02ef44b5f66ff",
+    "srcHashes": {
+      "desc": "f1b22c9e97464df475cc78e6d0737dd311a0d914d3f6649238d02ef44b5f66ff",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-to-text": {
+    "desc": "从 PDF 文件中提取可读文本字符串，完全在浏览器中完成。",
+    "srcHash": "6b65927da2b5e612b18337f2491318c08a13f6fa9647771dd5f72218ed7446e4",
+    "srcHashes": {
+      "desc": "6b65927da2b5e612b18337f2491318c08a13f6fa9647771dd5f72218ed7446e4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "text-to-pdf": {
+    "desc": "将纯文本转换为干净、分页的 PDF，自动换行并带页码。",
+    "srcHash": "4ad2df59f2e2b12504b1aad866a7407e8c912220c484c152e12348e6ff24b9ce",
+    "srcHashes": {
+      "desc": "4ad2df59f2e2b12504b1aad866a7407e8c912220c484c152e12348e6ff24b9ce",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "markdown-to-pdf": {
+    "desc": "将 Markdown 渲染为格式化的 PDF——标题分级、列表缩进、代码等宽。",
+    "srcHash": "fdfca9da913190ea673fe8769c348a569abdc7b114e348a60464060ac0789784",
+    "srcHashes": {
+      "desc": "fdfca9da913190ea673fe8769c348a569abdc7b114e348a60464060ac0789784",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "text-redactor": {
+    "desc": "在分享之前，从文本中隐去电子邮件、电话、URL、卡号和姓名。",
+    "srcHash": "ef1a0005663ef64cbb7f554fd4bf6a501ae853acaffe9ef7629cf03e0d6d117d",
+    "srcHashes": {
+      "desc": "ef1a0005663ef64cbb7f554fd4bf6a501ae853acaffe9ef7629cf03e0d6d117d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "encrypt-text": {
+    "desc": "使用密码加密文本（XOR 流 + Base64）——用相同密码解密。",
+    "srcHash": "cb4cb3618f6c7f4897dabae03f04d61f2c8eb6a57252e12bac21411bf1434011",
+    "srcHashes": {
+      "desc": "cb4cb3618f6c7f4897dabae03f04d61f2c8eb6a57252e12bac21411bf1434011",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "decrypt-text": {
+    "desc": "使用相同密码解密经 Toolnest Encrypt Text 加密的文本。",
+    "srcHash": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
+    "srcHashes": {
+      "desc": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "csv-analyzer": {
+    "desc": "分析每一列：类型、缺失值、唯一值、数值范围和出现最多的值。",
+    "srcHash": "d3bd3b6a5a93703d0e2d1c7530bd51a3c2106ca3752cc8af07214c948543d89e",
+    "srcHashes": {
+      "desc": "d3bd3b6a5a93703d0e2d1c7530bd51a3c2106ca3752cc8af07214c948543d89e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "csv-chart": {
+    "desc": "将 CSV 列转换为条形图、折线图或饼图（SVG），可下载。",
+    "srcHash": "a71fd1dcf21fa7b8972712ea0d3b339627db46229f9cc9d52e2026a873e32d15",
+    "srcHashes": {
+      "desc": "a71fd1dcf21fa7b8972712ea0d3b339627db46229f9cc9d52e2026a873e32d15",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "csv-cleaner": {
+    "desc": "修剪单元格，删除空行和重复行，规范表头并填补缺失。",
+    "srcHash": "00a32dedc77b63374d87a5cffa3321dd21ccf527a93b40656f001599b9bed2fa",
+    "srcHashes": {
+      "desc": "00a32dedc77b63374d87a5cffa3321dd21ccf527a93b40656f001599b9bed2fa",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "csv-duplicates": {
+    "desc": "查找重复行，或按任意单列查找重复项，并显示计数。",
+    "srcHash": "f73bf412dd3f9ae01fb38d342f784d9dad96c79579d85a4bf985cee7962655dc",
+    "srcHashes": {
+      "desc": "f73bf412dd3f9ae01fb38d342f784d9dad96c79579d85a4bf985cee7962655dc",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "csv-formatter": {
+    "desc": "按您选择的分隔符、引号和修剪方式重新输出 CSV。",
+    "srcHash": "774dddf787f06510de1392ca8ed8f6fc039fef808cb0c280ee5b65c44e07a5ab",
+    "srcHashes": {
+      "desc": "774dddf787f06510de1392ca8ed8f6fc039fef808cb0c280ee5b65c44e07a5ab",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "csv-merge-columns": {
+    "desc": "用任意分隔符将两列合并为新的一列。",
+    "srcHash": "5265c2520973d6f9487dc84e7d81752796c1780f6aafedfcec8c3cbc511c717a",
+    "srcHashes": {
+      "desc": "5265c2520973d6f9487dc84e7d81752796c1780f6aafedfcec8c3cbc511c717a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "csv-missing": {
+    "desc": "在清理之前，按列和按行映射缺失值和空值。",
+    "srcHash": "237cd3a5d97a962f3588941c987058b5f2bcba1388c40957f7f9f5ddb644bb52",
+    "srcHashes": {
+      "desc": "237cd3a5d97a962f3588941c987058b5f2bcba1388c40957f7f9f5ddb644bb52",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "csv-split-column": {
+    "desc": "按分隔符将一列拆分为多列——可预览和导出。",
+    "srcHash": "22336c201e8f1956dfabcdbfd552322c0101b9fd88aba9c5d63b9171ccc7a508",
+    "srcHashes": {
+      "desc": "22336c201e8f1956dfabcdbfd552322c0101b9fd88aba9c5d63b9171ccc7a508",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "csv-to-sql": {
+    "desc": "根据 CSV 数据生成 CREATE TABLE 和 INSERT 语句。",
+    "srcHash": "783b605b104d817d9713e5bc1cbc72332cf73d5043f620335311f80058a22afd",
+    "srcHashes": {
+      "desc": "783b605b104d817d9713e5bc1cbc72332cf73d5043f620335311f80058a22afd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "csv-validator": {
+    "desc": "检查结构：参差不齐的行、重复表头、空行和缺失单元格。",
+    "srcHash": "26de32213999c15b58f917944e6d06b66cdb136f99c467b91e4ca380bbe2fefd",
+    "srcHashes": {
+      "desc": "26de32213999c15b58f917944e6d06b66cdb136f99c467b91e4ca380bbe2fefd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "json-diff": {
+    "desc": "比较两个 JSON 文档的结构差异——新增、删除和更改的路径。",
+    "srcHash": "276d086bbcdfd5839279d4277d73ac77eef69f256fd73d5212de1e5fdb61d96e",
+    "srcHashes": {
+      "desc": "276d086bbcdfd5839279d4277d73ac77eef69f256fd73d5212de1e5fdb61d96e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "json-escape": {
+    "desc": "转义 JSON 以便嵌入字符串——引号、反斜杠和控制字符。",
+    "srcHash": "7904eb71b3e23ff809e47a83c015c032ceb8562c978773e874de0588781f34f6",
+    "srcHashes": {
+      "desc": "7904eb71b3e23ff809e47a83c015c032ceb8562c978773e874de0588781f34f6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "json-unescape": {
+    "desc": "将转义后的 JSON 字符串还原为可读的、美观的 JSON。",
+    "srcHash": "7f3e3cd1d4c1f178be735b81ab6b8534a148be22095e227e251aa6d903308c11",
+    "srcHashes": {
+      "desc": "7f3e3cd1d4c1f178be735b81ab6b8534a148be22095e227e251aa6d903308c11",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "json-flatten": {
+    "desc": "将嵌套 JSON 展平为 user.address.city 这样的点号键。",
+    "srcHash": "f01161d66021883ae6bd72cdca6d754cebd7dfc0289862f434a9ee41673917a1",
+    "srcHashes": {
+      "desc": "f01161d66021883ae6bd72cdca6d754cebd7dfc0289862f434a9ee41673917a1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "json-unflatten": {
+    "desc": "根据展平的点号键重建嵌套对象和数组。",
+    "srcHash": "26fa717254b9feb7df74106b8bee417e7ac748468b349a45e8914b252b31417d",
+    "srcHashes": {
+      "desc": "26fa717254b9feb7df74106b8bee417e7ac748468b349a45e8914b252b31417d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "json-path": {
+    "desc": "使用 $.users[0].name 这样的路径查询 JSON——附完整路径索引。",
+    "srcHash": "e4c555a7dc90124b7a5b7c606969d0b712893c0599139b457bc81d166ad0af69",
+    "srcHashes": {
+      "desc": "e4c555a7dc90124b7a5b7c606969d0b712893c0599139b457bc81d166ad0af69",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "json-schema": {
+    "desc": "根据示例文档生成 JSON Schema（draft-07 风格）。",
+    "srcHash": "0e1ab6b33e6a34551c335996609e9ad228b9857f9b49bb5cb0d4fc5c2616e361",
+    "srcHashes": {
+      "desc": "0e1ab6b33e6a34551c335996609e9ad228b9857f9b49bb5cb0d4fc5c2616e361",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "json-studio": {
+    "desc": "格式化、验证、查看统计并浏览树形结构——JSON 一站式工具。",
+    "srcHash": "d298e851c12a76e6b2854b81e4655aa6f8fbdc7ae6cea158e58076e15ffe45be",
+    "srcHashes": {
+      "desc": "d298e851c12a76e6b2854b81e4655aa6f8fbdc7ae6cea158e58076e15ffe45be",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "json-to-csv": {
+    "desc": "将 JSON 对象数组转换为 CSV，包含所有键的并集。",
+    "srcHash": "c0a1fc651a6a6a92808b5abd24bf562aae78ac055156cc1b0175072bd5fad99a",
+    "srcHashes": {
+      "desc": "c0a1fc651a6a6a92808b5abd24bf562aae78ac055156cc1b0175072bd5fad99a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "json-to-sql": {
+    "desc": "根据 JSON 数组生成 CREATE TABLE 和 INSERT 语句。",
+    "srcHash": "15c3fbe99c0aa6a95e2ec6254376bda08b933483eee1041cb6031affa2317145",
+    "srcHashes": {
+      "desc": "15c3fbe99c0aa6a95e2ec6254376bda08b933483eee1041cb6031affa2317145",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "json-to-typescript": {
+    "desc": "根据示例 JSON 推断 TypeScript 接口，包含嵌套类型。",
+    "srcHash": "8221c8ad33124a91caf136b91f4e1008c0580770cc2e37ddd75c6884b2401e7c",
+    "srcHashes": {
+      "desc": "8221c8ad33124a91caf136b91f4e1008c0580770cc2e37ddd75c6884b2401e7c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "mock-data-generator": {
+    "desc": "逐字段构建模拟数据集，并导出为 CSV 或 JSON。",
+    "srcHash": "caea61dc7eaf52d073929e67fba68e8d398198c026fb1e5e33f1206bd4ef8c13",
+    "srcHashes": {
+      "desc": "caea61dc7eaf52d073929e67fba68e8d398198c026fb1e5e33f1206bd4ef8c13",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "percentile-calculator": {
+    "desc": "按最接近秩次法和插值法计算百分位数，含四分位数和 IQR。",
+    "srcHash": "5aaa6c5187f3b99cb0c51c79592b0ca1ea30a276caa940ff219322dd3ec40bff",
+    "srcHashes": {
+      "desc": "5aaa6c5187f3b99cb0c51c79592b0ca1ea30a276caa940ff219322dd3ec40bff",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "standard-deviation": {
+    "desc": "总体标准差和样本标准差，附逐步计算表。",
+    "srcHash": "44d7b2413888ea3e75069383385665bc92abbe67db1b64985022d004a3dbd13d",
+    "srcHashes": {
+      "desc": "44d7b2413888ea3e75069383385665bc92abbe67db1b64985022d004a3dbd13d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "statistics-calculator": {
+    "desc": "针对任意数字列表计算均值、中位数、众数、方差、四分位数等。",
+    "srcHash": "c07de9c56cd573224bce830e1b1505ca536ac51d8ace8ff0dc5cfb8d9faba5d8",
+    "srcHashes": {
+      "desc": "c07de9c56cd573224bce830e1b1505ca536ac51d8ace8ff0dc5cfb8d9faba5d8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "yaml-json": {
+    "desc": "YAML 与 JSON 互转——完全在本地运行。",
+    "srcHash": "a5a8e52e806fde7ffbf76ebea7e7f9da9517d28d3d72dac8e0da5d044cf03bec",
+    "srcHashes": {
+      "desc": "a5a8e52e806fde7ffbf76ebea7e7f9da9517d28d3d72dac8e0da5d044cf03bec",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "regex-library": {
+    "desc": "经过实践检验的正则表达式可搜索库——电子邮件、URL、日期、IP 等，可直接复制。",
+    "srcHash": "5a997f568f9bb9e9a97ecf1de23f9d940920caababcd29d164d7b04adaaa3cdd",
+    "srcHashes": {
+      "desc": "5a997f568f9bb9e9a97ecf1de23f9d940920caababcd29d164d7b04adaaa3cdd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "url-encoder": {
+    "desc": "对 URL 或单个组件进行百分号编码，让链接在复制、粘贴和传输中保持完整。",
+    "srcHash": "9397ecd090f49009ebf8178b7b68d504af38435b94331ebaae75362388fe6e9a",
+    "srcHashes": {
+      "desc": "9397ecd090f49009ebf8178b7b68d504af38435b94331ebaae75362388fe6e9a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "html-entities": {
+    "desc": "将文本编码为 HTML 实体——命名、十进制或十六进制引用。",
+    "srcHash": "79dc760f607a0206b3e5ac1c627b5f86ecd42923feb1f0d3327d3834a8fc89f0",
+    "srcHashes": {
+      "desc": "79dc760f607a0206b3e5ac1c627b5f86ecd42923feb1f0d3327d3834a8fc89f0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "hash-generator": {
+    "desc": "计算任意文本的 MD5、SHA-1、SHA-256、SHA-384 和 SHA-512 哈希值，本地完成。",
+    "srcHash": "ca1043e52702c808e4a8fa9ffad47546bd21ec6bf89c522927e862f20c19f121",
+    "srcHashes": {
+      "desc": "ca1043e52702c808e4a8fa9ffad47546bd21ec6bf89c522927e862f20c19f121",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "nanoid-generator": {
+    "desc": "生成简短、URL 友好的唯一 ID，可自定义长度和字符集。",
+    "srcHash": "879b57b6c4bc65eca25c57528465a7a405d41d7f550f0c0bfedd327243c3a794",
+    "srcHashes": {
+      "desc": "879b57b6c4bc65eca25c57528465a7a405d41d7f550f0c0bfedd327243c3a794",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "unix-timestamp": {
+    "desc": "当前 Unix 时间，实时更新——另可将任意时间戳转换为各种日期格式。",
+    "srcHash": "503c510e1af5147155ee609ef070b5a255998b28365ebb0a8e692e22423ef65c",
+    "srcHashes": {
+      "desc": "503c510e1af5147155ee609ef070b5a255998b28365ebb0a8e692e22423ef65c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "sql-formatter": {
+    "desc": "格式化 SQL：关键字大写，每子句一行，便于阅读。",
+    "srcHash": "7b1f77cf3227f57ca0cafa97f42dc6d8d69dbecc75828a4b5a9d227b07a3971f",
+    "srcHashes": {
+      "desc": "7b1f77cf3227f57ca0cafa97f42dc6d8d69dbecc75828a4b5a9d227b07a3971f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "yaml-formatter": {
+    "desc": "按一致的 2 空格缩进和整齐结构重新输出 YAML。",
+    "srcHash": "ae7b1053c1f31b3817327bbf74f9cd1565b4f811ace4e5982beeaa0caddb03dc",
+    "srcHashes": {
+      "desc": "ae7b1053c1f31b3817327bbf74f9cd1565b4f811ace4e5982beeaa0caddb03dc",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "xml-formatter": {
+    "desc": "以正确缩进美化输出 XML，并发现格式错误的标记。",
+    "srcHash": "473710534846893924b496cfa26f86de8574d23319e6195dfff02f6a600fa9dd",
+    "srcHashes": {
+      "desc": "473710534846893924b496cfa26f86de8574d23319e6195dfff02f6a600fa9dd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "xml-validator": {
+    "desc": "验证 XML 的格式良好性，并精确定位解析器报错的位置。",
+    "srcHash": "8414f722734f3f3a2d0d1ef1977d20643ce7fa719ca70fa10fe6841b2fe65713",
+    "srcHashes": {
+      "desc": "8414f722734f3f3a2d0d1ef1977d20643ce7fa719ca70fa10fe6841b2fe65713",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "cron-helper": {
+    "desc": "构建 cron 表达式，用通俗语言解读，并预览下次运行时间。",
+    "srcHash": "6c9c1df2bf326021d74abfe2de5f1ee1ac185cefaaeee749b0a01867106bc439",
+    "srcHashes": {
+      "desc": "6c9c1df2bf326021d74abfe2de5f1ee1ac185cefaaeee749b0a01867106bc439",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "http-status": {
+    "desc": "HTTP 状态码可搜索参考——每个状态码的含义及使用场景。",
+    "srcHash": "6bde912081910966f267cbe99707b76550fa2fe55e3f329a978854720cdedf1f",
+    "srcHashes": {
+      "desc": "6bde912081910966f267cbe99707b76550fa2fe55e3f329a978854720cdedf1f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "mime-lookup": {
+    "desc": "按文件扩展名查找 MIME 类型，或按 MIME 类型查找扩展名。",
+    "srcHash": "f4b3c6c26867c643caa4f529aa7c4740eab2a95709c0e6bd379841810d4fffc1",
+    "srcHashes": {
+      "desc": "f4b3c6c26867c643caa4f529aa7c4740eab2a95709c0e6bd379841810d4fffc1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "user-agent": {
+    "desc": "查看您自己的用户代理（已解析）——或粘贴任意 UA 字符串进行解析。",
+    "srcHash": "2ec0bb9e154015af6979390d9a01e971aea3e31ba33715da0c87f43fa5039f7c",
+    "srcHashes": {
+      "desc": "2ec0bb9e154015af6979390d9a01e971aea3e31ba33715da0c87f43fa5039f7c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "browser-info": {
+    "desc": "浏览器、屏幕、窗口、语言、时区和硬件——全部实时信息，汇总在一张表中。",
+    "srcHash": "c75533796ed55a51a346d5aeea7b52c605e371d64eab4567959bed547cbbe03d",
+    "srcHashes": {
+      "desc": "c75533796ed55a51a346d5aeea7b52c605e371d64eab4567959bed547cbbe03d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "keyboard-tester": {
+    "desc": "按下任意键，查看其键名、code 和 keyCode 值，附按键历史。",
+    "srcHash": "6b64da106517a4d2b0a55e6d9a45ee1ad2abfa63217d87b588323fe82ebde2da",
+    "srcHashes": {
+      "desc": "6b64da106517a4d2b0a55e6d9a45ee1ad2abfa63217d87b588323fe82ebde2da",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "hex-encoder": {
+    "desc": "将文本编码为十六进制字节，可设置间距和大小写选项。",
+    "srcHash": "c0b73e98b91aaa1e485ef2790fbdd11b2e9eb621b2922ef406d4afda251db800",
+    "srcHashes": {
+      "desc": "c0b73e98b91aaa1e485ef2790fbdd11b2e9eb621b2922ef406d4afda251db800",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "binary-converter": {
+    "desc": "文本与二进制互转，或将数字转换为二进制。",
+    "srcHash": "85ae61915b1437e9bc6a65c6f51177307ac5fb98848f5962a98e31ae6b9454a3",
+    "srcHashes": {
+      "desc": "85ae61915b1437e9bc6a65c6f51177307ac5fb98848f5962a98e31ae6b9454a3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "ascii-converter": {
+    "desc": "将文本转换为 ASCII 码（十进制或十六进制），也可将编码还原为文本。",
+    "srcHash": "ae0721cfef4d968b775192ad3da73c7e3eec15d41043f368aaf2e2d0a92dda8f",
+    "srcHashes": {
+      "desc": "ae0721cfef4d968b775192ad3da73c7e3eec15d41043f368aaf2e2d0a92dda8f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "octal-converter": {
+    "desc": "将文本转换为八进制字节码，也可还原。",
+    "srcHash": "db924b474d8429f9771ffab3ddee6a92cb5a48d4654b9e163e3831bdb4c995af",
+    "srcHashes": {
+      "desc": "db924b474d8429f9771ffab3ddee6a92cb5a48d4654b9e163e3831bdb4c995af",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "unicode-converter": {
+    "desc": "将文本转义为 \\uXXXX 序列，也可将其还原为字符。",
+    "srcHash": "606ec2c82d66966e437494822537c709073ba9b602e6b6156825a4aa50a1055d",
+    "srcHashes": {
+      "desc": "606ec2c82d66966e437494822537c709073ba9b602e6b6156825a4aa50a1055d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "code-point-converter": {
+    "desc": "列出每个字符的 Unicode 码位，或根据码位构建文本。",
+    "srcHash": "5c69164cd05a8749c2fa2e23d8a4ff20368d5aa913eba166f6cb2fd83bd6e014",
+    "srcHashes": {
+      "desc": "5c69164cd05a8749c2fa2e23d8a4ff20368d5aa913eba166f6cb2fd83bd6e014",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "base32-encoder": {
+    "desc": "编码和解码 RFC 4648 Base32——TOTP 密钥背后的字符集。",
+    "srcHash": "1773214326e872e6cb19e1ddc975cee2b67512bb2c2cd8d5e82ecd72fee1f807",
+    "srcHashes": {
+      "desc": "1773214326e872e6cb19e1ddc975cee2b67512bb2c2cd8d5e82ecd72fee1f807",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "rot13": {
+    "desc": "对文本应用 ROT13（或任意 ROT-N 位移）——编码与解码是同一步骤。",
+    "srcHash": "eea0a19fd87c4ec4b847838b319c147740670dc84309dcc147fce4a1cbcfd8de",
+    "srcHashes": {
+      "desc": "eea0a19fd87c4ec4b847838b319c147740670dc84309dcc147fce4a1cbcfd8de",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "morse-code": {
+    "desc": "文本与莫尔斯电码互译，可设置间距选项。",
+    "srcHash": "f3944633154459f7af0be1c126155a080335bc679883fa2d67ac6d4d43bf9777",
+    "srcHashes": {
+      "desc": "f3944633154459f7af0be1c126155a080335bc679883fa2d67ac6d4d43bf9777",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "url-parser": {
+    "desc": "将 URL 拆解为协议、主机、端口、路径、查询参数和哈希。",
+    "srcHash": "4e76ce57890e5b6a919a3a8a57d5b4bfefbf058ddd969a391a2074b3e6e22898",
+    "srcHashes": {
+      "desc": "4e76ce57890e5b6a919a3a8a57d5b4bfefbf058ddd969a391a2074b3e6e22898",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "url-cleaner": {
+    "desc": "从任何链接中去除跟踪参数——utm、fbclid、gclid 等。",
+    "srcHash": "2e2b5898f105e88ec88a5f1a4a79cb40d10b8b0be4b07730882b647b7498fe53",
+    "srcHashes": {
+      "desc": "2e2b5898f105e88ec88a5f1a4a79cb40d10b8b0be4b07730882b647b7498fe53",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "utm-cleaner": {
+    "desc": "仅删除 URL 中的 utm_* 参数，保留其他所有内容。",
+    "srcHash": "6d9525799973d43140c347295ef5b6e7073af5b70cc937268da5eba8c5593aaa",
+    "srcHashes": {
+      "desc": "6d9525799973d43140c347295ef5b6e7073af5b70cc937268da5eba8c5593aaa",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "query-string-builder": {
+    "desc": "根据键值对构建查询字符串，并正确进行百分号编码。",
+    "srcHash": "d74b4bd7dc4b3e9d4c01a21e7a0313037309812aac66b126c42e348517293400",
+    "srcHashes": {
+      "desc": "d74b4bd7dc4b3e9d4c01a21e7a0313037309812aac66b126c42e348517293400",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "query-string-parser": {
+    "desc": "将查询字符串或 URL 解析为清晰的表格和 JSON。",
+    "srcHash": "1e748a1475d6f953a9d5a3968498ac13d482952f2253a4b568af4c7af40d06c8",
+    "srcHashes": {
+      "desc": "1e748a1475d6f953a9d5a3968498ac13d482952f2253a4b568af4c7af40d06c8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "utm-builder": {
+    "desc": "使用 utm_source、medium、campaign、term 和 content 构建推广 URL。",
+    "srcHash": "ea96aaeb3addb1d2c8753766fde51901f7128b9b26c254144274789bed2411b4",
+    "srcHashes": {
+      "desc": "ea96aaeb3addb1d2c8753766fde51901f7128b9b26c254144274789bed2411b4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "http-client": {
+    "desc": "直接从浏览器发送真实 HTTP 请求，并检查状态、标头和正文。",
+    "srcHash": "1706f6a2d0cb4adbf98230755d64f5ec520a1ff371da18ad204ff3039842b030",
+    "srcHashes": {
+      "desc": "1706f6a2d0cb4adbf98230755d64f5ec520a1ff371da18ad204ff3039842b030",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "http-headers-reference": {
+    "desc": "常见 HTTP 请求和响应标头的可搜索参考。",
+    "srcHash": "26d1e0abdfbf8c88dde9e81a4d9b3eaf27d9f7d1784b9b264116955afa43f69a",
+    "srcHashes": {
+      "desc": "26d1e0abdfbf8c88dde9e81a4d9b3eaf27d9f7d1784b9b264116955afa43f69a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "git-commands": {
+    "desc": "Git 速查表，可搜索——常用命令附通俗解释。",
+    "srcHash": "d4c650f08b447bb4a94a09bd8d2ff24a6f379b9947e425442c354d160f6e4d56",
+    "srcHashes": {
+      "desc": "d4c650f08b447bb4a94a09bd8d2ff24a6f379b9947e425442c354d160f6e4d56",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "ascii-table": {
+    "desc": "将数据行转换为整齐的 ASCII / Markdown 表格。",
+    "srcHash": "0aedc9d49020a93ed72c8068fbd0dd6d06b44929fddb23d34f1c6e7f4af19ede",
+    "srcHashes": {
+      "desc": "0aedc9d49020a93ed72c8068fbd0dd6d06b44929fddb23d34f1c6e7f4af19ede",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "gitignore-generator": {
+    "desc": "根据 Node、Python、Go、Rust 等模板构建 .gitignore。",
+    "srcHash": "598f5b786d0c863a2e1472ec8b066cd9c1b15adfd279d7415695f3674ffa1aa5",
+    "srcHashes": {
+      "desc": "598f5b786d0c863a2e1472ec8b066cd9c1b15adfd279d7415695f3674ffa1aa5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "conventional-commit": {
+    "desc": "构建 Conventional Commits 提交信息——类型、范围、破坏性变更和正文。",
+    "srcHash": "bf7c90575292aaf1931550331dee9e41ab07bb89b26c98823b54365793c6dedd",
+    "srcHashes": {
+      "desc": "bf7c90575292aaf1931550331dee9e41ab07bb89b26c98823b54365793c6dedd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "git-branch-name": {
+    "desc": "将任务描述转换为带类型前缀的简洁分支名。",
+    "srcHash": "e00eac8aa078a51564a4c280c97191406d74794d27ed960bba745def7159c7f3",
+    "srcHashes": {
+      "desc": "e00eac8aa078a51564a4c280c97191406d74794d27ed960bba745def7159c7f3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "semver-calculator": {
+    "desc": "提升语义化版本号——主版本、次版本、补丁和预发布——并查看所有结果。",
+    "srcHash": "ada8acb1394395a0338c4a0bf548062d2aef9fcac0f23ff4f4c33b9433f104f6",
+    "srcHashes": {
+      "desc": "ada8acb1394395a0338c4a0bf548062d2aef9fcac0f23ff4f4c33b9433f104f6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "semver-parser": {
+    "desc": "解析并验证语义化版本号的各个组成部分。",
+    "srcHash": "de7976d342bb2c2c3f8631394b16150a3d24047619ce95c7eb9116b5377939ef",
+    "srcHashes": {
+      "desc": "de7976d342bb2c2c3f8631394b16150a3d24047619ce95c7eb9116b5377939ef",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "github-url-parser": {
+    "desc": "将 GitHub URL 拆解为所有者、仓库、分支、路径和页面类型。",
+    "srcHash": "fc2287f8912370c36f0a4cf0a0058bbed88c307de368dd8d1bc16e7391db3067",
+    "srcHashes": {
+      "desc": "fc2287f8912370c36f0a4cf0a0058bbed88c307de368dd8d1bc16e7391db3067",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "sql-in-clause": {
+    "desc": "将值列表转换为带引号、分块的 SQL IN (...) 子句。",
+    "srcHash": "84697bc6b1d2e313c5bf0fcec0b3bc8163237db00884c80eeff5a88190fa1336",
+    "srcHashes": {
+      "desc": "84697bc6b1d2e313c5bf0fcec0b3bc8163237db00884c80eeff5a88190fa1336",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "mock-json": {
+    "desc": "根据简单的字段列表生成逼真的模拟 JSON——姓名、电子邮件、数字等。",
+    "srcHash": "76af34032bfe4cb153a6fb29e4e9da6416cf8b50bd21d50db427d0e1a29e1f26",
+    "srcHashes": {
+      "desc": "76af34032bfe4cb153a6fb29e4e9da6416cf8b50bd21d50db427d0e1a29e1f26",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "html-formatter": {
+    "desc": "以一致的缩进美化输出 HTML，元素与文本均对齐。",
+    "srcHash": "8944699cdae128d44f480e3e84a4a59260be2cbfc2313fa8826a65e0a9e29861",
+    "srcHashes": {
+      "desc": "8944699cdae128d44f480e3e84a4a59260be2cbfc2313fa8826a65e0a9e29861",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "css-formatter": {
+    "desc": "美化输出 CSS：每行一个声明，选择器整齐。",
+    "srcHash": "d5dd0b654bff0e9df129d3c6e8495a1b900ba55276b65367a89b200ce8e2e8da",
+    "srcHashes": {
+      "desc": "d5dd0b654bff0e9df129d3c6e8495a1b900ba55276b65367a89b200ce8e2e8da",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "html-playground": {
+    "desc": "在一个文件中编写 HTML、CSS 和 JS，并在沙盒框架中实时预览。",
+    "srcHash": "aa8bbc4d9111461e3443456d854829b769e3fcce01ed3a2aad8b432b1d2caf90",
+    "srcHashes": {
+      "desc": "aa8bbc4d9111461e3443456d854829b769e3fcce01ed3a2aad8b432b1d2caf90",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "javascript-playground": {
+    "desc": "在沙盒框架中运行 JavaScript 并捕获控制台输出。",
+    "srcHash": "191539c9a8c8855ec57efc5338d78036dd337db77d495107a44a9386e3f8ae3c",
+    "srcHashes": {
+      "desc": "191539c9a8c8855ec57efc5338d78036dd337db77d495107a44a9386e3f8ae3c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "regex-escape": {
+    "desc": "转义文本，使其在正则表达式中按字面匹配——也可取消转义。",
+    "srcHash": "5737f175d8d422aa16c2bf64a474be2602bff1d1cfc175a8fa767e31682bd8c1",
+    "srcHashes": {
+      "desc": "5737f175d8d422aa16c2bf64a474be2602bff1d1cfc175a8fa767e31682bd8c1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "regex-splitter": {
+    "desc": "按正则表达式拆分文本，逐行显示各部分。",
+    "srcHash": "4ae1c862dc636510576077e7f863ab5c5c4221608cfde0ed54d4b38f644592fe",
+    "srcHashes": {
+      "desc": "4ae1c862dc636510576077e7f863ab5c5c4221608cfde0ed54d4b38f644592fe",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "regex-match-extractor": {
+    "desc": "从文本中提取每个正则匹配项——完整匹配或某个捕获组。",
+    "srcHash": "22dbe377d9ea2f0f63f03784542aff1729a4efd10ed5f5de43790266e81187dd",
+    "srcHashes": {
+      "desc": "22dbe377d9ea2f0f63f03784542aff1729a4efd10ed5f5de43790266e81187dd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "jwt-generator": {
+    "desc": "使用您自己的密钥在本地创建并签署 HS256 JSON Web Token。",
+    "srcHash": "6af270f19582bb4485e6a5def975a23f4a95a415180eb9c2b75a73f77d71c673",
+    "srcHashes": {
+      "desc": "6af270f19582bb4485e6a5def975a23f4a95a415180eb9c2b75a73f77d71c673",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "subnet-calculator": {
+    "desc": "针对任意 IPv4 地址和前缀，计算网络、广播、主机范围和数量。",
+    "srcHash": "6ba3efbcd3c404c1a4936050651eef95f949b10994786ea74375947dd42f3854",
+    "srcHashes": {
+      "desc": "6ba3efbcd3c404c1a4936050651eef95f949b10994786ea74375947dd42f3854",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "cidr-splitter": {
+    "desc": "通过选择新的前缀长度，将网络拆分为更小的子网。",
+    "srcHash": "9c32158312a73d91897d555d71216b9ae2e093cfd6780ef487e92a3ffb8b35e0",
+    "srcHashes": {
+      "desc": "9c32158312a73d91897d555d71216b9ae2e093cfd6780ef487e92a3ffb8b35e0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "ip-range-to-cidr": {
+    "desc": "将 IP 范围转换为覆盖它的最小 CIDR 块集合。",
+    "srcHash": "808fa53f2455934387c784b9bbc7902f192190fed43628204d2c4d60cbec3f8a",
+    "srcHashes": {
+      "desc": "808fa53f2455934387c784b9bbc7902f192190fed43628204d2c4d60cbec3f8a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "ipv6-calculator": {
+    "desc": "展开、压缩和验证 IPv6 地址，附地址类型检查。",
+    "srcHash": "d7e6fbfb91c36934ef28e1a680e541b2536df159e533c2e7f29d556d1e26c3fa",
+    "srcHashes": {
+      "desc": "d7e6fbfb91c36934ef28e1a680e541b2536df159e533c2e7f29d556d1e26c3fa",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "ip-converter": {
+    "desc": "将 IPv4 地址转换为整数、十六进制、二进制和八进制形式——也可反向转换。",
+    "srcHash": "c6821cdbbb4d3b8eb2dd72fc8fd29e2462389d1984b88e15339356b8fea8ea8c",
+    "srcHashes": {
+      "desc": "c6821cdbbb4d3b8eb2dd72fc8fd29e2462389d1984b88e15339356b8fea8ea8c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "chmod-calculator": {
+    "desc": "可视化构建 Unix 权限——符号表示与八进制同步更新。",
+    "srcHash": "d81c7ce9be70ab97efb3e8d46f23b1731cbdd6b05fce1bba93c3d8d6de626e3a",
+    "srcHashes": {
+      "desc": "d81c7ce9be70ab97efb3e8d46f23b1731cbdd6b05fce1bba93c3d8d6de626e3a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "code-to-image": {
+    "desc": "将代码片段转换为带窗口外观和主题的简洁 PNG。",
+    "srcHash": "8a4fd5e2fa0bdb496b129c85f95f335117d38f89280dcfe4d5fadd62f131523f",
+    "srcHashes": {
+      "desc": "8a4fd5e2fa0bdb496b129c85f95f335117d38f89280dcfe4d5fadd62f131523f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "contrast-checker": {
+    "desc": "两种颜色之间的 WCAG 对比度，附文本的 AA / AAA 通过级别。",
+    "srcHash": "6e785d3d3434cd03262adf682c5a087607b4193cc33a061b64fddc03e0046e7d",
+    "srcHashes": {
+      "desc": "6e785d3d3434cd03262adf682c5a087607b4193cc33a061b64fddc03e0046e7d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "clamp-generator": {
+    "desc": "根据最小 / 最大尺寸和视口宽度生成流式尺寸 clamp() CSS。",
+    "srcHash": "50b3c75429ee4fb6c2ba7a25bedf8a8fd56c7f19236ebc9cd44affe7ef605797",
+    "srcHashes": {
+      "desc": "50b3c75429ee4fb6c2ba7a25bedf8a8fd56c7f19236ebc9cd44affe7ef605797",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "hex-viewer": {
+    "desc": "打开任意文件并查看经典十六进制转储——偏移量、字节和 ASCII。",
+    "srcHash": "260cfd284b938fea88a769c49eff29c3bcc545a44408f0a4f23356c65aa68474",
+    "srcHashes": {
+      "desc": "260cfd284b938fea88a769c49eff29c3bcc545a44408f0a4f23356c65aa68474",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "px-to-rem": {
+    "desc": "按任意根字号将像素转换为 rem（也可反向转换），附对照表。",
+    "srcHash": "58d0c58449a0433ee3530706d88b5560601d667f39ae112193e655f7e8b5fbe5",
+    "srcHashes": {
+      "desc": "58d0c58449a0433ee3530706d88b5560601d667f39ae112193e655f7e8b5fbe5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "grid-calculator": {
+    "desc": "根据容器宽度、列数和间距计算 CSS 网格轨道——附 CSS。",
+    "srcHash": "ad0ee7ca53d163da8d9903caf9337eba86a525ae48aaf9bb823cab2181149994",
+    "srcHashes": {
+      "desc": "ad0ee7ca53d163da8d9903caf9337eba86a525ae48aaf9bb823cab2181149994",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "golden-ratio": {
+    "desc": "根据任意起始数字生成黄金比例数列和基于 φ 的字阶。",
+    "srcHash": "78601e20583e7fbad96d25a198631d14557238ea40d19981b0c2ee3d3ca8d66b",
+    "srcHashes": {
+      "desc": "78601e20583e7fbad96d25a198631d14557238ea40d19981b0c2ee3d3ca8d66b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "number-base-converter": {
+    "desc": "在二进制、八进制、十进制、十六进制及 2–36 任意进制之间转换数字。",
+    "srcHash": "6ceedceead50d8b9320ba066082ed0b98b75ca6e0132763908ff5227264b02d3",
+    "srcHashes": {
+      "desc": "6ceedceead50d8b9320ba066082ed0b98b75ca6e0132763908ff5227264b02d3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "random-string": {
+    "desc": "按您选择的字符集和长度生成随机字符串。",
+    "srcHash": "9cb818d9755bfd9a40648a32fff8ab5b6cc72023840a1b476c3c30a5dde63525",
+    "srcHashes": {
+      "desc": "9cb818d9755bfd9a40648a32fff8ab5b6cc72023840a1b476c3c30a5dde63525",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "secret-generator": {
+    "desc": "按所需字节长度，将 API 密钥和令牌生成为十六进制或 Base64。",
+    "srcHash": "5f0f66fd1cee847866ad6d33194d844dec49b1fcccf9f4c4460740b1391a8ac7",
+    "srcHashes": {
+      "desc": "5f0f66fd1cee847866ad6d33194d844dec49b1fcccf9f4c4460740b1391a8ac7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "file-hash": {
+    "desc": "任意文件的 SHA 和 MD5 校验和——本地计算，文件不会上传。",
+    "srcHash": "5329e0dbd2a1c4531f9a6f8ba39a7063d01dbc7541d27147a511513df5464aac",
+    "srcHashes": {
+      "desc": "5329e0dbd2a1c4531f9a6f8ba39a7063d01dbc7541d27147a511513df5464aac",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "totp-generator": {
+    "desc": "根据 Base32 密钥生成当前 TOTP 码，如同身份验证器应用。",
+    "srcHash": "69dbb138a809cf912cd65fe5bf547757d714230c6e4489b5a28ac7e0bc3e18d4",
+    "srcHashes": {
+      "desc": "69dbb138a809cf912cd65fe5bf547757d714230c6e4489b5a28ac7e0bc3e18d4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "key-pair-generator": {
+    "desc": "使用 Web Crypto 生成 ECDSA 或 RSA 密钥对——可导出 PEM 和 JWK。",
+    "srcHash": "c770532e2a6f743afb6310c95e45a0b4b01459c027f6edcb03227121490b29a8",
+    "srcHashes": {
+      "desc": "c770532e2a6f743afb6310c95e45a0b4b01459c027f6edcb03227121490b29a8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "ssh-key-generator": {
+    "desc": "生成 SSH 密钥对——OpenSSH 公钥行加 PEM 私钥。",
+    "srcHash": "1c2da1ccaf7ec41b47fbe231250b78ceff4af2520b74c0eca8b4dd6306924bb2",
+    "srcHashes": {
+      "desc": "1c2da1ccaf7ec41b47fbe231250b78ceff4af2520b74c0eca8b4dd6306924bb2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "favicon-generator": {
+    "desc": "根据字母标志和颜色生成 favicon PNG 和真正的 favicon.ico。",
+    "srcHash": "a92540d5dee61f31f0f216b82e2caf7dc443c0369ce0038642fe77658086fabf",
+    "srcHashes": {
+      "desc": "a92540d5dee61f31f0f216b82e2caf7dc443c0369ce0038642fe77658086fabf",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "app-icon-generator": {
+    "desc": "按 iOS 和 Android 要求的尺寸生成应用图标 PNG。",
+    "srcHash": "f497a913c4af99d116468312faf249d5fbfe2a3a489ead898ac33564666688d5",
+    "srcHashes": {
+      "desc": "f497a913c4af99d116468312faf249d5fbfe2a3a489ead898ac33564666688d5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "sprite-sheet-generator": {
+    "desc": "将图片合并为一张雪碧图，并获取 CSS 定位。",
+    "srcHash": "9dbeaad82eb588ca2c5c372801e3ee10ec5c0911159b21259df72647722042a5",
+    "srcHashes": {
+      "desc": "9dbeaad82eb588ca2c5c372801e3ee10ec5c0911159b21259df72647722042a5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "placeholder-image": {
+    "desc": "按任意尺寸、使用您的颜色和标签创建占位图片。",
+    "srcHash": "d6b87a4edfcad08cb76378c43fc0395652630aa52e3589acf53e0be16fb0bace",
+    "srcHashes": {
+      "desc": "d6b87a4edfcad08cb76378c43fc0395652630aa52e3589acf53e0be16fb0bace",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-to-base64": {
+    "desc": "将图片文件转换为 Base64 数据 URL，附 img 和 CSS 代码片段。",
+    "srcHash": "5b86391abed85a5d81358ce5145c953270a6ce626eb391161b182ffd8fba5957",
+    "srcHashes": {
+      "desc": "5b86391abed85a5d81358ce5145c953270a6ce626eb391161b182ffd8fba5957",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "html-to-pdf": {
+    "desc": "将 HTML 转换为分页 PDF——标题、列表和文本结构得以保留。",
+    "srcHash": "c3abbf29251e7a117d2d47e786da9ca73961369f35831d07bf6c237871de7087",
+    "srcHashes": {
+      "desc": "c3abbf29251e7a117d2d47e786da9ca73961369f35831d07bf6c237871de7087",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "og-image-maker": {
+    "desc": "在画布上设计 1200×630 的 Open Graph 图片并下载 PNG。",
+    "srcHash": "e850a97b70e8c173ed4e0c600226c0e30a299e0ab9bea8118de3f606221b0bd9",
+    "srcHashes": {
+      "desc": "e850a97b70e8c173ed4e0c600226c0e30a299e0ab9bea8118de3f606221b0bd9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "aspect-ratio": {
+    "desc": "计算宽高比，将 W:H 约简为最简形式，并按比例缩放尺寸。",
+    "srcHash": "1584b0d76fb16c54d02e87b4c26ce7099198396ff37ed910450331a654084367",
+    "srcHashes": {
+      "desc": "1584b0d76fb16c54d02e87b4c26ce7099198396ff37ed910450331a654084367",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "resolution-calculator": {
+    "desc": "任意分辨率的像素、百万像素、宽高比和通用名称，附缩放尺寸。",
+    "srcHash": "73098d88376c54202d700623f0b2a5fcf0e6935d85d712ecceba2aa0bb276f72",
+    "srcHashes": {
+      "desc": "73098d88376c54202d700623f0b2a5fcf0e6935d85d712ecceba2aa0bb276f72",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "scientific-calculator": {
+    "desc": "真正的表达式计算器：三角函数、对数、开方、乘方、阶乘和百分比，支持 DEG 或 RAD。",
+    "srcHash": "b2e40f08f263b9e46ab9853996cfe1af62393751f2a0f57f714b5e0222e23a75",
+    "srcHashes": {
+      "desc": "b2e40f08f263b9e46ab9853996cfe1af62393751f2a0f57f714b5e0222e23a75",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "percentage-calculator": {
+    "desc": "同时回答三个百分比问题：百分之几、占百分之几和反向百分比。",
+    "srcHash": "449dfb3cbdfc8a4cb51651d36d3ed8fcb7726d1247a512247b58ae6f494b4ec3",
+    "srcHashes": {
+      "desc": "449dfb3cbdfc8a4cb51651d36d3ed8fcb7726d1247a512247b58ae6f494b4ec3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "percentage-change": {
+    "desc": "两个值之间的百分比变化，附乘数和反向验证。",
+    "srcHash": "a6711e11ec4eb8b90c86e769801f4b8fdb0cc18aa6509dbdb37d596d43c895a4",
+    "srcHashes": {
+      "desc": "a6711e11ec4eb8b90c86e769801f4b8fdb0cc18aa6509dbdb37d596d43c895a4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "ratio-calculator": {
+    "desc": "化简比例、查看各部分占整体的份额，并将比例缩放到任意总数。",
+    "srcHash": "07a942781e2297b6ae511ff06aad493a548856f922023fe8643e1b0dd9d3399d",
+    "srcHashes": {
+      "desc": "07a942781e2297b6ae511ff06aad493a548856f922023fe8643e1b0dd9d3399d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "proportion-calculator": {
+    "desc": "求解 A : B = C : D 中的缺失值，附交叉相乘验证。",
+    "srcHash": "1b005bcef3c81a5c52f375f706992857bd5bd0edc7a0f06c2ad777081ad19703",
+    "srcHashes": {
+      "desc": "1b005bcef3c81a5c52f375f706992857bd5bd0edc7a0f06c2ad777081ad19703",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "weighted-average": {
+    "desc": "根据数值–权重对计算加权平均值，并与普通平均值对比。",
+    "srcHash": "49781e01fc9b7e4690d25ae0aa4427f835b58a2ca8116949979ad622876dc196",
+    "srcHashes": {
+      "desc": "49781e01fc9b7e4690d25ae0aa4427f835b58a2ca8116949979ad622876dc196",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "prime-checker": {
+    "desc": "是素数吗？完整因数分解、所有因数，以及上一个和下一个素数。",
+    "srcHash": "0c515fa1307345ea799de948bf265cf164c200fde4bf4b4c69857aa666c7b84e",
+    "srcHashes": {
+      "desc": "0c515fa1307345ea799de948bf265cf164c200fde4bf4b4c69857aa666c7b84e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "gcd-lcm": {
+    "desc": "两个或多个数字的最大公约数和最小公倍数。",
+    "srcHash": "e1ebc6c862e3525d1d257893f5a1bc5640b3415c03eda26a66c52a3254b80e2e",
+    "srcHashes": {
+      "desc": "e1ebc6c862e3525d1d257893f5a1bc5640b3415c03eda26a66c52a3254b80e2e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "factorial-calculator": {
+    "desc": "使用 BigInt 计算精确阶乘——位数、末尾零个数，以及最高到 5000! 的完整值。",
+    "srcHash": "688a30ad9f65ed947b1345eee127963462286bb39e80b3290d7a444c86aa8e27",
+    "srcHashes": {
+      "desc": "688a30ad9f65ed947b1345eee127963462286bb39e80b3290d7a444c86aa8e27",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "exponent-calculator": {
+    "desc": "任意底数和指数的乘方，另附平方、立方、开方和乘方表。",
+    "srcHash": "ba157d941eb70e9dfd9aa83d782077e4934414fefbbfbe2ba9efce61c9d99f79",
+    "srcHashes": {
+      "desc": "ba157d941eb70e9dfd9aa83d782077e4934414fefbbfbe2ba9efce61c9d99f79",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "logarithm-calculator": {
+    "desc": "任意底数的对数，ln、log10 和 log2 一并提供。",
+    "srcHash": "9a4f35c05fb64569999b81e77d42f71438581ac62a9b2f9d52a087f4160f6908",
+    "srcHashes": {
+      "desc": "9a4f35c05fb64569999b81e77d42f71438581ac62a9b2f9d52a087f4160f6908",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "modulo-calculator": {
+    "desc": "正确计算模和余数——讲解向下取整取模与截断取余的区别。",
+    "srcHash": "5d39e346f254e4b7721082b5fa7c3bfa29dcf59ef4b3fc784d89834d25db9dd0",
+    "srcHashes": {
+      "desc": "5d39e346f254e4b7721082b5fa7c3bfa29dcf59ef4b3fc784d89834d25db9dd0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "quadratic-solver": {
+    "desc": "求解 ax² + bx + c：实根或复根、判别式、顶点和截距。",
+    "srcHash": "d659f9cff5764e6ed069470c47c90ee861d41a2d5575d169f5012defebb46500",
+    "srcHashes": {
+      "desc": "d659f9cff5764e6ed069470c47c90ee861d41a2d5575d169f5012defebb46500",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "fraction-calculator": {
+    "desc": "分数的加减乘除和化简——包含带分数和小数。",
+    "srcHash": "d062f563061d02f6b2fa2ddd08cc905ef07417b47907b2a124666408ca42d4b3",
+    "srcHashes": {
+      "desc": "d062f563061d02f6b2fa2ddd08cc905ef07417b47907b2a124666408ca42d4b3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "simple-interest": {
+    "desc": "仅按原始本金计息：I = P × r × t，按年和按月分列。",
+    "srcHash": "9d54d7215ab319dc75c8397c6219387b79cfb80873f2fe94418b97f9fdcebcdd",
+    "srcHashes": {
+      "desc": "9d54d7215ab319dc75c8397c6219387b79cfb80873f2fe94418b97f9fdcebcdd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "compound-interest": {
+    "desc": "从按年到按日的复利增长，可选每月供款，附逐年表格。",
+    "srcHash": "87c70047c19389e14a89be0a7541def3e39b9d8689e0b22b4b9a0b7fbfb41ce4",
+    "srcHashes": {
+      "desc": "87c70047c19389e14a89be0a7541def3e39b9d8689e0b22b4b9a0b7fbfb41ce4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "cagr-calculator": {
+    "desc": "两个值之间的复合年增长率，附总增长和翻倍时间。",
+    "srcHash": "3f03117f3f4ca4029c53a7988eccdf239715928ad903c0a96fb9cefa5b6d38cf",
+    "srcHashes": {
+      "desc": "3f03117f3f4ca4029c53a7988eccdf239715928ad903c0a96fb9cefa5b6d38cf",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "loan-calculator": {
+    "desc": "任意贷款的月供、总利息和逐年余额。",
+    "srcHash": "a211755ffb6ec99105ba0afbfe11772559248a434371b5515ec4df88ffadd862",
+    "srcHashes": {
+      "desc": "a211755ffb6ec99105ba0afbfe11772559248a434371b5515ec4df88ffadd862",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "emi-calculator": {
+    "desc": "等额月供，附应付总额和首月利息拆分。",
+    "srcHash": "7d3abdf3ee6a9fdc585b3a2737afdf6cd12ebd02cd36e2b96590b6a48e616cd7",
+    "srcHashes": {
+      "desc": "7d3abdf3ee6a9fdc585b3a2737afdf6cd12ebd02cd36e2b96590b6a48e616cd7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "mortgage-calculator": {
+    "desc": "完整的月供情况：本金和利息，外加房产税和保险。",
+    "srcHash": "23275d94ecddd4700bf180fba4bb7db21852481bd736be9cb0c06d9d08d8db90",
+    "srcHashes": {
+      "desc": "23275d94ecddd4700bf180fba4bb7db21852481bd736be9cb0c06d9d08d8db90",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "discount-calculator": {
+    "desc": "百分比折扣、叠加的额外折扣和折扣后再计税——查看实际折扣率。",
+    "srcHash": "5d7a165c15c4a24bd7eff5be9d80cbd66943d8752f622801f3329ff8c5b6cdf5",
+    "srcHashes": {
+      "desc": "5d7a165c15c4a24bd7eff5be9d80cbd66943d8752f622801f3329ff8c5b6cdf5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "split-bill": {
+    "desc": "公平分摊账单，含税费和小费，按人均计算。",
+    "srcHash": "92169d68e0361fc4afb77b7604e8827d445f50cdc476dc43fd9abaf0b11c7bd3",
+    "srcHashes": {
+      "desc": "92169d68e0361fc4afb77b7604e8827d445f50cdc476dc43fd9abaf0b11c7bd3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "vat-calculator": {
+    "desc": "按任意税率，在净价上加增值税或从含税价中剔除增值税。",
+    "srcHash": "d44bde81f2bfdbef39553aba2921395e6ba7caa80f1f8b3000f15d4a4617127f",
+    "srcHashes": {
+      "desc": "d44bde81f2bfdbef39553aba2921395e6ba7caa80f1f8b3000f15d4a4617127f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "unit-price": {
+    "desc": "按真实单价比较两种包装规格，看看哪种真正划算。",
+    "srcHash": "9c7af2097a23c42e6e9953edb62451ccc5bd11dc94c4e4ee0ca8047ed07619a7",
+    "srcHashes": {
+      "desc": "9c7af2097a23c42e6e9953edb62451ccc5bd11dc94c4e4ee0ca8047ed07619a7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "sip-calculator": {
+    "desc": "每月定投复利，可选每年递增，附逐年表格。",
+    "srcHash": "7f2883325714122f1e19d77c2ad363284e75886a5d7bedc055467a1c2e91733f",
+    "srcHashes": {
+      "desc": "7f2883325714122f1e19d77c2ad363284e75886a5d7bedc055467a1c2e91733f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "inflation-calculator": {
+    "desc": "通货膨胀后，今天的钱会值多少——闲置现金又会贬值多少。",
+    "srcHash": "e404406ab6a2e97b0cecc0da7f900645a4efc8620ffeaee330e9a257fc078190",
+    "srcHashes": {
+      "desc": "e404406ab6a2e97b0cecc0da7f900645a4efc8620ffeaee330e9a257fc078190",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "savings-goal": {
+    "desc": "为达成目标每月需要存多少钱，计入已有资金的增长。",
+    "srcHash": "711055ffc0653eab05452397889318bf22ed044fb4e80271ad43c1c81cd0b023",
+    "srcHashes": {
+      "desc": "711055ffc0653eab05452397889318bf22ed044fb4e80271ad43c1c81cd0b023",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "rule-of-72": {
+    "desc": "任意利率下资金翻倍的速度——72 法则与精确对数对比，另附 114 和 144 法则。",
+    "srcHash": "bcfd585ae8190e0db306e9528b5f576642aa26e3d594cbb05b97b75979331bf2",
+    "srcHashes": {
+      "desc": "bcfd585ae8190e0db306e9528b5f576642aa26e3d594cbb05b97b75979331bf2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "salary-calculator": {
+    "desc": "在时薪、日薪、周薪、月薪和年薪之间换算工资，附税后视图。",
+    "srcHash": "9534427fbcc6ee3728ab692bc6e0e5a221bd7bf8e9ecdda0bc4e02e2850c4517",
+    "srcHashes": {
+      "desc": "9534427fbcc6ee3728ab692bc6e0e5a221bd7bf8e9ecdda0bc4e02e2850c4517",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "roi-calculator": {
+    "desc": "投资回报率（百分比）、收益金额和年化收益率。",
+    "srcHash": "ce44610fbc05ae7700525d527df96782028e48960a0b7e211240cbfc2cce9777",
+    "srcHashes": {
+      "desc": "ce44610fbc05ae7700525d527df96782028e48960a0b7e211240cbfc2cce9777",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "freelance-rate-calculator": {
+    "desc": "计算扣除税费和开支后真正达到目标收入的时薪和日薪。",
+    "srcHash": "d66ff35e4c382e76fe49025b83c0431e3f76102461a427893253e9f3d3286714",
+    "srcHashes": {
+      "desc": "d66ff35e4c382e76fe49025b83c0431e3f76102461a427893253e9f3d3286714",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "fuel-cost-calculator": {
+    "desc": "根据距离和油耗计算行程油费——L/100km、MPG（美制和英制）或 km/L。",
+    "srcHash": "0c1cdf33e7b5cb1cef548fb9f52eb7bb01b9f56415c8c956cb1c7403ef7c89eb",
+    "srcHashes": {
+      "desc": "0c1cdf33e7b5cb1cef548fb9f52eb7bb01b9f56415c8c956cb1c7403ef7c89eb",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "electricity-cost-calculator": {
+    "desc": "根据瓦数、使用时长和您的每千瓦时电价，计算任意电器的日、月、年用电成本。",
+    "srcHash": "5511ede2d4fe7756cf5c02d13edf759fddd8b79aada70bb3f582ceda03679cd9",
+    "srcHashes": {
+      "desc": "5511ede2d4fe7756cf5c02d13edf759fddd8b79aada70bb3f582ceda03679cd9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "add-days": {
+    "desc": "在任意日期上加减日历日或工作日。",
+    "srcHash": "d63082d8fbaaa8d01714f13154b73b500a539988651d8f5390a9d929aeefee7a",
+    "srcHashes": {
+      "desc": "d63082d8fbaaa8d01714f13154b73b500a539988651d8f5390a9d929aeefee7a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "working-days": {
+    "desc": "两个日期之间的工作日，排除周末和您自己的假期列表。",
+    "srcHash": "e2eb6edd94c9cf49c0316e3d2d369458666f0bdbdbb2b24d1e88c96c0682061a",
+    "srcHashes": {
+      "desc": "e2eb6edd94c9cf49c0316e3d2d369458666f0bdbdbb2b24d1e88c96c0682061a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "duration-calculator": {
+    "desc": "两个日期时间之间的精确时长，另可为某一时刻加减小时和分钟。",
+    "srcHash": "3cd846e53b3199303249522186583565ac86460a623278face1728219f9f9f60",
+    "srcHashes": {
+      "desc": "3cd846e53b3199303249522186583565ac86460a623278face1728219f9f9f60",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "time-calculator": {
+    "desc": "时长相加、相减和缩放，或计算两个时钟时间之间的间隔。",
+    "srcHash": "4847a838da70ebea02915fc41153ecba9f3897f20b4101a08a445705261c1923",
+    "srcHashes": {
+      "desc": "4847a838da70ebea02915fc41153ecba9f3897f20b4101a08a445705261c1923",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "timezone-converter": {
+    "desc": "在 23 个时区之间转换日期和时间，全球同一时刻。",
+    "srcHash": "8a24d9205a045260c295610402e21c6623ea71677cfdb91532c2c2cdef14963b",
+    "srcHashes": {
+      "desc": "8a24d9205a045260c295610402e21c6623ea71677cfdb91532c2c2cdef14963b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "world-clock": {
+    "desc": "23 个城市的实时时钟加您的设备时间，每秒更新。",
+    "srcHash": "5b252e4b2c203cd4d583b3721c3becbf84cb6a4ae2e929245398bd6258ab2d0e",
+    "srcHashes": {
+      "desc": "5b252e4b2c203cd4d583b3721c3becbf84cb6a4ae2e929245398bd6258ab2d0e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "week-number": {
+    "desc": "ISO 周数、季度、一年中的第几天等——另可查询任意 ISO 周对应的日期。",
+    "srcHash": "998a3a425f61587b0cb72b2b0db6ff50f28f56c6c4e39abd9c7855cdce8379c8",
+    "srcHashes": {
+      "desc": "998a3a425f61587b0cb72b2b0db6ff50f28f56c6c4e39abd9c7855cdce8379c8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "iso-8601-formatter": {
+    "desc": "一个时刻的各种标准格式：ISO、周日期、序数日期、RFC 2822 和 Unix。",
+    "srcHash": "3fe95f70bd5a0256d07537ccf4dced05ce6b132911177812e11ebc0d76110894",
+    "srcHashes": {
+      "desc": "3fe95f70bd5a0256d07537ccf4dced05ce6b132911177812e11ebc0d76110894",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "relative-time": {
+    "desc": "任意时刻距今多久——或还有多久——用文字和精确总数表示。",
+    "srcHash": "019c5a0bb2a7c8e3dae971e4f27b12cc3784eb11f00a5a5fa1467e8b3a3fc894",
+    "srcHashes": {
+      "desc": "019c5a0bb2a7c8e3dae971e4f27b12cc3784eb11f00a5a5fa1467e8b3a3fc894",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "qr-scanner": {
+    "desc": "从图片或相机解码 QR 码——一切都在您的设备上完成。",
+    "srcHash": "e9ec7b52304cefa5819a40ec09382f6439067afa817ec8ed464de62f5cd8b42e",
+    "srcHashes": {
+      "desc": "e9ec7b52304cefa5819a40ec09382f6439067afa817ec8ed464de62f5cd8b42e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "barcode-generator": {
+    "desc": "Code 128、Code 39、EAN-13、EAN-8、UPC-A、ITF-14、MSI 和 Pharmacode 条码，输出为 PNG。",
+    "srcHash": "a56462d32f12a51d73aa9346a22ef7bf0c4a4f085c666b6d64a9e8d0332500ca",
+    "srcHashes": {
+      "desc": "a56462d32f12a51d73aa9346a22ef7bf0c4a4f085c666b6d64a9e8d0332500ca",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "random-number": {
+    "desc": "加密安全的随机数——范围、数量、唯一抽取和小数。",
+    "srcHash": "4e64181de8565c2e33e2a0ed9f7fbb30f3427036e38fa3245860bfef767db768",
+    "srcHashes": {
+      "desc": "4e64181de8565c2e33e2a0ed9f7fbb30f3427036e38fa3245860bfef767db768",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "random-color": {
+    "desc": "随机颜色，可点击色块，显示 HEX、RGB 和亮度。",
+    "srcHash": "f14cfce0aa55b666e4f70e5156a629fd66099302992b3135b15cfab9e35083c6",
+    "srcHashes": {
+      "desc": "f14cfce0aa55b666e4f70e5156a629fd66099302992b3135b15cfab9e35083c6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "random-name": {
+    "desc": "随机人名、用户名、企业名和团队名。",
+    "srcHash": "8e8ab20d96bf1fcb6c5cb8b7ddd48c1b933ffa09feccab93c700123d557063ee",
+    "srcHashes": {
+      "desc": "8e8ab20d96bf1fcb6c5cb8b7ddd48c1b933ffa09feccab93c700123d557063ee",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "random-picker": {
+    "desc": "从列表中公平抽取一名——或多名——获胜者，或打乱整个列表。",
+    "srcHash": "6c454cbb84432f5ed4fafd10d22b096713c1d18cc00625262de08967043f3093",
+    "srcHashes": {
+      "desc": "6c454cbb84432f5ed4fafd10d22b096713c1d18cc00625262de08967043f3093",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "dice-roller": {
+    "desc": "掷 d4 到 d100 的骰子，可加修正值，显示总和、最高和最低。",
+    "srcHash": "6421af19643f3fe772ca7d10957f8b9051256297069d90f4491f16c24e9257cd",
+    "srcHashes": {
+      "desc": "6421af19643f3fe772ca7d10957f8b9051256297069d90f4491f16c24e9257cd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "roman-numerals": {
+    "desc": "数字与罗马数字互转，附验证。",
+    "srcHash": "b88e8bb936799cb522a78a024e014401d64c06e130ed78ce8cb8ef5458aaf58a",
+    "srcHashes": {
+      "desc": "b88e8bb936799cb522a78a024e014401d64c06e130ed78ce8cb8ef5458aaf58a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "number-to-words": {
+    "desc": "用英文拼写任意数字——基数词或序数词，包含小数。",
+    "srcHash": "248bd9f3ee9cbdb7a9bd95c6bb908a426a2646ec6ad8bda021df294812bd93af",
+    "srcHashes": {
+      "desc": "248bd9f3ee9cbdb7a9bd95c6bb908a426a2646ec6ad8bda021df294812bd93af",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "amount-in-words": {
+    "desc": "为支票、发票和合同写出金额，支持 8 种货币。",
+    "srcHash": "f0962f4cbb4b000f5f00d522c0d36678479ab74cf36f798e581eb4f2204abb3f",
+    "srcHashes": {
+      "desc": "f0962f4cbb4b000f5f00d522c0d36678479ab74cf36f798e581eb4f2204abb3f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "bmi-calculator": {
+    "desc": "根据身高体重计算体重指数，公制或英制，附健康范围。",
+    "srcHash": "11893cf21058a3b8a8e646f963685a058e8803f5ca994adfc6362dc4fef2b703",
+    "srcHashes": {
+      "desc": "11893cf21058a3b8a8e646f963685a058e8803f5ca994adfc6362dc4fef2b703",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "calorie-calculator": {
+    "desc": "按活动水平计算 BMR 和每日热量需求（Mifflin–St Jeor 公式），附减重和增重目标。",
+    "srcHash": "072b4a59545ea13f2599c245c267aa4fa1a46904e3d4ef880ab9e4a60590e97d",
+    "srcHashes": {
+      "desc": "072b4a59545ea13f2599c245c267aa4fa1a46904e3d4ef880ab9e4a60590e97d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "age-calculator": {
+    "desc": "精确年龄：年、月、日——总共活了多少天，以及距下一个生日的倒计时。",
+    "srcHash": "f341a349cf6347cf1c460db46ab9e4e1284f02778554cbc866d6eda74763d4ab",
+    "srcHashes": {
+      "desc": "f341a349cf6347cf1c460db46ab9e4e1284f02778554cbc866d6eda74763d4ab",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pace-calculator": {
+    "desc": "跑步配速、完赛时间或距离——附 5K、10K、半程和全程马拉松的分段配速。",
+    "srcHash": "25d48c2ab7e98bac8606df165655bbaff1ef8bd3951b0c41e3d0ed75f066dbd6",
+    "srcHashes": {
+      "desc": "25d48c2ab7e98bac8606df165655bbaff1ef8bd3951b0c41e3d0ed75f066dbd6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "tone-generator": {
+    "desc": "播放 20 Hz 至 20 kHz 的测试音调——四种波形、音名和音分。",
+    "srcHash": "c7e81d91bf1aff24e3dddfe95ca39966c2b6652cf461075d89637f20e288568a",
+    "srcHashes": {
+      "desc": "c7e81d91bf1aff24e3dddfe95ca39966c2b6652cf461075d89637f20e288568a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "noise-generator": {
+    "desc": "白噪声、粉红噪声和棕色噪声，用于专注、睡眠和掩蔽——由 Web Audio 实时生成。",
+    "srcHash": "1e4e00b1ad5fc54dfdf2b66863301371d83cbe2491091139b39a8dd66fba3db7",
+    "srcHashes": {
+      "desc": "1e4e00b1ad5fc54dfdf2b66863301371d83cbe2491091139b39a8dd66fba3db7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "metronome": {
+    "desc": "稳定的 Web Audio 节拍器，30–240 BPM，重音拍和点按测速。",
+    "srcHash": "bb4f5d1ead18335488e39e6cdf1384dc4fea3b8df5944d1a18d115e9eb053178",
+    "srcHashes": {
+      "desc": "bb4f5d1ead18335488e39e6cdf1384dc4fea3b8df5944d1a18d115e9eb053178",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "screenshot-studio": {
+    "desc": "美化截图：内边距、渐变背景、圆角和柔和阴影。",
+    "srcHash": "00ef0d8b55070e508186e3a1c7be6fef5b0951fd0634cefb91efaac56f9f8d7d",
+    "srcHashes": {
+      "desc": "00ef0d8b55070e508186e3a1c7be6fef5b0951fd0634cefb91efaac56f9f8d7d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-metadata": {
+    "desc": "查看尺寸、格式和嵌入的 EXIF——相机、镜头、曝光和 GPS（如有）。",
+    "srcHash": "44af0f41e1067d37b6b449c9ca3f3d011b31146ca31a23b8a65b49cff5bf1a80",
+    "srcHashes": {
+      "desc": "44af0f41e1067d37b6b449c9ca3f3d011b31146ca31a23b8a65b49cff5bf1a80",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "remove-metadata": {
+    "desc": "通过重新编码图片去除 EXIF 和所有嵌入元数据——位置信息保持私密。",
+    "srcHash": "a34f30995fc5bf721cdbcbe91497d413563e357362ecd5c88bca1741376b9a41",
+    "srcHashes": {
+      "desc": "a34f30995fc5bf721cdbcbe91497d413563e357362ecd5c88bca1741376b9a41",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "batch-images": {
+    "desc": "一次调整大小、转换和压缩整批图片，打包为 ZIP 下载。",
+    "srcHash": "0dd1ca94d66a6d5d72cd1584351c87b00e8d284adfeed173036a1e6f9b590e94",
+    "srcHashes": {
+      "desc": "0dd1ca94d66a6d5d72cd1584351c87b00e8d284adfeed173036a1e6f9b590e94",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-redact": {
+    "desc": "在分享照片之前，用黑色方块遮住人脸、车牌和私密细节。",
+    "srcHash": "c0a8f859918fc68847dc884524cfe57cb814b48b4bd442ec6e783c07cce6325e",
+    "srcHashes": {
+      "desc": "c0a8f859918fc68847dc884524cfe57cb814b48b4bd442ec6e783c07cce6325e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-pixelate": {
+    "desc": "将整张图片或某个区域像素化——经典马赛克遮挡或风格化像素效果。",
+    "srcHash": "4f4861e88c0552dec64271536f0649cf22458a63dde9ddf9ed429a6c8bc24ad2",
+    "srcHashes": {
+      "desc": "4f4861e88c0552dec64271536f0649cf22458a63dde9ddf9ed429a6c8bc24ad2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-split": {
+    "desc": "将图片切成网格图块——非常适合 Instagram 轮播和拼图。",
+    "srcHash": "ac0fffca0e40771c1f141abad32248e4dd9dcaf732eea48a1c703b3a33f62b08",
+    "srcHashes": {
+      "desc": "ac0fffca0e40771c1f141abad32248e4dd9dcaf732eea48a1c703b3a33f62b08",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-combine": {
+    "desc": "将两张或更多图片并排或上下拼接，可设置间距和背景。",
+    "srcHash": "277bc3bc41cf1e0add47fccd1102c25dc86dd9e320097ba0249e5f748ff9d2c9",
+    "srcHashes": {
+      "desc": "277bc3bc41cf1e0add47fccd1102c25dc86dd9e320097ba0249e5f748ff9d2c9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "contact-sheet": {
+    "desc": "将多张照片排在一张样张上并附文件名——摄影师的联络表，即刻生成。",
+    "srcHash": "5f75a8ef3996c5e94ecf27f131f28b942fd17b3231320ac09b26a5766cc844d7",
+    "srcHashes": {
+      "desc": "5f75a8ef3996c5e94ecf27f131f28b942fd17b3231320ac09b26a5766cc844d7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "color-extractor": {
+    "desc": "点击任意像素获取其颜色，另附图片的主色，显示为 HEX、RGB 和 HSL。",
+    "srcHash": "34e58cd87adf084dfd469692caba6acb42e021d1d10abb416097025b65a00f6c",
+    "srcHashes": {
+      "desc": "34e58cd87adf084dfd469692caba6acb42e021d1d10abb416097025b65a00f6c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-compare": {
+    "desc": "用可拖动的擦除滑块比较两张图片，另有差异高亮模式。",
+    "srcHash": "0278d5908926ab1721a1ebe993a263a40cca4e2d1444f89f28816452de5f6b13",
+    "srcHashes": {
+      "desc": "0278d5908926ab1721a1ebe993a263a40cca4e2d1444f89f28816452de5f6b13",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-watermark": {
+    "desc": "在图片上叠加文字水印——角落或平铺——可控制不透明度、大小和颜色。",
+    "srcHash": "77c9314d532e9aefdd518618fd14666370ce2791547e3902b4df2f1ee7051e07",
+    "srcHashes": {
+      "desc": "77c9314d532e9aefdd518618fd14666370ce2791547e3902b4df2f1ee7051e07",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "images-to-pdf": {
+    "desc": "将一组图片转换为一个 PDF——按页面适配或使用 A4 / Letter 页面。",
+    "srcHash": "4632fb0e266193498627b404111ff1b9c4cd164759b6bb6e6934f2d015786c2c",
+    "srcHashes": {
+      "desc": "4632fb0e266193498627b404111ff1b9c4cd164759b6bb6e6934f2d015786c2c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-filters": {
+    "desc": "十二种一键效果——复古、黑白、鲜艳、褪色、铬色等——可调强度。",
+    "srcHash": "c15c9e8395e47984afb607b21b0ed9410825ff6913b59e4db1027dbd2f5ec7f8",
+    "srcHashes": {
+      "desc": "c15c9e8395e47984afb607b21b0ed9410825ff6913b59e4db1027dbd2f5ec7f8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-effects": {
+    "desc": "温度、色调、褪色、颗粒、暗角和锐化，集中在一个效果面板中。",
+    "srcHash": "7c9a710f5651660d99bde231a60f5a224e0780bff4fb866d93a697ac298e227c",
+    "srcHashes": {
+      "desc": "7c9a710f5651660d99bde231a60f5a224e0780bff4fb866d93a697ac298e227c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-viewer": {
+    "desc": "放大查看图片：缩放、平移、实际尺寸，关键信息一并显示。",
+    "srcHash": "846d4cc8c5c2ec0135563d2d4d00e18981075849565294f448bcf03b2865bfc6",
+    "srcHashes": {
+      "desc": "846d4cc8c5c2ec0135563d2d4d00e18981075849565294f448bcf03b2865bfc6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-transform": {
+    "desc": "在一个工具中调整大小、旋转和翻转，然后以任意格式导出。",
+    "srcHash": "850bfb4c639cc5ec1dad68a3d3679249909adfc06ff8f24c0a6b186b74d04389",
+    "srcHashes": {
+      "desc": "850bfb4c639cc5ec1dad68a3d3679249909adfc06ff8f24c0a6b186b74d04389",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "batch-rotate": {
+    "desc": "以相同方式旋转或翻转整批图片并下载 ZIP。",
+    "srcHash": "2045d0d2b03a8b48841844201d4da58e47227ca788ba4263acebab2ed19d4865",
+    "srcHashes": {
+      "desc": "2045d0d2b03a8b48841844201d4da58e47227ca788ba4263acebab2ed19d4865",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "batch-crop": {
+    "desc": "对一批图片应用相同的相对裁剪——或中心正方形——打包为 ZIP。",
+    "srcHash": "671549bb237f9f1094e3f5f4cadc9d80a60bd3db3b2e2292e8cb056ee315b66e",
+    "srcHashes": {
+      "desc": "671549bb237f9f1094e3f5f4cadc9d80a60bd3db3b2e2292e8cb056ee315b66e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-border": {
+    "desc": "添加任意宽度和颜色的边框，可选圆角和双线框。",
+    "srcHash": "93c78643cd20e9b7b86a20dac075f9433f368a17d4dbdcfa5e7ce5a4cade2922",
+    "srcHashes": {
+      "desc": "93c78643cd20e9b7b86a20dac075f9433f368a17d4dbdcfa5e7ce5a4cade2922",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "rounded-corners": {
+    "desc": "按像素或百分比将图片圆角化——透明 PNG 或填充背景。",
+    "srcHash": "0572438b349bd924076de44c3240aa65b344f88f34c7621907ffdd620709e37f",
+    "srcHashes": {
+      "desc": "0572438b349bd924076de44c3240aa65b344f88f34c7621907ffdd620709e37f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "gif-maker": {
+    "desc": "根据图片序列制作动画 GIF——可控制延迟、尺寸和循环。",
+    "srcHash": "dbd35584b2468f3dabf11d79e25734753a8f8d1a24a079ea3d2223ff5abd2e50",
+    "srcHashes": {
+      "desc": "dbd35584b2468f3dabf11d79e25734753a8f8d1a24a079ea3d2223ff5abd2e50",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "image-to-ico": {
+    "desc": "将任意图片转换为多尺寸 Windows .ico 文件（16、32、48、256）。",
+    "srcHash": "e0d5a2c972093bf31add1fcb59b177da7da48acc02f7a52384c05b7cebb7d4ba",
+    "srcHashes": {
+      "desc": "e0d5a2c972093bf31add1fcb59b177da7da48acc02f7a52384c05b7cebb7d4ba",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "remove-background": {
+    "desc": "通过从边缘泛洪填充去除纯色背景——纯色背景效果最佳。无 AI，图片不上传。",
+    "srcHash": "62eedb0e7e5192213c2c4281431ec93f390fd88b1330a8f03498b49ff95bac12",
+    "srcHashes": {
+      "desc": "62eedb0e7e5192213c2c4281431ec93f390fd88b1330a8f03498b49ff95bac12",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "signature-extractor": {
+    "desc": "从纸上提取手写签名：裁剪到墨迹并使纸张透明。",
+    "srcHash": "dd3f07235b535daecfea0a67d71aafea472380ba2629686babfb22fd23b62c5f",
+    "srcHashes": {
+      "desc": "dd3f07235b535daecfea0a67d71aafea472380ba2629686babfb22fd23b62c5f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "green-screen-remover": {
+    "desc": "抠除图片中的任意颜色——选择抠像颜色，调整相似度和溢色。",
+    "srcHash": "665e313d6ab9e5422dfa2ca8c0e3a64ea015ce386dfdb36970174e14785e0788",
+    "srcHashes": {
+      "desc": "665e313d6ab9e5422dfa2ca8c0e3a64ea015ce386dfdb36970174e14785e0788",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "add-caption": {
+    "desc": "在图片上方或下方添加简洁的标题栏——经典的配文照片效果。",
+    "srcHash": "f0309817a87ba12e0ac2560c86eb0324edced78cd5afb469b315be2c51d5ad35",
+    "srcHashes": {
+      "desc": "f0309817a87ba12e0ac2560c86eb0324edced78cd5afb469b315be2c51d5ad35",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "add-text-to-image": {
+    "desc": "在图片任意位置添加文字——可设置位置、大小、颜色、描边和不透明度。",
+    "srcHash": "4cec282ce48f61550b2a7bbfb4b1ab4d794a281ea527ef8d7602be1d53756d5d",
+    "srcHashes": {
+      "desc": "4cec282ce48f61550b2a7bbfb4b1ab4d794a281ea527ef8d7602be1d53756d5d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-to-images": {
+    "desc": "将 PDF 每一页渲染为 PNG（或 JPEG），达到打印级清晰度，打包为 ZIP 下载。",
+    "srcHash": "a5e3994bc484a5fb558dbc4a6550a11e1f9f035049ef253ae577218328d2ea00",
+    "srcHashes": {
+      "desc": "a5e3994bc484a5fb558dbc4a6550a11e1f9f035049ef253ae577218328d2ea00",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-images": {
+    "desc": "从 PDF 中提取原始嵌入图片——照片和图形保持完整质量。",
+    "srcHash": "29557d171b4c4dfc1e5cb91b1d6ecd6f6833721cdadedeb7da4e1db49b7d7ea6",
+    "srcHashes": {
+      "desc": "29557d171b4c4dfc1e5cb91b1d6ecd6f6833721cdadedeb7da4e1db49b7d7ea6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "svg-to-png": {
+    "desc": "将 SVG 文件或粘贴的标记栅格化为 PNG，任意宽度，透明或带底色。",
+    "srcHash": "bf9225e5f831fe02066494d519f63532e620d2708639c82c5c7ae4394f8df98d",
+    "srcHashes": {
+      "desc": "bf9225e5f831fe02066494d519f63532e620d2708639c82c5c7ae4394f8df98d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "color-blindness-simulator": {
+    "desc": "八种色觉模拟并排显示——检查设计对所有人都清晰易读。",
+    "srcHash": "b38142cd199d7c91efad024f4144171bf5d05cd07a286ff835879c7969214440",
+    "srcHashes": {
+      "desc": "b38142cd199d7c91efad024f4144171bf5d05cd07a286ff835879c7969214440",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "mesh-gradient-generator": {
+    "desc": "根据精选配色生成柔和的 Blob 网格渐变——反复生成直到满意，然后下载。",
+    "srcHash": "4dd17de7473be1ec7a20af3747b1f8b3e2b435a8da7db9617fcd969cbb5342d7",
+    "srcHashes": {
+      "desc": "4dd17de7473be1ec7a20af3747b1f8b3e2b435a8da7db9617fcd969cbb5342d7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pattern-generator": {
+    "desc": "无缝图案——圆点、网格、线条、十字和锯齿——可作为图块或整张图案。",
+    "srcHash": "47d92b5aed5d47b9d85211c22be1cda87627efc7aa152902f1db249840af1dd6",
+    "srcHashes": {
+      "desc": "47d92b5aed5d47b9d85211c22be1cda87627efc7aa152902f1db249840af1dd6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "noise-texture-generator": {
+    "desc": "任意尺寸的胶片颗粒和噪点纹理——单色或彩色，细腻或强烈。",
+    "srcHash": "d4c6b0b1fe4b3460eb2520bfc2ff996e17d530cec4370bd4a7a0734efa137452",
+    "srcHashes": {
+      "desc": "d4c6b0b1fe4b3460eb2520bfc2ff996e17d530cec4370bd4a7a0734efa137452",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "gif-frames": {
+    "desc": "将动画 GIF 拆分为单独的帧——逐帧预览，全部下载为 ZIP。",
+    "srcHash": "ae49f8d47f5774362c281567c24808207223206e653e2c19bcbda7ce5f74efb9",
+    "srcHashes": {
+      "desc": "ae49f8d47f5774362c281567c24808207223206e653e2c19bcbda7ce5f74efb9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "webcam-photo": {
+    "desc": "在此使用相机拍照——附滤镜，照片始终保留在设备上。",
+    "srcHash": "33a50b2a9fd9fd9bca067cc841dc2c239721c22e8a1d13e160230c2099a3b9a2",
+    "srcHashes": {
+      "desc": "33a50b2a9fd9fd9bca067cc841dc2c239721c22e8a1d13e160230c2099a3b9a2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-studio": {
+    "desc": "PDF 一站式工作台：重新排序、旋转和删除页面，添加空白页并设置元数据。",
+    "srcHash": "8f9db9e32b7e3a0717eddb28fcc4012195aeec74a969e543d2133a0488b994b6",
+    "srcHashes": {
+      "desc": "8f9db9e32b7e3a0717eddb28fcc4012195aeec74a969e543d2133a0488b994b6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-viewer": {
+    "desc": "在此阅读 PDF——逐页渲染，可缩放，无需上传，无需插件。",
+    "srcHash": "adb0256bfe8c0954a3317f23ded078c98be0621250c69029bf58ed92b3e28d42",
+    "srcHashes": {
+      "desc": "adb0256bfe8c0954a3317f23ded078c98be0621250c69029bf58ed92b3e28d42",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-reorder": {
+    "desc": "上下移动页面直至顺序正确，然后保存重新排列后的 PDF。",
+    "srcHash": "4e8341dba97c4c9bbae38f374a4780e6515761839b2b893ccf7b4f0e8e48138c",
+    "srcHashes": {
+      "desc": "4e8341dba97c4c9bbae38f374a4780e6515761839b2b893ccf7b4f0e8e48138c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-annotate": {
+    "desc": "在任意页面添加注释、高亮、方框和线条，按点定位。",
+    "srcHash": "ceaaf928b3868d08ea962142a20498f063e5916588ffa5fcdac353bf4ecfa0cc",
+    "srcHashes": {
+      "desc": "ceaaf928b3868d08ea962142a20498f063e5916588ffa5fcdac353bf4ecfa0cc",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-sign": {
+    "desc": "手绘签名或输入姓名，放置在页面上并下载已签名的 PDF。",
+    "srcHash": "815fdef0d2f9b335ffd8fbebf57dbdf0f72e20ef6b4feebf8c45b49463f4d162",
+    "srcHashes": {
+      "desc": "815fdef0d2f9b335ffd8fbebf57dbdf0f72e20ef6b4feebf8c45b49463f4d162",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-remove-metadata": {
+    "desc": "在分享之前去除 PDF 的标题、作者、主题、关键词、创建者和制作者。",
+    "srcHash": "eca49cb7ce66664d8683e904f1a0a592fc6ea841c58b8ea656920fbb96fe67a8",
+    "srcHashes": {
+      "desc": "eca49cb7ce66664d8683e904f1a0a592fc6ea841c58b8ea656920fbb96fe67a8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-size-analyzer": {
+    "desc": "查看哪些页面最占空间——每页大小、总大小及字节分布。",
+    "srcHash": "a1cabd2a28b5e0d636068830afdeef95f3a14832697e72ba4c8552ab913bc94b",
+    "srcHashes": {
+      "desc": "a1cabd2a28b5e0d636068830afdeef95f3a14832697e72ba4c8552ab913bc94b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-screenshot": {
+    "desc": "将选定的一页渲染为清晰的 PNG，按您选择的比例下载。",
+    "srcHash": "291a4b208ea3439f30f655ce525dcb80a367c174f647289aa496594aefb7356b",
+    "srcHashes": {
+      "desc": "291a4b208ea3439f30f655ce525dcb80a367c174f647289aa496594aefb7356b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-delete-blank": {
+    "desc": "查找没有文字和图片的页面并自动删除。",
+    "srcHash": "86930ebfc1b8bd057a3958e3c3e2bf77661ac6672db0030070e55d7594c07050",
+    "srcHashes": {
+      "desc": "86930ebfc1b8bd057a3958e3c3e2bf77661ac6672db0030070e55d7594c07050",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-compare": {
+    "desc": "逐页比较两个 PDF——文本差异高亮显示，逐页给出结论。",
+    "srcHash": "a9d97a84307f92f2c6a32cd1e247f02aaa7d74bb673e3c3883660d26340ea1e4",
+    "srcHashes": {
+      "desc": "a9d97a84307f92f2c6a32cd1e247f02aaa7d74bb673e3c3883660d26340ea1e4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-redact": {
+    "desc": "在整个 PDF 的文本层中涂黑某个词或短语的所有出现位置。",
+    "srcHash": "15c0cf8728fa8b96b6ea0f2948c2a9ed63e199f892751719412b3ce51ef5a7f5",
+    "srcHashes": {
+      "desc": "15c0cf8728fa8b96b6ea0f2948c2a9ed63e199f892751719412b3ce51ef5a7f5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-flatten": {
+    "desc": "将表单字段展平到页面中，使已填值无法编辑或丢失。",
+    "srcHash": "bc60cfe3b3709cd17cb85405593b7c7a18b505c10978750eedf1e859c8a5d4e5",
+    "srcHashes": {
+      "desc": "bc60cfe3b3709cd17cb85405593b7c7a18b505c10978750eedf1e859c8a5d4e5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-structure": {
+    "desc": "PDF 的结构剖析：每页的尺寸和旋转角度、表单字段和文档数据。",
+    "srcHash": "49d7743b02891e55a7344e74f01fb4b2f6786a9ebbb0d5333b3b4b717ba8356b",
+    "srcHashes": {
+      "desc": "49d7743b02891e55a7344e74f01fb4b2f6786a9ebbb0d5333b3b4b717ba8356b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-page-counter": {
+    "desc": "统计一个 PDF 或整批 PDF 的页数，并显示累计总数。",
+    "srcHash": "90e8cc62f8e6be4974e0afedc893d9bb91fc89e60a476bfd0d84d5ecae5214fe",
+    "srcHashes": {
+      "desc": "90e8cc62f8e6be4974e0afedc893d9bb91fc89e60a476bfd0d84d5ecae5214fe",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-fonts": {
+    "desc": "逐页列出 PDF 实际使用的字体。",
+    "srcHash": "f0f266d23da908932e7d8019df072e745c0f1f78b5adb7aadaa814109f517213",
+    "srcHashes": {
+      "desc": "f0f266d23da908932e7d8019df072e745c0f1f78b5adb7aadaa814109f517213",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-attachments": {
+    "desc": "列出 PDF 内嵌的文件并下载其中任意一个。",
+    "srcHash": "d3ac700dc2d7a4d25c68e87976009459f96911b77187579fc1de9b037edbe6ce",
+    "srcHashes": {
+      "desc": "d3ac700dc2d7a4d25c68e87976009459f96911b77187579fc1de9b037edbe6ce",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-color-space": {
+    "desc": "PDF 使用哪些色彩空间——RGB、CMYK 或灰度——根据页面和图片判断。",
+    "srcHash": "febea1314bdcf288c5b23288e48ef9c5e914fbaa051179efa5cced87cdf34cad",
+    "srcHashes": {
+      "desc": "febea1314bdcf288c5b23288e48ef9c5e914fbaa051179efa5cced87cdf34cad",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "docx-to-pdf": {
+    "desc": "将 Word .docx 转换为干净的 PDF——标题、粗体、斜体和列表均保留。",
+    "srcHash": "3fe2e9533b0daa0e639056283f108e2e10b2f3578eaf072a716f0d20c29b1301",
+    "srcHashes": {
+      "desc": "3fe2e9533b0daa0e639056283f108e2e10b2f3578eaf072a716f0d20c29b1301",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pptx-to-pdf": {
+    "desc": "将 PowerPoint 幻灯片转换为 PDF——每张幻灯片一页，文本已排版。",
+    "srcHash": "23f7f0830560a6ef566944fd4e65eb479b1600f6649fc75a32e31330498a5539",
+    "srcHashes": {
+      "desc": "23f7f0830560a6ef566944fd4e65eb479b1600f6649fc75a32e31330498a5539",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-word-counter": {
+    "desc": "统计 PDF 的字数和字符数，整体和逐页均可，附阅读时间。",
+    "srcHash": "e132c1d0c005fd7443aee568dbb155f68c342774abe4ccbc89ff34ab3fca31b0",
+    "srcHashes": {
+      "desc": "e132c1d0c005fd7443aee568dbb155f68c342774abe4ccbc89ff34ab3fca31b0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-presentation": {
+    "desc": "逐页演示 PDF，支持方向键导航和简洁的深色舞台。",
+    "srcHash": "62e61e844244d2c6e90f495a6154946f6a9f7b7eef49636b760deea6ff8666a1",
+    "srcHashes": {
+      "desc": "62e61e844244d2c6e90f495a6154946f6a9f7b7eef49636b760deea6ff8666a1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-unlock": {
+    "desc": "重新保存受权限限制的 PDF，去除其限制，使其可自由打开和打印。",
+    "srcHash": "3657f0a5c8d132ae3a2a80d95c8c2dfa0e8ebc845f4b57929dd231843e9edb2e",
+    "srcHashes": {
+      "desc": "3657f0a5c8d132ae3a2a80d95c8c2dfa0e8ebc845f4b57929dd231843e9edb2e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-n-up": {
+    "desc": "在一张纸上打印多页——每页 2、4、9 或 16 页，按比例缩放以适配。",
+    "srcHash": "af5a373240ea6690864694c695585415fc72457aa8672111fb8ea6afdd9fa0b4",
+    "srcHashes": {
+      "desc": "af5a373240ea6690864694c695585415fc72457aa8672111fb8ea6afdd9fa0b4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-booklet": {
+    "desc": "按小册子顺序排版页面，便于双面打印和折叠。",
+    "srcHash": "93ddbb53523926489b44f3b4dbc1b6dcc2199f8230255dbf467cea9aa7a32663",
+    "srcHashes": {
+      "desc": "93ddbb53523926489b44f3b4dbc1b6dcc2199f8230255dbf467cea9aa7a32663",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-interleave": {
+    "desc": "将两个 PDF 逐页交织——修复正反面扫描批次的经典方法。",
+    "srcHash": "6d77a34442c96d908109a73336bfef95ed978edba695233e084601d5e8ccc02e",
+    "srcHashes": {
+      "desc": "6d77a34442c96d908109a73336bfef95ed978edba695233e084601d5e8ccc02e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "batch-rename": {
+    "desc": "一次重命名多个文件——查找替换、前缀、编号——先预览，再打包为 ZIP。",
+    "srcHash": "de3cf95feb7a76c3fefb4fcc660f77ba82dc71da9e868e04b57811c69ae8e408",
+    "srcHashes": {
+      "desc": "de3cf95feb7a76c3fefb4fcc660f77ba82dc71da9e868e04b57811c69ae8e408",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "decrypt-file": {
+    "desc": "用密码打开 Toolnest .enc 文件，取回原始文件。",
+    "srcHash": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
+    "srcHashes": {
+      "desc": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "duplicate-files": {
+    "desc": "对一批文件求哈希值并分组完全相同的文件，汇总浪费的空间。",
+    "srcHash": "1b7ab18e4f21cd834ee95d46de185ceda4735fb15b4be1175c4ecde21923c42e",
+    "srcHashes": {
+      "desc": "1b7ab18e4f21cd834ee95d46de185ceda4735fb15b4be1175c4ecde21923c42e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "encrypt-file": {
+    "desc": "用密码将任意文件加密（AES-256-GCM）为 .enc 文件——随时可在此解密。",
+    "srcHash": "5a2eb99f8ee47b4e9895293274e505026abf37e8da1a67aca12ebe542f62703c",
+    "srcHashes": {
+      "desc": "5a2eb99f8ee47b4e9895293274e505026abf37e8da1a67aca12ebe542f62703c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "file-compare": {
+    "desc": "这两个文件是否相同？比较哈希值、大小和第一个不同字节——另附文本差异对比。",
+    "srcHash": "ecf32a0872b5bbf4cf6b88fa3923a1ede51af4e5b70bfdf830a092aae0ecea3d",
+    "srcHashes": {
+      "desc": "ecf32a0872b5bbf4cf6b88fa3923a1ede51af4e5b70bfdf830a092aae0ecea3d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "file-inspector": {
+    "desc": "深入查看任意文件：根据字节判断真实类型、哈希值、日期和十六进制预览。",
+    "srcHash": "d758f4be721d5656223b06770ede829ccd3a7cf3ccbc1f64501ccef353359a38",
+    "srcHashes": {
+      "desc": "d758f4be721d5656223b06770ede829ccd3a7cf3ccbc1f64501ccef353359a38",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "file-size-analyzer": {
+    "desc": "分析一批文件：总大小、最大文件和按类型分类。",
+    "srcHash": "d9e0ce08b5bce13a6c3b3b0612c5cd8ea047dfe9b42af74b9ec1bbcd4bf74e4e",
+    "srcHashes": {
+      "desc": "d9e0ce08b5bce13a6c3b3b0612c5cd8ea047dfe9b42af74b9ec1bbcd4bf74e4e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "zip-tool": {
+    "desc": "一站式创建、打开和编辑 ZIP：添加文件、删除条目、重新下载。",
+    "srcHash": "cebebd9393b6f7dc18b451f4528768a5ff68bcf83dd14364c6a4ecfc0e495924",
+    "srcHashes": {
+      "desc": "cebebd9393b6f7dc18b451f4528768a5ff68bcf83dd14364c6a4ecfc0e495924",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "palette-generator": {
+    "desc": "从任意基础色构建和谐配色——类似色、互补色、三色配色等。",
+    "srcHash": "b1de28c713772972943a9f92f69d0fd249763e34a67d9b8f1dffcef264f7da03",
+    "srcHashes": {
+      "desc": "b1de28c713772972943a9f92f69d0fd249763e34a67d9b8f1dffcef264f7da03",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "gradient-generator": {
+    "desc": "设计线性和径向 CSS 渐变，可设置色标、角度，代码可直接复制。",
+    "srcHash": "9bede1f2e448e98b5b51b69c33d2863d5f4492d5ac70855ad755f62f650c6447",
+    "srcHashes": {
+      "desc": "9bede1f2e448e98b5b51b69c33d2863d5f4492d5ac70855ad755f62f650c6447",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "css-shadow": {
+    "desc": "制作 box-shadow：偏移、模糊、扩散和颜色——实时预览并生成 CSS。",
+    "srcHash": "2e6c33ac361d0c85dadca202c7fc710af25f9f705d71891802cb57f93dbc8fb8",
+    "srcHashes": {
+      "desc": "2e6c33ac361d0c85dadca202c7fc710af25f9f705d71891802cb57f93dbc8fb8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "border-radius": {
+    "desc": "独立设置每个角，预览形状并复制 border-radius CSS。",
+    "srcHash": "2ecb7639cd4b36c4c6da8d042c1b05b0034e0c9968df5d0ce0a934e83817aed2",
+    "srcHashes": {
+      "desc": "2ecb7639cd4b36c4c6da8d042c1b05b0034e0c9968df5d0ce0a934e83817aed2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "type-scale": {
+    "desc": "从任意基础字号和比例生成模块化字阶——附交互式字体样本和 CSS。",
+    "srcHash": "a9b1477b15ac67a4398dcb590f7a9c3d8484a2acc563c6d471d1ef083d754c3c",
+    "srcHashes": {
+      "desc": "a9b1477b15ac67a4398dcb590f7a9c3d8484a2acc563c6d471d1ef083d754c3c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "font-pairing": {
+    "desc": "精选的标题 + 正文字体搭配，附交互式样本，可用您自己的文字试用。",
+    "srcHash": "459b7d374bbbf0ab3ab6998f91876b83b9f6155f7bd7d0c2412ee17ab8b5ed0b",
+    "srcHashes": {
+      "desc": "459b7d374bbbf0ab3ab6998f91876b83b9f6155f7bd7d0c2412ee17ab8b5ed0b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "font-inspector": {
+    "desc": "实时检查任意字体栈：字号、字重、行高及生成它们的 CSS。",
+    "srcHash": "6a14aa915babb63f55f98c5f48e65e24af9c393f485b360b6c3721f40c26fad7",
+    "srcHashes": {
+      "desc": "6a14aa915babb63f55f98c5f48e65e24af9c393f485b360b6c3721f40c26fad7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "svg-tools": {
+    "desc": "一站式编辑 SVG：重新着色、调整大小，在浅色 / 深色下预览，并下载 SVG 或 PNG。",
+    "srcHash": "fce6ec311d6be1e4bfd2cf62497f45d2c5444fe7cd1e243e2945a3a80b3bf34c",
+    "srcHashes": {
+      "desc": "fce6ec311d6be1e4bfd2cf62497f45d2c5444fe7cd1e243e2945a3a80b3bf34c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "svg-optimizer": {
+    "desc": "精简 SVG——去除注释、元数据和空白——并显示节省的字节数。",
+    "srcHash": "993a3e68f8c00aee39b7a0015519aa36c00a407140e02f5cd1810639950596d9",
+    "srcHashes": {
+      "desc": "993a3e68f8c00aee39b7a0015519aa36c00a407140e02f5cd1810639950596d9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "spacing-calculator": {
+    "desc": "生成一致的间距比例（4pt / 8pt 系统），附间距标记和 CSS 变量。",
+    "srcHash": "aab5e5dc62e353148bb0335a4ea524d8a02504f1ac06668ce7dc2ec4d77668c1",
+    "srcHashes": {
+      "desc": "aab5e5dc62e353148bb0335a4ea524d8a02504f1ac06668ce7dc2ec4d77668c1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "text-shadow-generator": {
+    "desc": "叠加 text-shadow，营造深度、描边和复古效果——实时预览并生成 CSS。",
+    "srcHash": "09cc4cf0a1f43cdcd1eaaca25657b88bd609905521e75059e07da264eccbe62d",
+    "srcHashes": {
+      "desc": "09cc4cf0a1f43cdcd1eaaca25657b88bd609905521e75059e07da264eccbe62d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "glassmorphism-generator": {
+    "desc": "毛玻璃卡片：模糊、透明度、边框和阴影——在渐变背景上预览，复制 CSS。",
+    "srcHash": "2b3b1afc9c272fb324e58431c2783281fe8c208c71664c92b945f2dfb180899b",
+    "srcHashes": {
+      "desc": "2b3b1afc9c272fb324e58431c2783281fe8c208c71664c92b945f2dfb180899b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "neumorphism-generator": {
+    "desc": "根据表面颜色生成柔和 UI 拟态阴影——距离、模糊和强度，附 CSS。",
+    "srcHash": "53d2d182b12045dc94e57889b5aa8db832c8b3cd46dd7d3859c0429ea98dc60b",
+    "srcHashes": {
+      "desc": "53d2d182b12045dc94e57889b5aa8db832c8b3cd46dd7d3859c0429ea98dc60b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "neo-brutalism-generator": {
+    "desc": "粗边框、硬阴影和大胆色彩——设计新粗野主义卡片或按钮并复制 CSS。",
+    "srcHash": "9e26a9b6933cf6aa538b36ad9660964ad7e7643be29f1714a5f65038b56b26ab",
+    "srcHashes": {
+      "desc": "9e26a9b6933cf6aa538b36ad9660964ad7e7643be29f1714a5f65038b56b26ab",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "css-button-generator": {
+    "desc": "设计按钮——内边距、圆角、颜色、阴影和悬停状态——并复制可用于生产的 CSS。",
+    "srcHash": "d87a65e71b0a5985bd7928d3337bed0ba8597377b421a997332785b0be6d2e9c",
+    "srcHashes": {
+      "desc": "d87a65e71b0a5985bd7928d3337bed0ba8597377b421a997332785b0be6d2e9c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "css-blob-generator": {
+    "desc": "根据 border-radius 值生成有机 Blob 形状——随机生成、预览并复制 CSS。",
+    "srcHash": "52419a74e40f697551b4aaa896c29e972070b9b34fdda323d8de4a7d55afcf1d",
+    "srcHashes": {
+      "desc": "52419a74e40f697551b4aaa896c29e972070b9b34fdda323d8de4a7d55afcf1d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "responsive-font-calculator": {
+    "desc": "使用 clamp() 生成流式字号：各视口宽度下的最小 / 最大字号，并显示公式。",
+    "srcHash": "917c0051fdbcadc2a2fed56411abe93deea59e3e6b407faf3fa5fd8e8488f0ae",
+    "srcHashes": {
+      "desc": "917c0051fdbcadc2a2fed56411abe93deea59e3e6b407faf3fa5fd8e8488f0ae",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "invoice-generator": {
+    "desc": "带明细项目、税费和实时总计的可打印发票——可下载为独立 HTML 文档。",
+    "srcHash": "bb1de92566ca7b03ebc5733fbc0e11aa09e5b975af0e63792fd732a7538ac288",
+    "srcHashes": {
+      "desc": "bb1de92566ca7b03ebc5733fbc0e11aa09e5b975af0e63792fd732a7538ac288",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "resume-builder": {
+    "desc": "制作简洁、ATS 友好的简历，并下载为可选取文字的 PDF。",
+    "srcHash": "20832e3bd512138988c5484909463100ce49c609bc6292eff27e09671ac27d50",
+    "srcHashes": {
+      "desc": "20832e3bd512138988c5484909463100ce49c609bc6292eff27e09671ac27d50",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "receipt-generator": {
+    "desc": "简洁的商店风格收据，包含商品、税费和找零——可下载为独立 HTML 文档。",
+    "srcHash": "8277b691952e04c23a61f0da7962bac2ce03236b2f1d6d91e4e6961918173ca3",
+    "srcHashes": {
+      "desc": "8277b691952e04c23a61f0da7962bac2ce03236b2f1d6d91e4e6961918173ca3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "quote-generator": {
+    "desc": "专业报价单，包含项目、有效期和条款——总计实时计算——可下载为独立 HTML 文档。",
+    "srcHash": "56160269fb5489c73fda3c9f8922643bb6734ddba2fabc2055560d2aa1b30547",
+    "srcHashes": {
+      "desc": "56160269fb5489c73fda3c9f8922643bb6734ddba2fabc2055560d2aa1b30547",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "expense-report": {
+    "desc": "根据带日期的明细项目生成费用报销单，包含按类别分组的合计——可下载为独立 HTML 文档。",
+    "srcHash": "5f56c18a15722a1f0498379600b6cd2b8815e2c423f10321c68c30a76cf6a5dd",
+    "srcHashes": {
+      "desc": "5f56c18a15722a1f0498379600b6cd2b8815e2c423f10321c68c30a76cf6a5dd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "packing-slip": {
+    "desc": "包裹装箱单：发件人、收件人、订单号和商品数量——可下载为独立 HTML 文档。",
+    "srcHash": "a598c3ef1b23ffe48025127d81101755a150a5d212863323f6d19eae87c7be45",
+    "srcHashes": {
+      "desc": "a598c3ef1b23ffe48025127d81101755a150a5d212863323f6d19eae87c7be45",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "profit-margin": {
+    "desc": "根据成本和售价计算利润率、加价和利润——双向计算，实时出结果。",
+    "srcHash": "494393fa5267123e0f63f05fd9a626681b08eb6396bce88ac5ab4cb94209ea38",
+    "srcHashes": {
+      "desc": "494393fa5267123e0f63f05fd9a626681b08eb6396bce88ac5ab4cb94209ea38",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "break-even-calculator": {
+    "desc": "覆盖固定成本和变动成本所需的销量与收入——含边际贡献。",
+    "srcHash": "aa66bc13b156cc31609d0d7a3b28683dd6ba4f1bc585004d071b2fe70adb28e6",
+    "srcHashes": {
+      "desc": "aa66bc13b156cc31609d0d7a3b28683dd6ba4f1bc585004d071b2fe70adb28e6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "revenue-calculator": {
+    "desc": "根据单价 × 销量计算收入，并提供按日 / 按月 / 按年预测和增长情况。",
+    "srcHash": "52926be9329d96c67001508e3d26d3e2c9dcc0da30cc12b62abc00a4327f422a",
+    "srcHashes": {
+      "desc": "52926be9329d96c67001508e3d26d3e2c9dcc0da30cc12b62abc00a4327f422a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "commission-calculator": {
+    "desc": "根据销售额计算固定、分级和拆分佣金——每个级别一目了然。",
+    "srcHash": "d1ff62615a4e5468a546ad581aebf7e059323a8616fe8cba79e2de0451ebcc2f",
+    "srcHashes": {
+      "desc": "d1ff62615a4e5468a546ad581aebf7e059323a8616fe8cba79e2de0451ebcc2f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "invoice-hours": {
+    "desc": "将计时会话转换为可计费工时，并按任意时薪计算发票总额。",
+    "srcHash": "532ce2632e7ee0988d751d5044d80b2fcd90698dd38001ec783adba9d0cc4cf9",
+    "srcHashes": {
+      "desc": "532ce2632e7ee0988d751d5044d80b2fcd90698dd38001ec783adba9d0cc4cf9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "purchase-order": {
+    "desc": "采购订单，包含供应商、送货详情、商品和总计——可下载为独立 HTML 文档。",
+    "srcHash": "eae3eec6993ceafcdb08d6c6781d08330d3d3426dd746156d841d75d40040a0b",
+    "srcHashes": {
+      "desc": "eae3eec6993ceafcdb08d6c6781d08330d3d3426dd746156d841d75d40040a0b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "proforma-invoice": {
+    "desc": "用于报价和报关的形式发票——明确标注并非税务发票——可下载为独立 HTML 文档。",
+    "srcHash": "f9369413388c47e6a17bbbe873c490111aeb6b3cfcb758477f34832c368d7d6f",
+    "srcHashes": {
+      "desc": "f9369413388c47e6a17bbbe873c490111aeb6b3cfcb758477f34832c368d7d6f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "credit-note": {
+    "desc": "针对原始发票开具的贷项通知单，包含原因和已贷记总额——可下载为独立 HTML 文档。",
+    "srcHash": "186eb5e6a68a30a70e83ae5ee01427a23f3dd7361b74123c761147d0949bf6f1",
+    "srcHashes": {
+      "desc": "186eb5e6a68a30a70e83ae5ee01427a23f3dd7361b74123c761147d0949bf6f1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "social-image-maker": {
+    "desc": "按任意平台尺寸设计社交图片——背景图片、标题和颜色均在画布上设置。",
+    "srcHash": "f6276625345ccafa0eef7f4ca35ae1967c9876430ba608d064eff8f783fe812c",
+    "srcHashes": {
+      "desc": "f6276625345ccafa0eef7f4ca35ae1967c9876430ba608d064eff8f783fe812c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "profile-picture-maker": {
+    "desc": "将头像裁剪为圆形，添加圆环和背景，导出为方形 PNG。",
+    "srcHash": "12bf4c5cd252a9db98c50f9be5eace202a04c46dd443c60510bef928abbc36ef",
+    "srcHashes": {
+      "desc": "12bf4c5cd252a9db98c50f9be5eace202a04c46dd443c60510bef928abbc36ef",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "social-character-counter": {
+    "desc": "对照 X、Instagram、LinkedIn、TikTok 和 YouTube 的字数限制，实时统计字符数。",
+    "srcHash": "cdb7fc44669358948540c15dd07a776938b41c9962d41fd19b4923c7c44f5ac8",
+    "srcHashes": {
+      "desc": "cdb7fc44669358948540c15dd07a776938b41c9962d41fd19b4923c7c44f5ac8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "caption-formatter": {
+    "desc": "格式化文案：保留换行、整理间距，得到可直接复制的结果。",
+    "srcHash": "abd68ee2795be1748702ba9d4480a08afc22eb9deb580e30647bd1c1c26b6870",
+    "srcHashes": {
+      "desc": "abd68ee2795be1748702ba9d4480a08afc22eb9deb580e30647bd1c1c26b6870",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "hashtag-formatter": {
+    "desc": "清理、去重、排序并统计话题标签——提供 CamelCase 选项以提升无障碍性。",
+    "srcHash": "d14d816f32030396db91c80bbb32bb4a10cf579c4f9757c2f4fccfc4a350d69d",
+    "srcHashes": {
+      "desc": "d14d816f32030396db91c80bbb32bb4a10cf579c4f9757c2f4fccfc4a350d69d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "thread-splitter": {
+    "desc": "将长文本拆分为符合字符限制的编号帖子，按句子断开。",
+    "srcHash": "6ded482d0aa1ac2288a2d92eb3447d69ddb30b91440336c87f0794322b79eeb1",
+    "srcHashes": {
+      "desc": "6ded482d0aa1ac2288a2d92eb3447d69ddb30b91440336c87f0794322b79eeb1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "passphrase-generator": {
+    "desc": "根据真实词表生成易记密码短语，并显示每种设置的熵值。",
+    "srcHash": "b68ecd393acf6f3b478e5dfc36dd4817591d2d5a5402adba90ee13f730fdae36",
+    "srcHashes": {
+      "desc": "b68ecd393acf6f3b478e5dfc36dd4817591d2d5a5402adba90ee13f730fdae36",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pin-generator": {
+    "desc": "生成 4 到 12 位随机 PIN，拒绝 1234 和 1111 这类明显规律。",
+    "srcHash": "5a910914da84b25305f12c16ede8027960b1d6369ca190277133227b6db348cb",
+    "srcHashes": {
+      "desc": "5a910914da84b25305f12c16ede8027960b1d6369ca190277133227b6db348cb",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "jwt-inspect": {
+    "desc": "解码 JWT，审核其声明和过期时间，并验证 HS256 / HS384 / HS512 签名。",
+    "srcHash": "5ee1b59e7f678d9d12c0ec697fda7565971d0db3b57d7aaedb3f505a2df8f680",
+    "srcHashes": {
+      "desc": "5ee1b59e7f678d9d12c0ec697fda7565971d0db3b57d7aaedb3f505a2df8f680",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "audio-inspector": {
+    "desc": "任意音频文件的时长、采样率、声道、峰值、RMS、削波和直流偏移。",
+    "srcHash": "e78215c008e2c77097da91fd69da3ccafedb494b422e563ea55b6fb2ae400af6",
+    "srcHashes": {
+      "desc": "e78215c008e2c77097da91fd69da3ccafedb494b422e563ea55b6fb2ae400af6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "audio-waveform": {
+    "desc": "将音频渲染为自定义颜色的波形图并下载 PNG。",
+    "srcHash": "aeebb0666d68b1d648e360cfa49f1079d0e4c3722690b8b06a636e70135f552b",
+    "srcHashes": {
+      "desc": "aeebb0666d68b1d648e360cfa49f1079d0e4c3722690b8b06a636e70135f552b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "audio-spectrogram": {
+    "desc": "基于真实 FFT 计算的频率随时间变化频谱图——可下载为 PNG。",
+    "srcHash": "3f3d9907ecb3854b4cdfe13c7b3d472da39d26cbaf2be12422a5b25b13acb3a0",
+    "srcHashes": {
+      "desc": "3f3d9907ecb3854b4cdfe13c7b3d472da39d26cbaf2be12422a5b25b13acb3a0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "audio-trimmer": {
+    "desc": "在两个时间戳之间修剪音频，可选淡入淡出，导出为 WAV。",
+    "srcHash": "86686f719ed4425b189168b4307bea5dee5ad7d3fc9ab5c262a598d0559c85db",
+    "srcHashes": {
+      "desc": "86686f719ed4425b189168b4307bea5dee5ad7d3fc9ab5c262a598d0559c85db",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "audio-volume": {
+    "desc": "按百分比或分贝提高或降低音量，可选防削波限制器。",
+    "srcHash": "5e3a1ba134fdc55a5bdeb8273cb967677e7b4beea026c5c7d9f4f388b14c8856",
+    "srcHashes": {
+      "desc": "5e3a1ba134fdc55a5bdeb8273cb967677e7b4beea026c5c7d9f4f388b14c8856",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "audio-fade": {
+    "desc": "在任意音频文件的开头和结尾添加线性、平滑或等功率淡入淡出。",
+    "srcHash": "ca62e99b26545bcefb881833916215b80182870843383f80cf65a2c60ef962f4",
+    "srcHashes": {
+      "desc": "ca62e99b26545bcefb881833916215b80182870843383f80cf65a2c60ef962f4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "audio-speed": {
+    "desc": "将音频变快或变慢——磁带风格，音调随速度变化。",
+    "srcHash": "100835179ae30a9e4c90502a3fbe9ea308cea6f2c4f215241ed1ecd3c9989a91",
+    "srcHashes": {
+      "desc": "100835179ae30a9e4c90502a3fbe9ea308cea6f2c4f215241ed1ecd3c9989a91",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "audio-tempo": {
+    "desc": "在 50% 到 200% 之间改变速度，音调保持完全不变。",
+    "srcHash": "c5b12c1e93329ea95d8d52f657fb0d4ece1e8b88bb0e73fed6538fecf74ff072",
+    "srcHashes": {
+      "desc": "c5b12c1e93329ea95d8d52f657fb0d4ece1e8b88bb0e73fed6538fecf74ff072",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "audio-pitch": {
+    "desc": "上下移调最多一个八度，时长保持不变。",
+    "srcHash": "8c85a442654471a8a80e846e0a6391bd090ea300e7f688ce029bac28002c5e15",
+    "srcHashes": {
+      "desc": "8c85a442654471a8a80e846e0a6391bd090ea300e7f688ce029bac28002c5e15",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "reverse-audio": {
+    "desc": "倒放任何音频——每个采样首尾翻转，导出为 WAV。",
+    "srcHash": "b63704cfc8fe0972324ed8299006ba942fe2aa3cad5263b8574857da926185d2",
+    "srcHashes": {
+      "desc": "b63704cfc8fe0972324ed8299006ba942fe2aa3cad5263b8574857da926185d2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "normalize-audio": {
+    "desc": "峰值或 RMS 标准化到目标电平，让安静的录音与响亮的录音音量一致。",
+    "srcHash": "4a19f13ff044e62f3d857f120e6cc073236598f723bff8054362409239a988b7",
+    "srcHashes": {
+      "desc": "4a19f13ff044e62f3d857f120e6cc073236598f723bff8054362409239a988b7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "remove-silence": {
+    "desc": "自动检测并去除语音中的静音间隙，可设置阈值和填充。",
+    "srcHash": "f4740b0a2af72fe14b1ee7470d790899302bcb35ba8cc655ae58ce0f54e41583",
+    "srcHashes": {
+      "desc": "f4740b0a2af72fe14b1ee7470d790899302bcb35ba8cc655ae58ce0f54e41583",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "stereo-to-mono": {
+    "desc": "将立体声下混为单声道、保留单个声道，或交换左右声道。",
+    "srcHash": "e18659444a961c675f587347ad1c267383685b6efada181a667fbb99298edc93",
+    "srcHashes": {
+      "desc": "e18659444a961c675f587347ad1c267383685b6efada181a667fbb99298edc93",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "audio-converter": {
+    "desc": "解码 MP3、OGG、M4A、FLAC 等，然后以您选择的采样率导出干净的 16 位 WAV。",
+    "srcHash": "b76b172218bc7458a6bcb3c952a730cf3e7740804baaeafe78bd0ed02c204cc2",
+    "srcHashes": {
+      "desc": "b76b172218bc7458a6bcb3c952a730cf3e7740804baaeafe78bd0ed02c204cc2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "audio-joiner": {
+    "desc": "将多个音频文件首尾相接，可选间隙，导出为一个 WAV。",
+    "srcHash": "8753454ea09042bda92bb6eb93003951488d70273415770e96ab90dc55a35662",
+    "srcHashes": {
+      "desc": "8753454ea09042bda92bb6eb93003951488d70273415770e96ab90dc55a35662",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "extract-audio": {
+    "desc": "从 MP4 或 WebM 视频中提取音轨并保存为 WAV。",
+    "srcHash": "27bb02e7b10269a86e60c9f13f34880f3a22bd452dc34180b5b412339eb84cd8",
+    "srcHashes": {
+      "desc": "27bb02e7b10269a86e60c9f13f34880f3a22bd452dc34180b5b412339eb84cd8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "frequency-sweep": {
+    "desc": "20 Hz–20 kHz 扫频，对数或线性，用于测试扬声器、耳机和听力。",
+    "srcHash": "0438652f87bf216b8c876cd76e6875604adaa4c9572614671775e28207d28741",
+    "srcHashes": {
+      "desc": "0438652f87bf216b8c876cd76e6875604adaa4c9572614671775e28207d28741",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "binaural-beats": {
+    "desc": "每只耳朵一个略有不同的音调——实时播放并导出立体声 WAV。",
+    "srcHash": "6c673b8eda35ea8046bf63638300ad9983d61f0779929fb38a050bd348d16728",
+    "srcHashes": {
+      "desc": "6c673b8eda35ea8046bf63638300ad9983d61f0779929fb38a050bd348d16728",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "dtmf-generator": {
+    "desc": "电话键盘双音：点击键盘、播放序列、下载 WAV。",
+    "srcHash": "9ad0044c9a46fd1ce23dab67a2d2a8b7af8eb3609d83dacca2229b4d7df20d37",
+    "srcHashes": {
+      "desc": "9ad0044c9a46fd1ce23dab67a2d2a8b7af8eb3609d83dacca2229b4d7df20d37",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "video-inspector": {
+    "desc": "任意视频文件的时长、尺寸、宽高比和海报帧。",
+    "srcHash": "2ef2e590357a5fd6a4a1f9ad9ad8d63499305f8b6c8e1bf5fe96d5fb10c1b447",
+    "srcHashes": {
+      "desc": "2ef2e590357a5fd6a4a1f9ad9ad8d63499305f8b6c8e1bf5fe96d5fb10c1b447",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "video-frames": {
+    "desc": "每隔 N 秒或均匀提取静帧——保存单张或全部打包为 ZIP。",
+    "srcHash": "7fe50c653de5f9a7591757f34efc288f37f83f4cf6295fd5791c8c84843330db",
+    "srcHashes": {
+      "desc": "7fe50c653de5f9a7591757f34efc288f37f83f4cf6295fd5791c8c84843330db",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "video-to-gif": {
+    "desc": "将最长 12 秒的视频片段转换为动画 GIF，可设置帧率和宽度。",
+    "srcHash": "82d5d4804fc944add74c4b9311cc96699baa890f4609526af03c5287c5990770",
+    "srcHashes": {
+      "desc": "82d5d4804fc944add74c4b9311cc96699baa890f4609526af03c5287c5990770",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "video-trim": {
+    "desc": "删除视频中的一段——实时重新编码并保留音频。",
+    "srcHash": "716c87d26d3a838769ba97bf40c2d36594f810e5a1f4de91b3aa296523a17e5a",
+    "srcHashes": {
+      "desc": "716c87d26d3a838769ba97bf40c2d36594f810e5a1f4de91b3aa296523a17e5a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "video-crop": {
+    "desc": "将视频裁剪为任意区域，附实时预览叠加层，重新编码并保留音频。",
+    "srcHash": "19955a18ab0dac5cf295a8f49d754d581afd59aea59117af95e7670819968579",
+    "srcHashes": {
+      "desc": "19955a18ab0dac5cf295a8f49d754d581afd59aea59117af95e7670819968579",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "video-resize": {
+    "desc": "将视频缩小到 720p、480p 或更小，实时重新编码并保留音频。",
+    "srcHash": "67d5bfed05e5d3f46dd93c1c68a07c62d830f6387cf6a49f91f1eab10a56d579",
+    "srcHashes": {
+      "desc": "67d5bfed05e5d3f46dd93c1c68a07c62d830f6387cf6a49f91f1eab10a56d579",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "video-rotate": {
+    "desc": "将视频旋转 90°、180° 或 270° 并重新编码，保留音频。",
+    "srcHash": "581cb5bfb7e54def1e71ab3750b00d3fbeae6dae70ead4b36017c2ca6a8e95ce",
+    "srcHashes": {
+      "desc": "581cb5bfb7e54def1e71ab3750b00d3fbeae6dae70ead4b36017c2ca6a8e95ce",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "video-compress": {
+    "desc": "以较低的码率和分辨率重新编码以缩小文件，并对比大小。",
+    "srcHash": "d7cb28078f438e437ce9e723b1923afff6a53d8da074ec53d031be653838c617",
+    "srcHashes": {
+      "desc": "d7cb28078f438e437ce9e723b1923afff6a53d8da074ec53d031be653838c617",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "video-speed": {
+    "desc": "将视频加速到 2 倍或减速到一半——音频音调如磁带般变化。",
+    "srcHash": "4122c1c8413230075a168d611d3f4798dfd99c8034c33fbf4c008ea73f335fef",
+    "srcHashes": {
+      "desc": "4122c1c8413230075a168d611d3f4798dfd99c8034c33fbf4c008ea73f335fef",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "mute-video": {
+    "desc": "彻底删除视频的音轨——从结构上静音，而非仅调低音量。",
+    "srcHash": "8eaa5d5d6bbf18558f36e1f997e4d5d81800e79cdc32ef4413750a3708f52043",
+    "srcHashes": {
+      "desc": "8eaa5d5d6bbf18558f36e1f997e4d5d81800e79cdc32ef4413750a3708f52043",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "video-converter": {
+    "desc": "在浏览器支持的情况下将视频重新编码为 MP4，否则为 WebM。",
+    "srcHash": "327c402aa17fcac8ce34f456c7fd6dfcfa8c6b855e13c0da2c455b143848feab",
+    "srcHashes": {
+      "desc": "327c402aa17fcac8ce34f456c7fd6dfcfa8c6b855e13c0da2c455b143848feab",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "screen-recorder": {
+    "desc": "直接在浏览器中录制标签页、窗口或整个屏幕——无需安装。",
+    "srcHash": "8dce397e618394030f1fa4b516851d3cd62fee0cc745366c8c954b8c728ea056",
+    "srcHashes": {
+      "desc": "8dce397e618394030f1fa4b516851d3cd62fee0cc745366c8c954b8c728ea056",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "webcam-recorder": {
+    "desc": "在浏览器中录制网络摄像头和麦克风并下载录像。",
+    "srcHash": "77b9da5ee6a8ee829c5bdf50431b1e693a4e4a2ac6240a9325aa12bb87d2d8c8",
+    "srcHashes": {
+      "desc": "77b9da5ee6a8ee829c5bdf50431b1e693a4e4a2ac6240a9325aa12bb87d2d8c8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "voice-recorder": {
+    "desc": "使用实时电平表录制您的声音并下载——内容始终保留在设备上。",
+    "srcHash": "fe487ec72190e29f9a35625187b6798fd12ea0ebeceaf66d94ce3fc4cc27c1b1",
+    "srcHashes": {
+      "desc": "fe487ec72190e29f9a35625187b6798fd12ea0ebeceaf66d94ce3fc4cc27c1b1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-stamp": {
+    "desc": "在 PDF 上添加自定义文字、页码、页眉、页脚、日期或 Bates 编号。",
+    "srcHash": "ba864bd6fc8d476bfb6ace91842405eeb3c137d1584a1bcffeaf8ecf147af9f5",
+    "srcHashes": {
+      "desc": "ba864bd6fc8d476bfb6ace91842405eeb3c137d1584a1bcffeaf8ecf147af9f5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "pdf-page-size": {
+    "desc": "裁剪、调整大小或为 PDF 页面添加边距——标准尺寸或自定义尺寸。",
+    "srcHash": "4be9fce781e09f02af968630c10eb7232beb97c9fbd0230721c19963b2fc8801",
+    "srcHashes": {
+      "desc": "4be9fce781e09f02af968630c10eb7232beb97c9fbd0230721c19963b2fc8801",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "heic-to-jpg": {
+    "desc": "将 iPhone 的 HEIC 照片批量转换为 JPG 或 PNG。文件始终保留在您的设备上。",
+    "srcHash": "f31a72b913421348f4e66099d4752cd26d5bd6df2c87a9c586c83abf87c46a5a",
+    "srcHashes": {
+      "desc": "f31a72b913421348f4e66099d4752cd26d5bd6df2c87a9c586c83abf87c46a5a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "screenshot-mockup": {
+    "desc": "将截图放入浏览器、macOS、Windows、手机或笔记本电脑样机中。",
+    "srcHash": "49c2ad6003b15c4f49a9e09f34b95be8b8c492f87733644f5080546275ece1cd",
+    "srcHashes": {
+      "desc": "49c2ad6003b15c4f49a9e09f34b95be8b8c492f87733644f5080546275ece1cd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "extract-text": {
+    "desc": "从任意文本中提取 URL、电子邮件、话题标签、提及、数字或电话号码。",
+    "srcHash": "be44a473a4b212d6b4d84a33aaa9e72db18bf57107d3b4dc8fd1a9a07cb7849b",
+    "srcHashes": {
+      "desc": "be44a473a4b212d6b4d84a33aaa9e72db18bf57107d3b4dc8fd1a9a07cb7849b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "http-request-generator": {
+    "desc": "构建 cURL、fetch、Axios 或 HTTPie 请求——或将 cURL 转换回代码。",
+    "srcHash": "6ebd1044bfa1ad9b7215b48534ab326d65a8badf54fd41dbaf9d6e6a06e71503",
+    "srcHashes": {
+      "desc": "6ebd1044bfa1ad9b7215b48534ab326d65a8badf54fd41dbaf9d6e6a06e71503",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "repetition-finder": {
+    "desc": "查找重复的单词和短语（1–4 词 n 元语法），附出现频率。",
+    "srcHash": "d143b0c7b13a1ebb87a62d054de7af21b9b2d511f5dbf5881a38839286824728",
+    "srcHashes": {
+      "desc": "d143b0c7b13a1ebb87a62d054de7af21b9b2d511f5dbf5881a38839286824728",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "timers": {
+    "desc": "秒表、计时器、倒计时和番茄钟——四种计时器合而为一。",
+    "srcHash": "17b299223722537ff1ff45b4af811a893a4f7b1f3f3e799fe83b6e066c62dff4",
+    "srcHashes": {
+      "desc": "17b299223722537ff1ff45b4af811a893a4f7b1f3f3e799fe83b6e066c62dff4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "batch-studio": {
+    "desc": "一次对多个文件运行整套流程——调整大小、压缩、加水印并打包，或一次合并多个 PDF。",
+    "srcHash": "6c57a30a0745c1fc88a3426e212b67869a8fcac64a0994e937794322fe3de5ec",
+    "srcHashes": {
+      "desc": "6c57a30a0745c1fc88a3426e212b67869a8fcac64a0994e937794322fe3de5ec",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  },
+  "marketing-rates": {
+    "desc": "转化率、CTR、CPM、CPC 和 ROAS——选择指标并计算。",
+    "srcHash": "8aa48ade08fbbcc79d2a867fd9eb4128c704ddd692cdd67fe4e36bfd3c208efd",
+    "srcHashes": {
+      "desc": "8aa48ade08fbbcc79d2a867fd9eb4128c704ddd692cdd67fe4e36bfd3c208efd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "您的文件不会离开您的设备。",
+    "engine": "llm-direct"
+  }
+}

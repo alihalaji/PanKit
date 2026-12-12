@@ -47,23 +47,57 @@ function msg(box, kind, text){ box.className="msg "+kind; box.textContent=text; 
 function hideMsg(box){ box.hidden=true; }
 
 
-/* ================= STATE (session only, in memory) ================= */
+/* ================= STATE (saved on this device only) ================= */
+/* Favourites, recents and the theme choice persist in localStorage
+   (slugs/settings only, never file data), following the Résumé Builder's
+   key convention. Every access is wrapped: when storage is unavailable
+   or blocked, an in-memory fallback keeps the app working exactly as
+   before, for this session. */
+var LS_FAVS="toolnest:favs", LS_RECENT="toolnest:recent", LS_THEME="toolnest:theme";
+var __memStore={};
+function storeGet(key){
+  try{ var v=localStorage.getItem(key); if(v!=null) return v; }catch(e){ /* blocked — fall through to memory */ }
+  return Object.prototype.hasOwnProperty.call(__memStore,key) ? __memStore[key] : null;
+}
+function storeSet(key, value){
+  __memStore[key]=value;
+  try{ localStorage.setItem(key, value); }catch(e){ /* blocked/full — memory fallback holds it */ }
+}
+/* Load a stored slug list: corrupt JSON or a non-array yields [], and
+   unknown or alias slugs are dropped (recents render real tools only). */
+function loadSlugs(key){
+  var out=[];
+  try{
+    var parsed=JSON.parse(storeGet(key)||"[]");
+    if(Array.isArray(parsed)) parsed.forEach(function(s){
+      if(typeof s==="string" && TOOLMAP[s] && !TOOLMAP[s].aliasOf && out.indexOf(s)===-1) out.push(s);
+    });
+  }catch(e){ /* corrupted save — start fresh */ }
+  return out;
+}
 var favs = {};
         /* slug -> true */
-var recent = [];
+loadSlugs(LS_FAVS).forEach(function(s){ favs[s]=true; });
+var recent = loadSlugs(LS_RECENT).slice(0,8);
       /* slugs, most recent first */
 var liveFilter = "all";
+function saveFavs(){ storeSet(LS_FAVS, JSON.stringify(Object.keys(favs))); }
+function saveRecent(){ storeSet(LS_RECENT, JSON.stringify(recent)); }
 
 
 /* ================= THEME ================= */
 (function(){
-  var saved=null;
   function apply(dark){ document.documentElement.setAttribute("data-theme", dark?"dark":"light"); }
+  /* A stored choice wins; first visit follows the system. The inline
+     head script in index.html has usually applied this already (no
+     flash of the wrong theme); re-applying the same value is harmless. */
+  var stored=storeGet(LS_THEME);
   var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
-  apply(prefersDark);
+  apply(stored==="dark" ? true : stored==="light" ? false : prefersDark);
   $("#themeToggle").addEventListener("click", function(){
     var cur = document.documentElement.getAttribute("data-theme")==="dark";
-    apply(!cur); toast(!cur ? "Dark mode on" : "Light mode on");
+    apply(!cur); storeSet(LS_THEME, !cur ? "dark" : "light");
+    toast(!cur ? "Dark mode on" : "Light mode on");
   });
 })();
 
@@ -72,7 +106,11 @@ var liveFilter = "all";
 function searchTools(q, limit){
   q=(q||"").trim().toLowerCase(); limit=limit||8;
   var pool=[];
-  TOOLS.forEach(function(t){ pool.push({slug:t.slug, name:locName(t), desc:t.desc, cat:t.cat, live:true, kw:t.kw+" "+t.name}); });
+  /* Card/search descs come from the TM in non-English locales (tmDesc is
+     defined in scale.js, loaded last — guard for the brief window before
+     it exists; the TM re-render in loadTM fixes the transient English). */
+  function cardDesc(t){ return (typeof tmDesc==="function" && tmDesc(t.slug, curLang)) || t.desc; }
+  TOOLS.forEach(function(t){ pool.push({slug:t.slug, name:locName(t), desc:cardDesc(t), cat:t.cat, live:true, kw:t.kw+" "+t.name}); });
   DIRECTORY.forEach(function(d){ if(!TOOLMAP[d[0]]) pool.push({slug:d[0], name:locTitle(d[0]), desc:CATS[d[1][0]]?locCat(d[1][0])+" · "+L("toolsWord"):"", cat:d[1][0]||"utilities", live:false, kw:d[0].replace(/-/g," ")}); });
   if(!q) return pool.filter(function(p){return p.live;}).slice(0,limit);
   var scored=[];
@@ -176,19 +214,20 @@ function toolCard(t){
   var card=el("article","tcard");
   var isFav=!!favs[t.slug];
   card.innerHTML=
-    '<button class="star-btn'+(isFav?" on":"")+'" type="button" aria-label="'+(isFav?"Remove":"Add")+' '+esc(t.name)+' '+(isFav?"from":"to")+' favourites" title="Favourite (this session)">'+starSVG(isFav)+'</button>'+
+    '<button class="star-btn'+(isFav?" on":"")+'" type="button" aria-label="'+(isFav?"Remove":"Add")+' '+esc(nameOverride(t.slug) || t.name)+' '+(isFav?"from":"to")+' favourites" title="Favourite (saved on this device)">'+starSVG(isFav)+'</button>'+
     '<div class="tc-top"><span class="tc-icon" style="background:'+CATS[t.cat].tint+'">'+ICONS[t.icon]+'</span></div>'+
-    '<h3>'+esc(locName(t))+'</h3><p>'+esc(t.desc)+'</p>'+
+    '<h3>'+esc(locName(t))+'</h3><p>'+esc((typeof tmDesc==="function" && tmDesc(t.slug, curLang)) || t.desc)+'</p>'+
     '<div class="tc-foot"><span class="chip live"><span class="dot"></span>'+L("live")+'</span><span class="chip"><span class="cat-dot" style="background:'+CATS[t.cat].color+'"></span>'+esc(locCat(t.cat))+'</span><span class="tc-open">'+esc(L("openTool"))+'</span></div>';
   card.addEventListener("click", function(){ location.hash=toolHash(t.slug); });
-  card.setAttribute("tabindex","0"); card.setAttribute("role","link"); card.setAttribute("aria-label", t.name+" — open tool");
+  card.setAttribute("tabindex","0"); card.setAttribute("role","link"); card.setAttribute("aria-label", (nameOverride(t.slug) || t.name)+" — open tool");
   card.addEventListener("keydown", function(e){ if(e.key==="Enter"){ location.hash=toolHash(t.slug); } });
   $(".star-btn", card).addEventListener("click", function(e){ e.stopPropagation(); toggleFav(t.slug); });
   return card;
 }
 
 function toggleFav(slug){
-  if(favs[slug]){ delete favs[slug]; toast("Removed from favourites"); } else { favs[slug]=true; toast("Added to favourites — kept for this session"); }
+  if(favs[slug]){ delete favs[slug]; toast("Removed from favourites"); } else { favs[slug]=true; toast("Added to favourites — saved on this device"); }
+  saveFavs();
   renderLiveCards(); syncToolFav();
 }
 
@@ -203,7 +242,7 @@ function renderLiveCards(){
   if(empty){
     if(!list.length){
       empty.hidden=false;
-      empty.textContent = liveFilter==="fav" ? "No favorites yet — tap the star on any tool card and it will live here for this session." : "Nothing here yet — tools you open show up here for this session.";
+      empty.textContent = liveFilter==="fav" ? "No favorites yet — tap the star on any tool card and it will live here, saved on this device." : "Nothing here yet — tools you open show up here, saved on this device.";
     } else empty.hidden=true;
   }
 }
@@ -241,7 +280,7 @@ function dirResults(){
     var entry=TOOLMAP[d[0]];
     if(entry && entry.aliasOf) return false; /* aliases route via search, not the directory */
     if(cat && d[1].indexOf(cat)===-1) return false;
-    if(q && d[0].replace(/-/g," ").indexOf(q)===-1 && titleize(d[0]).toLowerCase().indexOf(q)===-1 && locTitle(d[0]).toLowerCase().indexOf(q)===-1) return false;
+    if(q && d[0].replace(/-/g," ").indexOf(q)===-1 && titleize(d[0]).toLowerCase().indexOf(q)===-1 && locTitle(d[0]).toLowerCase().indexOf(q)===-1 && !(entry && entry.name.toLowerCase().indexOf(q)>-1)) return false;
     return true;
   });
 }
@@ -302,7 +341,7 @@ function routeFile(file){
   }
   box.innerHTML='<h4>That’s '+esc(route.label)+': “'+esc(file.name)+'” ('+fmtBytes(file.size)+')</h4><p>Pick a tool — it opens with this file already loaded. Nothing was uploaded; the file stays in this tab.</p>';
   var wrap=el("div","route-tools");
-  route.tools.forEach(function(slug){ var t=TOOLMAP[slug]; if(!t) return; var b=el("button","",""+esc(t.name)); b.type="button"; b.addEventListener("click", function(){ pendingFile={file:file, slug:slug}; location.hash=toolHash(slug); }); wrap.appendChild(b); });
+  route.tools.forEach(function(slug){ var t=TOOLMAP[slug]; if(!t) return; var b=el("button","",""+esc(nameOverride(t.slug) || t.name)); b.type="button"; b.addEventListener("click", function(){ pendingFile={file:file, slug:slug}; location.hash=toolHash(slug); }); wrap.appendChild(b); });
   box.appendChild(wrap);
   box.scrollIntoView({behavior:"smooth", block:"nearest"});
 }
@@ -353,22 +392,56 @@ function openTool(slug){
   if(typeof BUILDERS==="undefined") return; /* builders not loaded yet — scale.js re-routes once they are */
   var res=resolveTool(slug); if(!res){ location.hash=homeHash(); return; }
   var t=res.tool, preset=res.preset;
+  /* Phase 3, option B: the header shows the ALIAS's own name/desc — the
+     strings the static alias page renders (locName + registry desc) —
+     while everything else (currentTool, builder, preset, recent,
+     favourites, related) stays on the surviving workbench. */
+  var aliasEntry=TOOLMAP[slug];
+  var headerTool=(aliasEntry && aliasEntry!==t) ? aliasEntry : t;
+  /* Phase 3, alias-header persistence: applyLocale() (scale.js) re-renders
+     #toolName/#toolDesc from currentTool (the survivor) on language switch,
+     so remember the alias header here; null for a real tool. Set on every
+     openTool call, and only consulted while currentTool is set. */
+  window.__aliasHeader=(headerTool!==t) ? headerTool : null;
   window.__toolPreset=preset||null;
   currentTool=t;
   recent=[t.slug].concat(recent.filter(function(s){ return s!==t.slug; })).slice(0,8);
+  saveRecent();
   renderLiveCards();
   $("#homeView").hidden=true; $("#toolView").hidden=false; var cv0=$("#catView"); if(cv0) cv0.hidden=true; ["#toolsView","#collectionView","#moreView","#howView"].forEach(function(s){ var n=$(s); if(n) n.hidden=true; });
   $("#crumbCat").textContent=locCat(t.cat)+" · "+L("toolsWord");
+  /* HTTP Client special privacy line (Phase 3, fix 2): always visible.
+     The static page carries the special line; the runtime sets it here
+     (applyLocale() writes the normal freeLine) and never hides it.
+     Phase 3 fix round: the privacy line comes from the TM in non-English
+     locales (http-client: the special line). While the TM is still
+     loading, leave the static translated line untouched — never English. */
+  var fl=$("#freeLine");
+  if(fl){
+    fl.style.display="";
+    var flText = (typeof tmPrivacy==="function") ? tmPrivacy(t.slug, curLang) : null;
+    if(flText) fl.textContent = flText;
+    else if(curLang==="en") fl.textContent=(t.slug==="http-client") ? L("freeLineHttp") : L("freeLine");
+  }
   var icon=$("#toolIcon"); icon.style.background=CATS[t.cat].tint; icon.innerHTML=ICONS[t.icon];
-  $("#toolName").textContent=locName(t);
-  $("#toolDesc").textContent=t.desc;
+  /* Names pending: keep the static correct tool name (see scale.js). */
+  if(typeof namesPending!=="function" || !namesPending()) $("#toolName").textContent=locName(headerTool);
+  /* TM desc (alias pages: the resolved real tool's TM desc — the TM has
+     no alias entries). While the TM is still loading, leave the static
+     translated desc untouched — never English. */
+  var oDesc = (typeof tmDesc==="function") ? tmDesc(headerTool.slug, curLang) : null;
+  if(oDesc) $("#toolDesc").textContent=oDesc;
+  else if(curLang==="en") $("#toolDesc").textContent=headerTool.desc;
   syncToolFav();
   var body=$("#toolBody"); body.innerHTML="";
   BUILDERS[t.slug](body, preset);
-  $("#toolSteps").innerHTML=
-    '<div class="step"><b>'+esc(L("step1t"))+'</b><p>Drop a file or type — everything is read locally, in this tab.</p></div>'+
-    '<div class="step"><b>'+esc(L("step2t"))+'</b><p>Results update as you work. No upload wait, no “loading tool…” screen.</p></div>'+
-    '<div class="step"><b>'+esc(L("step3t"))+'</b><p>Take the result with you. Nothing is kept on any server — there isn’t one.</p></div>';
+  /* How-steps via the mapped template (scale.js howState/setToolSteps):
+     no-how tools lose the section, English shows the sub-template or
+     generic steps, non-English shows the TM template steps. While the
+     TM slice is still loading the state is "pending" and the static
+     translated steps stay untouched — never English. */
+  if(typeof setToolSteps==="function" && typeof howState==="function")
+    setToolSteps(howState(t.slug, curLang));
   var rel=$("#relatedCards"); rel.innerHTML="";
   TOOLS.filter(function(x){ return !x.aliasOf && x.slug!==t.slug && (x.cat===t.cat || (DIRMAP[t.slug]||[]).indexOf(x.cat)>-1); })
     .concat(TOOLS.filter(function(x){ return !x.aliasOf && x.slug!==t.slug; }))
@@ -378,7 +451,7 @@ function openTool(slug){
   if(pendingFile && pendingFile.slug===slug){ var pf=pendingFile; pendingFile=null; setTimeout(function(){ if(window.__acceptDropped) window.__acceptDropped(pf.file); }, 50); }
 }
 
-function showHome(){ currentTool=null; window.__acceptDropped=null; $("#toolView").hidden=true; var cv=$("#catView"); if(cv) cv.hidden=true; ["#toolsView","#collectionView","#moreView","#howView"].forEach(function(s){ var n=$(s); if(n) n.hidden=true; }); $("#homeView").hidden=false; }
+function showHome(){ currentTool=null; window.__acceptDropped=null; $("#toolView").hidden=true; var cv=$("#catView"); if(cv) cv.hidden=true; ["#toolsView","#collectionView","#moreView","#howView","#contactView","#privacyView"].forEach(function(s){ var n=$(s); if(n) n.hidden=true; }); $("#homeView").hidden=false; }
 
 function route(){
   var h=location.hash||"#/";
@@ -392,6 +465,8 @@ function route(){
   else if((parts[0]==="favorites" || parts[0]==="recent") && typeof showCollection==="function") showCollection(parts[0]);
   else if(parts[0]==="languages" && typeof showMore==="function") showMore();
   else if(parts[0]==="how" && typeof showHow==="function") showHow();
+  else if(parts[0]==="contact" && typeof showContact==="function") showContact();
+  else if(parts[0]==="privacy" && typeof showPrivacy==="function") showPrivacy();
   else showHome();
   if(typeof updateSEO==="function") updateSEO();
   if(typeof syncNav==="function") syncNav(parts[0]||"discover");
@@ -467,7 +542,7 @@ if(typeof BUILDERS!=="undefined") route();
 /* ================= SCROLL REVEAL + ROUTE TRANSITIONS ================= */
 (function(){
   var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var VIEWS=["#homeView","#toolsView","#collectionView","#moreView","#howView","#toolView","#catView"];
+  var VIEWS=["#homeView","#toolsView","#collectionView","#moreView","#howView","#contactView","#privacyView","#toolView","#catView"];
   function visibleView(){
     for(var i=0;i<VIEWS.length;i++){ var n=$(VIEWS[i]); if(n&&!n.hidden) return n; }
     return null;
@@ -507,6 +582,19 @@ if(typeof BUILDERS!=="undefined") route();
     if(hadController) toast("Toolnest updated — reload for the newest version");
   });
   window.addEventListener("load", function(){
-    navigator.serviceWorker.register("sw.js").catch(function(){ /* offline-capable is best-effort */ });
+    /* Absolute registration (Phase 3, fix 3): a relative "sw.js" resolves
+       against the page URL and 404s on prerendered pages at depth
+       (e.g. /Toolnest/tools/pdf-merge/). The site lives at /Toolnest/ on
+       GitHub Pages and at / on a local root dev server; derive the base
+       from the first path segment so both work. */
+    var seg=(location.pathname||"/").split("/").filter(Boolean);
+    var base=(seg.length && seg[0]==="Toolnest") ? "/Toolnest" : "";
+    navigator.serviceWorker.register(base+"/sw.js").then(function(reg){
+      /* Ask for an update check now instead of waiting for the browser's
+         next navigation check: after a deploy, the new worker installs,
+         skipWaiting + clients.claim activate it, and the toast above
+         prompts the reload that swaps the in-memory runtime. */
+      if(reg && reg.update) reg.update().catch(function(){});
+    }).catch(function(){ /* offline-capable is best-effort */ });
   });
 })();

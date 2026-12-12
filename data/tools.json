@@ -115,7 +115,7 @@
       "name": "Image Compressor",
       "cat": "images",
       "icon": "compress",
-      "desc": "Shrink JPG, PNG and WebP with a quality slider and live before/after sizes.",
+      "desc": "Shrink JPG, PNG and WebP with a quality slider and real-time before/after sizes.",
       "kw": "compress shrink reduce image size jpg png webp"
     },
     {
@@ -123,7 +123,7 @@
       "name": "OCR — Image to Text",
       "cat": "images",
       "icon": "type",
-      "desc": "Extract editable text from images and scanned PDFs, right in your browser. Optional searchable-PDF export.",
+      "desc": "Extract editable text from images and scanned PDFs, directly in your browser. Optional searchable-PDF export.",
       "kw": "ocr scan text image pdf recognise extract searchable"
     },
     {
@@ -219,7 +219,7 @@
       "name": "Regex Tester",
       "cat": "developer",
       "icon": "regex",
-      "desc": "Test regular expressions live with highlighted matches and capture groups.",
+      "desc": "Test regular expressions in real time with highlighted matches and capture groups.",
       "kw": "regex regular expression test match pattern"
     },
     {
@@ -268,7 +268,7 @@
       "name": "Unit Converter",
       "cat": "utilities",
       "icon": "swap",
-      "desc": "Length, weight, temperature, speed, area, volume and data — converted live.",
+      "desc": "Length, weight, temperature, speed, area, volume and data — converted instantly.",
       "kw": "unit converter length weight temperature metric imperial"
     },
     {
@@ -309,7 +309,7 @@
       "name": "Markdown Editor",
       "cat": "text",
       "icon": "edit",
-      "desc": "Write markdown with a live preview, word count and HTML export side by side.",
+      "desc": "Write markdown with a real-time preview, word count and HTML export side by side.",
       "kw": "markdown editor write preview md"
     },
     {
@@ -711,7 +711,7 @@
       "name": "Lowercase Converter",
       "cat": "developer",
       "icon": "type",
-      "desc": "Convert all text to lowercase instantly, with live character count.",
+      "desc": "Convert all text to lowercase instantly, with a real-time character count.",
       "kw": "lowercase convert lower case small letters",
       "aliasOf": "case-converter",
       "preset": {
@@ -723,7 +723,7 @@
       "name": "Uppercase Converter",
       "cat": "developer",
       "icon": "type",
-      "desc": "Convert all text to UPPERCASE instantly, with live character count.",
+      "desc": "Convert all text to UPPERCASE instantly, with a real-time character count.",
       "kw": "uppercase convert upper case capital letters",
       "aliasOf": "case-converter",
       "preset": {
@@ -984,7 +984,7 @@
       "name": "CSV Cleaner",
       "cat": "data",
       "icon": "table",
-      "desc": "Trim cells, drop empty and duplicate rows, normalise headers and fill gaps.",
+      "desc": "Trim cells, remove empty and duplicate rows, normalise headers and fill gaps.",
       "kw": "csv cleaner clean trim dedupe normalize headers"
     },
     {
@@ -1272,7 +1272,7 @@
       "name": "Regex Library",
       "cat": "developer",
       "icon": "regex",
-      "desc": "A searchable library of field-tested regex patterns — email, URLs, dates, IPs and more, ready to copy.",
+      "desc": "A searchable library of regex patterns tested in practice — email, URLs, dates, IPs and more, ready to copy.",
       "kw": "regex library patterns cheatsheet examples email url ipv4"
     },
     {
@@ -1357,7 +1357,7 @@
       "name": "Unix Timestamp",
       "cat": "developer",
       "icon": "clock",
-      "desc": "The current Unix time, live — plus convert any timestamp to every date format.",
+      "desc": "The current Unix time, updated in real time — plus convert any timestamp to every date format.",
       "kw": "unix timestamp epoch current time seconds milliseconds"
     },
     {
@@ -1441,7 +1441,7 @@
       "name": "Browser Info",
       "cat": "developer",
       "icon": "sliders",
-      "desc": "Your browser, screen, window, language, timezone and hardware — live, in one table.",
+      "desc": "Your browser, screen, window, language, timezone and hardware — all current, in one table.",
       "kw": "browser info screen resolution user agent device"
     },
     {
@@ -1797,7 +1797,7 @@
       "name": "HTML Playground",
       "cat": "developer",
       "icon": "edit",
-      "desc": "Write HTML, CSS and JS in one file and preview it live in a sandboxed frame.",
+      "desc": "Write HTML, CSS and JS in one file and preview it in real time in a sandboxed frame.",
       "kw": "html playground editor preview live code"
     },
     {
@@ -2005,7 +2005,7 @@
       "name": "TOTP Generator",
       "cat": "developer",
       "icon": "key",
-      "desc": "Generate live TOTP codes from a Base32 secret, like an authenticator app.",
+      "desc": "Generate current TOTP codes from a Base32 secret, like an authenticator app.",
       "kw": "totp generator 2fa authenticator otp secret"
     },
     {
@@ -2552,7 +2552,7 @@
       "name": "World Clock",
       "cat": "utilities",
       "icon": "clock",
-      "desc": "Live clocks for 23 cities plus your device, updated every second.",
+      "desc": "Real-time clocks for 23 cities plus your device, updated every second.",
       "kw": "world clock time zones now live"
     },
     {
@@ -2608,7 +2608,7 @@
       "name": "Countdown Timer",
       "cat": "utilities",
       "icon": "clock",
-      "desc": "Live countdown to any date and time, down to the second.",
+      "desc": "Real-time countdown to any date and time, down to the second.",
       "kw": "countdown days until event launch",
       "aliasOf": "timers",
       "preset": {
@@ -2768,7 +2768,7 @@
       "name": "Calorie Calculator",
       "cat": "utilities",
       "icon": "check",
-      "desc": "BMR and daily calorie needs by activity level (Mifflin–St Jeor), with cut and gain targets.",
+      "desc": "BMR and daily calorie needs by activity level (Mifflin–St Jeor), with weight-loss and gain targets.",
       "kw": "calories bmr tdee daily needs diet maintenance"
     },
     {
@@ -2800,7 +2800,7 @@
       "name": "Noise Generator",
       "cat": "utilities",
       "icon": "sliders",
-      "desc": "White, pink and brown noise for focus, sleep and masking — generated live with Web Audio.",
+      "desc": "White, pink and brown noise for focus, sleep and masking — generated in real time with Web Audio.",
       "kw": "noise generator white pink brown sleep focus sound"
     },
     {
@@ -2824,7 +2824,7 @@
       "name": "Image Rotate",
       "cat": "images",
       "icon": "resize",
-      "desc": "Rotate by 90° steps or any angle, with flip options and a live preview.",
+      "desc": "Rotate by 90° steps or any angle, with flip options and a real-time preview.",
       "kw": "rotate image turn angle 90 degrees flip",
       "aliasOf": "image-transform",
       "preset": {
@@ -2985,7 +2985,7 @@
       "name": "Add Watermark",
       "cat": "images",
       "icon": "edit",
-      "desc": "Stamp text across an image — corner or tiled — with opacity, size and colour controls.",
+      "desc": "Overlay text across an image — corner or tiled — with opacity, size and colour controls.",
       "kw": "watermark image text stamp copyright protect logo"
     },
     {
@@ -3386,7 +3386,7 @@
       "name": "Phone Mockup Generator",
       "cat": "images",
       "icon": "image",
-      "desc": "Drop a screenshot into a phone frame with a notch — app-store ready.",
+      "desc": "Drag a screenshot into a phone frame with a notch — app-store ready.",
       "kw": "phone mockup iphone android frame device screenshot",
       "aliasOf": "screenshot-mockup",
       "preset": {
@@ -3720,7 +3720,7 @@
       "name": "Webcam Photo Booth",
       "cat": "images",
       "icon": "image",
-      "desc": "Take a photo with your camera right here — filters included, nothing leaves the device.",
+      "desc": "Take a photo with your camera here — filters included, nothing leaves the device.",
       "kw": "webcam photo camera capture selfie booth snapshot"
     },
     {
@@ -3736,7 +3736,7 @@
       "name": "PDF Viewer",
       "cat": "pdf",
       "icon": "pdf",
-      "desc": "Read a PDF right here — rendered page by page with zoom, no upload and no plug-in.",
+      "desc": "Read a PDF here — rendered page by page with zoom, no upload and no plug-in.",
       "kw": "pdf viewer read view render pages"
     },
     {
@@ -3768,7 +3768,7 @@
       "name": "Reorder PDF Pages",
       "cat": "pdf",
       "icon": "swap",
-      "desc": "Move pages up and down until the order is right, then save the rearranged PDF.",
+      "desc": "Move pages up and down until the order is correct, then save the rearranged PDF.",
       "kw": "reorder rearrange pages pdf order move"
     },
     {
@@ -4344,7 +4344,7 @@
       "name": "CSS Box Shadow Generator",
       "cat": "design",
       "icon": "sliders",
-      "desc": "Craft box-shadows with offsets, blur, spread and colour — live preview and CSS.",
+      "desc": "Craft box-shadows with offsets, blur, spread and colour — real-time preview and CSS.",
       "kw": "box shadow generator css shadow drop"
     },
     {
@@ -4360,7 +4360,7 @@
       "name": "Type Scale Calculator",
       "cat": "design",
       "icon": "type",
-      "desc": "A modular type scale from any base size and ratio — with a live specimen and CSS.",
+      "desc": "A modular type scale from any base size and ratio — with an interactive specimen and CSS.",
       "kw": "type scale typography modular scale font sizes ratio"
     },
     {
@@ -4368,7 +4368,7 @@
       "name": "Font Pairing Finder",
       "cat": "design",
       "icon": "type",
-      "desc": "Curated heading + body pairings with a live specimen you can try with your own words.",
+      "desc": "Curated heading + body pairings with an interactive specimen you can try with your own words.",
       "kw": "font pairing typography heading body combinations"
     },
     {
@@ -4376,7 +4376,7 @@
       "name": "Font Inspector",
       "cat": "design",
       "icon": "type",
-      "desc": "Inspect any font stack live: sizes, weights, line-height and the CSS that produces them.",
+      "desc": "Inspect any font stack in real time: sizes, weights, line-height and the CSS that produces them.",
       "kw": "font inspector typography preview weight line height css"
     },
     {
@@ -4420,7 +4420,7 @@
       "name": "Text Shadow Generator",
       "cat": "design",
       "icon": "sliders",
-      "desc": "Layer text-shadows for depth, outline and retro effects — live preview and CSS.",
+      "desc": "Layer text-shadows for depth, outline and retro effects — real-time preview and CSS.",
       "kw": "text shadow generator css typography effect layers"
     },
     {
@@ -4488,7 +4488,7 @@
       "name": "Invoice Generator",
       "cat": "business",
       "icon": "table",
-      "desc": "A printable invoice with line items, tax and live totals — download as a standalone HTML document.",
+      "desc": "A printable invoice with line items, tax and real-time totals — download as a standalone HTML document.",
       "kw": "invoice generator create bill pdf printable freelancer"
     },
     {
@@ -4504,7 +4504,7 @@
       "name": "Receipt Generator",
       "cat": "business",
       "icon": "table",
-      "desc": "A clean shop-style receipt with items, tax and change — download or copy in one click.",
+      "desc": "A clean shop-style receipt with items, tax and change — download as a standalone HTML document.",
       "kw": "receipt generator create printable shop till"
     },
     {
@@ -4512,7 +4512,7 @@
       "name": "Quote Generator",
       "cat": "business",
       "icon": "table",
-      "desc": "A professional quotation with items, validity date and terms — totals calculated live.",
+      "desc": "A professional quotation with items, validity date and terms — totals calculated in real time — download as a standalone HTML document.",
       "kw": "quote quotation generator estimate proposal price"
     },
     {
@@ -4520,7 +4520,7 @@
       "name": "Bill Generator",
       "cat": "business",
       "icon": "table",
-      "desc": "A simple itemised bill with tax and totals, ready to download and send.",
+      "desc": "A simple itemised bill with tax and totals — download as a standalone HTML document.",
       "kw": "bill generator itemised create printable",
       "aliasOf": "invoice-generator",
       "preset": {
@@ -4532,7 +4532,7 @@
       "name": "Expense Report Generator",
       "cat": "business",
       "icon": "table",
-      "desc": "An expense report from dated line items, grouped totals by category included.",
+      "desc": "An expense report from dated line items, grouped totals by category included — download as a standalone HTML document.",
       "kw": "expense report generator claim reimbursement travel"
     },
     {
@@ -4540,7 +4540,7 @@
       "name": "Packing Slip Generator",
       "cat": "business",
       "icon": "table",
-      "desc": "A packing slip for parcels: sender, recipient, order number and item quantities.",
+      "desc": "A packing slip for parcels: sender, recipient, order number and item quantities — download as a standalone HTML document.",
       "kw": "packing slip generator shipping parcel order delivery note"
     },
     {
@@ -4548,7 +4548,7 @@
       "name": "Profit Margin Calculator",
       "cat": "business",
       "icon": "table",
-      "desc": "Margin, markup and profit from cost and price — both directions, live.",
+      "desc": "Margin, markup and profit from cost and price — both directions, in real time.",
       "kw": "profit margin calculator gross margin markup cost price"
     },
     {
@@ -4660,7 +4660,7 @@
       "name": "Purchase Order Generator",
       "cat": "business",
       "icon": "table",
-      "desc": "A purchase order with supplier, delivery details, items and totals.",
+      "desc": "A purchase order with supplier, delivery details, items and totals — download as a standalone HTML document.",
       "kw": "purchase order generator po supplier order form"
     },
     {
@@ -4668,7 +4668,7 @@
       "name": "Proforma Invoice Generator",
       "cat": "business",
       "icon": "table",
-      "desc": "A proforma invoice for quotes and customs — clearly marked not a tax invoice.",
+      "desc": "A proforma invoice for quotes and customs — clearly marked not a tax invoice — download as a standalone HTML document.",
       "kw": "proforma invoice generator customs quote export"
     },
     {
@@ -4676,7 +4676,7 @@
       "name": "Credit Note Generator",
       "cat": "business",
       "icon": "table",
-      "desc": "A credit note against an original invoice, with reason and credited totals.",
+      "desc": "A credit note against an original invoice, with reason and credited totals — download as a standalone HTML document.",
       "kw": "credit note generator refund invoice adjustment"
     },
     {
@@ -4808,7 +4808,7 @@
       "name": "Social Character Counter",
       "cat": "social",
       "icon": "type",
-      "desc": "Live character counts against X, Instagram, LinkedIn, TikTok and YouTube limits.",
+      "desc": "Real-time character counts against X, Instagram, LinkedIn, TikTok and YouTube limits.",
       "kw": "social character counter limit twitter x instagram linkedin"
     },
     {
@@ -4948,7 +4948,7 @@
       "name": "Audio Trimmer",
       "cat": "media",
       "icon": "crop",
-      "desc": "Cut audio between two timestamps, with optional fades, exported as WAV.",
+      "desc": "Trim audio between two timestamps, with optional fades, exported as WAV.",
       "kw": "audio trimmer cut trim mp3 wav clip"
     },
     {
@@ -5012,7 +5012,7 @@
       "name": "Remove Silence",
       "cat": "media",
       "icon": "edit",
-      "desc": "Detect and cut silent gaps from speech automatically, with threshold and padding.",
+      "desc": "Detect and remove silent gaps from speech automatically, with threshold and padding.",
       "kw": "remove silence audio trim pauses speech tighten"
     },
     {
@@ -5060,7 +5060,7 @@
       "name": "Binaural Beats",
       "cat": "media",
       "icon": "sliders",
-      "desc": "Two slightly different tones, one per ear — live playback and stereo WAV export.",
+      "desc": "Two slightly different tones, one per ear — real-time playback and stereo WAV export.",
       "kw": "binaural beats focus sleep meditation frequencies"
     },
     {
@@ -5125,7 +5125,7 @@
       "name": "Video Trimmer",
       "cat": "media",
       "icon": "crop",
-      "desc": "Cut a segment out of a video — re-encoded in real time with its audio kept.",
+      "desc": "Remove a segment from a video — re-encoded in real time with its audio kept.",
       "kw": "video trim cut segment clip editor"
     },
     {
@@ -5133,7 +5133,7 @@
       "name": "Video Crop",
       "cat": "media",
       "icon": "crop",
-      "desc": "Crop a video to any region with a live preview overlay, re-encoded with audio.",
+      "desc": "Crop a video to any region with a real-time preview overlay, re-encoded with audio.",
       "kw": "video crop region area zoom"
     },
     {
@@ -5205,7 +5205,7 @@
       "name": "Voice Recorder",
       "cat": "media",
       "icon": "sliders",
-      "desc": "Record your voice with a live level meter and download it — nothing is uploaded.",
+      "desc": "Record your voice with a real-time level meter and download it — nothing is uploaded.",
       "kw": "voice recorder microphone record audio memo"
     },
     {
@@ -5213,7 +5213,7 @@
       "name": "PDF Stamp",
       "cat": "pdf",
       "icon": "pdf",
-      "desc": "Stamp PDFs with custom text, page numbers, headers, footers, dates or Bates numbers.",
+      "desc": "Add custom text, page numbers, headers, footers, dates or Bates numbers to PDFs.",
       "kw": "pdf stamp watermark page numbers header footer bates date"
     },
     {
@@ -8832,7 +8832,7 @@
     {
       "n": "Phase 5",
       "t": "Utilities",
-      "d": "Converters, money & maths calculators, date & time tools, live timers, QR & barcodes, random generators and sound tools — the complete 91-tool Utilities listing.",
+      "d": "Converters, money & maths calculators, date & time tools, real-time timers, QR & barcodes, random generators and sound tools — the complete 91-tool Utilities listing.",
       "c": "+81 · 301 total",
       "done": true
     },
@@ -8853,7 +8853,7 @@
     {
       "n": "Phase 8",
       "t": "Design, Business, Social",
-      "d": "Design generators (palettes, gradients, shadows, glass / neu / brutalism, buttons, blobs), printable business documents (invoices, quotes, receipts, orders, credit notes) with live totals, marketing calculators, and platform-sized social images plus caption & thread tools.",
+      "d": "Design generators (palettes, gradients, shadows, glass / neu / brutalism, buttons, blobs), printable business documents (invoices, quotes, receipts, orders, credit notes) with real-time totals, marketing calculators, and platform-sized social images plus caption & thread tools.",
       "c": "+55 · 505 total",
       "done": true
     },
@@ -8867,7 +8867,7 @@
     {
       "n": "Phase 10",
       "t": "Scale — this page",
-      "d": "21 languages on top of English: the full interface, category and tool names and search localised in 22 locales (RTL for Arabic & Urdu), a language route for every tool, category and home page, per-page localised titles, descriptions, 22-way hreflang and JSON-LD, and a sitemap generated from the live registry — 375 tools become 12,586 URLs.",
+      "d": "21 languages on top of English: the full interface, category and tool names and search localised in 22 locales (RTL for Arabic & Urdu), a language route for every tool, category and home page, per-page localised titles, descriptions, 22-way hreflang and JSON-LD, and a sitemap generated from the current registry — 375 tools become 12,586 URLs.",
       "c": "12,586 URLs",
       "done": true,
       "now": true

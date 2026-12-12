@@ -2,13 +2,20 @@
    Bump CACHE_VERSION on any deploy that changes the app shell; the
    versioned cache is wiped on activate, so old files can never linger.
    Fetch strategy (the deploy-safety rule):
-   - navigation + .js + .json + .css: NETWORK FIRST, cache as fallback.
-     A push therefore reaches users on their next visit — a stale
-     tools.json or app.js is never served when the network is up.
+   - navigation: NETWORK FIRST, and the response is runtime-cached under
+     its own URL, so a tool page opened once is served from cache when
+     offline. Offline fallback: the requested page if cached, else the
+     precached home shell. A push therefore reaches users on their next
+     visit — a stale tools.json or app.js is never served when the
+     network is up. Only successful same-origin responses are cached;
+     error pages (404 etc.) are never stored.
+   - .js + .json + .css: NETWORK FIRST, cache as fallback.
    - images / fonts / wasm / manifest: stale-while-revalidate.
-   - cross-origin GET (CDN libraries): stale-while-revalidate, so tools
-     keep working offline once loaded. */
-var CACHE_VERSION = "toolnest-v2";
+   - everything else same-origin (vendor libs, fonts, wasm):
+     stale-while-revalidate, so tools keep working offline once loaded.
+     The site makes no third-party requests; cross-origin requests (the
+     HTTP Client tool) are passed through untouched. */
+var CACHE_VERSION = "toolnest-v5";
 var CORE = [
   "./",
   "index.html",
@@ -70,15 +77,42 @@ self.addEventListener("fetch", function (e) {
   var req = e.request;
   if (req.method !== "GET") return;
   var url = new URL(req.url);
-  // Navigations are network-first with the cached shell as offline fallback.
+  // Navigations are network-first; the response is runtime-cached under
+  // its own URL, so a tool page opened once renders offline. Offline
+  // fallback: the requested page if it was opened before, else the
+  // precached home shell (a page never opened has nothing cached yet).
   if (req.mode === "navigate") {
     e.respondWith(
       fetch(req).then(function (res) {
-        var copy = res.clone();
-        caches.open(CACHE_VERSION).then(function (c) { c.put("index.html", copy); });
+        if (res && res.ok) {
+          var resUrl = new URL(res.url, self.location.href);
+          if (resUrl.origin === self.location.origin) {
+            /* Clone synchronously, before the browser starts streaming
+               the document body: a clone() after the body is locked
+               throws and the page would never be cached. */
+            var copy = res.clone();
+            var copy2 = (resUrl.href !== req.url) ? res.clone() : null;
+            caches.open(CACHE_VERSION).then(function (c) {
+              c.put(req, copy);
+              // If the server redirected (e.g. added the trailing slash),
+              // also cache under the final URL — that is the URL the
+              // browser shows and will ask for on a later offline reload.
+              if (copy2) c.put(resUrl.href, copy2);
+            });
+          }
+        }
         return res;
       }).catch(function () {
-        return caches.match("index.html", { ignoreSearch: true });
+        return caches.match(req, { ignoreSearch: true }).then(function (hit) {
+          if (hit) return hit;
+          // Trailing-slash twin: a page cached under /tools/x/ also
+          // answers /tools/x (and vice versa) — the server redirects
+          // between the two when online.
+          var alt = req.url.endsWith("/") ? req.url + "index.html" : req.url + "/";
+          return caches.match(alt, { ignoreSearch: true }).then(function (hit2) {
+            return hit2 || caches.match("index.html", { ignoreSearch: true });
+          });
+        });
       })
     );
     return;
@@ -96,7 +130,7 @@ self.addEventListener("fetch", function (e) {
     );
     return;
   }
-  // Everything else (same-origin media/fonts/wasm + cross-origin CDN libs):
+  // Everything else same-origin (media/fonts/wasm/vendor libs):
   // stale-while-revalidate — instant offline, fresh in the background.
   e.respondWith(
     caches.match(req, { ignoreSearch: true }).then(function (cached) {
