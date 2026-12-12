@@ -171,7 +171,12 @@ try {
 }
 var BASE = manifest.basePath || "";
 var SEO_BASE = manifest.seoBase;
-var htmlFiles = walk(DIR, ".html").filter(function (p) { return rel(p) !== "404.html"; });
+/* Search-engine ownership files (Google Search Console google<hex>.html)
+   are static root files, not pages: exempt from every page gate. */
+var htmlFiles = walk(DIR, ".html").filter(function (p) {
+  var r = rel(p);
+  return r !== "404.html" && !/^google[0-9a-f]+\.html$/.test(r);
+});
 
 /* ---------- G1: page count ---------- */
 (function () {
