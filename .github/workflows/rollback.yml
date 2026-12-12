@@ -1,0 +1,84 @@
+# Toolnest — manual rollback deploy to GitHub Pages.
+#
+# Deploys the files of an arbitrary git ref AS-IS (no build): the ref's
+# tree becomes the published site. Intended for rolling back to the last
+# pre-prerender commit (5eaf8156c1b8deb0556ceb7adb44dbbee006d024) if the
+# generated build misbehaves in production.
+#
+# Two ways to run it:
+#   1. workflow_dispatch with the `ref` input (commit SHA, branch or tag).
+#   2. Push to the `rollback` branch with the target ref in a
+#      `.rollback-ref` file at that branch's root. (The automation that
+#      drives this repo has no workflow-dispatch tool, so the pre-publish
+#      rollback test runs through this trigger; dispatch stays for manual
+#      use in the GitHub UI.)
+#
+# It never triggers on main/staging pushes, and deploy.yml never triggers
+# on the rollback branch. Both workflows share the `pages` concurrency
+# group, so a rollback can never race a normal deploy.
+name: Rollback Pages deploy
+
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: "Git ref (commit SHA, branch or tag) to deploy as-is to GitHub Pages"
+        required: true
+        type: string
+  push:
+    branches: [rollback]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # Push trigger only: the pushed branch carries the target ref.
+      - name: Check out rollback branch
+        if: github.event_name == 'push'
+        uses: actions/checkout@v7
+        with:
+          path: rollback-src
+
+      - name: Resolve target ref
+        id: ref
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            ref="${{ inputs.ref }}"
+          else
+            ref="$(tr -d '[:space:]' < rollback-src/.rollback-ref)"
+          fi
+          if [ -z "$ref" ]; then
+            echo "::error::Empty rollback ref"
+            exit 1
+          fi
+          echo "Rolling back to: $ref"
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
+
+      - name: Check out target ref
+        uses: actions/checkout@v7
+        with:
+          ref: ${{ steps.ref.outputs.ref }}
+          path: site
+
+      - uses: actions/configure-pages@v6
+
+      # Files as-is: the ref's tree is the site (no prerender, no vendor
+      # fetch). upload-pages-artifact excludes .git/.github itself.
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - id: deployment
+        uses: actions/deploy-pages@v5
