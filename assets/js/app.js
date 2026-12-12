@@ -589,6 +589,12 @@ if(typeof BUILDERS!=="undefined") route();
        from the first path segment so both work. */
     var seg=(location.pathname||"/").split("/").filter(Boolean);
     var base=(seg.length && seg[0]==="Toolnest") ? "/Toolnest" : "";
-    navigator.serviceWorker.register(base+"/sw.js").catch(function(){ /* offline-capable is best-effort */ });
+    navigator.serviceWorker.register(base+"/sw.js").then(function(reg){
+      /* Ask for an update check now instead of waiting for the browser's
+         next navigation check: after a deploy, the new worker installs,
+         skipWaiting + clients.claim activate it, and the toast above
+         prompts the reload that swaps the in-memory runtime. */
+      if(reg && reg.update) reg.update().catch(function(){});
+    }).catch(function(){ /* offline-capable is best-effort */ });
   });
 })();
