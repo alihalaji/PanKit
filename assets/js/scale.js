@@ -192,6 +192,45 @@ function loadNames(){
     applyLocale(); updateSEO();
   }).catch(function(){ if(lang === curLang){ __NAMESState = "failed"; __NAMES = null; applyLocale(); updateSEO(); } });
 }
+
+/* Panel titles (post-publish round): same lazy per-language pattern —
+   fetch data/i18n/panels/<lang>.json ({English title: translation}),
+   cache per language, English fetches nothing. panel() (shared.js)
+   stamps each heading with data-panel-title=<English>; while the file
+   is loading the English heading shows (tool panels are built by JS,
+   there is no static translated heading to protect), and on arrival
+   updatePanelTitles() rewrites the live headings in place — no builder
+   re-run, so tool state is never lost. Language switches re-apply
+   from the stamped English original. */
+var __PANELS = null, __PANELSLang = null, __PANELSCache = {}, __PANELSState = "idle";
+function panelTitle(en){
+  if(!en || curLang === "en") return en;
+  if(__PANELS && __PANELSLang === curLang && __PANELS[en]) return __PANELS[en];
+  return en;
+}
+function updatePanelTitles(){
+  document.querySelectorAll("[data-panel-title]").forEach(function(h){
+    h.textContent = panelTitle(h.getAttribute("data-panel-title"));
+  });
+}
+function loadPanels(){
+  if(curLang === "en") return;
+  if(typeof fetch !== "function") return;
+  if(location.protocol === "file:") return;
+  var lang = curLang;
+  if(__PANELSCache[lang]){ __PANELS = __PANELSCache[lang]; __PANELSLang = lang; __PANELSState = "ready"; updatePanelTitles(); return; }
+  if(__PANELSState === "loading" && __PANELSLang === lang) return;
+  __PANELSState = "loading"; __PANELSLang = lang;
+  fetch(tmBasePath() + "/data/i18n/panels/" + lang + ".json").then(function(r){
+    if(!r.ok) throw new Error("Panels HTTP " + r.status);
+    return r.json();
+  }).then(function(data){
+    __PANELSCache[lang] = data;
+    if(lang !== curLang) return;
+    __PANELS = data; __PANELSLang = lang; __PANELSState = "ready";
+    updatePanelTitles();
+  }).catch(function(){ if(lang === curLang){ __PANELSState = "failed"; __PANELS = null; } });
+}
 function tmEntry(slug, lang){
   if(!slug || !__TM || !lang || lang === "en") return null;
   var real = resolveRealTool(slug);
@@ -321,7 +360,7 @@ function updateSEO(){
     title = page.id.charAt(0).toUpperCase() + page.id.slice(1) + " — Toolnest";
     desc = L("lede").replace(/<[^>]+>/g,"").slice(0,300);
   } else {
-    title = "Toolnest — " + REAL_TOOL_COUNT + " " + L("toolsWord") + " · " + loc[2] + " · " + totalURLCount().toLocaleString("en-US") + " URLs";
+    title = "Toolnest — " + REAL_TOOL_COUNT + " " + L("toolsWord") + " · " + loc[2] + " · " + totalURLCount().toLocaleString("en-US") + " " + L("urlsWord");
     desc = L("lede").replace(/<[^>]+>/g,"").slice(0,300);
   }
   /* Names pending on a tool page: the static <title> and JSON-LD already
@@ -420,7 +459,7 @@ function renderLangGrid(){
   LOCALES.forEach(function(l){
     var b = el("button","lang-card"+(l[0]===curLang?" on":"")); b.type = "button";
     b.innerHTML = "<b>"+esc(l[2])+"</b><span>"+esc(l[1])+" · "+esc(l[0].toUpperCase())+"</span>"+
-      '<span class="lc-meta"><span class="chip">'+l[4]+' URLs</span>'+(l[3]==="rtl"?'<span class="chip">RTL</span>':"")+(l[0]===curLang?'<span class="chip live"><span class="dot"></span>'+esc(L("live"))+'</span>':"")+"</span>";
+      '<span class="lc-meta"><span class="chip">'+l[4]+' '+esc(L("urlsWord"))+'</span>'+(l[3]==="rtl"?'<span class="chip">RTL</span>':"")+(l[0]===curLang?'<span class="chip live"><span class="dot"></span>'+esc(L("live"))+'</span>':"")+"</span>";
     b.addEventListener("click", function(){ location.hash = viewHashFor(l[0]); });
     grid.appendChild(b);
   });
@@ -432,6 +471,25 @@ function setText(id, txt){ var n = $(id); if(n) n.textContent = txt; }
 
 function applyLocale(){
   var loc = LANGSET[curLang];
+  /* Generic chrome strings (post-publish round): every element stamped
+     data-i18n / data-i18n-html / data-i18n-aria in index.html takes its
+     text from the I18N dictionary; prerender.js emits the same strings
+     statically, so hydration is invisible and English never overwrites
+     a translated static string. data-i18n-name=<slug> = localized tool
+     name (featured cards); while names load, static text stays. */
+  document.querySelectorAll("[data-i18n]").forEach(function(n){ n.textContent = L(n.getAttribute("data-i18n")); });
+  document.querySelectorAll("[data-i18n-html]").forEach(function(n){ n.innerHTML = L(n.getAttribute("data-i18n-html")); });
+  document.querySelectorAll("[data-i18n-aria]").forEach(function(n){ n.setAttribute("aria-label", L(n.getAttribute("data-i18n-aria"))); });
+  if(typeof namesPending !== "function" || !namesPending()){
+    document.querySelectorAll("[data-i18n-name]").forEach(function(n){
+      var t = TOOLMAP[n.getAttribute("data-i18n-name")]; if(t) n.textContent = locName(t);
+    });
+    document.querySelectorAll("[data-i18n-name-aria]").forEach(function(n){
+      var t = TOOLMAP[n.getAttribute("data-i18n-name-aria")];
+      if(t) n.setAttribute("aria-label", locName(t) + " — " + L("openToolPlain"));
+    });
+  }
+  if(typeof updatePanelTitles === "function") updatePanelTitles();
   document.documentElement.lang = bcp47Lang(curLang);
   document.documentElement.dir = loc[3];
   setText("#brandSub", L("brandSub")); setText("#navLive", L("navLive")); setText("#navCats", L("navCats"));
@@ -504,7 +562,7 @@ function applyLocale(){
   if(currentCat && !$("#catView").hidden) openCat(currentCat);
 }
 
-function setLang(lang){ if(!LANGSET[lang]) lang = "en"; curLang = lang; if(lang !== "en"){ loadTM(); loadNames(); } applyLocale(); updateSEO(); }
+function setLang(lang){ if(!LANGSET[lang]) lang = "en"; curLang = lang; if(lang !== "en"){ loadTM(); loadNames(); loadPanels(); } applyLocale(); updateSEO(); }
 
 
 /* ---------- sitemap explorer + downloads ---------- */
@@ -538,9 +596,9 @@ function renderSM(){
       b.addEventListener("click", function(){ location.hash = h; window.scrollTo(0,0); }); row.appendChild(b); }
     list.appendChild(row);
   });
-  if(!res.length) list.appendChild(el("div","sm-row",'<span style="color:var(--ink2)">No URLs match that filter.</span>'));
+  if(!res.length) list.appendChild(el("div","sm-row",'<span style="color:var(--ink2)">'+esc(L("smNoMatch"))+'</span>'));
   if(res.length > smLimit){
-    var more = el("button","dir-more","Show more — "+(res.length-smLimit).toLocaleString("en-US")+" remaining");
+    var more = el("button","dir-more",L("showMore").replace("{n}",(res.length-smLimit).toLocaleString("en-US")));
     more.type = "button";
     more.addEventListener("click", function(){ smLimit += 200; renderSM(); });
     list.appendChild(more);
@@ -588,9 +646,9 @@ function showPrivacy(){ currentTool=null; currentCat=null; window.__acceptDroppe
 function showCollection(mode){
   currentTool=null; currentCat=null; window.__acceptDropped=null; hideMainViews(); $("#collectionView").hidden=false;
   liveFilter = mode==="recent" ? "recent" : "fav";
-  $("#collectionEyebrow").textContent = mode==="recent" ? "On this device" : "Your tools";
-  $("#collectionTitle").textContent = mode==="recent" ? "Recent." : "Favorites.";
-  $("#collectionDesc").textContent = mode==="recent" ? "The tools you opened most recently, saved on this device." : "The tools you starred, saved on this device.";
+  $("#collectionEyebrow").textContent = L(mode==="recent" ? "collRecentEyebrow" : "collFavEyebrow");
+  $("#collectionTitle").textContent = L(mode==="recent" ? "collRecentTitle" : "collFavTitle");
+  $("#collectionDesc").textContent = L(mode==="recent" ? "collRecentDesc" : "collFavDesc");
   renderLiveCards();
   window.scrollTo(0,0);
 }
@@ -623,14 +681,14 @@ function syncNav(page){
   sml.addEventListener("change", function(){ smLimit = 80; renderSM(); });
   $("#dlSitemap").addEventListener("click", function(){
     var n = totalURLCount().toLocaleString("en-US");
-    toast("Building sitemap.xml — " + n + " URLs…");
-    setTimeout(function(){ downloadText(buildSitemap(), "sitemap.xml", "application/xml;charset=utf-8"); toast("sitemap.xml downloaded — " + n + " URLs"); }, 30);
+    toast(L("buildingSitemap").replace("{n}",n));
+    setTimeout(function(){ downloadText(buildSitemap(), "sitemap.xml", "application/xml;charset=utf-8"); toast(L("sitemapDownloaded").replace("{n}",n)); }, 30);
   });
   $("#dlRobots").addEventListener("click", function(){
     downloadText("User-agent: *\nAllow: /\n\nSitemap: "+SEO_BASE+"/sitemap.xml\n", "robots.txt", "text/plain;charset=utf-8");
-    toast("robots.txt downloaded");
+    toast(L("robotsDownloaded"));
   });
-  $("#cpHreflang").addEventListener("click", function(){ copyText(hreflangTags(), "hreflang tags copied — 22 languages + x-default"); });
+  $("#cpHreflang").addEventListener("click", function(){ copyText(hreflangTags(), L("hreflangCopied")); });
   $("#catBack").addEventListener("click", function(){ location.hash = homeHash(); });
   $all("[data-open-tool]").forEach(function(card){
     function go(){ location.hash = toolHash(card.getAttribute("data-open-tool")); }
@@ -644,5 +702,5 @@ function syncNav(page){
   /* Non-English boot: the hash already carried the locale (the bridge
      seeded it before the app scripts ran), so route() did not go through
      setLang — start the TM + names fetches now. */
-  if(curLang !== "en"){ loadTM(); loadNames(); }
+  if(curLang !== "en"){ loadTM(); loadNames(); loadPanels(); }
 })();

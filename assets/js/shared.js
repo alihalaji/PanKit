@@ -7,7 +7,7 @@
 
 
 /* ================= SHARED BUILDER HELPERS ================= */
-function panel(title){ var p=el("div","panel"); if(title) p.appendChild(el("h3","",esc(title))); return p; }
+function panel(title){ var p=el("div","panel"); if(title){ var h=el("h3","",esc(typeof panelTitle==="function"?panelTitle(title):title)); h.setAttribute("data-panel-title",title); p.appendChild(h); } return p; }
 
 function field(label, control, hint){ var f=el("div","field"); var id="f"+Math.random().toString(36).slice(2,8); var l=el("label","",esc(label)); l.setAttribute("for",id); control.id=id; f.appendChild(l); f.appendChild(control); if(hint) f.appendChild(el("div","hint",esc(hint))); return f; }
 
