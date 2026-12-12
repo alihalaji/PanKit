@@ -18,6 +18,65 @@ on:
 permissions:
   contents: read
   pages: write
-  id-token:parameter name="path">~/workspace/toolnest-split/.github/workflows/deploy.yml</atem:parameter>
-</atem:invoke>
-</atem:function_calls>
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      # Registry consistency first: a broken registry must fail the build
+      # before a single page is generated.
+      - name: Check registry
+        run: node scripts/check-registry.js
+
+      # Tool names: all 559 slugs x 21 languages present, srcHashes
+      # match the English names, Latin rules clean (G13 re-checks the
+      # generated pages).
+      - name: Check tool names
+        run: node scripts/check-names.js
+
+      # Pinned vendor assets + SHA-256 verification. Fails the build if a
+      # hash differs (upstream re-publish) or a download fails.
+      - name: Fetch vendor assets
+        run: node scripts/fetch-vendor.js --out vendor-out
+
+      # Full prerender: 12,586 sitemap URLs + 110 page views = 12,696 pages,
+      # sitemaps, robots.txt, 404.html. Generation itself takes seconds;
+      # the minutes go to download + artifact upload.
+      - name: Prerender
+        run: node scripts/prerender.js --full --out dist --vendor-dir vendor-out
+        env:
+          # GitHub Pages project site: pages live under /Toolnest.
+          PRERENDER_BASE_PATH: /Toolnest
+
+      # Build gates: page count, every sitemap URL has a file, zero
+      # third-party references, JSON-LD parses, hreflang count, alias
+      # canonicals, vendor hashes, local asset refs resolve.
+      - name: Verify build
+        run: node scripts/verify-build.js --dir dist
+
+      - uses: actions/configure-pages@v6
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
