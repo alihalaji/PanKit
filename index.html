@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="Toolnest — 375 free browser tools in 22 languages (English + 21 translations): 12,586 tool, category and home URLs. Images, PDFs, data, code, text, security, audio and video. No sign-up, no upload: everything runs on your device." />
+<meta name="description" content="Toolnest — 375 free browser tools in 22 languages (English + 21 translations): 12,586 tool, category and home URLs. Images, PDFs, data, code, text, security, audio and video. No sign-up. Your files never leave your device." />
 <link rel="icon" href="data:," />
 <meta name="theme-color" content="#ffffff" />
   <link rel="manifest" href="manifest.webmanifest" />
@@ -15,6 +15,13 @@
 
 
 
+  <script>/* Apply the saved theme before first paint (no flash of the wrong
+     theme); first visit follows the system. app.js owns the toggle. */
+  (function(){ try{ var t=localStorage.getItem("toolnest:theme");
+    document.documentElement.setAttribute("data-theme",
+      t==="dark"||t==="light" ? t
+      : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
+  }catch(e){} })();</script>
   <link rel="stylesheet" href="assets/css/main.css" />
 </head>
 <body>
@@ -268,7 +275,7 @@
         <div class="seo-grid">
           <div class="k"><b>574</b><span id="smEn">English URLs — 559 tool pages (375 tools + 184 aliases) + 12 categories + home, contact &amp; privacy</span></div>
           <div class="k"><b>572 × 21</b><span id="smLoc">per language — 559 tool pages + 12 categories + home</span></div>
-          <div class="k"><b>11,760</b><span id="smLocTot">localised URLs across the 21 translations</span></div>
+          <div class="k"><b>12,012</b><span id="smLocTot">localised URLs across the 21 translations</span></div>
           <div class="k"><b>12,586</b><span id="smTot">total URLs in the sitemap below</span></div>
         </div>
         <div class="btn-row">
@@ -276,7 +283,7 @@
           <button class="btn" id="dlRobots" type="button">Download robots.txt</button>
           <button class="btn" id="cpHreflang" type="button">Copy hreflang tags for this page</button>
         </div>
-        <p class="hint" id="smNote" style="margin-top:10px">The sitemap is generated in your browser from the live tool registry — the same 559 slugs (375 tools + 184 aliases), 12 categories and 22 locales the site itself uses. URLs use the live site address https://alihalaji.github.io/Toolnest. Inside this single-page build, each URL resolves through its language route (for example #/es/tool/pdf-merge).</p>
+        <p class="hint" id="smNote" style="margin-top:10px">The sitemap is generated in your browser from the live tool registry — the same 559 slugs (375 tools + 184 aliases), 12 categories and 22 locales the site itself uses. URLs use the live site address https://alihalaji.github.io/Toolnest.</p>
       </div>
       <div class="sm-tools">
         <input type="search" id="smSearch" placeholder="Filter URLs — try “pdf-merge” or “/ja/”…" aria-label="Filter sitemap URLs" />
@@ -297,14 +304,15 @@
         </div>
         <nav class="f-links" aria-label="Footer">
           <a href="#/tools" data-route="tools">All tools</a>
-          <a href="#/how" data-route="how">Privacy</a>
+          <a href="#/privacy" data-route="privacy">Privacy</a>
           <a href="#/languages" data-route="languages">Languages</a>
           <a href="#/how" data-route="how">How it works</a>
+          <a href="#/contact" data-route="contact">Contact</a>
         </nav>
       </div>
       <div class="f-bottom">
         <span>Made with care by Toolnest.</span>
-        <span>Free tools. Nothing leaves your device.</span>
+        <span>Free tools. Your files never leave your device.</span>
       </div>
     </div>
   </footer>
@@ -357,16 +365,54 @@
     <div class="page-head">
       <span class="eyebrow">Private by design</span>
       <h1>How it works.</h1>
-      <p>Your files. Your device. Nobody else’s business. There is no upload endpoint and no account system — every tool runs entirely in this tab, in your browser.</p>
+      <p>Your files. Your device. Nobody else’s business. There is no upload endpoint and no account system — Every tool processes your files in this tab, on your device. The one exception is the HTTP Client, which sends the requests you write.</p>
     </div>
     <div class="how-steps">
       <div class="how-step"><span class="hs-num">01</span><b>Open a tool</b><p>Search, browse a category, or drop a file on the home page and let Toolnest suggest the right tools for it.</p></div>
-      <div class="how-step"><span class="hs-num">02</span><b>Work locally</b><p>Your file is read by your browser and processed on your device. Nothing is sent anywhere — close the tab and it is gone.</p></div>
+      <div class="how-step"><span class="hs-num">02</span><b>Work locally</b><p>Your file is read by your browser and processed on your device. Your files are never sent anywhere — close the tab and they are gone.</p></div>
       <div class="how-step"><span class="hs-num">03</span><b>Take the result</b><p>Copy it or download it. No watermark, no sign-up wall, no copy kept on any server — there isn’t one.</p></div>
     </div>
     <div class="support-band" id="footerPrivacy">
       <h2>Support Toolnest</h2>
-      <p>Toolnest is free, with no accounts and no tracking. Favorites and recents live in memory for this session only. If a tool misbehaves, reopen it and try again — everything runs locally, so a fresh tab is a fresh start.</p>
+      <p>Toolnest is free, with no accounts and no tracking by us. <span class="no-third-party">No third-party requests: libraries and fonts are served from this site.</span> Favorites, recents and your theme choice are saved on this device only. If a tool misbehaves, reopen it and try again — everything runs locally.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ======================= PRIVACY PAGE ======================= -->
+<div id="privacyView" hidden>
+  <div class="wrap page-view">
+    <a class="back-link" href="#/" data-route="discover">← Discover</a>
+    <div class="page-head">
+      <span class="eyebrow">Private by design</span>
+      <h1>Privacy.</h1>
+      <p>Toolnest has no accounts, no tracking by us, and no uploads. Your files stay on your device — with one exception, spelled out below.</p>
+    </div>
+    <div class="how-steps">
+      <div class="how-step"><span class="hs-num">01</span><b>No accounts</b><p>There is nothing to sign up for and no profile to keep. Open a tool and get straight to work.</p></div>
+      <div class="how-step"><span class="hs-num">02</span><b>No uploads</b><p>Your files are read by your browser and processed on your device. They are never sent to a server — there isn’t one.</p></div>
+      <div class="how-step"><span class="hs-num">03</span><b>The one exception</b><p>The HTTP Client sends the requests you write, to the addresses you enter. Everything else stays on your device.</p></div>
+    </div>
+    <div class="support-band">
+      <h2>What stays where</h2>
+      <p><span class="no-third-party">No third-party requests: libraries and fonts are served from this site.</span> Résumé Builder entries are saved in this browser only. Favorites, recents and your theme choice are saved on this device only.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ======================= CONTACT PAGE ======================= -->
+<div id="contactView" hidden>
+  <div class="wrap page-view">
+    <a class="back-link" href="#/" data-route="discover">← Discover</a>
+    <div class="page-head">
+      <span class="eyebrow">Get in touch</span>
+      <h1>Contact.</h1>
+      <p>Toolnest has no support email — the GitHub repository is the contact point.</p>
+    </div>
+    <div class="how-steps">
+      <div class="how-step"><span class="hs-num">01</span><b>Report a bug</b><p>Found something broken? Open an issue on GitHub and describe what happened — which tool, which browser, and what you expected. <a class="txt-link" href="https://github.com/alihalaji/Toolnest/issues" target="_blank" rel="noopener">Open an issue <span aria-hidden="true">↗</span></a></p></div>
+      <div class="how-step"><span class="hs-num">02</span><b>Request a feature</b><p>Have an idea for a tool or an improvement? Open an issue on GitHub and tell us what you’d like to see. <a class="txt-link" href="https://github.com/alihalaji/Toolnest/issues" target="_blank" rel="noopener">Open an issue <span aria-hidden="true">↗</span></a></p></div>
+      <div class="how-step"><span class="hs-num">03</span><b>Browse the code</b><p>Toolnest is open source. The full code, history and issues live on GitHub. <a class="txt-link" href="https://github.com/alihalaji/Toolnest" target="_blank" rel="noopener">github.com/alihalaji/Toolnest <span aria-hidden="true">↗</span></a></p></div>
     </div>
   </div>
 </div>

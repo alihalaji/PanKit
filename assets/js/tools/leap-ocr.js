@@ -1,13 +1,13 @@
 /* Toolnest — OCR — Image & Scanned PDF to Text (+ Searchable PDF)
    One builder: BUILDERS["ocr-text"].
-   Lazy-loads Tesseract.js v5 (WASM) from jsDelivr ONLY on first use of this
-   tool — nothing is fetched at page load and nothing ever leaves the device.
-   The engine's own defaults resolve its worker, WASM core and language data
-   from the same CDN (tesseract.js@5.1.1, tesseract.js-core@5.1.1,
-   @tesseract.js-data/<lang>/4.0.0_best_int). Self-hosting was considered and
-   rejected: the WASM core alone is ~4.7 MB plus a worker and per-language
-   traineddata, which would bloat the repo for no privacy gain — everything
-   already runs 100% client-side.
+   Lazy-loads Tesseract.js v5 (WASM) from this site ONLY on first use of
+   this tool — nothing is fetched at page load and nothing ever leaves
+   the device. The engine, worker, WASM core and language data are all
+   self-hosted (assets/vendor/tesseract.min.js, worker.min.js,
+   tesseract-core.wasm.js/.wasm; assets/ocr/<lang>.traineddata.gz in the
+   _int variant), populated at build time by scripts/fetch-vendor.js.
+   The prototype build hosts eng + ara only; the full build hosts all 31
+   UI languages, so other language codes fail locally until then.
    PDFs are rendered with the project's lazy pdf.js loader (p6LoadPdfJs /
    p7RenderPage) and searchable PDFs are written with pdf-lib, both already
    used elsewhere in the project. Classic script, globals shared.
@@ -15,7 +15,14 @@
 "use strict";
 
 BUILDERS["ocr-text"]=function(root){
-  var TESS_URL="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js";
+  /* Local vendor paths (Phase 3, fix 6). siteBase() lives in
+     tools-shared.js (loaded before this file); the typeof guard keeps
+     the builder from throwing if it is ever loaded standalone. */
+  var _base=(typeof siteBase==="function") ? siteBase() : "";
+  var TESS_URL=_base+"/assets/vendor/tesseract.min.js";
+  var TESS_WORKER=_base+"/assets/vendor/worker.min.js";
+  var TESS_CORE=_base+"/assets/vendor/tesseract-core.wasm.js";
+  var TESS_LANG=_base+"/assets/ocr"; /* worker fetches <langPath>/<lang>.traineddata.gz */
   var LANGS=[
     ["eng","English"],["ara","Arabic — العربية"],["chi_sim","Chinese (Simplified) — 简体中文"],
     ["chi_tra","Chinese (Traditional) — 繁體中文"],["deu","German — Deutsch"],["fra","French — Français"],
@@ -34,7 +41,7 @@ BUILDERS["ocr-text"]=function(root){
   var p=panel("Recognise text from an image or a scanned PDF");
   var fi=fileInput("image/*,.pdf,application/pdf");
   p.appendChild(field("Choose an image (PNG, JPG, WebP) or a scanned PDF", fi));
-  p.appendChild(el("div","hint","Everything runs on your device — the file is never uploaded. The OCR engine (Tesseract.js) is downloaded from a CDN the first time you use this tool, then cached by your browser."));
+  p.appendChild(el("div","hint","Everything runs on your device — the file is never uploaded. The OCR engine (Tesseract.js) is loaded from this site the first time you use this tool, then cached by your browser."));
   var langSel=select(LANGS,"eng");
   p.appendChild(field("Document language", langSel));
   var customLang=textInput("Optional — another Tesseract code, e.g. lat or eng+fra","");
@@ -126,6 +133,9 @@ BUILDERS["ocr-text"]=function(root){
     if(state.worker){ try{ await state.worker.terminate(); }catch(e){} state.worker=null; }
     var T=window.Tesseract;
     var worker=await T.createWorker(lang, T.OEM.LSTM_ONLY, {
+      workerPath: TESS_WORKER,
+      corePath: TESS_CORE,
+      langPath: TESS_LANG,
       logger:function(lg){
         if(state.cancelled) return;
         var frac=0, label=String(lg.status||"");
@@ -303,7 +313,7 @@ BUILDERS["ocr-text"]=function(root){
       if(state.engineState==="failed" || /load|network|fetch|failed to fetch|script failed/i.test(em)){
         msg(m,"err","OCR engine could not be loaded — check your connection and try again.");
       } else if(/language|traineddata|loadLanguage/i.test(em)){
-        msg(m,"err","Could not load the “"+lang+"” language data — check your connection and that the code is a valid Tesseract language (e.g. eng, ara, fra).");
+        msg(m,"err","Could not load the “"+lang+"” language data — it may not be hosted on this site yet (only the interface languages are), or the code may not be a valid Tesseract language (e.g. eng, ara, fra).");
       } else {
         msg(m,"err","OCR failed: "+em);
       }

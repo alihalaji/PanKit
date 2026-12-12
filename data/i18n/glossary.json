@@ -1,0 +1,962 @@
+{
+  "_meta": {
+    "version": 1,
+    "purpose": "Toolnest Phase 3 translation glossary (Option B: one-time machine translation + translation memory). A translation script loads this file mechanically: neverTranslate terms must appear unchanged in every target language; approved[term][lang].text is the fixed translation to use; entries with provisional=true are best-effort and MUST be reviewed by a human before the full run.",
+    "languages": [
+      "ar",
+      "bho",
+      "bn",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "id",
+      "ja",
+      "kn",
+      "ko",
+      "mai",
+      "nl",
+      "pl",
+      "pt",
+      "ru",
+      "ta",
+      "te",
+      "ur",
+      "vi",
+      "zh"
+    ],
+    "note": "Approved values are verbs/nouns in their plain dictionary form (infinitive/imperative as natural per language), not full sentences. Translators may inflect them to fit a sentence."
+  },
+  "neverTranslate": [
+    "AES-256",
+    "AES-256-GCM",
+    "API",
+    "ASCII",
+    "ATS",
+    "AVIF",
+    "BMP",
+    "Base32",
+    "Base64",
+    "CIDR",
+    "CMYK",
+    "CSS",
+    "CSV",
+    "DOCX",
+    "DPI",
+    "EAN-13",
+    "EAN-8",
+    "ECDSA",
+    "EXIF",
+    "FFT",
+    "FLAC",
+    "GCM",
+    "GIF",
+    "GPS",
+    "HEIC",
+    "HEX",
+    "HS256",
+    "HS384",
+    "HS512",
+    "HSL",
+    "HTML",
+    "HTTP",
+    "HTTPS",
+    "ICO",
+    "IEC",
+    "IP",
+    "IPv6",
+    "ISO",
+    "ITF-14",
+    "JPEG",
+    "JPG",
+    "JSON",
+    "JSONPath",
+    "JWK",
+    "JWT",
+    "LaTeX",
+    "M4A",
+    "MD5",
+    "MIME",
+    "MP3",
+    "MP4",
+    "MPG",
+    "Markdown",
+    "OCR",
+    "OGG",
+    "PDF",
+    "PEM",
+    "PNG",
+    "PPI",
+    "PPTX",
+    "QR",
+    "RGB",
+    "RMS",
+    "ROT13",
+    "RSA",
+    "Regex",
+    "SHA-1",
+    "SHA-256",
+    "SHA-384",
+    "SHA-512",
+    "SI",
+    "SQL",
+    "SSH",
+    "SVG",
+    "TOTP",
+    "TSV",
+    "UPC-A",
+    "URL",
+    "UTF-16",
+    "UTF-8",
+    "UUID",
+    "Unicode",
+    "WAV",
+    "WCAG",
+    "WebP",
+    "XML",
+    "XOR",
+    "YAML",
+    "ZIP"
+  ],
+  "neverTranslateNotes": {
+    "AES-256": "Algorithm name — keep exactly, including the hyphen and number.",
+    "AES-256-GCM": "Algorithm name — keep exactly.",
+    "API": "Keep the abbreviation; do not expand or translate it.",
+    "ATS": "Keep the abbreviation (applicant tracking system, as in 'ATS-friendly résumé').",
+    "Base64": "Keep as 'Base64' — never translate as 'base 64' or a local word for 'base'.",
+    "EXIF": "Keep the abbreviation; do not expand or translate it.",
+    "HEIC": "Apple image-format name — keep as-is.",
+    "JSONPath": "Query-language name — keep the exact capitalisation.",
+    "JWT": "Keep the abbreviation; do not expand or translate it.",
+    "LaTeX": "Typesetting-system name — keep the exact capitalisation.",
+    "Markdown": "Format name — keep as-is.",
+    "OCR": "Keep the abbreviation; do not expand or translate it.",
+    "QR": "Keep the abbreviation (as in 'QR code').",
+    "Regex": "Short for 'regular expression' — keep as-is, do not expand.",
+    "ROT13": "Cipher name — keep as-is.",
+    "SHA-256": "Hash-algorithm names (SHA-1/256/384/512) — keep exactly.",
+    "TOTP": "Keep the abbreviation; do not expand or translate it.",
+    "Unicode": "Standard name — keep as-is.",
+    "URL": "Keep the abbreviation; do not expand or translate it.",
+    "UTF-8": "Encoding name — keep exactly, including the hyphen and number.",
+    "WebP": "Google image-format name — keep the capital W and P.",
+    "XOR": "Keep the abbreviation; do not expand to 'exclusive or' or translate it."
+  },
+  "termNotes": {
+    "searchable PDF": "A PDF with a text layer that can be searched — not just 'a PDF you can look at'.",
+    "minify": "Code-formatting sense: shrink code by removing whitespace/comments. NOT general 'make smaller'.",
+    "beautify": "Code-formatting sense: reformat code so it is readable. NOT general 'make pretty'.",
+    "compress": "Shrink a file's size (image, PDF, audio).",
+    "merge": "Combine two or more files/items into one.",
+    "convert": "Change from one format to another.",
+    "extract": "Pull content (text, pages, data) out of a file.",
+    "download": "Save the result to the device.",
+    "file": "A single file on the device.",
+    "image": "A picture/photo (file).",
+    "password": "A secret string used to log in or unlock something.",
+    "live": "Means real time / updating as you work — never the verb 'to live'. Where a description says 'live preview / totals / clocks', translate it as 'real-time'.",
+    "left and right": "Stereo audio channels (left/right speakers) — not directions. As in 'swap left and right' (stereo-to-mono).",
+    "note (musical)": "'Note names' (tone-generator) are musical notes (C, D, E...) — never a written note or memo.",
+    "credit note": "A business document issued against an original invoice to record a credit/refund — not a musical note.",
+    "form fields": "Interactive fields in a PDF form that a user fills in (text boxes, checkboxes) — not a shape or format.",
+    "simplest form": "Mathematical sense: a ratio reduced to its lowest terms (aspect-ratio) — not a questionnaire.",
+    "draw (signature)": "'Draw your signature' means sketch/write your signature by hand (mouse or finger) — not pull or drag.",
+    "tap tempo": "Tap a button in rhythm to set the tempo (metronome) — 'tap' = press briefly.",
+    "tap the pad": "Press the keys on the phone keypad (dtmf-generator) — 'tap' = press briefly.",
+    "audio track": "The audio stream inside a video or audio file — not a path or a song listing.",
+    "masking": "Background sound that covers/masks other sounds to aid focus or sleep (noise-generator) — not a face mask or an image mask.",
+    "stamp": "An imprint/overlay of text on a page or image (PDF Stamp, image-watermark) — not a postage stamp.",
+    "flip": "Mirror/turn over (an image, or the order of lines) — not a somersault.",
+    "crop": "Trim an image, video or page to a selected region — not a harvest.",
+    "bar chart": "A chart drawn with rectangular bars.",
+    "caption bar": "A strip/banner above or below an image holding a caption — 'bar' here is a strip, not a chart.",
+    "render": "Produce/convert into a visible file (markdown to PDF, PDF page to image) — not 'give' or 'perform'.",
+    "match (regex)": "A piece of text that matches a pattern. 'Match loud ones' (normalize-audio) means make the levels equal.",
+    "aspect lock": "Keep the width:height ratio fixed while resizing — 'lock' = fix in place.",
+    "hard shadow": "A strong, sharp-edged shadow — 'hard' is never 'difficult'.",
+    "soft shadow": "A gentle, blurred shadow.",
+    "bold": "Thick/heavy type or borders (design) — not 'brave'.",
+    "pitch": "How high or low a sound is (audio).",
+    "tone": "A sound of a single frequency (audio).",
+    "beat": "A rhythmic pulse (audio/metronome).",
+    "volume": "Loudness of audio.",
+    "channel": "One side of stereo audio (left/right) — not a TV channel.",
+    "waveform": "The visual shape of a sound signal.",
+    "noise": "Steady background sound (white/pink/brown noise) or unwanted sound — not a disturbance.",
+    "specimen": "A sample showing a typeface at various sizes (type-scale, font-pairing) — an interactive sample, not a laboratory sample."
+  },
+  "approved": {
+    "searchable PDF": {
+      "ar": {
+        "text": "PDF قابل للبحث"
+      },
+      "bho": {
+        "text": "खोजे लायक PDF",
+        "provisional": true
+      },
+      "bn": {
+        "text": "অনুসন্ধানযোগ্য PDF"
+      },
+      "de": {
+        "text": "durchsuchbares PDF"
+      },
+      "es": {
+        "text": "PDF con búsqueda"
+      },
+      "fr": {
+        "text": "PDF consultable"
+      },
+      "hi": {
+        "text": "खोजने योग्य PDF"
+      },
+      "id": {
+        "text": "PDF yang dapat dicari"
+      },
+      "ja": {
+        "text": "検索可能なPDF"
+      },
+      "kn": {
+        "text": "ಹುಡುಕಬಹುದಾದ PDF",
+        "provisional": true
+      },
+      "ko": {
+        "text": "검색 가능한 PDF"
+      },
+      "mai": {
+        "text": "खोजबाक योग्य PDF",
+        "provisional": true
+      },
+      "nl": {
+        "text": "doorzoekbare PDF"
+      },
+      "pl": {
+        "text": "PDF z możliwością wyszukiwania"
+      },
+      "pt": {
+        "text": "PDF pesquisável"
+      },
+      "ru": {
+        "text": "PDF с возможностью поиска"
+      },
+      "ta": {
+        "text": "தேடக்கூடிய PDF",
+        "provisional": true
+      },
+      "te": {
+        "text": "శోధించదగిన PDF",
+        "provisional": true
+      },
+      "ur": {
+        "text": "قابلِ تلاش PDF"
+      },
+      "vi": {
+        "text": "PDF có thể tìm kiếm"
+      },
+      "zh": {
+        "text": "可搜索的 PDF"
+      }
+    },
+    "minify": {
+      "ar": {
+        "text": "تصغير",
+        "provisional": true
+      },
+      "bho": {
+        "text": "मिनिफाई करीं",
+        "provisional": true
+      },
+      "bn": {
+        "text": "মিনিফাই",
+        "provisional": true
+      },
+      "de": {
+        "text": "minifizieren"
+      },
+      "es": {
+        "text": "minificar"
+      },
+      "fr": {
+        "text": "minifier"
+      },
+      "hi": {
+        "text": "मिनिफ़ाई करें",
+        "provisional": true
+      },
+      "id": {
+        "text": "minifikasi"
+      },
+      "ja": {
+        "text": "ミニファイする",
+        "provisional": true
+      },
+      "kn": {
+        "text": "ಮಿನಿಫೈ",
+        "provisional": true
+      },
+      "ko": {
+        "text": "미니파이",
+        "provisional": true
+      },
+      "mai": {
+        "text": "मिनिफाई करू",
+        "provisional": true
+      },
+      "nl": {
+        "text": "minimaliseren",
+        "provisional": true
+      },
+      "pl": {
+        "text": "minifikować"
+      },
+      "pt": {
+        "text": "minificar"
+      },
+      "ru": {
+        "text": "минифицировать"
+      },
+      "ta": {
+        "text": "மினிஃபை",
+        "provisional": true
+      },
+      "te": {
+        "text": "మినిఫై",
+        "provisional": true
+      },
+      "ur": {
+        "text": "منی فائی",
+        "provisional": true
+      },
+      "vi": {
+        "text": "rút gọn",
+        "provisional": true
+      },
+      "zh": {
+        "text": "精简",
+        "provisional": true
+      }
+    },
+    "beautify": {
+      "ar": {
+        "text": "تجميل"
+      },
+      "bho": {
+        "text": "सजाईं",
+        "provisional": true
+      },
+      "bn": {
+        "text": "বিউটিফাই",
+        "provisional": true
+      },
+      "de": {
+        "text": "verschönern"
+      },
+      "es": {
+        "text": "embellecer"
+      },
+      "fr": {
+        "text": "embellir"
+      },
+      "hi": {
+        "text": "ब्यूटिफ़ाई करें",
+        "provisional": true
+      },
+      "id": {
+        "text": "percantik",
+        "provisional": true
+      },
+      "ja": {
+        "text": "美化する"
+      },
+      "kn": {
+        "text": "ಬ್ಯೂಟಿಫೈ",
+        "provisional": true
+      },
+      "ko": {
+        "text": "뷰티파이",
+        "provisional": true
+      },
+      "mai": {
+        "text": "सुन्दर बनाउ",
+        "provisional": true
+      },
+      "nl": {
+        "text": "verfraaien",
+        "provisional": true
+      },
+      "pl": {
+        "text": "upiększać"
+      },
+      "pt": {
+        "text": "embelezar"
+      },
+      "ru": {
+        "text": "делать читаемым"
+      },
+      "ta": {
+        "text": "அழகுபடுத்து",
+        "provisional": true
+      },
+      "te": {
+        "text": "బ్యూటిఫై",
+        "provisional": true
+      },
+      "ur": {
+        "text": "خوبصورت بنائیں",
+        "provisional": true
+      },
+      "vi": {
+        "text": "làm đẹp",
+        "provisional": true
+      },
+      "zh": {
+        "text": "美化"
+      }
+    },
+    "compress": {
+      "ar": {
+        "text": "ضغط"
+      },
+      "bho": {
+        "text": "संकुचित करीं",
+        "provisional": true
+      },
+      "bn": {
+        "text": "সংকুচিত করুন"
+      },
+      "de": {
+        "text": "komprimieren"
+      },
+      "es": {
+        "text": "comprimir"
+      },
+      "fr": {
+        "text": "compresser"
+      },
+      "hi": {
+        "text": "संपीड़ित करें"
+      },
+      "id": {
+        "text": "kompres"
+      },
+      "ja": {
+        "text": "圧縮する"
+      },
+      "kn": {
+        "text": "ಕುಗ್ಗಿಸಿ",
+        "provisional": true
+      },
+      "ko": {
+        "text": "압축"
+      },
+      "mai": {
+        "text": "संपीड़ित करू",
+        "provisional": true
+      },
+      "nl": {
+        "text": "comprimeren"
+      },
+      "pl": {
+        "text": "kompresować"
+      },
+      "pt": {
+        "text": "comprimir"
+      },
+      "ru": {
+        "text": "сжимать"
+      },
+      "ta": {
+        "text": "சுருக்கு",
+        "provisional": true
+      },
+      "te": {
+        "text": "కుదించు",
+        "provisional": true
+      },
+      "ur": {
+        "text": "سکیڑیں",
+        "provisional": true
+      },
+      "vi": {
+        "text": "nén"
+      },
+      "zh": {
+        "text": "压缩"
+      }
+    },
+    "merge": {
+      "ar": {
+        "text": "دمج"
+      },
+      "bho": {
+        "text": "मिलाईं",
+        "provisional": true
+      },
+      "bn": {
+        "text": "একত্রিত করুন"
+      },
+      "de": {
+        "text": "zusammenführen"
+      },
+      "es": {
+        "text": "fusionar"
+      },
+      "fr": {
+        "text": "fusionner"
+      },
+      "hi": {
+        "text": "मिलाएं"
+      },
+      "id": {
+        "text": "gabungkan"
+      },
+      "ja": {
+        "text": "結合する"
+      },
+      "kn": {
+        "text": "ವಿಲೀನಗೊಳಿಸಿ"
+      },
+      "ko": {
+        "text": "병합"
+      },
+      "mai": {
+        "text": "मिलाउ",
+        "provisional": true
+      },
+      "nl": {
+        "text": "samenvoegen"
+      },
+      "pl": {
+        "text": "łączyć"
+      },
+      "pt": {
+        "text": "mesclar"
+      },
+      "ru": {
+        "text": "объединять"
+      },
+      "ta": {
+        "text": "இணை",
+        "provisional": true
+      },
+      "te": {
+        "text": "విలీనం చేయి",
+        "provisional": true
+      },
+      "ur": {
+        "text": "ضم کریں"
+      },
+      "vi": {
+        "text": "gộp"
+      },
+      "zh": {
+        "text": "合并"
+      }
+    },
+    "convert": {
+      "ar": {
+        "text": "تحويل"
+      },
+      "bho": {
+        "text": "बदलीं",
+        "provisional": true
+      },
+      "bn": {
+        "text": "রূপান্তর করুন"
+      },
+      "de": {
+        "text": "konvertieren"
+      },
+      "es": {
+        "text": "convertir"
+      },
+      "fr": {
+        "text": "convertir"
+      },
+      "hi": {
+        "text": "रूपांतरित करें"
+      },
+      "id": {
+        "text": "konversi"
+      },
+      "ja": {
+        "text": "変換する"
+      },
+      "kn": {
+        "text": "ಪರಿವರ್ತಿಸಿ"
+      },
+      "ko": {
+        "text": "변환"
+      },
+      "mai": {
+        "text": "बदलू",
+        "provisional": true
+      },
+      "nl": {
+        "text": "converteren"
+      },
+      "pl": {
+        "text": "konwertować"
+      },
+      "pt": {
+        "text": "converter"
+      },
+      "ru": {
+        "text": "конвертировать"
+      },
+      "ta": {
+        "text": "மாற்று",
+        "provisional": true
+      },
+      "te": {
+        "text": "మార్చు",
+        "provisional": true
+      },
+      "ur": {
+        "text": "تبدیل کریں"
+      },
+      "vi": {
+        "text": "chuyển đổi"
+      },
+      "zh": {
+        "text": "转换"
+      }
+    },
+    "extract": {
+      "ar": {
+        "text": "استخراج"
+      },
+      "bho": {
+        "text": "निकालीं",
+        "provisional": true
+      },
+      "bn": {
+        "text": "নিষ্কাশন করুন"
+      },
+      "de": {
+        "text": "extrahieren"
+      },
+      "es": {
+        "text": "extraer"
+      },
+      "fr": {
+        "text": "extraire"
+      },
+      "hi": {
+        "text": "निकालें"
+      },
+      "id": {
+        "text": "ekstrak"
+      },
+      "ja": {
+        "text": "抽出する"
+      },
+      "kn": {
+        "text": "ಹೊರತೆಗೆಯಿರಿ"
+      },
+      "ko": {
+        "text": "추출"
+      },
+      "mai": {
+        "text": "निकालू",
+        "provisional": true
+      },
+      "nl": {
+        "text": "extraheren"
+      },
+      "pl": {
+        "text": "wyodrębniać"
+      },
+      "pt": {
+        "text": "extrair"
+      },
+      "ru": {
+        "text": "извлекать"
+      },
+      "ta": {
+        "text": "எடு",
+        "provisional": true
+      },
+      "te": {
+        "text": "సంగ్రహించు",
+        "provisional": true
+      },
+      "ur": {
+        "text": "نکالیں"
+      },
+      "vi": {
+        "text": "trích xuất"
+      },
+      "zh": {
+        "text": "提取"
+      }
+    },
+    "download": {
+      "ar": {
+        "text": "تنزيل"
+      },
+      "bho": {
+        "text": "डाउनलोड करीं",
+        "provisional": true
+      },
+      "bn": {
+        "text": "ডাউনলোড করুন"
+      },
+      "de": {
+        "text": "herunterladen"
+      },
+      "es": {
+        "text": "descargar"
+      },
+      "fr": {
+        "text": "télécharger"
+      },
+      "hi": {
+        "text": "डाउनलोड करें"
+      },
+      "id": {
+        "text": "unduh"
+      },
+      "ja": {
+        "text": "ダウンロードする"
+      },
+      "kn": {
+        "text": "ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ"
+      },
+      "ko": {
+        "text": "다운로드"
+      },
+      "mai": {
+        "text": "डाउनलोड करू",
+        "provisional": true
+      },
+      "nl": {
+        "text": "downloaden"
+      },
+      "pl": {
+        "text": "pobrać"
+      },
+      "pt": {
+        "text": "baixar"
+      },
+      "ru": {
+        "text": "скачивать"
+      },
+      "ta": {
+        "text": "பதிவிறக்கு"
+      },
+      "te": {
+        "text": "డౌన్‌లోడ్ చేయి"
+      },
+      "ur": {
+        "text": "ڈاؤن لوڈ کریں"
+      },
+      "vi": {
+        "text": "tải xuống"
+      },
+      "zh": {
+        "text": "下载"
+      }
+    },
+    "file": {
+      "ar": {
+        "text": "ملف"
+      },
+      "bho": {
+        "text": "फाइल",
+        "provisional": true
+      },
+      "bn": {
+        "text": "ফাইল"
+      },
+      "de": {
+        "text": "Datei"
+      },
+      "es": {
+        "text": "archivo"
+      },
+      "fr": {
+        "text": "fichier"
+      },
+      "hi": {
+        "text": "फ़ाइल"
+      },
+      "id": {
+        "text": "berkas"
+      },
+      "ja": {
+        "text": "ファイル"
+      },
+      "kn": {
+        "text": "ಫೈಲ್"
+      },
+      "ko": {
+        "text": "파일"
+      },
+      "mai": {
+        "text": "फाइल",
+        "provisional": true
+      },
+      "nl": {
+        "text": "bestand"
+      },
+      "pl": {
+        "text": "plik"
+      },
+      "pt": {
+        "text": "arquivo"
+      },
+      "ru": {
+        "text": "файл"
+      },
+      "ta": {
+        "text": "கோப்பு"
+      },
+      "te": {
+        "text": "ఫైల్"
+      },
+      "ur": {
+        "text": "فائل"
+      },
+      "vi": {
+        "text": "tệp"
+      },
+      "zh": {
+        "text": "文件"
+      }
+    },
+    "image": {
+      "ar": {
+        "text": "صورة"
+      },
+      "bho": {
+        "text": "तस्वीर",
+        "provisional": true
+      },
+      "bn": {
+        "text": "ছবি"
+      },
+      "de": {
+        "text": "Bild"
+      },
+      "es": {
+        "text": "imagen"
+      },
+      "fr": {
+        "text": "image"
+      },
+      "hi": {
+        "text": "छवि"
+      },
+      "id": {
+        "text": "gambar"
+      },
+      "ja": {
+        "text": "画像"
+      },
+      "kn": {
+        "text": "ಚಿತ್ರ"
+      },
+      "ko": {
+        "text": "이미지"
+      },
+      "mai": {
+        "text": "तस्वीर",
+        "provisional": true
+      },
+      "nl": {
+        "text": "afbeelding"
+      },
+      "pl": {
+        "text": "obraz"
+      },
+      "pt": {
+        "text": "imagem"
+      },
+      "ru": {
+        "text": "изображение"
+      },
+      "ta": {
+        "text": "படம்"
+      },
+      "te": {
+        "text": "చిత్రం"
+      },
+      "ur": {
+        "text": "تصویر"
+      },
+      "vi": {
+        "text": "hình ảnh"
+      },
+      "zh": {
+        "text": "图片"
+      }
+    },
+    "password": {
+      "ar": {
+        "text": "كلمة المرور"
+      },
+      "bho": {
+        "text": "पासवर्ड",
+        "provisional": true
+      },
+      "bn": {
+        "text": "পাসওয়ার্ড"
+      },
+      "de": {
+        "text": "Passwort"
+      },
+      "es": {
+        "text": "contraseña"
+      },
+      "fr": {
+        "text": "mot de passe"
+      },
+      "hi": {
+        "text": "पासवर्ड"
+      },
+      "id": {
+        "text": "kata sandi"
+      },
+      "ja": {
+        "text": "パスワード"
+      },
+      "kn": {
+        "text": "ಪಾಸ್‌ವರ್ಡ್"
+      },
+      "ko": {
+        "text": "비밀번호"
+      },
+      "mai": {
+        "text": "पासवर्ड",
+        "provisional": true
+      },
+      "nl": {
+        "text": "wachtwoord"
+      },
+      "pl": {
+        "text": "hasło"
+      },
+      "pt": {
+        "text": "senha"
+      },
+      "ru": {
+        "text": "пароль"
+      },
+      "ta": {
+        "text": "கடவுச்சொல்"
+      },
+      "te": {
+        "text": "పాస్‌వర్డ్"
+      },
+      "ur": {
+        "text": "پاس ورڈ"
+      },
+      "vi": {
+        "text": "mật khẩu"
+      },
+      "zh": {
+        "text": "密码"
+      }
+    }
+  }
+}

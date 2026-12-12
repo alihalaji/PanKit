@@ -4,8 +4,7 @@
    never on page load. The library is self-hosted at
    assets/vendor/heic2any.min.js (heic2any 0.0.4, MIT; bundles libheif,
    LGPLv3 — file is unmodified from the npm package), so the tool works
-   offline; the jsDelivr CDN is kept only as a fallback if the local file
-   is ever missing. No uploads, no other network calls.
+   offline. No uploads, no other network calls.
    Classic script; globals (el, panel, field, select, range, fileInput, btn,
    btnRow, msgBox, msg, hideMsg, toast, download, fmtBytes, esc, libGuard,
    BUILDERS) are shared with the rest of the app.
@@ -14,7 +13,6 @@
 
 BUILDERS["heic-to-jpg"]=function(root){
   var HEIC_LOCAL="assets/vendor/heic2any.min.js";
-  var HEIC_CDN="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js";
   var heicLoad=null; /* cached Promise<true> — one load, ever */
 
   function loadScript(src){
@@ -30,8 +28,8 @@ BUILDERS["heic-to-jpg"]=function(root){
   function loadHeic2any(){
     if(typeof window.heic2any!=="undefined") return Promise.resolve(true);
     if(heicLoad) return heicLoad;
-    /* Self-hosted first (works offline); CDN only as a fallback. */
-    heicLoad=loadScript(HEIC_LOCAL).catch(function(){ return loadScript(HEIC_CDN); }).then(function(){
+    /* Self-hosted (works offline); no third-party fallback. */
+    heicLoad=loadScript(HEIC_LOCAL).then(function(){
       if(typeof window.heic2any==="undefined") throw new Error("heic2any missing after load");
       return true;
     });

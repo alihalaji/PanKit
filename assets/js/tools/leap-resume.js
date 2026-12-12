@@ -301,6 +301,8 @@ BUILDERS["resume-builder"]=function(root){
   previewPanel.appendChild(previewEl);
   var savedNote=el("div","hint",""); savedNote.style.marginTop="10px";
   var m=msgBox();
+  var autosaveNote=el("div","hint","Your entries are saved in this browser only (local storage). Use 'Clear all' to erase them.");
+  formPanel.appendChild(autosaveNote);
 
   function bindInput(input, get, set){
     input.value=get()||"";

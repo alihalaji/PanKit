@@ -12,7 +12,7 @@ The catalogue used to list 547 separate tools; many were one-button variants of 
 
 Open `index.html` in any modern browser and start typing what you need to do — "compress image", "merge PDFs", "format JSON" — or press Cmd/Ctrl+K to search all 375 tools.
 
-You can also drop a file anywhere on the page. Toolnest looks at the file and points you to the tools that work with it. Your files stay on your device the whole time; nothing is sent anywhere.
+You can also drop a file anywhere on the page. Toolnest looks at the file and points you to the tools that work with it. Your files stay on your device the whole time; nothing you process is sent anywhere.
 
 ## What you can do here
 
@@ -29,7 +29,7 @@ There is a full directory of all 375 tools on the All tools page, grouped into 1
 
 - Your files never leave your device.
 - There is no account to create and nothing to install.
-- Favourites and recent tools are kept only in your browser session.
+- Favourites, recent tools and your theme choice are saved on this device only.
 - Most of it works offline once the page has loaded.
 
 ## Languages
@@ -51,9 +51,10 @@ then open <http://localhost:8000>.
 To put it online with GitHub Pages:
 
 1. Go to Settings → Pages in this repository.
-2. Under "Build and deployment", choose **Deploy from a branch**.
-3. Pick branch `main` and folder `/ (root)`.
-4. Save — your site will be live at `https://<your-username>.github.io/Toolnest/` within a minute or two.
+2. Under "Build and deployment", choose **GitHub Actions** as the source.
+3. Push to `main` (or `staging`) — the deploy workflow prerenders the
+   full site, verifies it, and publishes it.
+4. The site is live at <https://alihalaji.github.io/Toolnest/>.
 
 ## Project layout
 
@@ -76,10 +77,10 @@ data/
   i18n/<code>.json    One file per language: UI strings, category names, words.
 ```
 
-The files under `data/` are the canonical data: the JavaScript data files carry the same values so the app loads synchronously, with no fetch and no build step. A few tools load libraries from a CDN (PDF, ZIP, QR and barcode tools) — those need an internet connection to run, the rest work offline once the page has loaded.
+The files under `data/` are the canonical data: the JavaScript data files carry the same values so the app loads synchronously, with no fetch and no build step. No third-party requests: libraries and fonts are served from this site. The heavier engines (PDF.js for PDF text extraction, Tesseract.js for OCR) load from this site on first use and are then cached by your browser, so the tools keep working offline once loaded.
 
 ## A few honest notes
 
-A couple of tools have limits, and they say so inside the tool itself — for example, PDF to Text reads the text layer of a PDF, so a scanned page may come back partial, and business documents download as a page you can print to PDF from your browser.
+A couple of tools have limits, and they say so inside the tool itself — for example, PDF to Text reads the text layer of a PDF, so a scanned page may come back partial, and business documents download as a page you can print to PDF from your browser. Encrypt Text is simple XOR + Base64 obfuscation, not real encryption; audio exports are WAV only; and video re-encoding happens in real time, so converting takes as long as the video itself.
 
 If something does not work the way you expect, open an issue here and describe what you tried — what file, what tool, and what happened.

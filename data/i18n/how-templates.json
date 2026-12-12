@@ -1,0 +1,229 @@
+{
+  "_meta": {
+    "version": 3,
+    "purpose": "Toolnest Phase 3 'How to use' templates — one per category, 3 short imperative steps each, in English (source). Each template's wording fits its category's input type (see inputType). The translation run translates these templates once per language; the pilot then reviews them. The shared privacy line is used on every tool page EXCEPT the HTTP Client (developer category), which uses privacyHttpClient instead. No template step claims that nothing is uploaded — that wording must never appear on the HTTP Client page. Version 2 (2026-12-12 how-fix): subTemplates added — input/output-type templates for the 78 tools whose category template was wrong (see data/i18n/how-mapping.json). Tools mapped to \"no-how\" render no How section at all. Version 3 (2026-12-12 how-fix refinement): \"take-photo\" sub-template added (webcam-photo only) and \"record\" step 2 changed to \"Start recording, then stop it.\" (voice/webcam/screen recorders); \"generate-from-content\" sub-template added for the 4 content-input generators (qr-generator, barcode-generator, placeholder-image, og-image-maker), while the 9 no-input generators keep \"generate-from-options\" unchanged.",
+    "languages": [
+      "ar",
+      "bho",
+      "bn",
+      "de",
+      "es",
+      "fr",
+      "hi",
+      "id",
+      "ja",
+      "kn",
+      "ko",
+      "mai",
+      "nl",
+      "pl",
+      "pt",
+      "ru",
+      "ta",
+      "te",
+      "ur",
+      "vi",
+      "zh"
+    ]
+  },
+  "shared": {
+    "privacy": "Your files never leave your device.",
+    "privacyHttpClient": "Your files stay on your device. This tool sends the requests you write."
+  },
+  "categories": {
+    "business": {
+      "inputType": "Form fields in, document out (invoice, receipt, quote, résumé, calculators with real-time totals).",
+      "steps": [
+        "Fill in the details.",
+        "Check the real-time totals and preview.",
+        "Download your document."
+      ]
+    },
+    "data": {
+      "inputType": "Data in (paste text or drop a CSV/JSON file), data out (cleaned, converted or analysed).",
+      "steps": [
+        "Paste your data, or drag a file here — or choose one.",
+        "Choose the operation and options.",
+        "Copy or download the result."
+      ]
+    },
+    "design": {
+      "inputType": "Pick/adjust values (colour, size, shape) with a real-time preview; copy CSS or download an image.",
+      "steps": [
+        "Pick a colour or a value.",
+        "Adjust the controls and preview it in real time.",
+        "Copy the CSS or download the image."
+      ]
+    },
+    "developer": {
+      "inputType": "Code or text in, code or text out (format, convert, encode, generate). Also includes the HTTP Client, which sends requests — it uses the special privacy line, never the standard one.",
+      "steps": [
+        "Paste your code or text.",
+        "Pick the format and adjust the options.",
+        "Copy or download the result."
+      ]
+    },
+    "files": {
+      "inputType": "Files in, files out (zip, encrypt, inspect, compare, rename).",
+      "steps": [
+        "Drag your files here, or choose a file.",
+        "Choose what to do with them.",
+        "Download the result."
+      ]
+    },
+    "images": {
+      "inputType": "Image file in, image file out (compress, convert, crop, resize, edit, OCR).",
+      "steps": [
+        "Drag your image here, or choose a file.",
+        "Adjust the settings and preview the result.",
+        "Download the finished image."
+      ]
+    },
+    "media": {
+      "inputType": "Audio or video file in, media out (trimmed/converted audio or video, exported as WAV/MP4/GIF/PNG).",
+      "steps": [
+        "Drag your audio or video file here, or choose a file.",
+        "Trim it or adjust the settings.",
+        "Export and download the result."
+      ]
+    },
+    "pdf": {
+      "inputType": "PDF file in, PDF file out (merge, split, compress, edit, extract, convert).",
+      "steps": [
+        "Drag your PDF here, or choose a file.",
+        "Choose the pages and options.",
+        "Download the finished PDF."
+      ]
+    },
+    "security": {
+      "inputType": "Mixed: generators produce a value (password, passphrase, PIN, token); inspectors take a token or a photo (JWT, EXIF) and report or clean it.",
+      "steps": [
+        "Set your options — or paste a value to inspect.",
+        "Generate it, or check it right here.",
+        "Copy the value, or download the cleaned file."
+      ]
+    },
+    "social": {
+      "inputType": "Photo and text in, platform-sized image out (post, story, banner, thumbnail, profile picture).",
+      "steps": [
+        "Drag your photo here, or choose a file, and add your headline.",
+        "Pick the platform and size.",
+        "Download the finished image."
+      ]
+    },
+    "text": {
+      "inputType": "Text in, text out (count, clean, convert, sort, extract, format).",
+      "steps": [
+        "Paste your text.",
+        "Choose the operation.",
+        "Copy the result."
+      ]
+    },
+    "utilities": {
+      "inputType": "Mixed, mostly value in / value out: calculators and unit converters dominate (enter a number, get an answer), plus small generators (QR, barcode, random) and timers.",
+      "steps": [
+        "Enter your value.",
+        "Adjust the units or options.",
+        "Read the answer — or copy and download it."
+      ]
+    }
+  },
+  "subTemplates": {
+    "text-in-text-out": {
+      "inputType": "Text in, text out (count/format/split social text).",
+      "steps": [
+        "Paste your text.",
+        "Choose the options.",
+        "Copy the result."
+      ]
+    },
+    "file-in-text-out": {
+      "inputType": "File in, text or data out (OCR, extract text, hash, metadata, counts).",
+      "steps": [
+        "Drag your file here, or choose a file.",
+        "Choose the options.",
+        "Copy the result or download it."
+      ]
+    },
+    "inspect-analyze": {
+      "inputType": "File in, information out (structure, fonts, sizes, compare, inspect). Nothing to download.",
+      "steps": [
+        "Drag your file here, or choose a file.",
+        "Wait for the analysis.",
+        "Read the results."
+      ]
+    },
+    "generate-from-options": {
+      "inputType": "Options in, generated result out — no-input generators only (patterns, gradients, noise textures, tones, noise, frequency sweeps, binaural beats, DTMF, placeholder text). Content-input generators (QR, barcode, placeholder image, OG image) use generate-from-content.",
+      "steps": [
+        "Set the options.",
+        "Generate it and preview the result.",
+        "Copy it or download it."
+      ]
+    },
+    "generate-from-content": {
+      "inputType": "Content input + options in, generated result out (QR code, barcode, placeholder image, OG image).",
+      "steps": [
+        "Enter your content and set the options.",
+        "Generate it and preview the result.",
+        "Copy it or download it."
+      ]
+    },
+    "record": {
+      "inputType": "Microphone/camera/screen capture in, recording out (voice, webcam and screen recorders; webcam-photo uses take-photo).",
+      "steps": [
+        "Allow access when your browser asks.",
+        "Start recording, then stop it.",
+        "Download the result."
+      ]
+    },
+    "take-photo": {
+      "inputType": "Webcam capture in, photo out (webcam-photo only).",
+      "steps": [
+        "Allow access when your browser asks.",
+        "Take the photo.",
+        "Download the image."
+      ]
+    },
+    "calculator": {
+      "inputType": "Values in, calculated result out (margins, break-even, rates).",
+      "steps": [
+        "Enter your values.",
+        "Check the real-time totals.",
+        "Read the result."
+      ]
+    },
+    "convert-to-pdf": {
+      "inputType": "Content or file in, PDF out (text/markdown/HTML/DOCX/PPTX/images to PDF).",
+      "steps": [
+        "Add your content, or drag your file here.",
+        "Choose the options.",
+        "Download the PDF."
+      ]
+    },
+    "file-in-file-out": {
+      "inputType": "File(s) in, file out, where the category template named the wrong file type (PDF to images, frames, batch recipes).",
+      "steps": [
+        "Drag your files here, or choose a file.",
+        "Choose the options.",
+        "Download the result."
+      ]
+    },
+    "scan": {
+      "inputType": "Camera or image in, decoded text out (QR scanner).",
+      "steps": [
+        "Allow camera access, or drag an image here.",
+        "Wait for the code to be decoded.",
+        "Copy the decoded text."
+      ]
+    },
+    "text-in-image-out": {
+      "inputType": "Code or text in, image out (code screenshot).",
+      "steps": [
+        "Paste your code or text.",
+        "Style it and preview the result.",
+        "Download the image."
+      ]
+    }
+  }
+}
