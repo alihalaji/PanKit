@@ -660,6 +660,44 @@ function buildPage(page, lang, seo) {
     '<span class="no-third-party">No third-party requests: libraries and fonts are served from this site.</span>',
     '<span class="no-third-party">' + esc(ctx.L("noThirdParty")) + "</span>", "noThirdParty");
 
+  /* Generic chrome localisation (post-publish round): every element
+     stamped data-i18n / data-i18n-html / data-i18n-aria / data-i18n-name
+     in index.html is emitted in the page language on EVERY page type
+     (the shell chrome is present site-wide), mirroring applyLocale()
+     in scale.js so hydration is invisible. data-i18n elements carry
+     plain text only by construction; data-i18n-html may carry <br/>. */
+  html = html.replace(/<([a-zA-Z][\w-]*)([^>]*?) data-i18n="([A-Za-z0-9]+)"([^>]*?)>[^<]*<\/\1>/g,
+    function (m, tag, pre, key, post) {
+      return "<" + tag + pre + ' data-i18n="' + key + '"' + post + ">" + esc(ctx.L(key)) + "</" + tag + ">";
+    });
+  html = html.replace(/<([a-zA-Z][\w-]*)([^>]*?) data-i18n-html="([A-Za-z0-9]+)"([^>]*?)>[\s\S]*?<\/\1>/g,
+    function (m, tag, pre, key, post) {
+      return "<" + tag + pre + ' data-i18n-html="' + key + '"' + post + ">" + ctx.L(key) + "</" + tag + ">";
+    });
+  html = html.replace(/<[^>]*? data-i18n-aria="([A-Za-z0-9]+)"[^>]*?>/g, function (m, key) {
+    return m.replace(/aria-label="[^"]*"/, 'aria-label="' + esc(ctx.L(key)) + '"');
+  });
+  html = html.replace(/<([a-zA-Z][\w-]*)([^>]*?) data-i18n-name="([a-z0-9-]+)"([^>]*?)>[^<]*<\/\1>/g,
+    function (m, tag, pre, slug, post) {
+      var t = TOOLMAP[slug];
+      return "<" + tag + pre + ' data-i18n-name="' + slug + '"' + post + ">" +
+        esc(t ? ctx.locName(t) : slug) + "</" + tag + ">";
+    });
+  html = html.replace(/<[^>]*? data-i18n-name-aria="([a-z0-9-]+)"[^>]*?>/g, function (m, slug) {
+    var t = TOOLMAP[slug];
+    return m.replace(/aria-label="[^"]*"/,
+      'aria-label="' + esc((t ? ctx.locName(t) : slug) + " — " + ctx.L("openToolPlain")) + '"');
+  });
+  html = html.replace(/<span id="palFoot">[^<]*<\/span>/,
+    '<span id="palFoot">★ = ' + esc(ctx.L("liveNow")) + " (" + REAL_TOOL_COUNT + " " +
+    esc(ctx.L("toolsWord")) + " · 22)</span>");
+  /* search placeholders, every page type (shell is site-wide) */
+  [["heroSearch", "searchPh"], ["dirSearch", "dirPh"], ["smSearch", "smPh"], ["paletteInput", "palPh"]]
+    .forEach(function (pair) {
+      var re = new RegExp('(<input id="' + pair[0] + '"[^>]*placeholder=")[^"]*(")');
+      html = html.replace(re, "$1" + esc(ctx.L(pair[1])) + "$2");
+    });
+
   /* relative asset refs -> BASE_PATH-absolute (pages at depth break them) */
   html = html.split('href="assets/').join('href="' + base + '/assets/');
   html = html.split('src="assets/').join('src="' + base + '/assets/');
@@ -801,7 +839,7 @@ function buildPage(page, lang, seo) {
             '<span class="cat-dot" style="background:' + (CATS[primary] ? CATS[primary].color : "var(--ink3)") + '"></span>' +
             '<span class="dr-name">' + esc(ctx.locTitle(d[0])) + "</span>" +
             '<span class="chip">' + esc(ctx.locCat(primary)) + "</span>" +
-            (d[1].length > 1 ? '<span class="chip more">+' + (d[1].length - 1) + " more</span>" : "") +
+            (d[1].length > 1 ? '<span class="chip more">+' + (d[1].length - 1) + " " + esc(ctx.L("moreChip")) + "</span>" : "") +
             '<span class="dr-open">' + esc(ctx.L("openTool")) + "</span></a>";
         }).join("\n");
       dirSec = dirSec.replace('<div class="dir-list" id="dirList"></div>',
@@ -822,7 +860,7 @@ function buildPage(page, lang, seo) {
         var l = LANGSET[code];
         return '<a class="lang-card' + (code === lang ? " on" : "") + '" href="' + esc(pathFor(code, { type: "home" })) + '">' +
           "<b>" + esc(l[2]) + "</b><span>" + esc(l[1]) + " · " + esc(code.toUpperCase()) + "</span>" +
-          '<span class="lc-meta"><span class="chip">' + l[4] + " URLs</span>" +
+          '<span class="lc-meta"><span class="chip">' + l[4] + " " + esc(ctx.L("urlsWord")) + "</span>" +
           (l[3] === "rtl" ? '<span class="chip">RTL</span>' : "") +
           (code === lang ? '<span class="chip live"><span class="dot"></span>' + esc(ctx.L("live")) + "</span>" : "") +
           "</span></a>";
@@ -833,22 +871,20 @@ function buildPage(page, lang, seo) {
         '<div id="moreSlot">\n' + langSec + "\n" + seoSec + "\n</div>", "moreSlot");
     }
     if (page.id === "favorites" || page.id === "recent") {
-      var eyebrow = page.id === "recent" ? "On this device" : "Your tools";
-      var title = page.id === "recent" ? "Recent." : "Favorites.";
-      var desc = page.id === "recent"
-        ? "The tools you opened most recently, saved on this device."
-        : "The tools you starred, saved on this device.";
-      html = mustReplace(html, '<span class="eyebrow" id="collectionEyebrow">Your tools</span>',
-        '<span class="eyebrow" id="collectionEyebrow">' + eyebrow + "</span>", "collectionEyebrow");
-      html = mustReplace(html, '<h1 id="collectionTitle">Favorites.</h1>',
-        '<h1 id="collectionTitle">' + title + "</h1>", "collectionTitle");
+      var eyebrow = ctx.L(page.id === "recent" ? "collRecentEyebrow" : "collFavEyebrow");
+      var title = ctx.L(page.id === "recent" ? "collRecentTitle" : "collFavTitle");
+      var desc = ctx.L(page.id === "recent" ? "collRecentDesc" : "collFavDesc");
+      /* generic data-i18n already emitted the favorites defaults;
+         rewrite eyebrow/title for the actual collection kind */
+      html = html.replace(/(<span class="eyebrow" id="collectionEyebrow"[^>]*>)[^<]*(<\/span>)/,
+        "$1" + esc(eyebrow) + "$2");
+      html = html.replace(/(<h1 id="collectionTitle"[^>]*>)[^<]*(<\/h1>)/,
+        "$1" + esc(title) + "$2");
       html = mustReplace(html, '<p id="collectionDesc"></p>',
-        '<p id="collectionDesc">' + desc + "</p>", "collectionDesc");
+        '<p id="collectionDesc">' + esc(desc) + "</p>", "collectionDesc");
       html = mustReplace(html, '<div class="empty-note" id="collectionEmpty" hidden></div>',
         '<div class="empty-note" id="collectionEmpty">' +
-        (page.id === "recent"
-          ? "Nothing here yet — tools you open show up here, saved on this device."
-          : "No favorites yet — tap the star on any tool card and it will live here, saved on this device.") +
+        esc(ctx.L(page.id === "recent" ? "collRecentEmpty" : "collFavEmpty")) +
         "</div>", "collectionEmpty");
     }
   }
@@ -891,13 +927,13 @@ function visibleH1(page, lang) {
   if (page.type === "cat") return { view: "catView", h1: strip(ctx.locCat(page.id)) };
   if (page.type === "home") return { view: "homeView", h1: strip(ctx.L("heroH1")) };
   var map = {
-    tools: ["toolsView", "All tools."],
-    languages: ["moreView", "22 languages. 12,586 pages."],
-    how: ["howView", "How it works."],
-    favorites: ["collectionView", "Favorites."],
-    recent: ["collectionView", "Recent."],
-    contact: ["contactView", "Contact."],
-    privacy: ["privacyView", "Privacy."]
+    tools: ["toolsView", strip(ctx.L("toolsH1"))],
+    languages: ["moreView", strip(ctx.L("langH1"))],
+    how: ["howView", strip(ctx.L("howH1"))],
+    favorites: ["collectionView", strip(ctx.L("collFavTitle"))],
+    recent: ["collectionView", strip(ctx.L("collRecentTitle"))],
+    contact: ["contactView", strip(ctx.L("contactH1"))],
+    privacy: ["privacyView", strip(ctx.L("privPageH1"))]
   };
   return { view: map[page.id][0], h1: map[page.id][1] };
 }

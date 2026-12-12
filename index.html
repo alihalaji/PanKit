@@ -27,22 +27,22 @@
 <body>
 <header class="topbar">
   <div class="wrap topbar-in">
-    <a class="brand" href="#/" aria-label="Toolnest home">
+    <a class="brand" href="#/" aria-label="Toolnest home" data-i18n-aria="ariaHome">
       <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-      <span class="brand-name">Toolnest .<small id="brandSub">PHASE 10 · 375 TOOLS · 22 LANGUAGES</small></span>
+      <span class="brand-name">Toolnest .<small id="brandSub" data-i18n="brandSub">PHASE 10 · 375 TOOLS · 22 LANGUAGES</small></span>
     </a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#/" data-route="discover" id="navLive">Discover</a>
-      <a href="#/tools" data-route="tools" id="navAll">All tools</a>
-      <a href="#/recent" data-route="recent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="navRecent">Recent</span></a>
-      <a href="#/favorites" data-route="favorites"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 17l-5.6 3 1.3-6.2L3 9.5l6.3-.7Z"/></svg><span id="navFav">Favorites</span></a>
+    <nav class="nav" aria-label="Sections" data-i18n-aria="ariaSections">
+      <a href="#/" data-route="discover" id="navLive" data-i18n="navLive">Discover</a>
+      <a href="#/tools" data-route="tools" id="navAll" data-i18n="navAll">All tools</a>
+      <a href="#/recent" data-route="recent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="navRecent" data-i18n="navRecent">Recent</span></a>
+      <a href="#/favorites" data-route="favorites"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 17l-5.6 3 1.3-6.2L3 9.5l6.3-.7Z"/></svg><span id="navFav" data-i18n="navFav">Favorites</span></a>
     </nav>
     <div class="top-actions">
-      <a class="how-link" href="#/how" data-route="how" id="navRoad">How it works</a>
-      <a class="support-link" href="#/how" data-route="how">Support Toolnest <span aria-hidden="true">↗</span></a>
-      <button class="search-btn" id="openPalette" type="button" aria-label="Search all tools">
+      <a class="how-link" href="#/how" data-route="how" id="navRoad" data-i18n="navRoad">How it works</a>
+      <a class="support-link" href="#/how" data-route="how"><span data-i18n="supportLink">Support Toolnest</span> <span aria-hidden="true">↗</span></a>
+      <button class="search-btn" id="openPalette" type="button" aria-label="Search all tools" data-i18n-aria="ariaSearchAll">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-        <span class="sb-label" id="sbLabel">Search 375 tools</span><kbd>⌘K</kbd>
+        <span class="sb-label" id="sbLabel" data-i18n="searchLabel">Search 375 tools</span><kbd>⌘K</kbd>
       </button>
       <div class="lang-picker">
         <button class="lang-btn" id="langBtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="langPickerPanel">
@@ -51,10 +51,10 @@
           <svg class="lp-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
         </button>
       </div>
-      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" data-i18n-aria="ariaTheme">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
       </button>
-      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" data-i18n-aria="ariaOpenMenu" aria-expanded="false" aria-controls="mobileMenu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
       </button>
     </div>
@@ -62,30 +62,30 @@
 </header>
 
 <!-- ======================= MOBILE MENU ======================= -->
-<div class="mobile-menu" id="mobileMenu" hidden role="dialog" aria-modal="true" aria-label="Menu">
+<div class="mobile-menu" id="mobileMenu" hidden role="dialog" aria-modal="true" aria-label="Menu" data-i18n-aria="ariaMenu">
   <div class="mm-backdrop" data-mm-close aria-hidden="true"></div>
   <div class="mm-sheet">
     <div class="mm-head">
       <span class="mm-brand">Toolnest .</span>
-      <button class="icon-btn mm-close" id="menuClose" type="button" aria-label="Close menu">
+      <button class="icon-btn mm-close" id="menuClose" type="button" aria-label="Close menu" data-i18n-aria="ariaCloseMenu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg>
       </button>
     </div>
-    <nav class="mm-nav" aria-label="Sections">
-      <a href="#/" data-route="discover"><span id="mNavLive">Discover</span><span class="mm-arrow" aria-hidden="true">→</span></a>
-      <a href="#/tools" data-route="tools"><span id="mNavAll">All tools</span><span class="mm-arrow" aria-hidden="true">→</span></a>
-      <a href="#/recent" data-route="recent"><span id="mNavRecent">Recent</span><span class="mm-arrow" aria-hidden="true">→</span></a>
-      <a href="#/favorites" data-route="favorites"><span id="mNavFav">Favorites</span><span class="mm-arrow" aria-hidden="true">→</span></a>
-      <a href="#/how" data-route="how"><span id="mNavHow">How it works</span><span class="mm-arrow" aria-hidden="true">→</span></a>
+    <nav class="mm-nav" aria-label="Sections" data-i18n-aria="ariaSections">
+      <a href="#/" data-route="discover"><span id="mNavLive" data-i18n="navLive">Discover</span><span class="mm-arrow" aria-hidden="true">→</span></a>
+      <a href="#/tools" data-route="tools"><span id="mNavAll" data-i18n="navAll">All tools</span><span class="mm-arrow" aria-hidden="true">→</span></a>
+      <a href="#/recent" data-route="recent"><span id="mNavRecent" data-i18n="navRecent">Recent</span><span class="mm-arrow" aria-hidden="true">→</span></a>
+      <a href="#/favorites" data-route="favorites"><span id="mNavFav" data-i18n="navFav">Favorites</span><span class="mm-arrow" aria-hidden="true">→</span></a>
+      <a href="#/how" data-route="how"><span id="mNavHow" data-i18n="navRoad">How it works</span><span class="mm-arrow" aria-hidden="true">→</span></a>
     </nav>
     <div class="mm-foot">
       <button class="mm-lang-btn" id="mmLangBtn" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="langPickerPanel">
         <span class="mm-lang-ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.9 5.7 3.9 9s-1.4 6.4-3.9 9c-2.5-2.6-3.9-5.7-3.9-9S9.5 5.6 12 3Z"/></svg></span>
-        <span class="mm-lang-txt"><span id="mLangLabel">Language</span><span class="mm-lang-cur" id="mmLangCur">English</span></span>
+        <span class="mm-lang-txt"><span id="mLangLabel" data-i18n="langWord">Language</span><span class="mm-lang-cur" id="mmLangCur">English</span></span>
         <span class="mm-arrow" aria-hidden="true">→</span>
       </button>
-      <button class="btn mm-theme" id="menuThemeToggle" type="button">Dark mode</button>
-      <a class="mm-support" href="#/how" data-route="how">Support Toolnest <span aria-hidden="true">↗</span></a>
+      <button class="btn mm-theme" id="menuThemeToggle" type="button" data-i18n="darkMode">Dark mode</button>
+      <a class="mm-support" href="#/how" data-route="how"><span data-i18n="supportLink">Support Toolnest</span> <span aria-hidden="true">↗</span></a>
     </div>
   </div>
 </div>
@@ -93,9 +93,9 @@
 <!-- ======================= LANGUAGE PICKER ======================= -->
 <div class="lang-picker-pop" id="langPicker" hidden>
   <div class="lp-backdrop" data-lp-close aria-hidden="true"></div>
-  <div class="lp-panel" id="langPickerPanel" role="menu" aria-label="Language">
+  <div class="lp-panel" id="langPickerPanel" role="menu" aria-label="Language" data-i18n-aria="langWord">
     <span class="lp-handle" aria-hidden="true"></span>
-    <div class="lp-head"><span>Language</span><button class="lp-cancel" id="langPickerCancel" type="button">Cancel</button></div>
+    <div class="lp-head"><span data-i18n="langWord">Language</span><button class="lp-cancel" id="langPickerCancel" type="button" data-i18n="cancel">Cancel</button></div>
     <ul class="lp-list" id="langPickerList"></ul>
   </div>
 </div>
@@ -104,34 +104,34 @@
 <div id="homeView">
   <div class="wrap">
     <div class="hero">
-      <div class="hero-eyebrow">Your everyday digital toolkit</div>
-      <h1 id="heroH1">Less busywork.<br/>More possibility.</h1>
-      <p class="lede" id="heroLede">375 free tools for images, PDFs, code and everything in between. No sign-up. No uploads. Just get it done.</p>
+      <div class="hero-eyebrow" data-i18n="heroEyebrow">Your everyday digital toolkit</div>
+      <h1 id="heroH1" data-i18n-html="heroH1">Less busywork.<br/>More possibility.</h1>
+      <p class="lede" id="heroLede" data-i18n-html="lede">375 free tools for images, PDFs, code and everything in between. No sign-up. No uploads. Just get it done.</p>
       <div class="hero-search">
         <span class="hs-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg></span>
-        <input id="heroSearch" type="search" placeholder="What do you need to do?" autocomplete="off" aria-label="Search tools" />
-        <button class="hs-go" id="heroGo" type="button">Search</button>
+        <input id="heroSearch" type="search" placeholder="What do you need to do?" autocomplete="off" aria-label="Search tools" data-i18n-aria="ariaSearchTools" />
+        <button class="hs-go" id="heroGo" data-i18n="go" type="button">Search</button>
         <span class="hs-kbd" aria-hidden="true">⌘ K</span>
         <div class="hs-results" id="heroResults" hidden></div>
       </div>
-      <div class="quick-row" aria-label="Popular searches">
-        <span id="quickLabel">Try</span>
-        <button type="button" data-q="compress image">Compress image</button>
-        <button type="button" data-q="merge pdf">Merge PDFs</button>
-        <button type="button" data-q="format json">Format JSON</button>
+      <div class="quick-row" aria-label="Popular searches" data-i18n-aria="ariaPopular">
+        <span id="quickLabel" data-i18n="popular">Try</span>
+        <button type="button" data-q="compress image" data-i18n="quickCompress">Compress image</button>
+        <button type="button" data-q="merge pdf" data-i18n="quickMerge">Merge PDFs</button>
+        <button type="button" data-q="format json" data-i18n="quickJson">Format JSON</button>
       </div>
 
       <div class="dropzone" id="dropzone">
-        <span class="dz-eyebrow">On your device. Always.</span>
+        <span class="dz-eyebrow" data-i18n="dzEyebrow">On your device. Always.</span>
         <div class="dz-main">
           <div class="dz-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V4"/><path d="m6.5 9.5 5.5-5.5 5.5 5.5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg></div>
           <div class="dz-text">
-            <h3 id="dzT">Drop a file. Find your flow.</h3>
-            <p id="dzD">We’ll find the right tools for your file.<br/>Images, PDFs, data, audio and more.</p>
+            <h3 id="dzT" data-i18n="dzT">Drop a file. Find your flow.</h3>
+            <p id="dzD" data-i18n-html="dzD">We’ll find the right tools for your file.<br/>Images, PDFs, data, audio and more.</p>
           </div>
           <div class="dz-side">
-            <button class="dz-btn" id="dzBrowse" type="button">Choose a file</button>
-            <span class="dz-paste">or paste from clipboard <kbd>⌘ V</kbd></span>
+            <button class="dz-btn" id="dzBrowse" data-i18n="dzB" type="button">Choose a file</button>
+            <span class="dz-paste"><span data-i18n="dzPaste">or paste from clipboard</span> <kbd>⌘ V</kbd></span>
           </div>
         </div>
         <input type="file" id="dzInput" hidden />
@@ -139,76 +139,76 @@
       <div class="route-box" id="routeBox" hidden></div>
 
       <div class="trust">
-        <span><b>375 tools</b>&nbsp; getting things done</span>
-        <span class="trust-right"><span>100% free to use</span><i>·</i><span>No account needed</span><i>·</i><span>Works in your browser</span></span>
+        <span><b>375 <span data-i18n="toolsWord">tools</span></b>&nbsp; <span data-i18n="trustDoing">getting things done</span></span>
+        <span class="trust-right"><span data-i18n="trustFree">100% free to use</span><i>·</i><span data-i18n="trustNoAccount">No account needed</span><i>·</i><span data-i18n="trustBrowser">Works in your browser</span></span>
       </div>
     </div>
 
     <section class="blk alt" id="live">
       <div class="sec-head">
         <div class="sec-head-main">
-          <h2 id="liveT">Small tasks. Big time savers.</h2>
-          <p id="liveD">A shortcut to the tools you’ll reach for every day.</p>
+          <h2 id="liveT" data-i18n="liveT">Small tasks. Big time savers.</h2>
+          <p id="liveD" data-i18n="liveD">A shortcut to the tools you’ll reach for every day.</p>
         </div>
         <span class="spacer"></span>
-        <a class="sec-link" href="#/tools" data-route="tools">Explore all tools <span aria-hidden="true">→</span></a>
+        <a class="sec-link" href="#/tools" data-route="tools"><span data-i18n="exploreAll">Explore all tools</span> <span aria-hidden="true">→</span></a>
       </div>
       <div id="featWrap">
         <div class="feat-grid">
-          <article class="feat-card" data-open-tool="image-compress" tabindex="0" role="link" aria-label="Image Compressor — open tool">
-            <div class="feat-head"><h3>Image Compressor</h3><svg class="feat-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 17l-5.6 3 1.3-6.2L3 9.5l6.3-.7Z"/></svg></div>
-            <p>Smaller files. Same great first impression.</p>
+          <article class="feat-card" data-open-tool="image-compress" tabindex="0" role="link" aria-label="Image Compressor — open tool" data-i18n-name-aria="image-compress">
+            <div class="feat-head"><h3 data-i18n-name="image-compress">Image Compressor</h3><svg class="feat-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 17l-5.6 3 1.3-6.2L3 9.5l6.3-.7Z"/></svg></div>
+            <p data-i18n="featCompressD">Smaller files. Same great first impression.</p>
             <div class="feat-preview fp-soft">
-              <span class="fp-label">Compression preview</span>
-              <div class="fp-row"><span class="fp-left"><span class="fp-tag">PNG</span> Original</span><b>4.2 MB</b></div>
-              <div class="fp-row good"><span class="fp-left"><span class="fp-tag">PNG</span> Compressed</span><b>980 KB</b></div>
-              <span class="fp-note">Illustrative result · size varies by file</span>
+              <span class="fp-label" data-i18n="featPreview">Compression preview</span>
+              <div class="fp-row"><span class="fp-left"><span class="fp-tag">PNG</span> <span data-i18n="featOriginal">Original</span></span><b>4.2 MB</b></div>
+              <div class="fp-row good"><span class="fp-left"><span class="fp-tag">PNG</span> <span data-i18n="featCompressed">Compressed</span></span><b>980 KB</b></div>
+              <span class="fp-note" data-i18n="featIllustrative">Illustrative result · size varies by file</span>
             </div>
-            <div class="feat-foot"><span class="feat-open">Open tool</span><span class="feat-arrow" aria-hidden="true">→</span></div>
+            <div class="feat-foot"><span class="feat-open" data-i18n="openToolPlain">Open tool</span><span class="feat-arrow" aria-hidden="true">→</span></div>
           </article>
-          <article class="feat-card" data-open-tool="pdf-merge" tabindex="0" role="link" aria-label="Merge PDF — open tool">
-            <div class="feat-head"><h3>Merge PDF</h3><svg class="feat-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 17l-5.6 3 1.3-6.2L3 9.5l6.3-.7Z"/></svg></div>
-            <p>Bring multiple PDFs together in one file.</p>
+          <article class="feat-card" data-open-tool="pdf-merge" tabindex="0" role="link" aria-label="Merge PDF — open tool" data-i18n-name-aria="pdf-merge">
+            <div class="feat-head"><h3 data-i18n-name="pdf-merge">Merge PDF</h3><svg class="feat-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 17l-5.6 3 1.3-6.2L3 9.5l6.3-.7Z"/></svg></div>
+            <p data-i18n="featMergeD">Bring multiple PDFs together in one file.</p>
             <div class="feat-preview fp-blue">
-              <span class="fp-label">Three files. One document.</span>
+              <span class="fp-label" data-i18n="featThreeFiles">Three files. One document.</span>
               <div class="fp-docs">
-                <span class="fp-doc"><b>01</b><small>Brief</small><i></i><i class="s"></i></span>
-                <span class="fp-doc"><b>02</b><small>Notes</small><i></i><i class="s"></i></span>
-                <span class="fp-doc"><b>03</b><small>Appendix</small><i></i><i class="s"></i></span>
+                <span class="fp-doc"><b>01</b><small data-i18n="featBrief">Brief</small><i></i><i class="s"></i></span>
+                <span class="fp-doc"><b>02</b><small data-i18n="featNotes">Notes</small><i></i><i class="s"></i></span>
+                <span class="fp-doc"><b>03</b><small data-i18n="featAppendix">Appendix</small><i></i><i class="s"></i></span>
               </div>
-              <span class="fp-note center">3 PDFs &nbsp;→&nbsp; 1 organized document</span>
+              <span class="fp-note center" data-i18n="featOneDoc">3 PDFs → 1 organized document</span>
             </div>
-            <div class="feat-foot"><span class="feat-open">Open tool</span><span class="feat-arrow" aria-hidden="true">→</span></div>
+            <div class="feat-foot"><span class="feat-open" data-i18n="openToolPlain">Open tool</span><span class="feat-arrow" aria-hidden="true">→</span></div>
           </article>
-          <article class="feat-card" data-open-tool="json-formatter" tabindex="0" role="link" aria-label="JSON Formatter — open tool">
-            <div class="feat-head"><h3>JSON Formatter</h3><svg class="feat-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 17l-5.6 3 1.3-6.2L3 9.5l6.3-.7Z"/></svg></div>
-            <p>Clean up, validate and make sense of JSON.</p>
+          <article class="feat-card" data-open-tool="json-formatter" tabindex="0" role="link" aria-label="JSON Formatter — open tool" data-i18n-name-aria="json-formatter">
+            <div class="feat-head"><h3 data-i18n-name="json-formatter">JSON Formatter</h3><svg class="feat-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.8 6.3.7-4.7 4.3 1.3 6.2L12 17l-5.6 3 1.3-6.2L3 9.5l6.3-.7Z"/></svg></div>
+            <p data-i18n="featJsonD">Clean up, validate and make sense of JSON.</p>
             <div class="feat-preview fp-code">
-              <span class="fp-label light">JSON &nbsp;/&nbsp; Formatted</span>
+              <span class="fp-label light">JSON &nbsp;/&nbsp; <span data-i18n="featFormatted">Formatted</span></span>
               <pre aria-hidden="true">{
   <span class="ck">"tool"</span>: <span class="cs">"toolnest"</span>,
   <span class="ck">"free"</span>: <span class="cb">true</span>,
   <span class="ck">"local"</span>: <span class="cb">true</span>
 }</pre>
-              <span class="fp-valid">✓ Valid JSON</span>
+              <span class="fp-valid" data-i18n="featValid">✓ Valid JSON</span>
             </div>
-            <div class="feat-foot"><span class="feat-open">Open tool</span><span class="feat-arrow" aria-hidden="true">→</span></div>
+            <div class="feat-foot"><span class="feat-open" data-i18n="openToolPlain">Open tool</span><span class="feat-arrow" aria-hidden="true">→</span></div>
           </article>
         </div>
         <div class="feat-row3">
-          <article class="mini-card" data-open-tool="photo-editor" tabindex="0" role="link" aria-label="Photo Editor — open tool">
+          <article class="mini-card" data-open-tool="photo-editor" tabindex="0" role="link" aria-label="Photo Editor — open tool" data-i18n-name-aria="photo-editor">
             <span class="mini-icon" style="background:#e9e4fd;color:#6d4bd8"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="m4 18 5-5 3 3 3-3 5 5"/></svg></span>
-            <span class="mini-text"><b>Photo Editor</b><small>Crop, adjust and give your photos a fresh look.</small></span>
+            <span class="mini-text"><b data-i18n-name="photo-editor">Photo Editor</b><small data-i18n="miniPhotoD">Crop, adjust and give your photos a fresh look.</small></span>
             <span class="feat-arrow" aria-hidden="true">→</span>
           </article>
-          <article class="mini-card" data-open-tool="color-tools" tabindex="0" role="link" aria-label="Color Picker — open tool">
+          <article class="mini-card" data-open-tool="color-tools" tabindex="0" role="link" aria-label="Color Picker — open tool" data-i18n-name-aria="color-tools">
             <span class="mini-icon" style="background:#fdeef6;color:#c2257a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-.9 2-1.8 0-.8-.6-1.3-.6-2.1 0-.9.7-1.6 1.8-1.6H17a4.5 4.5 0 0 0 4.5-4.5C21.3 6.6 17.1 3 12 3Z"/><circle cx="7.5" cy="10.5" r="1.1"/><circle cx="12" cy="7.5" r="1.1"/><circle cx="16.5" cy="10.5" r="1.1"/></svg></span>
-            <span class="mini-text"><b>Color Picker</b><small>Find the perfect color, in every format.</small></span>
+            <span class="mini-text"><b data-i18n-name="color-tools">Color Picker</b><small data-i18n="miniColorD">Find the perfect color, in every format.</small></span>
             <span class="feat-arrow" aria-hidden="true">→</span>
           </article>
-          <article class="mini-card" data-open-tool="pdf-editor" tabindex="0" role="link" aria-label="PDF Editor — open tool">
+          <article class="mini-card" data-open-tool="pdf-editor" tabindex="0" role="link" aria-label="PDF Editor — open tool" data-i18n-name-aria="pdf-editor">
             <span class="mini-icon" style="background:#fdeee4;color:#c2571b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M9 15h6"/></svg></span>
-            <span class="mini-text"><b>PDF Editor</b><small>Add text, sign documents and make edits.</small></span>
+            <span class="mini-text"><b data-i18n-name="pdf-editor">PDF Editor</b><small data-i18n="miniPdfD">Add text, sign documents and make edits.</small></span>
             <span class="feat-arrow" aria-hidden="true">→</span>
           </article>
         </div>
@@ -218,14 +218,14 @@
     <section class="blk privacy" id="privacy">
       <div class="priv-grid">
         <div class="priv-left">
-          <span class="eyebrow">Private by design</span>
-          <h2>Your files. Your device.<br/>Nobody else’s business.</h2>
-          <a class="txt-link" href="#/how" data-route="how">Learn how Toolnest protects your privacy <span aria-hidden="true">↗</span></a>
+          <span class="eyebrow" data-i18n="privEyebrow">Private by design</span>
+          <h2 data-i18n-html="privH2">Your files. Your device.<br/>Nobody else’s business.</h2>
+          <a class="txt-link" href="#/how" data-route="how"><span data-i18n="privLearn">Learn how Toolnest protects your privacy</span> <span aria-hidden="true">↗</span></a>
         </div>
         <ul class="priv-list">
-          <li><span class="priv-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span><div><b>No uploads. Ever.</b><p>Files are processed right in your browser.</p></div></li>
-          <li><span class="priv-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span><div><b>No accounts. No friction.</b><p>Open a tool and get straight to work.</p></div></li>
-          <li><span class="priv-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span><div><b>Even works offline.</b><p>Once loaded, your tools can go wherever you do.</p></div></li>
+          <li><span class="priv-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span><div><b data-i18n="priv1t">No uploads. Ever.</b><p data-i18n="priv1d">Files are processed right in your browser.</p></div></li>
+          <li><span class="priv-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span><div><b data-i18n="priv2t">No accounts. No friction.</b><p data-i18n="priv2d">Open a tool and get straight to work.</p></div></li>
+          <li><span class="priv-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span><div><b data-i18n="priv3t">Even works offline.</b><p data-i18n="priv3d">Once loaded, your tools can go wherever you do.</p></div></li>
         </ul>
       </div>
     </section>
@@ -233,24 +233,24 @@
     <section class="blk alt" id="categories">
       <div class="sec-head">
         <div class="sec-head-main">
-          <h2 id="catsT">A place for every task.</h2>
-          <p id="catsD">Less searching, more doing. Find your kind of useful.</p>
+          <h2 id="catsT" data-i18n="catsT">A place for every task.</h2>
+          <p id="catsD" data-i18n="catsD">Less searching, more doing. Find your kind of useful.</p>
         </div>
         <span class="spacer"></span>
-        <a class="sec-link" href="#/tools" data-route="tools">Browse directory <span aria-hidden="true">→</span></a>
+        <a class="sec-link" href="#/tools" data-route="tools"><span data-i18n="browseDir">Browse directory</span> <span aria-hidden="true">→</span></a>
       </div>
       <div class="bento" id="bento"></div>
     </section>
 
     <section class="blk" id="directory">
       <div class="sec-head">
-        <h2 id="dirT">The full directory — all 375 tools</h2>
-        <p id="dirD">Searchable index built from the real catalogue. Every one of the 375 opens instantly — the full catalogue is live, in every language.</p>
+        <h2 id="dirT" data-i18n="dirT">The full directory — all 375 tools</h2>
+        <p id="dirD" data-i18n="dirD">Searchable index built from the real catalogue. Every one of the 375 opens instantly — the full catalogue is live, in every language.</p>
       </div>
       <div class="dir-tools">
-        <input type="search" id="dirSearch" placeholder="Search all 375 tools…" aria-label="Search the full directory" />
-        <select id="dirCat" aria-label="Filter directory by category">
-          <option value="">All categories</option>
+        <input type="search" id="dirSearch" placeholder="Search all 375 tools…" aria-label="Search the full directory" data-i18n-aria="ariaDirSearch" />
+        <select id="dirCat" aria-label="Filter directory by category" data-i18n-aria="ariaDirCat">
+          <option value="" data-i18n="allCats">All categories</option>
         </select>
         <span class="dir-count" id="dirCount"></span>
       </div>
@@ -259,35 +259,35 @@
 
     <section class="blk" id="languages">
       <div class="sec-head">
-        <h2 id="langT">Toolnest in 22 languages</h2>
-        <p id="langD">English plus 21 full translations. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Arabic and Urdu switch the layout to right-to-left.</p>
+        <h2 id="langT" data-i18n="langT">Toolnest in 22 languages</h2>
+        <p id="langD" data-i18n="langD">English plus 21 full translations. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Arabic and Urdu switch the layout to right-to-left.</p>
       </div>
       <div class="lang-grid" id="langGrid"></div>
     </section>
 
     <section class="blk" id="seo">
       <div class="sec-head">
-        <h2 id="smT">12,586 URLs — the full sitemap</h2>
-        <p id="smD">Every tool, category and home page in every language, each with a localised title and description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.</p>
+        <h2 id="smT" data-i18n="smT">12,586 URLs — the full sitemap</h2>
+        <p id="smD" data-i18n="smD">Every tool, category and home page in every language, each with a localised title and description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.</p>
       </div>
       <div class="panel">
-        <h3 id="smBreakT">How 12,586 is counted</h3>
+        <h3 id="smBreakT" data-i18n="smBreakT">How 12,586 is counted</h3>
         <div class="seo-grid">
-          <div class="k"><b>574</b><span id="smEn">English URLs — 559 tool pages (375 tools + 184 aliases) + 12 categories + home, contact &amp; privacy</span></div>
-          <div class="k"><b>572 × 21</b><span id="smLoc">per language — 559 tool pages + 12 categories + home</span></div>
-          <div class="k"><b>12,012</b><span id="smLocTot">localised URLs across the 21 translations</span></div>
-          <div class="k"><b>12,586</b><span id="smTot">total URLs in the sitemap below</span></div>
+          <div class="k"><b>574</b><span id="smEn" data-i18n="smEn">English URLs — 559 tool pages (375 tools + 184 aliases) + 12 categories + home, contact &amp; privacy</span></div>
+          <div class="k"><b>572 × 21</b><span id="smLoc" data-i18n="smLoc">per language — 559 tool pages + 12 categories + home</span></div>
+          <div class="k"><b>12,012</b><span id="smLocTot" data-i18n="smLocTot">localised URLs across the 21 translations</span></div>
+          <div class="k"><b>12,586</b><span id="smTot" data-i18n="smTot">total URLs in the sitemap below</span></div>
         </div>
         <div class="btn-row">
-          <button class="btn primary" id="dlSitemap" type="button">Download sitemap.xml</button>
-          <button class="btn" id="dlRobots" type="button">Download robots.txt</button>
-          <button class="btn" id="cpHreflang" type="button">Copy hreflang tags for this page</button>
+          <button class="btn primary" id="dlSitemap" data-i18n="dlSitemap" type="button">Download sitemap.xml</button>
+          <button class="btn" id="dlRobots" data-i18n="dlRobots" type="button">Download robots.txt</button>
+          <button class="btn" id="cpHreflang" data-i18n="cpHreflang" type="button">Copy hreflang tags for this page</button>
         </div>
-        <p class="hint" id="smNote" style="margin-top:10px">The sitemap is generated in your browser from the live tool registry — the same 559 slugs (375 tools + 184 aliases), 12 categories and 22 locales the site itself uses. URLs use the live site address https://alihalaji.github.io/Toolnest.</p>
+        <p class="hint" id="smNote" style="margin-top:10px" data-i18n="smNote">The sitemap is generated in your browser from the live tool registry — the same 559 slugs (375 tools + 184 aliases), 12 categories and 22 locales the site itself uses. URLs use the live site address https://alihalaji.github.io/Toolnest.</p>
       </div>
       <div class="sm-tools">
-        <input type="search" id="smSearch" placeholder="Filter URLs — try “pdf-merge” or “/ja/”…" aria-label="Filter sitemap URLs" />
-        <select id="smLang" aria-label="Filter sitemap by language"><option value="">All 22 languages</option></select>
+        <input type="search" id="smSearch" placeholder="Filter URLs — try “pdf-merge” or “/ja/”…" aria-label="Filter sitemap URLs" data-i18n-aria="ariaSmSearch" />
+        <select id="smLang" aria-label="Filter sitemap by language" data-i18n-aria="ariaSmLang"><option value="" data-i18n="allLangs">All 22 languages</option></select>
         <span class="dir-count" id="smCount"></span>
       </div>
       <div class="sm-list" id="smList"></div>
@@ -300,19 +300,19 @@
       <div class="f-top">
         <div class="f-brand">
           <span class="f-logo">Toolnest .</span>
-          <p>A little toolkit. A lot of possibilities.</p>
+          <p data-i18n="footTag">A little toolkit. A lot of possibilities.</p>
         </div>
-        <nav class="f-links" aria-label="Footer">
-          <a href="#/tools" data-route="tools">All tools</a>
-          <a href="#/privacy" data-route="privacy">Privacy</a>
-          <a href="#/languages" data-route="languages">Languages</a>
-          <a href="#/how" data-route="how">How it works</a>
-          <a href="#/contact" data-route="contact">Contact</a>
+        <nav class="f-links" aria-label="Footer" data-i18n-aria="ariaFooter">
+          <a href="#/tools" data-route="tools" data-i18n="navAll">All tools</a>
+          <a href="#/privacy" data-route="privacy" data-i18n="footPrivacy">Privacy</a>
+          <a href="#/languages" data-route="languages" data-i18n="navLang">Languages</a>
+          <a href="#/how" data-route="how" data-i18n="navRoad">How it works</a>
+          <a href="#/contact" data-route="contact" data-i18n="footContact">Contact</a>
         </nav>
       </div>
       <div class="f-bottom">
-        <span>Made with care by Toolnest.</span>
-        <span>Free tools. Your files never leave your device.</span>
+        <span data-i18n="footMade">Made with care by Toolnest.</span>
+        <span data-i18n="footFree">Free tools. Your files never leave your device.</span>
       </div>
     </div>
   </footer>
@@ -321,11 +321,11 @@
 <!-- ======================= ALL TOOLS PAGE ======================= -->
 <div id="toolsView" hidden>
   <div class="wrap page-view">
-    <a class="back-link" href="#/" data-route="discover">← Discover</a>
+    <a class="back-link" href="#/" data-route="discover" data-i18n="backDiscover">← Discover</a>
     <div class="page-head">
-      <span class="eyebrow">The full catalogue</span>
-      <h1>All tools.</h1>
-      <p>Every one of the 375, searchable in one place. Pick a category, or just start typing — each one opens a working tool, right in your browser.</p>
+      <span class="eyebrow" data-i18n="toolsEyebrow">The full catalogue</span>
+      <h1 data-i18n="toolsH1">All tools.</h1>
+      <p data-i18n="toolsIntro">Every one of the 375, searchable in one place. Pick a category, or just start typing — each one opens a working tool, right in your browser.</p>
     </div>
     <div id="toolsSlot"></div>
   </div>
@@ -334,10 +334,10 @@
 <!-- ======================= FAVORITES / RECENT PAGE ======================= -->
 <div id="collectionView" hidden>
   <div class="wrap page-view">
-    <a class="back-link" href="#/" data-route="discover">← Discover</a>
+    <a class="back-link" href="#/" data-route="discover" data-i18n="backDiscover">← Discover</a>
     <div class="page-head">
-      <span class="eyebrow" id="collectionEyebrow">Your tools</span>
-      <h1 id="collectionTitle">Favorites.</h1>
+      <span class="eyebrow" id="collectionEyebrow" data-i18n="collFavEyebrow">Your tools</span>
+      <h1 id="collectionTitle" data-i18n="collFavTitle">Favorites.</h1>
       <p id="collectionDesc"></p>
     </div>
     <div class="cards" id="collectionCards"></div>
@@ -348,11 +348,11 @@
 <!-- ======================= LANGUAGES PAGE ======================= -->
 <div id="moreView" hidden>
   <div class="wrap page-view">
-    <a class="back-link" href="#/" data-route="discover">← Discover</a>
+    <a class="back-link" href="#/" data-route="discover" data-i18n="backDiscover">← Discover</a>
     <div class="page-head">
-      <span class="eyebrow">Scale</span>
-      <h1>22 languages.<br/>12,586 pages.</h1>
-      <p>Every tool, category and this home page in every language — each with its own URL. Pick a language, or explore the full sitemap below.</p>
+      <span class="eyebrow" data-i18n="langEyebrow">Scale</span>
+      <h1 data-i18n-html="langH1">22 languages.<br/>12,586 pages.</h1>
+      <p data-i18n="langIntro">Every tool, category and this home page in every language — each with its own URL. Pick a language, or explore the full sitemap below.</p>
     </div>
     <div id="moreSlot"></div>
   </div>
@@ -361,20 +361,20 @@
 <!-- ======================= HOW IT WORKS PAGE ======================= -->
 <div id="howView" hidden>
   <div class="wrap page-view">
-    <a class="back-link" href="#/" data-route="discover">← Discover</a>
+    <a class="back-link" href="#/" data-route="discover" data-i18n="backDiscover">← Discover</a>
     <div class="page-head">
-      <span class="eyebrow">Private by design</span>
-      <h1>How it works.</h1>
-      <p>Your files. Your device. Nobody else’s business. There is no upload endpoint and no account system — Every tool processes your files in this tab, on your device. The one exception is the HTTP Client, which sends the requests you write.</p>
+      <span class="eyebrow" data-i18n="privEyebrow">Private by design</span>
+      <h1 data-i18n="howH1">How it works.</h1>
+      <p data-i18n="howIntro">Your files. Your device. Nobody else’s business. There is no upload endpoint and no account system — Every tool processes your files in this tab, on your device. The one exception is the HTTP Client, which sends the requests you write.</p>
     </div>
     <div class="how-steps">
-      <div class="how-step"><span class="hs-num">01</span><b>Open a tool</b><p>Search, browse a category, or drop a file on the home page and let Toolnest suggest the right tools for it.</p></div>
-      <div class="how-step"><span class="hs-num">02</span><b>Work locally</b><p>Your file is read by your browser and processed on your device. Your files are never sent anywhere — close the tab and they are gone.</p></div>
-      <div class="how-step"><span class="hs-num">03</span><b>Take the result</b><p>Copy it or download it. No watermark, no sign-up wall, no copy kept on any server — there isn’t one.</p></div>
+      <div class="how-step"><span class="hs-num">01</span><b><span data-i18n="how1t">Open a tool</span></b><p><span data-i18n="how1d">Search, browse a category, or drop a file on the home page and let Toolnest suggest the right tools for it.</span></p></div>
+      <div class="how-step"><span class="hs-num">02</span><b><span data-i18n="how2t">Work locally</span></b><p><span data-i18n="how2d">Your file is read by your browser and processed on your device. Your files are never sent anywhere — close the tab and they are gone.</span></p></div>
+      <div class="how-step"><span class="hs-num">03</span><b><span data-i18n="how3t">Take the result</span></b><p><span data-i18n="how3d">Copy it or download it. No watermark, no sign-up wall, no copy kept on any server — there isn’t one.</span></p></div>
     </div>
     <div class="support-band" id="footerPrivacy">
-      <h2>Support Toolnest</h2>
-      <p>Toolnest is free, with no accounts and no tracking by us. <span class="no-third-party">No third-party requests: libraries and fonts are served from this site.</span> Favorites, recents and your theme choice are saved on this device only. If a tool misbehaves, reopen it and try again — everything runs locally.</p>
+      <h2 data-i18n="supportH2">Support Toolnest</h2>
+      <p><span data-i18n="supportP1">Toolnest is free, with no accounts and no tracking by us.</span> <span class="no-third-party">No third-party requests: libraries and fonts are served from this site.</span> <span data-i18n="supportP2">Favorites, recents and your theme choice are saved on this device only.</span> <span data-i18n="supportP3">If a tool misbehaves, reopen it and try again — everything runs locally.</span></p>
     </div>
   </div>
 </div>
@@ -382,20 +382,20 @@
 <!-- ======================= PRIVACY PAGE ======================= -->
 <div id="privacyView" hidden>
   <div class="wrap page-view">
-    <a class="back-link" href="#/" data-route="discover">← Discover</a>
+    <a class="back-link" href="#/" data-route="discover" data-i18n="backDiscover">← Discover</a>
     <div class="page-head">
-      <span class="eyebrow">Private by design</span>
-      <h1>Privacy.</h1>
-      <p>Toolnest has no accounts, no tracking by us, and no uploads. Your files stay on your device — with one exception, spelled out below.</p>
+      <span class="eyebrow" data-i18n="privEyebrow">Private by design</span>
+      <h1 data-i18n="privPageH1">Privacy.</h1>
+      <p data-i18n="privPageIntro">Toolnest has no accounts, no tracking by us, and no uploads. Your files stay on your device — with one exception, spelled out below.</p>
     </div>
     <div class="how-steps">
-      <div class="how-step"><span class="hs-num">01</span><b>No accounts</b><p>There is nothing to sign up for and no profile to keep. Open a tool and get straight to work.</p></div>
-      <div class="how-step"><span class="hs-num">02</span><b>No uploads</b><p>Your files are read by your browser and processed on your device. They are never sent to a server — there isn’t one.</p></div>
-      <div class="how-step"><span class="hs-num">03</span><b>The one exception</b><p>The HTTP Client sends the requests you write, to the addresses you enter. Everything else stays on your device.</p></div>
+      <div class="how-step"><span class="hs-num">01</span><b><span data-i18n="privStep1t">No accounts</span></b><p><span data-i18n="privStep1d">There is nothing to sign up for and no profile to keep. Open a tool and get straight to work.</span></p></div>
+      <div class="how-step"><span class="hs-num">02</span><b><span data-i18n="privStep2t">No uploads</span></b><p><span data-i18n="privStep2d">Your files are read by your browser and processed on your device. They are never sent to a server — there isn’t one.</span></p></div>
+      <div class="how-step"><span class="hs-num">03</span><b><span data-i18n="privStep3t">The one exception</span></b><p><span data-i18n="privStep3d">The HTTP Client sends the requests you write, to the addresses you enter. Everything else stays on your device.</span></p></div>
     </div>
     <div class="support-band">
-      <h2>What stays where</h2>
-      <p><span class="no-third-party">No third-party requests: libraries and fonts are served from this site.</span> Résumé Builder entries are saved in this browser only. Favorites, recents and your theme choice are saved on this device only.</p>
+      <h2 data-i18n="staysH2">What stays where</h2>
+      <p><span class="no-third-party">No third-party requests: libraries and fonts are served from this site.</span> <span data-i18n="staysP1">Résumé Builder entries are saved in this browser only.</span> <span data-i18n="supportP2">Favorites, recents and your theme choice are saved on this device only.</span></p>
     </div>
   </div>
 </div>
@@ -403,16 +403,16 @@
 <!-- ======================= CONTACT PAGE ======================= -->
 <div id="contactView" hidden>
   <div class="wrap page-view">
-    <a class="back-link" href="#/" data-route="discover">← Discover</a>
+    <a class="back-link" href="#/" data-route="discover" data-i18n="backDiscover">← Discover</a>
     <div class="page-head">
-      <span class="eyebrow">Get in touch</span>
-      <h1>Contact.</h1>
-      <p>Toolnest has no support email — the GitHub repository is the contact point.</p>
+      <span class="eyebrow" data-i18n="contactEyebrow">Get in touch</span>
+      <h1 data-i18n="contactH1">Contact.</h1>
+      <p data-i18n="contactIntro">Toolnest has no support email — the GitHub repository is the contact point.</p>
     </div>
     <div class="how-steps">
-      <div class="how-step"><span class="hs-num">01</span><b>Report a bug</b><p>Found something broken? Open an issue on GitHub and describe what happened — which tool, which browser, and what you expected. <a class="txt-link" href="https://github.com/alihalaji/Toolnest/issues" target="_blank" rel="noopener">Open an issue <span aria-hidden="true">↗</span></a></p></div>
-      <div class="how-step"><span class="hs-num">02</span><b>Request a feature</b><p>Have an idea for a tool or an improvement? Open an issue on GitHub and tell us what you’d like to see. <a class="txt-link" href="https://github.com/alihalaji/Toolnest/issues" target="_blank" rel="noopener">Open an issue <span aria-hidden="true">↗</span></a></p></div>
-      <div class="how-step"><span class="hs-num">03</span><b>Browse the code</b><p>Toolnest is open source. The full code, history and issues live on GitHub. <a class="txt-link" href="https://github.com/alihalaji/Toolnest" target="_blank" rel="noopener">github.com/alihalaji/Toolnest <span aria-hidden="true">↗</span></a></p></div>
+      <div class="how-step"><span class="hs-num">01</span><b><span data-i18n="contact1t">Report a bug</span></b><p><span data-i18n="contact1d">Found something broken? Open an issue on GitHub and describe what happened — which tool, which browser, and what you expected.</span> <a class="txt-link" href="https://github.com/alihalaji/Toolnest/issues" target="_blank" rel="noopener"><span data-i18n="openIssue">Open an issue</span> <span aria-hidden="true">↗</span></a></p></div>
+      <div class="how-step"><span class="hs-num">02</span><b><span data-i18n="contact2t">Request a feature</span></b><p><span data-i18n="contact2d">Have an idea for a tool or an improvement? Open an issue on GitHub and tell us what you’d like to see.</span> <a class="txt-link" href="https://github.com/alihalaji/Toolnest/issues" target="_blank" rel="noopener"><span data-i18n="openIssue">Open an issue</span> <span aria-hidden="true">↗</span></a></p></div>
+      <div class="how-step"><span class="hs-num">03</span><b><span data-i18n="contact3t">Browse the code</span></b><p><span data-i18n="contact3d">Toolnest is open source. The full code, history and issues live on GitHub.</span> <a class="txt-link" href="https://github.com/alihalaji/Toolnest" target="_blank" rel="noopener">github.com/alihalaji/Toolnest <span aria-hidden="true">↗</span></a></p></div>
     </div>
   </div>
 </div>
@@ -421,7 +421,7 @@
 <div id="toolView" hidden>
   <div class="wrap tool-view">
     <div class="crumb">
-      <button type="button" id="backHome">← All tools</button>
+      <button type="button" id="backHome" data-i18n="back">← All tools</button>
       <span aria-hidden="true">/</span><span id="crumbCat"></span>
       <span aria-hidden="true">·</span><span id="freeLine">Free · No upload · No sign-up</span>
     </div>
@@ -438,7 +438,7 @@
     <div id="toolBody"></div>
     <div class="steps" id="toolSteps"></div>
     <div class="related">
-      <div class="sec-head"><h2 style="font-size:21px" id="relT">Related tools</h2></div>
+      <div class="sec-head"><h2 style="font-size:21px" id="relT" data-i18n="related">Related tools</h2></div>
       <div class="cards" id="relatedCards"></div>
     </div>
   </div>
@@ -448,7 +448,7 @@
 <div id="catView" hidden>
   <div class="wrap tool-view">
     <div class="crumb">
-      <button type="button" id="catBack">← All tools</button>
+      <button type="button" id="catBack" data-i18n="back">← All tools</button>
       <span aria-hidden="true">/</span><span id="catCrumb"></span>
     </div>
     <div class="tool-head">
@@ -463,11 +463,11 @@
 </div>
 
 <!-- ======================= COMMAND PALETTE ======================= -->
-<div class="palette" id="palette" hidden role="dialog" aria-modal="true" aria-label="Search tools">
+<div class="palette" id="palette" hidden role="dialog" aria-modal="true" aria-label="Search tools" data-i18n-aria="ariaSearchTools">
   <div class="palette-box">
     <input id="paletteInput" type="search" placeholder="Search 375 tools…" autocomplete="off" aria-label="Search tools" />
     <div class="palette-list" id="paletteList"></div>
-    <div class="palette-foot"><span><span class="kbd k">↑</span> <span class="kbd k">↓</span> navigate</span><span><span class="kbd k">Enter</span> open</span><span><span class="kbd k">Esc</span> close</span><span id="palFoot">★ = live now (375 tools · 22 languages)</span></div>
+    <div class="palette-foot"><span><span class="kbd k">↑</span> <span class="kbd k">↓</span> <span data-i18n="palNavigate">navigate</span></span><span><span class="kbd k">Enter</span> <span data-i18n="palOpen">open</span></span><span><span class="kbd k">Esc</span> <span data-i18n="palClose">close</span></span><span id="palFoot">★ = live now (375 tools · 22 languages)</span></div>
   </div>
 </div>
 

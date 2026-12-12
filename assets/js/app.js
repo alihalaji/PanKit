@@ -97,7 +97,7 @@ function saveRecent(){ storeSet(LS_RECENT, JSON.stringify(recent)); }
   $("#themeToggle").addEventListener("click", function(){
     var cur = document.documentElement.getAttribute("data-theme")==="dark";
     apply(!cur); storeSet(LS_THEME, !cur ? "dark" : "light");
-    toast(!cur ? "Dark mode on" : "Light mode on");
+    toast(L(!cur ? "toastDark" : "toastLight"));
   });
 })();
 
@@ -152,7 +152,7 @@ function openSearchItem(item){
     items=searchTools(input.value, 7); sel=-1;
     box.innerHTML="";
     if(!input.value.trim()){ box.hidden=true; return; }
-    if(!items.length){ box.appendChild(el("div","result-row",'<span style="padding:4px 2px;color:var(--ink2)">No tools match “'+esc(input.value)+'” yet — try “pdf”, “json” or “image”.</span>')); box.hidden=false; return; }
+    if(!items.length){ box.appendChild(el("div","result-row",'<span style="padding:4px 2px;color:var(--ink2)">'+esc(L("searchNoMatch").replace("{q}",input.value))+'</span>')); box.hidden=false; return; }
     items.forEach(function(it){ box.appendChild(resultRow(it)); });
     box.hidden=false;
   }
@@ -182,7 +182,7 @@ function closePalette(){ var p=$("#palette"); if(p.hidden) return; p.hidden=true
 function renderPalette(q){
   palItems=searchTools(q, 9); palSel=0;
   var list=$("#paletteList"); list.innerHTML="";
-  if(!palItems.length){ list.appendChild(el("div","result-row",'<span style="padding:4px 2px;color:var(--ink2)">No tools match. Live tools are marked LIVE; everything else is on the roadmap.</span>')); return; }
+  if(!palItems.length){ list.appendChild(el("div","result-row",'<span style="padding:4px 2px;color:var(--ink2)">'+esc(L("palNoMatch"))+'</span>')); return; }
   palItems.forEach(function(it,i){ var r=resultRow(it); if(i===palSel) r.classList.add("sel"); list.appendChild(r); });
 }
 
@@ -214,19 +214,19 @@ function toolCard(t){
   var card=el("article","tcard");
   var isFav=!!favs[t.slug];
   card.innerHTML=
-    '<button class="star-btn'+(isFav?" on":"")+'" type="button" aria-label="'+(isFav?"Remove":"Add")+' '+esc(nameOverride(t.slug) || t.name)+' '+(isFav?"from":"to")+' favourites" title="Favourite (saved on this device)">'+starSVG(isFav)+'</button>'+
+    '<button class="star-btn'+(isFav?" on":"")+'" type="button" aria-label="'+esc(L(isFav?"favRemove":"favAdd"))+': '+esc(locName(t))+'" title="'+esc(L("favTitle"))+'">'+starSVG(isFav)+'</button>'+
     '<div class="tc-top"><span class="tc-icon" style="background:'+CATS[t.cat].tint+'">'+ICONS[t.icon]+'</span></div>'+
     '<h3>'+esc(locName(t))+'</h3><p>'+esc((typeof tmDesc==="function" && tmDesc(t.slug, curLang)) || t.desc)+'</p>'+
     '<div class="tc-foot"><span class="chip live"><span class="dot"></span>'+L("live")+'</span><span class="chip"><span class="cat-dot" style="background:'+CATS[t.cat].color+'"></span>'+esc(locCat(t.cat))+'</span><span class="tc-open">'+esc(L("openTool"))+'</span></div>';
   card.addEventListener("click", function(){ location.hash=toolHash(t.slug); });
-  card.setAttribute("tabindex","0"); card.setAttribute("role","link"); card.setAttribute("aria-label", (nameOverride(t.slug) || t.name)+" — open tool");
+  card.setAttribute("tabindex","0"); card.setAttribute("role","link"); card.setAttribute("aria-label", locName(t)+" — "+L("openToolPlain"));
   card.addEventListener("keydown", function(e){ if(e.key==="Enter"){ location.hash=toolHash(t.slug); } });
   $(".star-btn", card).addEventListener("click", function(e){ e.stopPropagation(); toggleFav(t.slug); });
   return card;
 }
 
 function toggleFav(slug){
-  if(favs[slug]){ delete favs[slug]; toast("Removed from favourites"); } else { favs[slug]=true; toast("Added to favourites — saved on this device"); }
+  if(favs[slug]){ delete favs[slug]; toast(L("toastFavRemoved")); } else { favs[slug]=true; toast(L("toastFavAdded")); }
   saveFavs();
   renderLiveCards(); syncToolFav();
 }
@@ -242,7 +242,7 @@ function renderLiveCards(){
   if(empty){
     if(!list.length){
       empty.hidden=false;
-      empty.textContent = liveFilter==="fav" ? "No favorites yet — tap the star on any tool card and it will live here, saved on this device." : "Nothing here yet — tools you open show up here, saved on this device.";
+      empty.textContent = L(liveFilter==="fav" ? "collFavEmpty" : "collRecentEmpty");
     } else empty.hidden=true;
   }
 }
@@ -293,14 +293,14 @@ function renderDirectory(){
     var row=el("div","dir-row");
     row.innerHTML='<span class="cat-dot" style="background:'+(CATS[primary]?CATS[primary].color:"var(--ink3)")+'"></span><span class="dr-name">'+esc(locTitle(slug))+'</span>'+
       '<span class="chip">'+esc(locCat(primary))+'</span>'+
-      (d[1].length>1?'<span class="chip more">+'+(d[1].length-1)+' more</span>':"");
+      (d[1].length>1?'<span class="chip more">+'+(d[1].length-1)+' '+esc(L("moreChip"))+'</span>':"");
     if(live){ var b=el("button","dr-open",L("openTool")); b.type="button"; b.addEventListener("click", function(){ location.hash=toolHash(slug); }); row.appendChild(b); }
-    else row.appendChild(el("span","dr-soon","Planned"));
+    else row.appendChild(el("span","dr-soon",L("planned")));
     list.appendChild(row);
   });
-  if(!res.length) list.appendChild(el("div","dir-row",'<span style="color:var(--ink2)">No tools match that search.</span>'));
+  if(!res.length) list.appendChild(el("div","dir-row",'<span style="color:var(--ink2)">'+esc(L("noToolsMatch"))+'</span>'));
   if(res.length>dirLimit){
-    var more=el("button","dir-more","Show more — "+(res.length-dirLimit)+" remaining");
+    var more=el("button","dir-more",L("showMore").replace("{n}",res.length-dirLimit));
     more.type="button";
     more.addEventListener("click", function(){ dirLimit+=120; renderDirectory(); });
     list.appendChild(more);
@@ -316,17 +316,17 @@ $("#dirCat").addEventListener("change", function(){ dirLimit=60; renderDirectory
 var droppedFile=null;
 
 var ROUTES = [
- {test:function(f){ return /^image\//.test(f.type) || /\.(png|jpe?g|webp|gif|bmp|avif|svg)$/i.test(f.name); }, label:"an image", tools:["photo-editor","image-compress","image-convert","image-crop","image-resize","image-to-ascii"]},
- {test:function(f){ return f.type==="application/pdf" || /\.pdf$/i.test(f.name); }, label:"a PDF", tools:["pdf-viewer","pdf-studio","pdf-inspector","pdf-merge","pdf-split","pdf-extract","pdf-rotate","pdf-to-text","pdf-to-png","pdf-word-counter"]},
- {test:function(f){ return /\.enc$/i.test(f.name); }, label:"an encrypted Toolnest file", tools:["decrypt-file","pdf-change-password"]},
- {test:function(f){ return /\.docx$/i.test(f.name); }, label:"a Word document", tools:["docx-to-pdf","file-inspector","file-type-detector"]},
- {test:function(f){ return /\.pptx$/i.test(f.name); }, label:"a PowerPoint presentation", tools:["pptx-to-pdf","file-inspector","file-type-detector"]},
- {test:function(f){ return /\.csv$/i.test(f.name) || f.type==="text/csv"; }, label:"a CSV file", tools:["csv-studio","csv-to-json","csv-analyzer","csv-cleaner","json-to-csv","csv-validator"]},
- {test:function(f){ return /\.json$/i.test(f.name) || f.type==="application/json"; }, label:"a JSON file", tools:["json-studio","json-formatter","json-validator","json-viewer","json-to-csv","yaml-json"]},
- {test:function(f){ return /\.tsv$/i.test(f.name); }, label:"a TSV file", tools:["tsv-to-csv","csv-studio","csv-analyzer"]},
- {test:function(f){ return /\.(ya?ml)$/i.test(f.name); }, label:"a YAML file", tools:["yaml-json","json-studio","json-to-csv"]},
- {test:function(f){ return /\.zip$/i.test(f.name) || f.type==="application/zip"; }, label:"a ZIP archive", tools:["zip-browser","zip-tool","zip-create","file-inspector"]},
- {test:function(f){ return /^text\//.test(f.type) || /\.(txt|md)$/i.test(f.name); }, label:"a text file", tools:["word-counter","text-analyzer","markdown-editor","markdown-to-html","text-cleaner","find-replace","text-to-pdf","diff-checker"]}
+ {test:function(f){ return /^image\//.test(f.type) || /\.(png|jpe?g|webp|gif|bmp|avif|svg)$/i.test(f.name); }, labelKey:"labelImage", tools:["photo-editor","image-compress","image-convert","image-crop","image-resize","image-to-ascii"]},
+ {test:function(f){ return f.type==="application/pdf" || /\.pdf$/i.test(f.name); }, labelKey:"labelPdf", tools:["pdf-viewer","pdf-studio","pdf-inspector","pdf-merge","pdf-split","pdf-extract","pdf-rotate","pdf-to-text","pdf-to-png","pdf-word-counter"]},
+ {test:function(f){ return /\.enc$/i.test(f.name); }, labelKey:"labelEnc", tools:["decrypt-file","pdf-change-password"]},
+ {test:function(f){ return /\.docx$/i.test(f.name); }, labelKey:"labelDocx", tools:["docx-to-pdf","file-inspector","file-type-detector"]},
+ {test:function(f){ return /\.pptx$/i.test(f.name); }, labelKey:"labelPptx", tools:["pptx-to-pdf","file-inspector","file-type-detector"]},
+ {test:function(f){ return /\.csv$/i.test(f.name) || f.type==="text/csv"; }, labelKey:"labelCsv", tools:["csv-studio","csv-to-json","csv-analyzer","csv-cleaner","json-to-csv","csv-validator"]},
+ {test:function(f){ return /\.json$/i.test(f.name) || f.type==="application/json"; }, labelKey:"labelJson", tools:["json-studio","json-formatter","json-validator","json-viewer","json-to-csv","yaml-json"]},
+ {test:function(f){ return /\.tsv$/i.test(f.name); }, labelKey:"labelTsv", tools:["tsv-to-csv","csv-studio","csv-analyzer"]},
+ {test:function(f){ return /\.(ya?ml)$/i.test(f.name); }, labelKey:"labelYaml", tools:["yaml-json","json-studio","json-to-csv"]},
+ {test:function(f){ return /\.zip$/i.test(f.name) || f.type==="application/zip"; }, labelKey:"labelZip", tools:["zip-browser","zip-tool","zip-create","file-inspector"]},
+ {test:function(f){ return /^text\//.test(f.type) || /\.(txt|md)$/i.test(f.name); }, labelKey:"labelText", tools:["word-counter","text-analyzer","markdown-editor","markdown-to-html","text-cleaner","find-replace","text-to-pdf","diff-checker"]}
 ];
 
 function routeFile(file){
@@ -336,12 +336,12 @@ function routeFile(file){
   for(var i=0;i<ROUTES.length;i++){ if(ROUTES[i].test(file)){ route=ROUTES[i]; break; } }
   box.hidden=false;
   if(!route){
-    box.innerHTML='<h4>“'+esc(file.name)+'” — '+fmtBytes(file.size)+'</h4><p>We don’t recognise this file type yet. The tools that handle it arrive in later phases — browse the directory below, or drop an image, PDF, CSV, JSON or text file.</p>';
+    box.innerHTML='<h4>“'+esc(file.name)+'” — '+fmtBytes(file.size)+'</h4><p>'+esc(L("routeUnknown"))+'</p>';
     return;
   }
-  box.innerHTML='<h4>That’s '+esc(route.label)+': “'+esc(file.name)+'” ('+fmtBytes(file.size)+')</h4><p>Pick a tool — it opens with this file already loaded. Nothing was uploaded; the file stays in this tab.</p>';
+  box.innerHTML='<h4>'+esc(L("thatsA").replace("{label}",L(route.labelKey)))+' “'+esc(file.name)+'” ('+fmtBytes(file.size)+')</h4><p>'+esc(L("routePick"))+'</p>';
   var wrap=el("div","route-tools");
-  route.tools.forEach(function(slug){ var t=TOOLMAP[slug]; if(!t) return; var b=el("button","",""+esc(nameOverride(t.slug) || t.name)); b.type="button"; b.addEventListener("click", function(){ pendingFile={file:file, slug:slug}; location.hash=toolHash(slug); }); wrap.appendChild(b); });
+  route.tools.forEach(function(slug){ var t=TOOLMAP[slug]; if(!t) return; var b=el("button","",""+esc(locName(t))); b.type="button"; b.addEventListener("click", function(){ pendingFile={file:file, slug:slug}; location.hash=toolHash(slug); }); wrap.appendChild(b); });
   box.appendChild(wrap);
   box.scrollIntoView({behavior:"smooth", block:"nearest"});
 }
@@ -510,14 +510,14 @@ if(typeof BUILDERS!=="undefined") route();
     Object.keys(map).forEach(function(id){ var src=$(map[id]), dst=$("#"+id); if(src&&dst) dst.textContent=src.textContent; });
     if(typeof syncLangPicker==="function") syncLangPicker();
     var th=$("#menuThemeToggle");
-    if(th) th.textContent=document.documentElement.getAttribute("data-theme")==="dark"?"Light mode":"Dark mode";
+    if(th) th.textContent=L(document.documentElement.getAttribute("data-theme")==="dark"?"lightMode":"darkMode");
   }
   function openMenu(){
     lastFocus=document.activeElement;
     syncLabels();
     menu.hidden=false;
     btn.setAttribute("aria-expanded","true");
-    btn.setAttribute("aria-label","Close menu");
+    btn.setAttribute("aria-label",L("ariaCloseMenu"));
     lockPageScroll();
     var first=$(".mm-nav a", menu); if(first) first.focus();
   }
@@ -525,7 +525,7 @@ if(typeof BUILDERS!=="undefined") route();
     if(menu.hidden) return;
     menu.hidden=true;
     btn.setAttribute("aria-expanded","false");
-    btn.setAttribute("aria-label","Open menu");
+    btn.setAttribute("aria-label",L("ariaOpenMenu"));
     unlockPageScroll();
     if(lastFocus&&lastFocus.focus) lastFocus.focus(); else btn.focus();
   }
@@ -579,7 +579,7 @@ if(typeof BUILDERS!=="undefined") route();
   if(location.protocol!=="http:" && location.protocol!=="https:") return;
   var hadController=!!navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener("controllerchange", function(){
-    if(hadController) toast("Toolnest updated — reload for the newest version");
+    if(hadController) toast(L("toastUpdated"));
   });
   window.addEventListener("load", function(){
     /* Absolute registration (Phase 3, fix 3): a relative "sw.js" resolves
