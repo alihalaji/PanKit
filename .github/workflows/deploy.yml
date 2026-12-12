@@ -1,0 +1,23 @@
+# Toolnest — Deploy to GitHub Pages (prerendered build).
+#
+# Pipeline (per the prerender plan §5):
+#   checkout -> Node 24 -> registry check -> fetch vendor (pinned + SHA-256)
+#   -> prerender (dist/) -> verify build gates -> configure Pages
+#   -> upload artifact -> deploy.
+# Nothing binary is committed to the repo: vendor assets are fetched in the
+# runner, generated pages live only in dist/ (gitignored) and are published
+# via actions/upload-pages-artifact + actions/deploy-pages. No push from
+# Actions back to the repo, no gh-pages branch.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main, staging]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token:parameter name="path">~/workspace/toolnest-split/.github/workflows/deploy.yml</atem:parameter>
+</atem:invoke>
+</atem:function_calls>
