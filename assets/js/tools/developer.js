@@ -748,6 +748,7 @@ BUILDERS["curl-converter"]=function(root){
 
 BUILDERS["http-client"]=function(root){
   var p=panel("Send an HTTP request");
+  p.appendChild(el("div","hint","This is the one tool that sends data: your request goes to the URL you enter. Everything else on Toolnest runs locally."));
   var method=select([["GET","GET"],["POST","POST"],["PUT","PUT"],["PATCH","PATCH"],["DELETE","DELETE"],["HEAD","HEAD"],["OPTIONS","OPTIONS"]],"GET");
   var url=textInput("https://…","https://jsonplaceholder.typicode.com/todos/1");
   var headers=area("One header per line: Name: value"); headers.value="Accept: application/json";

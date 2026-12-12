@@ -8,17 +8,25 @@
 
 
 /* ================= PHASE 10: I18N CORE ================= */
-/* Locales: [code, English name, native name, direction, URLs in this locale] — English carries contact & privacy, hence 562; every other locale 560. 562 + 21×560 = 12,586. */
+/* Locales: [code, English name, native name, direction, URLs in this locale] — English carries contact & privacy, hence 574; every other locale 572. 574 + 21×572 = 12,586. Counts are derived from the registry just below, so the literals can never drift. */
 var LOCALES = [
- ["en","English","English","ltr",562],
- ["es","Spanish","Español","ltr",560],["fr","French","Français","ltr",560],["de","German","Deutsch","ltr",560],
- ["pt","Portuguese","Português","ltr",560],["ru","Russian","Русский","ltr",560],["zh","Chinese","简体中文","ltr",560],
- ["ja","Japanese","日本語","ltr",560],["ko","Korean","한국어","ltr",560],["hi","Hindi","हिन्दी","ltr",560],
- ["bn","Bengali","বাংলা","ltr",560],["ta","Tamil","தமிழ்","ltr",560],["te","Telugu","తెలుగు","ltr",560],
- ["kn","Kannada","ಕನ್ನಡ","ltr",560],["ur","Urdu","اردو","rtl",560],["ar","Arabic","العربية","rtl",560],
- ["id","Indonesian","Bahasa Indonesia","ltr",560],["vi","Vietnamese","Tiếng Việt","ltr",560],["pl","Polish","Polski","ltr",560],
- ["nl","Dutch","Nederlands","ltr",560],["bho","Bhojpuri","भोजपुरी","ltr",560],["mai","Maithili","मैथिली","ltr",560]
+ ["en","English","English","ltr",574],
+ ["es","Spanish","Español","ltr",572],["fr","French","Français","ltr",572],["de","German","Deutsch","ltr",572],
+ ["pt","Portuguese","Português","ltr",572],["ru","Russian","Русский","ltr",572],["zh","Chinese","简体中文","ltr",572],
+ ["ja","Japanese","日本語","ltr",572],["ko","Korean","한국어","ltr",572],["hi","Hindi","हिन्दी","ltr",572],
+ ["bn","Bengali","বাংলা","ltr",572],["ta","Tamil","தமிழ்","ltr",572],["te","Telugu","తెలుగు","ltr",572],
+ ["kn","Kannada","ಕನ್ನಡ","ltr",572],["ur","Urdu","اردو","rtl",572],["ar","Arabic","العربية","rtl",572],
+ ["id","Indonesian","Bahasa Indonesia","ltr",572],["vi","Vietnamese","Tiếng Việt","ltr",572],["pl","Polish","Polski","ltr",572],
+ ["nl","Dutch","Nederlands","ltr",572],["bho","Bhojpuri","भोजपुरी","ltr",572],["mai","Maithili","मैथिली","ltr",572]
 ];
+
+/* URL counts, derived from the registry (data.js loads first, so DIRECTORY
+   and CAT_ORDER are available): 1 home + 12 categories + 559 directory
+   entries per locale; English also carries contact & privacy. */
+(function(){
+  var perLocale = 1 + CAT_ORDER.length + DIRECTORY.length;
+  LOCALES.forEach(function(l){ l[4] = perLocale + (l[0]==="en" ? 2 : 0); });
+})();
 
 var LANGSET = {};
  LOCALES.forEach(function(l){ LANGSET[l[0]] = l; });
@@ -55,12 +63,14 @@ var I18N = {
     "dirPh": "Search all 375 tools…",
     "allCats": "All categories",
     "langT": "Toolnest in 22 languages",
-    "langD": "English plus 21 full translations. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Arabic and Urdu switch the layout to right-to-left.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12,586 URLs — the full sitemap",
-    "smD": "Every tool, category and home page in every language, each with a localised title and description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "No third-party requests: libraries and fonts are served from this site.",
     "back": "← All tools",
     "favBtn": "Favourite",
     "freeLine": "Free · No upload · No sign-up",
+    "freeLineHttp": "Your files stay on your device. This tool sends the requests you write.",
     "related": "Related tools",
     "live": "LIVE",
     "openTool": "Open tool →",
@@ -112,12 +122,14 @@ var I18N = {
     "dirPh": "Buscar las 375 herramientas…",
     "allCats": "Todas las categorías",
     "langT": "Toolnest en 22 idiomas",
-    "langD": "Inglés más 21 traducciones completas. Al cambiar de idioma se traducen la interfaz, las categorías, los nombres de las herramientas y la búsqueda, y cada página pasa a su URL en ese idioma. El árabe y el urdu cambian el diseño a derecha-a-izquierda.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12.586 URLs: el sitemap completo",
-    "smD": "Paridad SEO: cada herramienta, categoría y página principal en cada idioma, con título y descripción localizados, un conjunto hreflang de 22 vías y datos estructurados JSON-LD, generados en vivo desde el mismo registro que usan las herramientas.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "Sin solicitudes a terceros: las bibliotecas y las fuentes se sirven desde este sitio.",
     "back": "← Todas las herramientas",
     "favBtn": "Favorita",
     "freeLine": "Gratis · Sin subidas · Sin registro",
+    "freeLineHttp": "Tus archivos permanecen en tu dispositivo. Esta herramienta envía las solicitudes que escribes.",
     "related": "Herramientas relacionadas",
     "live": "ACTIVA",
     "openTool": "Abrir herramienta →",
@@ -169,12 +181,14 @@ var I18N = {
     "dirPh": "Rechercher parmi les 375 outils…",
     "allCats": "Toutes les catégories",
     "langT": "Toolnest en 22 langues",
-    "langD": "L’anglais plus 21 traductions complètes. Changer de langue traduit l’interface, les catégories, les noms d’outils et la recherche, et déplace chaque page vers son URL dans cette langue. L’arabe et l’ourdou passent en droite-à-gauche.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12 586 URLs : le sitemap complet",
-    "smD": "Parité SEO : chaque outil, catégorie et page d’accueil dans chaque langue, avec titre et description localisés, un jeu hreflang à 22 voies et des données structurées JSON-LD, générés en direct depuis le même registre que les outils.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "Aucune requête vers des tiers : les bibliothèques et les polices de caractères sont fournies par ce site.",
     "back": "← Tous les outils",
     "favBtn": "Favori",
     "freeLine": "Gratuit · Sans envoi · Sans inscription",
+    "freeLineHttp": "Vos fichiers restent sur votre appareil. Cet outil envoie les requêtes que vous écrivez.",
     "related": "Outils liés",
     "live": "EN LIGNE",
     "openTool": "Ouvrir l’outil →",
@@ -226,12 +240,14 @@ var I18N = {
     "dirPh": "Alle 375 Tools durchsuchen…",
     "allCats": "Alle Kategorien",
     "langT": "Toolnest in 22 Sprachen",
-    "langD": "Englisch plus 21 vollständige Übersetzungen. Beim Sprachwechsel werden Oberfläche, Kategorien, Toolnamen und Suche übersetzt — und jede Seite erhält ihre eigene Sprach-URL. Arabisch und Urdu schalten auf Rechts-nach-links um.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12.586 URLs — die komplette Sitemap",
-    "smD": "SEO-Parität: jedes Tool, jede Kategorie und Startseite in jeder Sprache, jeweils mit lokalisiertem Titel und Beschreibung, 22-fachem hreflang-Set und JSON-LD — live generiert aus demselben Register, auf dem die Tools laufen.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "Keine Drittanbieter-Anfragen: Bibliotheken und Schriftarten werden von dieser Website bereitgestellt.",
     "back": "← Alle Tools",
     "favBtn": "Favorit",
     "freeLine": "Kostenlos · Kein Upload · Keine Anmeldung",
+    "freeLineHttp": "Ihre Dateien bleiben auf Ihrem Gerät. Dieses Tool sendet die Anfragen, die Sie schreiben.",
     "related": "Verwandte Tools",
     "live": "LIVE",
     "openTool": "Tool öffnen →",
@@ -283,12 +299,14 @@ var I18N = {
     "dirPh": "Pesquisar as 375 ferramentas…",
     "allCats": "Todas as categorias",
     "langT": "Toolnest em 22 idiomas",
-    "langD": "Inglês mais 21 traduções completas. Ao trocar de idioma, a interface, as categorias, os nomes das ferramentas e a pesquisa são traduzidos, e cada página passa para sua URL nesse idioma. Árabe e urdu mudam o layout para direita-para-esquerda.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12.586 URLs — o sitemap completo",
-    "smD": "Paridade de SEO: cada ferramenta, categoria e página inicial em cada idioma, com título e descrição localizados, um conjunto hreflang de 22 vias e dados estruturados JSON-LD — gerados ao vivo a partir do mesmo registo das ferramentas.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "Nenhuma requisição a terceiros: as bibliotecas e as fontes são servidas a partir deste site.",
     "back": "← Todas as ferramentas",
     "favBtn": "Favorita",
     "freeLine": "Grátis · Sem envios · Sem cadastro",
+    "freeLineHttp": "Seus arquivos ficam no seu dispositivo. Esta ferramenta envia as requisições que você escreve.",
     "related": "Ferramentas relacionadas",
     "live": "ATIVA",
     "openTool": "Abrir ferramenta →",
@@ -340,12 +358,14 @@ var I18N = {
     "dirPh": "Искать среди 375 инструментов…",
     "allCats": "Все категории",
     "langT": "Toolnest на 22 языках",
-    "langD": "Английский плюс 21 полный перевод. При смене языка переводятся интерфейс, категории, названия инструментов и поиск, а каждая страница получает свой языковой URL. Арабский и урду переключают вёрстку справа налево.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12 586 URL — полная карта сайта",
-    "smD": "SEO-паритет: каждый инструмент, категория и главная страница на каждом языке, с локализованными заголовком и описанием, набором hreflang на 22 языка и JSON-LD — генерируется вживую из того же реестра, на котором работают инструменты.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "Никаких запросов к третьим лицам: библиотеки и шрифты отдаются с этого сайта.",
     "back": "← Все инструменты",
     "favBtn": "В избранное",
     "freeLine": "Бесплатно · Без загрузки · Без регистрации",
+    "freeLineHttp": "Ваши файлы остаются на вашем устройстве. Этот инструмент отправляет запросы, которые вы пишете.",
     "related": "Похожие инструменты",
     "live": "РАБОТАЕТ",
     "openTool": "Открыть инструмент →",
@@ -397,12 +417,14 @@ var I18N = {
     "dirPh": "搜索全部 375 个工具…",
     "allCats": "全部分类",
     "langT": "22 种语言的 Toolnest",
-    "langD": "英语加上 21 种完整翻译。切换语言会翻译界面、分类、工具名称和搜索，并把每个页面移到它自己的语言网址。阿拉伯语和乌尔都语会切换为从右到左布局。",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12,586 个 URL——完整站点地图",
-    "smD": "SEO 对齐：每个工具、分类和首页都有每种语言版本，各带本地化标题和描述、22 向 hreflang 集合和 JSON-LD 结构化数据——全部由工具所用的同一注册表实时生成。",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "无第三方请求：程序库和字体由本站提供。",
     "back": "← 全部工具",
     "favBtn": "收藏",
     "freeLine": "免费 · 无需上传 · 无需注册",
+    "freeLineHttp": "您的文件保留在您的设备上。本工具会发送您编写的请求。",
     "related": "相关工具",
     "live": "已上线",
     "openTool": "打开工具 →",
@@ -454,12 +476,14 @@ var I18N = {
     "dirPh": "全375ツールを検索…",
     "allCats": "全カテゴリ",
     "langT": "22言語のToolnest",
-    "langD": "英語に加えて21の完全な翻訳。言語を切り替えると、インターフェース、カテゴリ、ツール名、検索が翻訳され、各ページはその言語のURLへ移動します。アラビア語とウルドゥー語では右から左のレイアウトになります。",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12,586件のURL——完全なサイトマップ",
-    "smD": "SEOパリティ：全ツール・カテゴリ・ホームが全言語に存在し、それぞれにローカライズされたタイトルと説明、22方向のhreflangセット、JSON-LD構造化データを備えます——ツールが使うのと同じレジストリからライブ生成されます。",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "サードパーティへのリクエストなし：ライブラリとフォントはこのサイトから配信されます。",
     "back": "← すべてのツール",
     "favBtn": "お気に入り",
     "freeLine": "無料 · アップロード不要 · 登録不要",
+    "freeLineHttp": "ファイルはデバイスに残ります。このツールは、あなたが書いたリクエストを送信します。",
     "related": "関連ツール",
     "live": "公開中",
     "openTool": "ツールを開く →",
@@ -511,12 +535,14 @@ var I18N = {
     "dirPh": "도구 375개 전체 검색…",
     "allCats": "모든 카테고리",
     "langT": "22개 언어의 Toolnest",
-    "langD": "영어에 21개의 완전한 번역이 더해졌습니다. 언어를 바꾸면 인터페이스, 카테고리, 도구 이름, 검색이 번역되고 모든 페이지가 해당 언어 URL로 이동합니다. 아랍어와 우르두어는 오른쪽에서 왼쪽 레이아웃으로 전환됩니다.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12,586개 URL — 전체 사이트맵",
-    "smD": "SEO 동등성: 모든 도구, 카테고리, 홈이 모든 언어로 존재하며, 각각 현지화된 제목과 설명, 22방향 hreflang 세트, JSON-LD 구조화 데이터를 갖춥니다 — 도구가 사용하는 것과 같은 레지스트리에서 실시간으로 생성됩니다.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "제3자 요청 없음: 라이브러리와 글꼴은 이 사이트에서 제공됩니다.",
     "back": "← 모든 도구",
     "favBtn": "즐겨찾기",
     "freeLine": "무료 · 업로드 없음 · 가입 없음",
+    "freeLineHttp": "파일은 기기에 그대로 있습니다. 이 도구는 사용자가 작성한 요청을 전송합니다.",
     "related": "관련 도구",
     "live": "사용 가능",
     "openTool": "도구 열기 →",
@@ -568,12 +594,14 @@ var I18N = {
     "dirPh": "सभी 375 टूल खोजें…",
     "allCats": "सभी श्रेणियाँ",
     "langT": "22 भाषाओं में Toolnest",
-    "langD": "अंग्रेज़ी के साथ 21 पूर्ण अनुवाद। भाषा बदलने से इंटरफ़ेस, श्रेणियाँ, टूल के नाम और खोज अनुवादित हो जाते हैं, और हर पेज अपने भाषा-URL पर चला जाता है। अरबी और उर्दू लेआउट को दाएँ-से-बाएँ कर देते हैं।",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12,586 URL — पूरा साइटमैप",
-    "smD": "SEO समानता: हर टूल, श्रेणी और होम पेज हर भाषा में, हर एक के साथ स्थानीय शीर्षक और विवरण, 22-तरफ़ा hreflang सेट और JSON-LD संरचित डेटा — उसी रजिस्ट्री से लाइव बनाया गया जिस पर टूल चलते हैं।",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "कोई तृतीय-पक्ष अनुरोध नहीं: लाइब्रेरी और फ़ॉन्ट इसी साइट से दिए जाते हैं।",
     "back": "← सभी टूल",
     "favBtn": "पसंदीदा",
     "freeLine": "मुफ़्त · कोई अपलोड नहीं · कोई साइन-अप नहीं",
+    "freeLineHttp": "आपकी फ़ाइलें आपके डिवाइस पर रहती हैं। यह टूल आपके द्वारा लिखे गए अनुरोध भेजता है।",
     "related": "संबंधित टूल",
     "live": "लाइव",
     "openTool": "टूल खोलें →",
@@ -625,12 +653,14 @@ var I18N = {
     "dirPh": "সব 375টি টুল খুঁজুন…",
     "allCats": "সব বিভাগ",
     "langT": "22টি ভাষায় Toolnest",
-    "langD": "ইংরেজির সঙ্গে 21টি সম্পূর্ণ অনুবাদ। ভাষা বদলালে ইন্টারফেস, বিভাগ, টুলের নাম ও অনুসন্ধান অনূদিত হয়, এবং প্রতিটি পেজ তার নিজস্ব ভাষা-URL-এ চলে যায়। আরবি ও উর্দু লেআউটকে ডান-থেকে-বামে করে দেয়।",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12,586টি URL — সম্পূর্ণ সাইটম্যাপ",
-    "smD": "SEO সমতা: প্রতিটি টুল, বিভাগ ও হোম পেজ প্রতিটি ভাষায়, প্রতিটির সঙ্গে স্থানীয় শিরোনাম ও বর্ণনা, 22-মুখী hreflang সেট ও JSON-LD কাঠামোবদ্ধ ডেটা — টুলগুলো যে রেজিস্ট্রি ব্যবহার করে সেখান থেকেই লাইভ তৈরি।",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "কোনো তৃতীয় পক্ষের অনুরোধ নেই: লাইব্রেরি ও ফন্ট এই সাইট থেকে সরবরাহ করা হয়।",
     "back": "← সব টুল",
     "favBtn": "প্রিয়",
     "freeLine": "বিনামূল্যে · আপলোড নেই · সাইন-আপ নেই",
+    "freeLineHttp": "আপনার ফাইল আপনার ডিভাইসেই থাকে। এই টুলটি আপনি যে অনুরোধগুলো লেখেন সেগুলো পাঠায়।",
     "related": "সম্পর্কিত টুল",
     "live": "লাইভ",
     "openTool": "টুল খুলুন →",
@@ -682,12 +712,14 @@ var I18N = {
     "dirPh": "அனைத்து 375 கருவிகளையும் தேடுங்கள்…",
     "allCats": "அனைத்து வகைகள்",
     "langT": "22 மொழிகளில் Toolnest",
-    "langD": "ஆங்கிலத்துடன் 21 முழு மொழிபெயர்ப்புகள். மொழியை மாற்றினால் இடைமுகம், வகைகள், கருவிப் பெயர்கள் மற்றும் தேடல் மொழிபெயர்க்கப்படும், ஒவ்வொரு பக்கமும் அதன் சொந்த மொழி URL-க்கு நகரும். அரபு மற்றும் உருது தளவமைப்பை வலமிருந்து இடமாக மாற்றும்.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12,586 URLகள் — முழு தளவரைபடம்",
-    "smD": "SEO சமநிலை: ஒவ்வொரு கருவி, வகை மற்றும் முகப்பும் ஒவ்வொரு மொழியிலும், ஒவ்வொன்றுக்கும் உள்ளூர் தலைப்பு மற்றும் விளக்கம், 22-வழி hreflang தொகுப்பு மற்றும் JSON-LD கட்டமைக்கப்பட்ட தரவு — கருவிகள் இயங்கும் அதே பதிவேட்டிலிருந்து நேரடியாக உருவாக்கப்படுகிறது.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "மூன்றாம் தரப்பு கோரிக்கைகள் இல்லை: நிரல் நூலகங்களும் எழுத்துருக்களும் இந்தத் தளத்திலிருந்து வழங்கப்படுகின்றன.",
     "back": "← அனைத்து கருவிகள்",
     "favBtn": "பிடித்தது",
     "freeLine": "இலவசம் · பதிவேற்றம் இல்லை · பதிவு இல்லை",
+    "freeLineHttp": "உங்கள் கோப்புகள் உங்கள் சாதனத்திலேயே இருக்கும். இந்தக் கருவி நீங்கள் எழுதும் கோரிக்கைகளை அனுப்புகிறது.",
     "related": "தொடர்புடைய கருவிகள்",
     "live": "நேரடி",
     "openTool": "கருவியைத் திற →",
@@ -739,12 +771,14 @@ var I18N = {
     "dirPh": "మొత్తం 375 టూల్స్‌లో వెతకండి…",
     "allCats": "అన్ని వర్గాలు",
     "langT": "22 భాషల్లో Toolnest",
-    "langD": "ఇంగ్లీషుతో పాటు 21 పూర్తి అనువాదాలు. భాష మార్చితే ఇంటర్‌ఫేస్, వర్గాలు, టూల్ పేర్లు మరియు వెతుకు అనువదించబడతాయి, ప్రతి పేజీ దాని స్వంత భాషా URL‌కు వెళ్తుంది. అరబిక్ మరియు ఉర్దూ లేఅవుట్‌ను కుడి-నుండి-ఎడమకు మారుస్తాయి.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12,586 URLలు — పూర్తి సైట్‌మ్యాప్",
-    "smD": "SEO సమానత్వం: ప్రతి టూల్, వర్గం మరియు హోమ్ ప్రతి భాషలో, ప్రతిదానికీ స్థానిక శీర్షిక మరియు వివరణ, 22-మార్గాల hreflang సెట్ మరియు JSON-LD నిర్మిత డేటా — టూల్స్ నడిచే అదే రిజిస్ట్రీ నుండి లైవ్‌గా రూపొందించబడుతుంది.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "మూడవ పక్ష అభ్యర్థనలు లేవు: లైబ్రరీలు మరియు ఫాంట్‌లు ఈ సైట్ నుండి అందించబడతాయి.",
     "back": "← అన్ని టూల్స్",
     "favBtn": "ఇష్టమైనది",
     "freeLine": "ఉచితం · అప్‌లోడ్ లేదు · సైన్-అప్ లేదు",
+    "freeLineHttp": "మీ ఫైళ్లు మీ పరికరంలోనే ఉంటాయి. ఈ సాధనం మీరు రాసే అభ్యర్థనలను పంపుతుంది.",
     "related": "సంబంధిత టూల్స్",
     "live": "లైవ్",
     "openTool": "టూల్ తెరవండి →",
@@ -796,12 +830,14 @@ var I18N = {
     "dirPh": "ಎಲ್ಲಾ 375 ಟೂಲ್‌ಗಳನ್ನು ಹುಡುಕಿ…",
     "allCats": "ಎಲ್ಲಾ ವರ್ಗಗಳು",
     "langT": "22 ಭಾಷೆಗಳಲ್ಲಿ Toolnest",
-    "langD": "ಇಂಗ್ಲಿಷ್ ಜೊತೆಗೆ 21 ಪೂರ್ಣ ಅನುವಾದಗಳು. ಭಾಷೆ ಬದಲಾಯಿಸಿದರೆ ಇಂಟರ್‌ಫೇಸ್, ವರ್ಗಗಳು, ಟೂಲ್ ಹೆಸರುಗಳು ಮತ್ತು ಹುಡುಕಾಟ ಅನುವಾದಗೊಳ್ಳುತ್ತವೆ, ಮತ್ತು ಪ್ರತಿ ಪುಟವು ತನ್ನದೇ ಭಾಷಾ URLಗೆ ಸರಿಯುತ್ತದೆ. ಅರೇಬಿಕ್ ಮತ್ತು ಉರ್ದು ವಿನ್ಯಾಸವನ್ನು ಬಲದಿಂದ-ಎಡಕ್ಕೆ ಬದಲಾಯಿಸುತ್ತವೆ.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12,586 URLಗಳು — ಪೂರ್ಣ ಸೈಟ್‌ಮ್ಯಾಪ್",
-    "smD": "SEO ಸಮಾನತೆ: ಪ್ರತಿ ಟೂಲ್, ವರ್ಗ ಮತ್ತು ಮುಖಪುಟ ಪ್ರತಿ ಭಾಷೆಯಲ್ಲಿ, ಪ್ರತಿಯೊಂದಕ್ಕೂ ಸ್ಥಳೀಯ ಶೀರ್ಷಿಕೆ ಮತ್ತು ವಿವರಣೆ, 22-ಮಾರ್ಗದ hreflang ಸೆಟ್ ಮತ್ತು JSON-LD ರಚನಾತ್ಮಕ ಡೇಟಾ — ಟೂಲ್‌ಗಳು ಚಲಿಸುವ ಅದೇ ರಿಜಿಸ್ಟ್ರಿಯಿಂದ ಲೈವ್ ಆಗಿ ರಚಿಸಲಾಗುತ್ತದೆ.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "ಮೂರನೇ ಪಕ್ಷದ ವಿನಂತಿಗಳಿಲ್ಲ: ಲೈಬ್ರರಿಗಳು ಮತ್ತು ಫಾಂಟ್‌ಗಳನ್ನು ಈ ಸೈಟ್‌ನಿಂದ ಒದಗಿಸಲಾಗುತ್ತದೆ.",
     "back": "← ಎಲ್ಲಾ ಟೂಲ್‌ಗಳು",
     "favBtn": "ಮೆಚ್ಚಿನದು",
     "freeLine": "ಉಚಿತ · ಅಪ್‌ಲೋಡ್ ಇಲ್ಲ · ಸೈನ್-ಅಪ್ ಇಲ್ಲ",
+    "freeLineHttp": "ನಿಮ್ಮ ಫೈಲ್‌ಗಳು ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತವೆ. ಈ ಉಪಕರಣವು ನೀವು ಬರೆಯುವ ವಿನಂತಿಗಳನ್ನು ಕಳುಹಿಸುತ್ತದೆ.",
     "related": "ಸಂಬಂಧಿತ ಟೂಲ್‌ಗಳು",
     "live": "ಲೈವ್",
     "openTool": "ಟೂಲ್ ತೆರೆಯಿರಿ →",
@@ -853,12 +889,14 @@ var I18N = {
     "dirPh": "تمام 375 ٹولز تلاش کریں…",
     "allCats": "تمام زمرے",
     "langT": "22 زبانوں میں Toolnest",
-    "langD": "انگریزی کے ساتھ 21 مکمل ترجمے۔ زبان بدلنے سے انٹرفیس، زمرے، ٹولز کے نام اور تلاش ترجمہ ہو جاتے ہیں، اور ہر صفحہ اپنے زبان والے URL پر چلا جاتا ہے۔ عربی اور اردو لے آؤٹ کو دائیں سے بائیں کر دیتے ہیں۔",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12,586 URLs — مکمل سائٹ میپ",
-    "smD": "SEO برابری: ہر ٹول، زمرہ اور ہوم پیج ہر زبان میں، ہر ایک کے ساتھ مقامی عنوان اور تفصیل، 22 طرفہ hreflang سیٹ اور JSON-LD سٹرکچرڈ ڈیٹا — اسی رجسٹری سے لائیو بنایا گیا جس پر ٹولز چلتے ہیں۔",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "کوئی تھرڈ پارٹی درخواست نہیں: لائبریریاں اور فونٹس اسی سائٹ سے فراہم کیے جاتے ہیں۔",
     "back": "← تمام ٹولز",
     "favBtn": "پسندیدہ",
     "freeLine": "مفت · کوئی اپ لوڈ نہیں · کوئی سائن اپ نہیں",
+    "freeLineHttp": "آپ کی فائلیں آپ کے آلے پر رہتی ہیں۔ یہ ٹول وہ درخواستیں بھیجتا ہے جو آپ لکھتے ہیں۔",
     "related": "متعلقہ ٹولز",
     "live": "لائیو",
     "openTool": "ٹول کھولیں →",
@@ -910,12 +948,14 @@ var I18N = {
     "dirPh": "ابحث في كل الأدوات الـ375…",
     "allCats": "كل الفئات",
     "langT": "Toolnest بـ22 لغة",
-    "langD": "الإنجليزية بالإضافة إلى 21 ترجمة كاملة. تبديل اللغة يترجم الواجهة والفئات وأسماء الأدوات والبحث، وينقل كل صفحة إلى عنوانها بتلك اللغة. العربية والأردية يبدّلان التخطيط إلى من اليمين إلى اليسار.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12,586 عنوان URL — خريطة الموقع الكاملة",
-    "smD": "تكافؤ SEO: كل أداة وفئة وصفحة رئيسية بكل لغة، ولكل منها عنوان ووصف محليان ومجموعة hreflang من 22 اتجاهًا وبيانات منظمة JSON-LD — تُولَّد مباشرة من السجل نفسه الذي تعمل عليه الأدوات.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "لا طلبات إلى أطراف ثالثة: المكتبات البرمجية والخطوط تُقدَّم من هذا الموقع.",
     "back": "← كل الأدوات",
     "favBtn": "المفضلة",
     "freeLine": "مجاني · بلا رفع · بلا تسجيل",
+    "freeLineHttp": "ملفاتك تبقى على جهازك. هذه الأداة ترسل الطلبات التي تكتبها.",
     "related": "أدوات ذات صلة",
     "live": "مباشر",
     "openTool": "افتح الأداة ←",
@@ -967,12 +1007,14 @@ var I18N = {
     "dirPh": "Cari semua 375 alat…",
     "allCats": "Semua kategori",
     "langT": "Toolnest dalam 22 bahasa",
-    "langD": "Bahasa Inggris plus 21 terjemahan lengkap. Mengganti bahasa menerjemahkan antarmuka, kategori, nama alat, dan pencarian — dan memindahkan setiap halaman ke URL bahasanya sendiri. Bahasa Arab dan Urdu mengubah tata letak menjadi kanan-ke-kiri.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12.586 URL — sitemap lengkap",
-    "smD": "Paritas SEO: setiap alat, kategori, dan beranda dalam setiap bahasa, masing-masing dengan judul dan deskripsi terlokalisasi, set hreflang 22 arah, dan data terstruktur JSON-LD — dihasilkan langsung dari registri yang sama yang dipakai alat.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "Tanpa permintaan ke pihak ketiga: pustaka dan font disediakan dari situs ini.",
     "back": "← Semua alat",
     "favBtn": "Favorit",
     "freeLine": "Gratis · Tanpa unggah · Tanpa pendaftaran",
+    "freeLineHttp": "Berkas Anda tetap di perangkat Anda. Alat ini mengirim permintaan yang Anda tulis.",
     "related": "Alat terkait",
     "live": "AKTIF",
     "openTool": "Buka alat →",
@@ -1024,12 +1066,14 @@ var I18N = {
     "dirPh": "Tìm tất cả 375 công cụ…",
     "allCats": "Tất cả danh mục",
     "langT": "Toolnest bằng 22 ngôn ngữ",
-    "langD": "Tiếng Anh cộng 21 bản dịch đầy đủ. Đổi ngôn ngữ sẽ dịch giao diện, danh mục, tên công cụ và tìm kiếm — và chuyển mỗi trang sang URL ngôn ngữ của nó. Tiếng Ả Rập và Urdu chuyển bố cục sang phải-sang-trái.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12.586 URL — sitemap đầy đủ",
-    "smD": "Ngang bằng SEO: mọi công cụ, danh mục và trang chủ bằng mọi ngôn ngữ, mỗi cái có tiêu đề và mô tả bản địa hóa, bộ hreflang 22 chiều và dữ liệu có cấu trúc JSON-LD — được tạo trực tiếp từ cùng registry mà các công cụ chạy trên đó.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "Không có yêu cầu tới bên thứ ba: thư viện phần mềm và phông chữ được cung cấp từ trang web này.",
     "back": "← Tất cả công cụ",
     "favBtn": "Yêu thích",
     "freeLine": "Miễn phí · Không tải lên · Không đăng ký",
+    "freeLineHttp": "Tệp của bạn ở lại trên thiết bị của bạn. Công cụ này gửi đi các yêu cầu mà bạn viết.",
     "related": "Công cụ liên quan",
     "live": "TRỰC TUYẾN",
     "openTool": "Mở công cụ →",
@@ -1081,12 +1125,14 @@ var I18N = {
     "dirPh": "Szukaj wśród wszystkich 375 narzędzi…",
     "allCats": "Wszystkie kategorie",
     "langT": "Toolnest w 22 językach",
-    "langD": "Angielski plus 21 pełnych tłumaczeń. Zmiana języka tłumaczy interfejs, kategorie, nazwy narzędzi i wyszukiwarkę — i przenosi każdą stronę pod jej własny adres URL w tym języku. Arabski i urdu przełączają układ na prawy-do-lewego.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12 586 adresy URL — pełna mapa witryny",
-    "smD": "Parzystość SEO: każde narzędzie, kategoria i strona główna w każdym języku, każde ze zlokalizowanym tytułem i opisem, 22-kierunkowym zestawem hreflang i danymi strukturalnymi JSON-LD — generowane na żywo z tego samego rejestru, na którym działają narzędzia.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "Żadnych żądań do stron trzecich: biblioteki i czcionki są udostępniane z tej witryny.",
     "back": "← Wszystkie narzędzia",
     "favBtn": "Ulubione",
     "freeLine": "Za darmo · Bez wysyłania · Bez rejestracji",
+    "freeLineHttp": "Twoje pliki pozostają na Twoim urządzeniu. To narzędzie wysyła żądania, które napiszesz.",
     "related": "Powiązane narzędzia",
     "live": "DZIAŁA",
     "openTool": "Otwórz narzędzie →",
@@ -1138,12 +1184,14 @@ var I18N = {
     "dirPh": "Zoek in alle 375 tools…",
     "allCats": "Alle categorieën",
     "langT": "Toolnest in 22 talen",
-    "langD": "Engels plus 21 volledige vertalingen. Van taal wisselen vertaalt de interface, categorieën, toolnamen en zoekfunctie — en verplaatst elke pagina naar zijn eigen taal-URL. Arabisch en Urdu schakelen de lay-out naar rechts-naar-links.",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12.586 URL's — de volledige sitemap",
-    "smD": "SEO-pariteit: elke tool, categorie en homepagina in elke taal, elk met een gelokaliseerde titel en beschrijving, een 22-weg hreflang-set en JSON-LD gestructureerde gegevens — live gegenereerd uit hetzelfde register waarop de tools draaien.",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "Geen verzoeken aan derden: bibliotheken en lettertypen worden vanaf deze site geleverd.",
     "back": "← Alle tools",
     "favBtn": "Favoriet",
     "freeLine": "Gratis · Geen upload · Geen registratie",
+    "freeLineHttp": "Uw bestanden blijven op uw apparaat. Deze tool verstuurt de requests die u schrijft.",
     "related": "Gerelateerde tools",
     "live": "LIVE",
     "openTool": "Tool openen →",
@@ -1195,12 +1243,14 @@ var I18N = {
     "dirPh": "सभ 375 टूल खोजीं…",
     "allCats": "सभ श्रेणी",
     "langT": "22 भाषा में Toolnest",
-    "langD": "अंग्रेज़ी के साथ 21 पूरा अनुवाद। भाषा बदले से इंटरफ़ेस, श्रेणी, टूल के नाम आ खोज अनुवादित हो जाला, आ हर पेज आपन भाषा-URL पर चल जाला। अरबी आ उर्दू लेआउट के दाहिने-से-बाएँ कर देला।",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12,586 URL — पूरा साइटमैप",
-    "smD": "SEO समानता: हर टूल, श्रेणी आ होम पेज हर भाषा में, हर एक के साथ स्थानीय शीर्षक आ विवरण, 22-तरफ़ा hreflang सेट आ JSON-LD संरचित डेटा — ओही रजिस्ट्री से लाइव बनल जेकरा पर टूल चलेला।",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "कवनो थर्ड-पार्टी अनुरोध नइखे: लाइब्रेरी आ फॉन्ट एही साइट से दिहल जाला।",
     "back": "← सभ टूल",
     "favBtn": "पसंदीदा",
     "freeLine": "मुफ़्त · अपलोड ना · साइन-अप ना",
+    "freeLineHttp": "आपन फाइल आपन डिवाइस पर ही रहेला। ई टूल आपन लिखल रिक्वेस्ट भेजेला।",
     "related": "संबंधित टूल",
     "live": "लाइव",
     "openTool": "टूल खोलीं →",
@@ -1252,12 +1302,14 @@ var I18N = {
     "dirPh": "सभ 375 टूल खोजू…",
     "allCats": "सभ श्रेणी",
     "langT": "22 भाषा मे Toolnest",
-    "langD": "अंग्रेज़ीक संग 21 पूर्ण अनुवाद। भाषा बदलला सँ इंटरफ़ेस, श्रेणी, टूलक नाम आ खोज अनुवादित भऽ जाइत अछि, आ प्रत्येक पेज अपन भाषा-URL पर चलि जाइत अछि। अरबी आ उर्दू लेआउट केँ दाहिना सँ बामा कऽ दैत अछि।",
+    "langD": "English plus 21 translations of the interface, category and tool names. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Tool descriptions stay in English. Arabic and Urdu switch the layout to right-to-left.",
     "smT": "12,586 URL — पूर्ण साइटमैप",
-    "smD": "SEO समानता: प्रत्येक टूल, श्रेणी आ होम पेज प्रत्येक भाषा मे, प्रत्येकक संग स्थानीय शीर्षक आ विवरण, 22-दिशा hreflang सेट आ JSON-LD संरचित डेटा — ओही रजिस्ट्री सँ लाइव बनल जाहि पर टूल चलैत अछि।",
+    "smD": "Every tool, category and home page in every language, each with a localised title and an English description, a 22-way hreflang set and JSON-LD structured data — generated live from the same registry the tools run on.",
+    "noThirdParty": "कोनो थर्ड-पार्टी अनुरोध नहि अछि: लाइब्रेरी आ फॉन्ट एहि साइट सँ देल जाइत अछि।",
     "back": "← सभ टूल",
     "favBtn": "पसिन्न",
     "freeLine": "मुफ़्त · अपलोड नहि · साइन-अप नहि",
+    "freeLineHttp": "अपन फाइल अपन डिवाइस पर रहैत अछि। ई उपकरण ओ अनुरोध पठाइत अछि जे अहाँ लिखैत छी।",
     "related": "संबंधित टूल",
     "live": "लाइव",
     "openTool": "टूल खोलू →",
@@ -2852,9 +2904,65 @@ var KEEPWORD = {pdf:1,csv:1,json:1,html:1,css:1,sql:1,png:1,jpg:1,jpeg:1,webp:1,
 
 function locWords(name){ if(curLang === "en") return name; var w = WORDS[curLang] || {}; return name.split(" ").map(function(tok){ var low = tok.toLowerCase().replace(/[^a-z]/g,""); if(!low || KEEPWORD[low] || tok === "to" || tok === "&") return tok; return w[low] || tok; }).join(" "); }
 
-function locName(t){ return locWords(t.name); }
+/* Per-tool, per-language names (2026-12-12 names build): every tool name
+   in every non-English language lives in data/i18n/names/<lang>.json
+   (559 slugs -> {name, srcHash of the English name}), translated with a
+   unified vocabulary table per language. The browser fetches only the
+   current language's file (loadNames() in scale.js, mirroring the TM
+   slices) and caches it per language; English fetches nothing. The
+   generator (scripts/prerender.js) injects the FULL map into its vm as
+   __NAMES = {lang: {slug: name}} with __NAMESLang = null, so generated
+   pages match the runtime. In the browser __NAMES holds one language's
+   {slug: name} map, valid only for __NAMESLang — one language's names
+   are never served as another's. While a language's names are still
+   loading, locName() falls back to the word dictionaries below (cards
+   and search re-render once the fetch lands), but the tool header,
+   document title and JSON-LD are left untouched rather than overwritten
+   with fallback text (namesPending() guards in scale.js/app.js) — the
+   static page already carries the correct name. The word dictionaries
+   remain ONLY as fallback for future new tools without a names entry;
+   scripts/check-names.js fails loudly if any current slug is missing.
+   NAME_OVERRIDES is kept as an emergency override path (the ar
+   font-pairing override was folded into names/ar.json). */
+var __NAMES = null;
+var __NAMESState = "idle"; /* idle | loading | ready | failed */
+var __NAMESLang = null; /* language of the map in __NAMES (null = full map, generator vm) */
+var __NAMESCache = {}; /* lang -> {slug: name} */
+var NAME_OVERRIDES = {};
 
-function locTitle(slug){ return locWords(titleize(slug)); }
+function nameOverride(slug){ var o = NAME_OVERRIDES[curLang]; return (o && o[slug]) || null; }
+
+/* Resolved local name from the names files, or null. */
+function namesEntry(slug){
+  if(!slug || !__NAMES || curLang === "en") return null;
+  if(__NAMESLang === null){ var m = __NAMES[curLang]; return (m && m[slug]) || null; }
+  return (__NAMESLang === curLang && __NAMES[slug]) || null;
+}
+/* True while the current language's names have not landed yet: callers
+   that would overwrite static, already-correct name text must skip. */
+function namesPending(){
+  if(curLang === "en") return false;
+  if(__NAMES && __NAMESLang === null) return false; /* generator vm: full map injected */
+  if(__NAMESState === "ready" && __NAMESLang === curLang) return false;
+  if(__NAMESState === "failed") return false;
+  return true;
+}
+
+function locName(t){
+  if(curLang === "en") return t.name;
+  return namesEntry(t.slug) || nameOverride(t.slug) || locWords(t.name);
+}
+
+function locTitle(slug){
+  /* English directory rows show the real catalogue name (matching the
+     tool page h1/title), not titleize(slug) — 2026-12-12 pre-publish.
+     Slugs outside the catalogue fall back to titleize(). */
+  if(curLang === "en"){
+    var t = (typeof TOOLMAP !== "undefined") && TOOLMAP[slug];
+    return t ? t.name : titleize(slug);
+  }
+  return namesEntry(slug) || nameOverride(slug) || locWords(titleize(slug));
+}
 
 function langPrefix(){ return curLang === "en" ? "" : curLang + "/"; }
 

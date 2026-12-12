@@ -1,0 +1,2246 @@
+{
+ "_meta": {
+  "language": "ru",
+  "version": 1,
+  "source": "data/tools.json English names",
+  "engine": "llm-direct",
+  "tools": 559,
+  "cognates": []
+ },
+ "photo-editor": {
+  "name": "Редактор фото",
+  "srcHash": "7c598031b363603f3f9dac11941d08a1380a9569f0c867d4c45f48676cb33a92"
+ },
+ "image-compress": {
+  "name": "Компрессор изображений",
+  "srcHash": "f0206a12d063d781c8f00517c6413ccee99d28da199c3ccb2c69484735ac1461"
+ },
+ "ocr-text": {
+  "name": "OCR — Изображение в текст",
+  "srcHash": "1a3e7d45b66310433c36444506a62ad087644ed5b2f77ec7bd17d82d023bf0a0"
+ },
+ "image-convert": {
+  "name": "Конвертер изображений",
+  "srcHash": "106239e0eece4433d8c702ea12688c35a325566e1193d35db4246ffa288ccc32"
+ },
+ "image-crop": {
+  "name": "Обрезка изображения",
+  "srcHash": "db8ef5a3d35abfb8d2e268851e860a6a5190ee0b2a87c96fdd0752e581e40d5a"
+ },
+ "image-resize": {
+  "name": "Изменение размера изображения",
+  "srcHash": "50fae28caa8d1cedd115660cd00437a725364b6df5376a1fb348107dbb5afab6"
+ },
+ "pdf-merge": {
+  "name": "Объединение PDF",
+  "srcHash": "566bfcf37ae5839f7bdbb69df12b3328716d3e8125cc08044a0b9d1322f4a300"
+ },
+ "pdf-split": {
+  "name": "Разделение PDF",
+  "srcHash": "4f1b846cb144435e505e9868c34ed09236acab9b95b0ac83e39205945ec601a9"
+ },
+ "pdf-compress": {
+  "name": "Сжатие PDF",
+  "srcHash": "932c3c48a4de918c9992550eb07a668f90d63f8edda9abcb7324d8395b1d32c3"
+ },
+ "pdf-editor": {
+  "name": "Редактор PDF",
+  "srcHash": "7c056e7d736206295f10765ef2d2c8a54c537fcd9f2c331dfedd1745f3de6cdc"
+ },
+ "csv-studio": {
+  "name": "Студия CSV",
+  "srcHash": "89d67da10477396431f94ae28e8404472f09978a8681425b0344888668f29e07"
+ },
+ "csv-to-json": {
+  "name": "CSV в JSON",
+  "srcHash": "3ed0542f5ca4170309bed4ae3f20ba3a068117647a4cd1d5ef9a4aaf5179f811"
+ },
+ "json-formatter": {
+  "name": "Форматтер JSON",
+  "srcHash": "d1b17529bd547898d711c3762140fd0cc686ca5dd661534d0b81e5d90b659992"
+ },
+ "json-validator": {
+  "name": "Валидатор JSON",
+  "srcHash": "4b7c96734a78bd0e71b32a285b9184ce3b70c608f502d57b53d8ee014e08cb33"
+ },
+ "regex-tester": {
+  "name": "Тестер Regex",
+  "srcHash": "8fa7f614d45b3d6f2721328d2919228aa65ef5220e8de8c83fb51d9e0b963da5"
+ },
+ "diff-checker": {
+  "name": "Проверка различий",
+  "srcHash": "98a9edf6ef519dc0e51346d87e18a8ce3025d57a3df267ef67f2d75d027db02a"
+ },
+ "base64": {
+  "name": "Кодирование Base64",
+  "srcHash": "a32b055a1e505b15cd30d58cded54d8548e5af334a2acc896e7c0700dd20ee0d"
+ },
+ "password-generator": {
+  "name": "Генератор паролей",
+  "srcHash": "7bec027afa19d8c7b2cc17a5f5b040bc49bcefa73145e4a55b5465c246debc07"
+ },
+ "qr-generator": {
+  "name": "Генератор QR-кодов",
+  "srcHash": "346aab89640f01cb0a79cebe466788970acb229facb7ed28fd6711f8fb0eb8ab"
+ },
+ "word-counter": {
+  "name": "Счётчик слов",
+  "srcHash": "0f18901d4a9b31838f0b08da1e7d47d9c7ff51dc44a206fb1e82297892b10ea8"
+ },
+ "unit-converter": {
+  "name": "Конвертер единиц",
+  "srcHash": "de3e449e39d76f42f67a1cc648e58b737b7be85754092b5a217ccabae92b0382"
+ },
+ "timestamp-converter": {
+  "name": "Конвертер меток времени",
+  "srcHash": "68dfb2871f80ecaff4bd2ab9b684da1c3431f35f175c15b85a40baa0fa8dccd4"
+ },
+ "uuid-generator": {
+  "name": "Генератор UUID",
+  "srcHash": "1b8736f8be8bfa1448c0b8321982c907fd3bfd3450d23cb9f31fbf5b702c8f38"
+ },
+ "zip-create": {
+  "name": "Создание ZIP-архива",
+  "srcHash": "782c5f52f9c326f39a07f39cdae11b0300fbd467f79b3a47d0fc5d37e421805d"
+ },
+ "color-tools": {
+  "name": "Цветовые инструменты",
+  "srcHash": "e46608856b8d8dd61780f1fcb3b230a188680b2f19b908c7985489a73cebbcf8"
+ },
+ "markdown-editor": {
+  "name": "Редактор Markdown",
+  "srcHash": "86c9a27df4db9309ea6f9765e76ef0adec7fbb6fe980b372d008dcf8fd775591"
+ },
+ "markdown-preview": {
+  "name": "Предпросмотр Markdown",
+  "srcHash": "149c33c417f8eba8d0210417f14d288792510e0c350e4dd020ea30563aa3eeb9"
+ },
+ "text-cleaner": {
+  "name": "Очистка текста",
+  "srcHash": "a87fc1319e4ab7f349b52d4ba8d0a4ac406d8e8b3aa398448b50c5469172de6d"
+ },
+ "text-analyzer": {
+  "name": "Анализатор текста",
+  "srcHash": "6e53bacd3d97dad1874e3a6178cd0e91cca57e2ad251a134c80b26963a386202"
+ },
+ "character-counter": {
+  "name": "Счётчик символов",
+  "srcHash": "ffaadddaf7e5dbdd9fd106efd8ae739b961517fae02c00aad16a4e4611bc56de"
+ },
+ "reading-time": {
+  "name": "Время чтения",
+  "srcHash": "b9d66bf9a2aa207aaff34ecbf99f12b2a871fdce1c87bc0f7644f5cb1b4d2868"
+ },
+ "remove-duplicate-lines": {
+  "name": "Удаление дубликатов строк",
+  "srcHash": "c7cd16410afa01315c683b074b47b77a81edc14056518cd5100070d374c07046"
+ },
+ "sort-lines": {
+  "name": "Сортировка строк",
+  "srcHash": "23d721936c0610945598aeee9280d53d1412bc594e931892e97e1429fee7af17"
+ },
+ "reverse-lines": {
+  "name": "Обратный порядок строк",
+  "srcHash": "9d91c69ff1dfa38df1f8c70654a17d5e471fa9ab3d1bb13ff9a1dc9a9ab60f28"
+ },
+ "remove-empty-lines": {
+  "name": "Удаление пустых строк",
+  "srcHash": "8c2b6be7d5648df7a92590bf18341a7091f58c657c5bc9cc380e470baeb7893e"
+ },
+ "extract-urls": {
+  "name": "Извлечение URL",
+  "srcHash": "d57bac59e1c995d76989c94fb3338c9bb2bd69c2de10d7b66c71cbd9ea6cd687"
+ },
+ "extract-emails": {
+  "name": "Извлечение адресов эл. почты",
+  "srcHash": "ca68ac89e0d51a95d53787ddb1187ef5fcd9b4b6e233362674eed93fb391480a"
+ },
+ "extract-hashtags": {
+  "name": "Извлечение хештегов",
+  "srcHash": "67034b42d7dba9c09c2f971c2d8646fb2b4bab893b48a7a9ac2a8a1b597c4a31"
+ },
+ "extract-mentions": {
+  "name": "Извлечение упоминаний",
+  "srcHash": "ab87ab90784886dbf5166c2ebfeeabe2e1853cde215c4418f454744a10d45726"
+ },
+ "case-converter": {
+  "name": "Конвертер регистра",
+  "srcHash": "24820a0e02bc061c8966db8cdbb4a8bfa693a6f10332f0c3bb31240eace3bb2c"
+ },
+ "camel-case": {
+  "name": "Верблюжий регистр",
+  "srcHash": "44ae8c6de5f7f6aee9f0e49a89069ad6db3cb93adfdf218d6a651904c33df99c"
+ },
+ "pascal-case": {
+  "name": "Регистр Паскаля",
+  "srcHash": "21ff2f11234981f3e52ffd2ed2178762d583b1a4fa9961ab9096b3e89b3db1ed"
+ },
+ "snake-case": {
+  "name": "Змеиный регистр",
+  "srcHash": "de3567955a9d1d7480ee273302cd215adf668e8c97ef25213e9a4be044cecd2c"
+ },
+ "kebab-case": {
+  "name": "Кебабный регистр",
+  "srcHash": "e11c2408d6efaef6f7213390ccd3389a9e474964a033db2bebbf37341dc04592"
+ },
+ "slug-generator": {
+  "name": "Генератор Slug",
+  "srcHash": "92967ca494cfd81d8fe18a5624ea6f0ba2114cdca2b72ff572350e844a041fed"
+ },
+ "lorem-ipsum": {
+  "name": "Генератор Lorem Ipsum",
+  "srcHash": "65e4cc2debf38ec4447d1dec8b595525fbf4c52d2e9b46925eb5060e43e2542d"
+ },
+ "text-diff": {
+  "name": "Сравнение текстов",
+  "srcHash": "50b3411407b86bc3bd1bbead6c96814d5895bfd744f3074220c192f50fc51d63"
+ },
+ "find-replace": {
+  "name": "Поиск и замена",
+  "srcHash": "af2e21d73c7abdc1afe080ba16e2a842f593e18d6307183f7fffb3dc0722bcbb"
+ },
+ "line-numbers": {
+  "name": "Добавление номеров строк",
+  "srcHash": "640f366480671fec946734adaf94f06bd43a8af983aa8415183bb9aa53227d8f"
+ },
+ "whitespace-visualizer": {
+  "name": "Визуализатор пробелов",
+  "srcHash": "c1762cf0244f12f41a7a5d3f4a0d823a0b3f6f14f3eddec40ce1b5222dbbd934"
+ },
+ "markdown-to-html": {
+  "name": "Markdown в HTML",
+  "srcHash": "e5e6e736b64983326232ac805a052185ffce7dc594eadda075d35e1529764df6"
+ },
+ "html-to-markdown": {
+  "name": "HTML в Markdown",
+  "srcHash": "f749931a4f5b243e4272e36702d71243f5d25747672b2e88abe8b6936be32cc7"
+ },
+ "markdown-toc": {
+  "name": "Генератор оглавления Markdown",
+  "srcHash": "fdc458a61a1d588b87417b39d74bd5f4d9dbdfe5a465743d99d364f60e7c9afb"
+ },
+ "markdown-link-extractor": {
+  "name": "Извлечение ссылок Markdown",
+  "srcHash": "06e6a53a561bba0fb1d35638772b70976236c0d2dedb3a4f13751b076001e040"
+ },
+ "markdown-formatter": {
+  "name": "Форматтер Markdown",
+  "srcHash": "e9bf20d0a31ea950c4b0469e5e4ad8d08c62cfd7e41d0c0489fa7f673efcc154"
+ },
+ "duplicate-word-finder": {
+  "name": "Поиск дубликатов слов",
+  "srcHash": "c9fdbad9c435148ff08ff9ea1bdb6e3ac3974e6ca20cb2b9dec6446e608c7104"
+ },
+ "repeated-phrase-finder": {
+  "name": "Поиск повторяющихся фраз",
+  "srcHash": "0d8a446f9574d43ff1f5341a72ffdacd8627ee6384a2562e4e918a0c9e916f44"
+ },
+ "shuffle-lines": {
+  "name": "Перемешивание строк",
+  "srcHash": "713d714f76a11e5d53652946a352a2c9c0cf68f601fb1c897501a697165d6484"
+ },
+ "trim-whitespace": {
+  "name": "Удаление пробелов по краям",
+  "srcHash": "6406ffe4d60d49556c8f3321b21769c267ed0252aacb24225d37ab22adb606b8"
+ },
+ "remove-extra-spaces": {
+  "name": "Удаление лишних пробелов",
+  "srcHash": "42d3bef1fe6aca33d1b880daa35c09df5d54af1ee31ab2a063a5b49930cb63e2"
+ },
+ "strip-html-tags": {
+  "name": "Удаление тегов HTML",
+  "srcHash": "c2d809172e41a953c4183085e597917e8975b8e415bee4b8ce0d0546cbd7abe7"
+ },
+ "smart-quotes": {
+  "name": "Конвертер умных кавычек",
+  "srcHash": "6da790d2ca69b4d6cc413b925bd14f22af816f62bf466c4a50ab769eb4b65c7c"
+ },
+ "extract-numbers": {
+  "name": "Извлечение чисел",
+  "srcHash": "4cc935a0c3481422fee10079ae03de4e821a2a92d75ccc54fe1450ef8eac27ff"
+ },
+ "extract-phone-numbers": {
+  "name": "Извлечение номеров телефонов",
+  "srcHash": "4ff20f15c55cf2b640d25fc49c0dbac1d9f220b8c0dee62474c8ee4fc8217687"
+ },
+ "constant-case": {
+  "name": "Верхний змеиный регистр",
+  "srcHash": "9a82638d5bfca452a1ec3ef948419af4052a5505338898524a1582d929250828"
+ },
+ "dot-case": {
+  "name": "Точечный регистр",
+  "srcHash": "3b72d62d1aa57fb5c1199136606b9526cf4eba5e2c30b306c06a4433a57d5648"
+ },
+ "path-case": {
+  "name": "Регистр пути",
+  "srcHash": "732ab9b2cfcaabdb57b1b1a01773d4c7b636f11915afb174060fb8e03f90a9c7"
+ },
+ "lowercase": {
+  "name": "Нижний регистр",
+  "srcHash": "b204ff75af01bf80b8491df0da958abd28646f66617ba15b83c05da67afa1678"
+ },
+ "uppercase": {
+  "name": "Верхний регистр",
+  "srcHash": "84612dfc20763fc7e21c722e32a636d4232037e79826e16a246768e19faa11ce"
+ },
+ "title-case": {
+  "name": "Заглавный регистр",
+  "srcHash": "3e514e1bb0e20efc412ea80995f5a233adaa88981cd64145015ea3cc714c95b9"
+ },
+ "sentence-case": {
+  "name": "Регистр предложений",
+  "srcHash": "68aabfd6710c5db0a02ec31f3f4e5f17acce34d2039bfc9c3a336a3f007b5351"
+ },
+ "sentence-counter": {
+  "name": "Счётчик предложений",
+  "srcHash": "d4f325abc42949b2e2c81a8acc1b48dfc564c345eb4df553066c3d96aff6a2ab"
+ },
+ "paragraph-counter": {
+  "name": "Счётчик абзацев",
+  "srcHash": "188369ecfcfd93dfe85d6d54cb4c121bea3ae4dff6fbef397a2591ff299699a7"
+ },
+ "line-counter": {
+  "name": "Счётчик строк",
+  "srcHash": "93a0e3a0d29bae392e3f8c9b48cd29064603a17a3bf306a591c0060de51938ee"
+ },
+ "markdown-diff": {
+  "name": "Сравнение Markdown",
+  "srcHash": "76f23b3c08a7038c0a4037082d2ddb040a1949863dac925ec65c7de9accbb536"
+ },
+ "fancy-text-generator": {
+  "name": "Генератор декоративного текста",
+  "srcHash": "13eddb578ed979090f966e2c28e4c2f1bd9313647d68af6116c513f0797b0ef7"
+ },
+ "bold-text-generator": {
+  "name": "Генератор жирного текста",
+  "srcHash": "a8dd4a2e31a80034fbb8a590bf60417afb0f0fadb2f8eea946bee493b943f6be"
+ },
+ "italic-text-generator": {
+  "name": "Генератор курсивного текста",
+  "srcHash": "91d6da1c4d007cfd4625e2ad2dfae7004fb071ad4874f70f4a353d495c0d7c98"
+ },
+ "cursive-text-generator": {
+  "name": "Генератор рукописного текста",
+  "srcHash": "9b7c31ebe5fab3899baf1f371532321bf109d3e07aea888b94e24d16c7b79742"
+ },
+ "strikethrough-text": {
+  "name": "Зачёркнутый текст",
+  "srcHash": "2ee8d84c715680a84fa8eb00ee234d228959788b7110052ffefcc16f41b7af19"
+ },
+ "upside-down-text": {
+  "name": "Перевёрнутый текст",
+  "srcHash": "b8319afc739ed154aa5f549b6f8677e922d93b0eb01e54655de3e27cd131f49a"
+ },
+ "small-caps-text": {
+  "name": "Текст капителью",
+  "srcHash": "7d449681bbfcabff485dcc86855678a4c88608b6bc92e4aa26fc63d444409b0f"
+ },
+ "bubble-text": {
+  "name": "Генератор пузырькового текста",
+  "srcHash": "9f342a256386253b2d89cf45bdd8853adf36eceb9307fe7e39b0b7da33470b84"
+ },
+ "fancy-to-plain-text": {
+  "name": "Декоративный текст в обычный",
+  "srcHash": "760561ebb8d52e076dc7808fe7ec73c4f3f22c146ccd17d3c28f45e2093a3b86"
+ },
+ "unicode-inspector": {
+  "name": "Инспектор Unicode",
+  "srcHash": "09a2ed18738e74f708aff67d3249e4f8690ee1d13b872531556bda8cada221b2"
+ },
+ "image-to-ascii": {
+  "name": "Изображение в ASCII",
+  "srcHash": "f4432581e8eeea142245ff31b7bd05aa324587f10ef471559d4fe132c03b029c"
+ },
+ "pdf-to-text": {
+  "name": "PDF в текст",
+  "srcHash": "5ab5bd60c4fd24e71ed5640b98d17dd3f2be1fd2beaf93b424b1e030dd5c1e36"
+ },
+ "text-to-pdf": {
+  "name": "Текст в PDF",
+  "srcHash": "d6775fc4c4d1e07dab1ad34e410f62c8963f5458af712c55d47887fa325cf473"
+ },
+ "markdown-to-pdf": {
+  "name": "Markdown в PDF",
+  "srcHash": "82712b1fc2b51c1758e702f033652e4e57078a8baff8e39af4aca70277b0ede8"
+ },
+ "text-redactor": {
+  "name": "Скрытие личных данных",
+  "srcHash": "4b3aba34cb89176367cb6e0eb6f607dbbdb77fddff2c97c497033a80a1d2e4b5"
+ },
+ "encrypt-text": {
+  "name": "Шифрование текста",
+  "srcHash": "f4f2f02ca8bb0a39c4d6b98374b2a43d9898899028be1d78cfdb5577d9cb7da0"
+ },
+ "decrypt-text": {
+  "name": "Расшифровка текста",
+  "srcHash": "41fa250ece2bdcbabe7befece5c4485b89f6d538daab362daccf1a8b44c90f37"
+ },
+ "csv-analyzer": {
+  "name": "Анализатор CSV",
+  "srcHash": "1c07c2a7429d55a4ca7624d979bf2b28105751dd3cbf1c2107d174219b37aeb7"
+ },
+ "csv-chart": {
+  "name": "График CSV",
+  "srcHash": "4ddd2164469d30c6e78fe71db6fcd9bd2a8541811be4767be76988004bda478a"
+ },
+ "csv-cleaner": {
+  "name": "Очистка CSV",
+  "srcHash": "69991f73d978ebc1bb1b6517be9e88eb2130152b84edcdf1b318811aae326d18"
+ },
+ "csv-delimiter-converter": {
+  "name": "Конвертер разделителей CSV",
+  "srcHash": "d750c926e6e2d3eccc3cefb3825d118ee2b3cd41bfed6266cfb8f2096ee61698"
+ },
+ "csv-duplicates": {
+  "name": "Дубликаты в CSV",
+  "srcHash": "757fb8eeec361bbb40ffbc4a02e9ab909ab16b5ac94b9b216c1c10c67d523965"
+ },
+ "csv-formatter": {
+  "name": "Форматтер CSV",
+  "srcHash": "1365407308e443016abaecfeb49792bec4384aad43eecf350cea431ba7f7fbca"
+ },
+ "csv-merge-columns": {
+  "name": "Объединение столбцов CSV",
+  "srcHash": "2240e72ba8e743fe40efdf950aa27edcbc084644b8064efc59a282b19038cbef"
+ },
+ "csv-missing": {
+  "name": "Пропущенные значения CSV",
+  "srcHash": "966af6630d44136233219e35d315239f384da27f3e8a55165bed994d78fc483d"
+ },
+ "csv-sort-filter": {
+  "name": "Сортировка и фильтр CSV",
+  "srcHash": "060ed6a7b3d90157828bda85592ded3b86820fded85ad17c368aca89b025b223"
+ },
+ "csv-split-column": {
+  "name": "Разделение столбца CSV",
+  "srcHash": "70fc95056beb8fbad31a73e50e3d84374882ae14a625e368b9060f997931ae86"
+ },
+ "csv-to-sql": {
+  "name": "CSV в SQL",
+  "srcHash": "56f313f96f4c10c9a4ab005c7e76141fb5d5e177d57fe6528fdb214b8a97bb7e"
+ },
+ "csv-to-tsv": {
+  "name": "CSV в TSV",
+  "srcHash": "6671bda5b5f4bf2c0c487403507d706b0d744e047e38bebe9c921d5bde8fa3a0"
+ },
+ "csv-validator": {
+  "name": "Валидатор CSV",
+  "srcHash": "3790a4a9f337df7e8e2c125732433aa2cd23b1cc300409397316c88caac900bc"
+ },
+ "json-diff": {
+  "name": "Сравнение JSON",
+  "srcHash": "7c5f50e4cff2cd33e6b62a03fe8a9784ad113f4436595dd02594ab1ea77bdf4c"
+ },
+ "json-escape": {
+  "name": "Экранирование JSON",
+  "srcHash": "1e5a82b725206905c25f0861f0fbee4fd59ed7dfb3c121aadb5a19a19c556dda"
+ },
+ "json-unescape": {
+  "name": "Снятие экранирования JSON",
+  "srcHash": "475ec1c7cb02732f1b60d630d92082f700da4faa10485035a5bc4dc6fac17495"
+ },
+ "json-flatten": {
+  "name": "JSON в плоскую структуру",
+  "srcHash": "15bbea1a74315a35b5b4e936bf460b734c1861139af394edc3906562b0c17084"
+ },
+ "json-unflatten": {
+  "name": "Плоская структура в JSON",
+  "srcHash": "8b09015138275b122fea808d438d2651c82dddb7ce3e83d584490d2f70301628"
+ },
+ "json-minifier": {
+  "name": "Минификатор JSON",
+  "srcHash": "7264ab18ff238c21b7055b7c058271f31eda836770b2944a3d3dc8a7ad735b12"
+ },
+ "json-path": {
+  "name": "Запрос JSONPath",
+  "srcHash": "ff23a7fe9c8880b86c198384d9bbf7f6b757c8fe6e671581d7bccb69ca34dce4"
+ },
+ "json-schema": {
+  "name": "Генератор схемы JSON",
+  "srcHash": "e5d12035b07928b249b7a027929e4069c71316e60cab1fbbd10ce0d5c4484889"
+ },
+ "json-sort-keys": {
+  "name": "Сортировка ключей JSON",
+  "srcHash": "b40b4738d298dd48ef6103f6e49aa250e1c1cab23c1140f2f53e672905a9927c"
+ },
+ "json-studio": {
+  "name": "Студия JSON",
+  "srcHash": "32f241548070d788316d82ab1e74c1adbaeec0c19be02024fb5ee444bb40134f"
+ },
+ "json-to-csv": {
+  "name": "JSON в CSV",
+  "srcHash": "6f1e3d97063326c6e76af32bf40b8be076054e148f9643a8e4df6f29afb2d27f"
+ },
+ "json-to-sql": {
+  "name": "JSON в SQL",
+  "srcHash": "ce25377e3306748e75087f530d786970cc292b8aaee0f8f93d5f12c3d1821067"
+ },
+ "json-to-typescript": {
+  "name": "JSON в TypeScript",
+  "srcHash": "db1ffc8f45f4d98eed3cf0be013a355da9b6a1f45a1a577dc40cee973bda8108"
+ },
+ "json-viewer": {
+  "name": "Просмотрщик JSON",
+  "srcHash": "9b401871b1fe0f8137b4e677fcef3be38a474a17ef39b3d9d8513d09f9103477"
+ },
+ "mock-csv": {
+  "name": "Генератор тестового CSV",
+  "srcHash": "54c05a286dfac53f5d70a6fadad2bd46c39c26542435df3bc13359fae672b9b2"
+ },
+ "mock-data-generator": {
+  "name": "Генератор тестовых данных",
+  "srcHash": "6898ac3f4f0a998a9c78f3b7c84cec2d6b848633de54a56fe3a01ba806595f35"
+ },
+ "percentile-calculator": {
+  "name": "Калькулятор перцентилей",
+  "srcHash": "eb583df143c6529dcdb2b9363f7d9bfc2a91026e47be19657c5e17e975b5dcad"
+ },
+ "standard-deviation": {
+  "name": "Стандартное отклонение",
+  "srcHash": "9166847fad21a259f0b264b06b44cfa7b9e088ad6c522e3fbdc3528801ad59c4"
+ },
+ "statistics-calculator": {
+  "name": "Калькулятор статистики",
+  "srcHash": "becd072c1f110e328254a80e2aff61c9340f239463c4ba6316b65baedbfe8a3e"
+ },
+ "tsv-to-csv": {
+  "name": "TSV в CSV",
+  "srcHash": "f53afc050415519eaf1398ed012bd006a42e1f853afff852b99d27a63383618c"
+ },
+ "yaml-json": {
+  "name": "YAML ⇄ JSON",
+  "srcHash": "0525ae797b5cbda693de3f1b1c8475a614e3afb3b435e96e6c510f7505bfdab4"
+ },
+ "regex-library": {
+  "name": "Библиотека Regex",
+  "srcHash": "dd9ca10b5f487bab3d5bfc97d289901ec6cd12b3d162c468ff4317d31596dfdc"
+ },
+ "jwt-decoder": {
+  "name": "Декодирование JWT",
+  "srcHash": "5d8e231d4f12b20dd4510e1e859902409c4d837fab6f1501367ddbf76babf7bc"
+ },
+ "base64-decode": {
+  "name": "Декодирование Base64",
+  "srcHash": "a51e5daa8196b69208a9603e0b1c6d5992a9007241a55c9e98003119529c5224"
+ },
+ "url-encoder": {
+  "name": "Кодирование URL",
+  "srcHash": "80b3c58842b6ef5a18ff62e2db61d2d40f4512faea4e1b7c715aa7cb40c25a3e"
+ },
+ "url-decoder": {
+  "name": "Декодирование URL",
+  "srcHash": "076fd38ac5a8c4c137612325fd916a60ca8ec6feedc100a60b990caaf726e242"
+ },
+ "html-entities": {
+  "name": "Кодирование сущностей HTML",
+  "srcHash": "94b6a4cc490930df2a268bb50b69bfc9c2f018c88d0399643ce2c04907e3a46b"
+ },
+ "html-decode": {
+  "name": "Декодирование сущностей HTML",
+  "srcHash": "a4b3ae2bbb7247c9a4fa24941670145417c3a2a7228ca7f5cffdd8791db89e02"
+ },
+ "hash-generator": {
+  "name": "Генератор хешей",
+  "srcHash": "ef470f43f232dc6eb51ea2a1d73e0488220f971b4c7e4819415203aa23216315"
+ },
+ "nanoid-generator": {
+  "name": "Генератор Nano ID",
+  "srcHash": "8cf2cc80c80f1ceffb7e77ebc755f197112f5870800447c708b23244ea582681"
+ },
+ "unix-timestamp": {
+  "name": "Текущая метка времени",
+  "srcHash": "52deb2280ece29d9f54e5b52ddb76fc5faaa2042f57d8e66fbf55104b6465a84"
+ },
+ "sql-formatter": {
+  "name": "Форматтер SQL",
+  "srcHash": "e74a95e3a6af01ffd48fa366bdcc8b0d75763b2dc1e2dc9a6db717eb0c4c920d"
+ },
+ "sql-minifier": {
+  "name": "Минификатор SQL",
+  "srcHash": "c4dbd283b191f94bae9689b964846c4de021e70c5c6ac1a4014d80e40cbb56ec"
+ },
+ "yaml-formatter": {
+  "name": "Форматтер YAML",
+  "srcHash": "fda18c3a606765f6aa4284026bc3ec37dc6fb79f87f17c2e9e06123e5f177fc4"
+ },
+ "xml-formatter": {
+  "name": "Форматтер XML",
+  "srcHash": "cb5f4ca27cc4670af6f9b11e7ccd67274fa0bf54465949e75ee2511a7970af2d"
+ },
+ "xml-validator": {
+  "name": "Валидатор XML",
+  "srcHash": "7d9f041cf5cfb01ef7391b2b831a6ad21fff9abd377d94b7dbc2dcddd87b086e"
+ },
+ "cron-helper": {
+  "name": "Помощник Cron",
+  "srcHash": "4f9be5f71fa48bf80bdabdba9a0de392aed359784c7c8ebbf480b95a080fcc87"
+ },
+ "http-status": {
+  "name": "Коды состояния HTTP",
+  "srcHash": "d763972422b2ceb9d05daafdbde90c6ff7d33734ba94e6312a8a65a369c54e1d"
+ },
+ "mime-lookup": {
+  "name": "Поиск типа MIME",
+  "srcHash": "343c579da85dec15056ab89a3efad669b2186ebbe4237a90efbc427f5698a190"
+ },
+ "user-agent": {
+  "name": "Парсер агента пользователя",
+  "srcHash": "37b0d469885693e9cf28176a15846f34e22f62c6b5f4e3ea2b3a03f352da985c"
+ },
+ "browser-info": {
+  "name": "Информация о браузере",
+  "srcHash": "3b9e08933585152fb42fbb808f38eba7c4c97a7fd4b15524f72a2e2380b9491d"
+ },
+ "keyboard-tester": {
+  "name": "Тестер клавиатуры",
+  "srcHash": "2cbf582219b2dc091e0dbbee384ad40c6c39a844228a622eea31b23ef4f11767"
+ },
+ "hex-encoder": {
+  "name": "Кодирование Hex",
+  "srcHash": "288d97cd7d8dfd14dab3a6cfb7e5e9ed82732c1841e6b2b1711d769652a44270"
+ },
+ "hex-decoder": {
+  "name": "Декодирование Hex",
+  "srcHash": "cd869aaf4d3078d317427d588db42ff2e7e0dd79655ca653d1cafa8862aabc0c"
+ },
+ "binary-converter": {
+  "name": "Двоичный конвертер",
+  "srcHash": "6bcf4dbdcc90529705157cadd8839c84a2b4cdf7abf971d389d1e5015aff2500"
+ },
+ "ascii-converter": {
+  "name": "Конвертер ASCII",
+  "srcHash": "3e9ec2ef87cd73b41a0f2e76b79427bf6553e344a3ca3b3b9e850ecf36b46ad6"
+ },
+ "octal-converter": {
+  "name": "Восьмеричный конвертер",
+  "srcHash": "97898b41c901d2de753e1aa1e65d2804b841b1ec88901dd50365f5c2b0f951e4"
+ },
+ "unicode-converter": {
+  "name": "Конвертер экранирования Unicode",
+  "srcHash": "f958b272ec64e4b32db907b08be6d6370982dfddcdb3c5a2a7fdb37b2e8a2dcd"
+ },
+ "code-point-converter": {
+  "name": "Конвертер кодовых точек",
+  "srcHash": "fbc9ec08fbf402b65239785b6b530b44e9ac7c118f0efa6ad3dd47f2c47b9050"
+ },
+ "base32-encoder": {
+  "name": "Кодирование Base32",
+  "srcHash": "8fbbf82b1864fb35a388927459baae89ba739da958c21ae7e74bdcc0a7794c99"
+ },
+ "rot13": {
+  "name": "ROT13",
+  "srcHash": "7cb3d665ed8bb3b61a49cb543cf48497983483eefc672b771681c7cc82eec537"
+ },
+ "morse-code": {
+  "name": "Азбука Морзе",
+  "srcHash": "81e59832e69393c32236b620d2dc563bfe6521f291cb5a2200a4dd47ed9d5138"
+ },
+ "url-parser": {
+  "name": "Парсер URL",
+  "srcHash": "19de4515e89e538268c4e433cc85f13f09e10b86472c096a74fdadf943d58adc"
+ },
+ "url-cleaner": {
+  "name": "Очистка URL",
+  "srcHash": "3da3cbd5781e087428f395ddc9f8d1f022b16daaa6a62e1fb9dc97abeb25c0fe"
+ },
+ "utm-cleaner": {
+  "name": "Очистка UTM",
+  "srcHash": "eae2904e58fd77fac3352558e6a2b71385d87c8f5e83649b1987245b1ad7a1d5"
+ },
+ "query-string-builder": {
+  "name": "Конструктор строки запроса",
+  "srcHash": "19922e28f372962ab43f9088193b01633a3b7fc945d673b5940a5636a1cd7283"
+ },
+ "query-string-parser": {
+  "name": "Парсер строки запроса",
+  "srcHash": "30773e1f1375032923705fc52d1b8409aea57dfb9c36e4bc0e447c65a826a9e6"
+ },
+ "utm-builder": {
+  "name": "Конструктор UTM",
+  "srcHash": "3c56570ab84d70e67c89ca26b8358e893fccaa9cb88fe591476588f5b581562c"
+ },
+ "http-client": {
+  "name": "Клиент HTTP",
+  "srcHash": "df7d1c1f5ba35084ef6816af8ee95fd37ba0abafb249e580395ca6535c0396ae"
+ },
+ "curl-converter": {
+  "name": "Конвертер cURL",
+  "srcHash": "3411af60edc4a679706b59415252a607f7601a92597b8c4fd36e4abbbdbf1adc"
+ },
+ "curl-generator": {
+  "name": "Генератор cURL",
+  "srcHash": "f6945541fb1f76fb0859e8da563ce680cf71ac86454cc58ae526394a90d316f1"
+ },
+ "fetch-generator": {
+  "name": "Генератор Fetch",
+  "srcHash": "e16c6457d295d36ad5a5a1785fb5e7f7114ac5c39d1fdee7f881a421827ef9a1"
+ },
+ "axios-generator": {
+  "name": "Генератор Axios",
+  "srcHash": "8e70dcccca6be8b4ac782ef7ef9992b3de78a902864b3c7c11a7527e9595b1af"
+ },
+ "httpie-generator": {
+  "name": "Генератор HTTPie",
+  "srcHash": "c49c89e22f8f5c72f2fa7cbc38bc5018373025e54b618029aa2d6516cca9696b"
+ },
+ "http-headers-reference": {
+  "name": "Справочник заголовков HTTP",
+  "srcHash": "0e5f685bd34e18cfc57a96e1c04f1579043cd42aa71a9c2c2c3e8e7b66b7a600"
+ },
+ "git-commands": {
+  "name": "Команды Git",
+  "srcHash": "624d90282f34d87c3a4d1c5589a0f4dc6ba107770bb7c7dc0d5c38e77edf9b1a"
+ },
+ "ascii-table": {
+  "name": "Генератор таблиц ASCII",
+  "srcHash": "0bac3c45ca5ff9cbd6322fdaf4930497bceb103ab49bedf914d829b0c76cacae"
+ },
+ "gitignore-generator": {
+  "name": "Генератор .gitignore",
+  "srcHash": "ec9a0210da4edc166c27e89e0c38f17d32c398492f11280db9c1089dcc650b8a"
+ },
+ "conventional-commit": {
+  "name": "Конструктор конвенциональных коммитов",
+  "srcHash": "68de3e08cb6c28de58cfbc4415a51e832b9967546be21012d91070eedc49da12"
+ },
+ "git-branch-name": {
+  "name": "Генератор имён веток Git",
+  "srcHash": "738fdba083d695e872172925bdb8e2e1daa239a7bb1dd532dee4fa8774ef9308"
+ },
+ "semver-calculator": {
+  "name": "Калькулятор Semver",
+  "srcHash": "3fedf861d50d96094eacd5b29cba7f523ffb80bc73cc9adf5aefe3c6797066bb"
+ },
+ "semver-parser": {
+  "name": "Парсер Semver",
+  "srcHash": "7f483d0382d0e72549474bf440a1c883bcbc8910be1bb3020942252a2efafa7e"
+ },
+ "github-url-parser": {
+  "name": "Парсер URL GitHub",
+  "srcHash": "b7ff83f496e17776abf13d0f0bda737c3062b9394416591f0d6cb2cf3d614fc8"
+ },
+ "sql-insert-generator": {
+  "name": "Генератор SQL INSERT",
+  "srcHash": "6cd3e11c29ac15f6c3759a04afef7e4a79c098b58fb42e31e348cb56f4ab43b6"
+ },
+ "sql-in-clause": {
+  "name": "Конструктор SQL IN",
+  "srcHash": "5ec013cbf84ebda0abefbf13e6a8a75af3d9a9d9fb1d7c720a053992b9f1f8f0"
+ },
+ "mock-json": {
+  "name": "Генератор тестового JSON",
+  "srcHash": "08a2980b066934d311f303f6d3ed7506c8ba2bbe09d6a7a3b8e996136fb5164c"
+ },
+ "html-formatter": {
+  "name": "Форматтер HTML",
+  "srcHash": "b843b0141a0cc3c02aae7596fa2b9c6b927caec4677eb7b539276ab13ac0654d"
+ },
+ "html-minifier": {
+  "name": "Минификатор HTML",
+  "srcHash": "a59a42a393c7037e0144706adec781f6aac2971add710bbf1fc127fc6a362fbc"
+ },
+ "css-formatter": {
+  "name": "Форматтер CSS",
+  "srcHash": "b598ab4812ca8ce9ff9b2dae3f32c6bb159f12c4e6de94cf21511e0c7232aaf4"
+ },
+ "css-minifier": {
+  "name": "Минификатор CSS",
+  "srcHash": "08f8590dd1c1b613c7820ddc4043022587364db730727fea6a7dad274820aa68"
+ },
+ "html-playground": {
+  "name": "Песочница HTML",
+  "srcHash": "582ac9ca00c89c4475cd604a758176f87b6a808143b4b86ca94431dc5a3c8b47"
+ },
+ "css-playground": {
+  "name": "Песочница CSS",
+  "srcHash": "d9edffba2553188dff9407713057f6378ee732abd25283f34f9ea349732b584e"
+ },
+ "javascript-playground": {
+  "name": "Песочница JavaScript",
+  "srcHash": "fd340663623aa3272a75253d5f1f03ce3f5e92be0e9f89ca227d80a43ae42f6e"
+ },
+ "regex-escape": {
+  "name": "Экранирование Regex",
+  "srcHash": "b9cd313d1a9c3c98e319dea19c6bdd014e14d0344b9291800c6623bfba30030c"
+ },
+ "regex-splitter": {
+  "name": "Разделение текста по Regex",
+  "srcHash": "8ea6a37213adac523a0455daea04d17e00fcbe27f0bc5c34aba5048ecffa2db9"
+ },
+ "regex-match-extractor": {
+  "name": "Извлечение совпадений Regex",
+  "srcHash": "57436c9dc779769b6af82b5ac9207db9de3bb34272aabf54b7510a963e6cdc93"
+ },
+ "jwt-generator": {
+  "name": "Генератор JWT",
+  "srcHash": "726cfe694baaffd21609d8bda7ecbebc1cf4b3238681fd916ca5f0edae4e94e2"
+ },
+ "subnet-calculator": {
+  "name": "Калькулятор подсетей",
+  "srcHash": "7f1973078bb56f05f155747a7ca1ffe30a4a8e30e25c4bc6f40da3b61b51e578"
+ },
+ "cidr-splitter": {
+  "name": "Разделитель CIDR",
+  "srcHash": "aee5b3018b19ba5243583a8fd4a5ca1e34bab51c7856bf142ef909d72558e00c"
+ },
+ "ip-range-to-cidr": {
+  "name": "Диапазон IP в CIDR",
+  "srcHash": "bfcd55bb1ef8d27afeb84139054bc35ddcb4fccea089e5201484cb7d376f5026"
+ },
+ "ipv6-calculator": {
+  "name": "Калькулятор IPv6",
+  "srcHash": "c97a75dd5a2d4adfbab7a6bdfc13aacdd76f827b08eb91f6f81b8b5ace9ab58c"
+ },
+ "ip-converter": {
+  "name": "Конвертер IP",
+  "srcHash": "b82f863239c0bf7a66c6c70f50b75d9d37c295676afef9b16cdae8567a2d02f2"
+ },
+ "chmod-calculator": {
+  "name": "Калькулятор chmod",
+  "srcHash": "d9209d78115a73f2928b086bbe717f7daf5fe6290564219f8a5ee0bb3fcebb45"
+ },
+ "code-to-image": {
+  "name": "Код в изображение",
+  "srcHash": "e9dfcf5a7a47d7dbb0dda4b2051f308f95d59bbd054f00653fb9a076f05d44d0"
+ },
+ "contrast-checker": {
+  "name": "Проверка контраста",
+  "srcHash": "2b005d65cf3cd7969720d95821c8d5aa2ea75d4d2fde472ab3d313e3d6e9d678"
+ },
+ "clamp-generator": {
+  "name": "Генератор адаптивного размера CSS",
+  "srcHash": "3682b260bb8019bc3fd5f6bad7786c8d13cf086f64dfc05207e4e12eb337b486"
+ },
+ "hex-viewer": {
+  "name": "Просмотрщик Hex",
+  "srcHash": "67cdd09c676d1433990783aef6d83cea76f991e390909e53a8f2fcefd9eff450"
+ },
+ "px-to-rem": {
+  "name": "Конвертер PX в REM",
+  "srcHash": "7cee4040723143a943867240c8cea27641793b856e5277debc8fe1587b49ed57"
+ },
+ "viewport-calculator": {
+  "name": "Калькулятор области просмотра",
+  "srcHash": "708f1c35670efb7b0bb7510c839c5099d4479e59e749c2a5a34fc2735905c81d"
+ },
+ "grid-calculator": {
+  "name": "Калькулятор сетки CSS",
+  "srcHash": "6700603ce8ba647b72462b5dd8fbcf653171eb3e7c84c177063c3d88c6169809"
+ },
+ "golden-ratio": {
+  "name": "Калькулятор золотого сечения",
+  "srcHash": "db98018026941d991a7f563d21ba7f8457abfe09d2d3399241a87fe4344633e7"
+ },
+ "number-base-converter": {
+  "name": "Конвертер систем счисления",
+  "srcHash": "169b602d8c31caf34c9d40efceab20eca0d4580805fc9cd6f05dc5f5cd99c5d1"
+ },
+ "random-string": {
+  "name": "Генератор случайных строк",
+  "srcHash": "7724e6d89d62c87327b4c847440693dd53a31fbf300dc4312b84222aeb3ca8bb"
+ },
+ "secret-generator": {
+  "name": "Генератор секретов",
+  "srcHash": "6439a81ac5a410dd708237b3242df1df63075f748b891e2c2f09b44f317515e7"
+ },
+ "file-hash": {
+  "name": "Хеш файла",
+  "srcHash": "4f2af7bf207cb0a9db12a98f3fc5b5f51c741be79c5b0bbc1f8eac5fecb80006"
+ },
+ "totp-generator": {
+  "name": "Генератор TOTP",
+  "srcHash": "8ae848fe42626f4eeb55a233f2e4774c5bdc190004054f318116e357b95b2278"
+ },
+ "key-pair-generator": {
+  "name": "Генератор пары ключей",
+  "srcHash": "60c8b752f6688e0b79d23b350b4581101be5ea7fbd428b9be88401c9069a7a9b"
+ },
+ "ssh-key-generator": {
+  "name": "Генератор ключей SSH",
+  "srcHash": "bfbf531e4e6ad6ff33ac0fb8927bab60a0f9da60afe373ed68df21ea233d648f"
+ },
+ "rsa-key-generator": {
+  "name": "Генератор ключей RSA",
+  "srcHash": "6fa496e67999559c646c1ce23cbb80167dfad38d153d2e76ed4d340e4f1a2c04"
+ },
+ "favicon-generator": {
+  "name": "Генератор Favicon",
+  "srcHash": "84c27acb845a41517defbd09519160d46d31ed1b78160ab707f20b652f481241"
+ },
+ "app-icon-generator": {
+  "name": "Генератор иконок приложений",
+  "srcHash": "c12e6b81942e6e23a73e6b312589ae061f81e06a977382da81c599f4030b9128"
+ },
+ "sprite-sheet-generator": {
+  "name": "Генератор спрайт-листа",
+  "srcHash": "cd593119352fcc4170f449aa20c9ac0573992b3102fda37f20dc4ba0d2752e51"
+ },
+ "placeholder-image": {
+  "name": "Генератор изображений-заглушек",
+  "srcHash": "0227fe5f3984e426cb9d086d3bfa1b001343f3eed25f6a54601131947cca7b6f"
+ },
+ "image-to-base64": {
+  "name": "Изображение в Base64",
+  "srcHash": "440737c09f0d48f86b79a1340aac46e4c6890ce032e41e037c151600dd70ca42"
+ },
+ "html-to-pdf": {
+  "name": "HTML в PDF",
+  "srcHash": "e03b0e6dda956bf5706b5dbc19408b16ee85afd93d51a1f06af5cd42565266a9"
+ },
+ "og-image-maker": {
+  "name": "Создатель OG-изображений",
+  "srcHash": "01ea32222e37c209828db28d875499ddd5a522b0ecbaa33fae2812a58dd078f0"
+ },
+ "aspect-ratio": {
+  "name": "Калькулятор соотношения сторон",
+  "srcHash": "a962a99fd815c1118999ea066e35d4ed14d9a8032993748d38bf8320265218a0"
+ },
+ "length-converter": {
+  "name": "Конвертер длины",
+  "srcHash": "13e888b1e15a89a3087f28a0ae66665b744523312f0d6df5cfb83cb35c6594d0"
+ },
+ "weight-converter": {
+  "name": "Конвертер веса",
+  "srcHash": "b3addbe8bbaa6a13736ceb122d73e3b5ba0489b8e5649f7c53b5eeef18734c33"
+ },
+ "temperature-converter": {
+  "name": "Конвертер температуры",
+  "srcHash": "2754fa325247f4c626ab4fa5fb34dd59cfd7c7988bbe36cbc36a88fea69af54a"
+ },
+ "speed-converter": {
+  "name": "Конвертер скорости",
+  "srcHash": "8a76e3d1d6cc5b4d94184818b940260db8033719c1c5a0fa4d151536b84b9d91"
+ },
+ "area-converter": {
+  "name": "Конвертер площади",
+  "srcHash": "38dfad55eb454c3a40e1d73b9d347692a0ab5262278b274d5c4d8734f8b390ba"
+ },
+ "volume-converter": {
+  "name": "Конвертер объёма",
+  "srcHash": "49a5a5ee4b1df9decc0ba9b633873d4c90f97dbb5f24e2f67d44a0f0325d9978"
+ },
+ "bytes-converter": {
+  "name": "Конвертер байтов",
+  "srcHash": "30456c5b58e3833ce7dcb11d90aadf2735eec1f4b0ae2d2820eb99e415d303ea"
+ },
+ "dpi-calculator": {
+  "name": "Калькулятор DPI",
+  "srcHash": "f0323d1e5f4436d6995e8440b78556816b810c3b1269e224814f643a48a0bb13"
+ },
+ "resolution-calculator": {
+  "name": "Калькулятор разрешения",
+  "srcHash": "4cead95f36867893b884efd61db81d1fd4bee7d8d479738ae37d964cc710b846"
+ },
+ "scientific-calculator": {
+  "name": "Научный калькулятор",
+  "srcHash": "49a503ecdc76943340131634059dce5ce6d6d379d6515582bb7c58a560788d5a"
+ },
+ "scientific-calculator-pro": {
+  "name": "Расширенный научный калькулятор",
+  "srcHash": "0cf0b4f8b7af5f620337872dc2dde289cead3bd69fc6fb980ef74008cacc5235"
+ },
+ "percentage-calculator": {
+  "name": "Калькулятор процентов",
+  "srcHash": "a2c6f481518562f556072f0bd6b217381c7f960ce09e063cb017c34d9692bbb7"
+ },
+ "percentage-change": {
+  "name": "Калькулятор изменения в процентах",
+  "srcHash": "faf1125c9a1a0c90e07fa5f5c00c557013e919c3509729d12751ab810f7d141e"
+ },
+ "ratio-calculator": {
+  "name": "Калькулятор соотношений",
+  "srcHash": "dd0f841a7204b0064525526d5a63476d7507b0610accd772e72a3959d371e252"
+ },
+ "proportion-calculator": {
+  "name": "Калькулятор пропорций",
+  "srcHash": "90b715b4351f2e8ae8679769360066ac8f60ca63901ab2b40e243b1ffceab019"
+ },
+ "average-calculator": {
+  "name": "Калькулятор среднего",
+  "srcHash": "8b149305c9ec6c0ab6a752155f9cbf2eaa44c3e4c26dfa23ffd3b92f848e9fed"
+ },
+ "weighted-average": {
+  "name": "Калькулятор взвешенного среднего",
+  "srcHash": "150e8fca3edc0758e0885325e3d50ab24313adaf8c87945a6c121677f6948026"
+ },
+ "prime-checker": {
+  "name": "Проверка простого числа",
+  "srcHash": "c723efe4aa74e9d4c826c915b080b052c65941e50ce5c3631b6c5b56a086c1a0"
+ },
+ "gcd-lcm": {
+  "name": "Калькулятор НОД и НОК (GCD, LCM)",
+  "srcHash": "829adbbecc682a4a71886ee72628855497993e651a94a005a2843e12e9370b2b"
+ },
+ "factorial-calculator": {
+  "name": "Калькулятор факториала",
+  "srcHash": "64868bb7a4acda1e247a6f295d43962fbb4fea4edb30629b24df3a9a8778a3e4"
+ },
+ "exponent-calculator": {
+  "name": "Калькулятор степени",
+  "srcHash": "2c456deb751bbbae67e1de1348ebee0e3c8f0e76c2a90ab37c301449902a9b07"
+ },
+ "logarithm-calculator": {
+  "name": "Калькулятор логарифмов",
+  "srcHash": "d0d9d82f5c19caa6263c5abfdaa91c3972d3cf6738bfc3f527f6598d44b3b46a"
+ },
+ "modulo-calculator": {
+  "name": "Калькулятор остатка деления",
+  "srcHash": "1644eeaa9ca931fa90b4adb6ed180f333945c8cb8331b36635d9011f8e9b324e"
+ },
+ "quadratic-solver": {
+  "name": "Решение квадратного уравнения",
+  "srcHash": "b959e040aa2c3eb262b2c4a48ccee059d36d7381b9ce318306f85383b73a0d45"
+ },
+ "fraction-calculator": {
+  "name": "Калькулятор дробей",
+  "srcHash": "f382006dfe6adff39e89ea042251cc759c003bb7bb9c006f2128ec01dc734f25"
+ },
+ "simple-interest": {
+  "name": "Калькулятор простых процентов",
+  "srcHash": "58d16084b2afdc034089f134bc35917098a689ef04dc87f541dae360c766f70e"
+ },
+ "compound-interest": {
+  "name": "Калькулятор сложных процентов",
+  "srcHash": "90783689979f8286ea0519a5b25846df68918344dbf6b3ce02e677c5a27346e7"
+ },
+ "cagr-calculator": {
+  "name": "Калькулятор роста CAGR",
+  "srcHash": "ee62e719c81fe1679eb76f80c881120ca54106dc51d4971ffa8dbaec6a70f68a"
+ },
+ "loan-calculator": {
+  "name": "Калькулятор кредита",
+  "srcHash": "3db448e37a3b6a709f94dbc2197f8700876f6cc73864bbafa47b3223eaa2c7d2"
+ },
+ "emi-calculator": {
+  "name": "Калькулятор платежа EMI",
+  "srcHash": "3ecceb0b260a03d403b2ae778e91fc8e7e49a0029b5270e92e29974509276699"
+ },
+ "mortgage-calculator": {
+  "name": "Калькулятор ипотеки",
+  "srcHash": "63f8bc47b4d7f4b047a8ab9d19d28c044f8e369a949727939ffabd1601fde0fc"
+ },
+ "discount-calculator": {
+  "name": "Калькулятор скидки",
+  "srcHash": "0c0a63cf23ba22d1000dee1df9de5677eb0704ca038b5e88839def42f3d9e80b"
+ },
+ "tip-calculator": {
+  "name": "Калькулятор чаевых",
+  "srcHash": "744675c0c33f2cd693795af4a4df0148bb6cba307bbcc1108eb3af183b292715"
+ },
+ "split-bill": {
+  "name": "Калькулятор разделения счёта",
+  "srcHash": "c62098ca21ce7e607302661e4bbc68af06c8c11cb32e5d55f37478ffad72b969"
+ },
+ "vat-calculator": {
+  "name": "Калькулятор НДС VAT",
+  "srcHash": "4c185c8c85d3a940e02fff8940047c64b50710a98366d100fdbd17bd3b80f957"
+ },
+ "unit-price": {
+  "name": "Калькулятор цены за единицу",
+  "srcHash": "3bc1e47a298c9bbb5ee42ff3e834c9ae9f404cf67749bf438d672d3d632165ff"
+ },
+ "sip-calculator": {
+  "name": "Калькулятор инвестиций SIP",
+  "srcHash": "6fa2142511eaebd45fe3541b1a4fac72fac93dca7f65f378c7a5f7878a4bc40d"
+ },
+ "inflation-calculator": {
+  "name": "Калькулятор инфляции",
+  "srcHash": "28eef7b57713f21e9d7a550beec6fbbe24616a738b15d696e16eafe7176fd380"
+ },
+ "savings-goal": {
+  "name": "Калькулятор цели накоплений",
+  "srcHash": "a729a600ed17ecc4b3d0f8623ec1fcab613ae649bcb442eef5e888b98e439c70"
+ },
+ "rule-of-72": {
+  "name": "Калькулятор правила 72",
+  "srcHash": "0c7cea9f74497924a50826dfc63b995c8aafda97a7a2ad18e499bd3e961b78be"
+ },
+ "salary-calculator": {
+  "name": "Калькулятор зарплаты",
+  "srcHash": "7731a14ff92e0f6a2440b42dc76997d08f949ef740e375a6e1475e7476d2f4ef"
+ },
+ "roi-calculator": {
+  "name": "Калькулятор окупаемости ROI",
+  "srcHash": "c63420eca3f95b8917c99f3a5cf72f000ab237bc6c658765b2176ebdd7b311be"
+ },
+ "freelance-rate-calculator": {
+  "name": "Калькулятор ставки фрилансера",
+  "srcHash": "105cb5b0e3b825028c923cb715c552889f2c50c624d9ef28868f2ab7afbdb320"
+ },
+ "fuel-cost-calculator": {
+  "name": "Калькулятор стоимости топлива",
+  "srcHash": "427ca31ac3dd61cf3bfa80eaf74de52ad25f20c43530622440b7efddafd41aac"
+ },
+ "electricity-cost-calculator": {
+  "name": "Калькулятор стоимости электричества",
+  "srcHash": "e4e2828960698cd522ea544dc4086155f0b041b8d5c5f0dde2635d1b9164d762"
+ },
+ "date-difference": {
+  "name": "Калькулятор разницы дат",
+  "srcHash": "ba8429b8a92c78a9cea0e455f775f4d9ddc032754a1d9bb713f29ab0973c2558"
+ },
+ "add-days": {
+  "name": "Калькулятор прибавления дней",
+  "srcHash": "54008af3848b310022bdc6b58b4b3e0dbaa332536113d49eb3cc78050353fdf7"
+ },
+ "working-days": {
+  "name": "Калькулятор рабочих дней",
+  "srcHash": "d08e455fdf6c81b014d0ae778a0c7ff892214df996409262be5a08915cc8cad7"
+ },
+ "duration-calculator": {
+  "name": "Калькулятор длительности",
+  "srcHash": "2068be9cf469edecc9153ddf779dc05ef8ec2530bda263c27dc7d9501a4cfc6d"
+ },
+ "time-calculator": {
+  "name": "Калькулятор времени",
+  "srcHash": "4a3826451dd063427e61d55259021026d4373e9145ab8535d3c93eea293d2c19"
+ },
+ "timezone-converter": {
+  "name": "Конвертер часовых поясов",
+  "srcHash": "adc7a66ab474177a596dc0783ece7ad1ac902818cd82cfd6d13556439ecb540b"
+ },
+ "world-clock": {
+  "name": "Мировые часы",
+  "srcHash": "9d55c499e6946cf4a577a45702e1c4edb654b91994378199aea036aa639128dd"
+ },
+ "week-number": {
+  "name": "Калькулятор номера недели",
+  "srcHash": "e4748adb0f833f0ac682b246d34c78c4a836de01e2d154e4cb15a94fc899a21e"
+ },
+ "iso-8601-formatter": {
+  "name": "Форматтер ISO 8601",
+  "srcHash": "b40f45f165df16134d626660ac0f211ea959817b5447ad6e92d5a9c4f476bdb5"
+ },
+ "relative-time": {
+  "name": "Калькулятор относительного времени",
+  "srcHash": "951bc37bd7e361f8355772b4be1e559a2e4b5f2ad178c7721e9fe9f99b8945c3"
+ },
+ "stopwatch": {
+  "name": "Секундомер",
+  "srcHash": "cb880222ede338d39f730074babaed16fd8a3750c813e2a678dc44e86e994ffa"
+ },
+ "timer": {
+  "name": "Таймер",
+  "srcHash": "cdeec2b374c18dd4b59abc6d8c7001c4b163b3261ae62ac84b15560490f037a0"
+ },
+ "countdown-timer": {
+  "name": "Таймер обратного отсчёта",
+  "srcHash": "1bd68d94256d9d95a5e73d28886a9aa3b24763c24d1d40e7d964ea5f5ef84494"
+ },
+ "pomodoro-timer": {
+  "name": "Таймер Помодоро",
+  "srcHash": "79550e23eae6b6381ca0efadda6a40c1bcfd038f064b6b551d6f4a055edfe536"
+ },
+ "wifi-qr": {
+  "name": "Генератор QR для WiFi",
+  "srcHash": "4af138082a76816d5077e28ea95fee51cdaf8d4cdc8b6065c09a903a3134f72d"
+ },
+ "vcard-qr": {
+  "name": "Генератор QR для vCard",
+  "srcHash": "a74aacbf186749b78343afdc7954c1803cf19131a10273d39bc9437e0933d7b7"
+ },
+ "qr-scanner": {
+  "name": "Сканер QR-кодов",
+  "srcHash": "ad63040dd77ef2eb69215d527748514e25038007ecd15464f3ffd101b5484cc4"
+ },
+ "barcode-generator": {
+  "name": "Генератор штрихкодов",
+  "srcHash": "db44377dd8c8f18a56340a86c1d682c25661c855dfbb0c7c4ab8449d16de3dfc"
+ },
+ "ean-barcode": {
+  "name": "Генератор штрихкодов EAN",
+  "srcHash": "cdc12a5cc81519c9eab61e2f3b205de4f52e04fb9a0bf533b71075e0283d8327"
+ },
+ "upc-barcode": {
+  "name": "Генератор штрихкодов UPC",
+  "srcHash": "1146c0ddfc04afed6fe9a07ac6b75af3a3f51196d2cb3908250a5b23edd85af7"
+ },
+ "random-number": {
+  "name": "Генератор случайных чисел",
+  "srcHash": "b77491c26e5961e0b6ba68f72617e0d596912f3b81c8dd9a54aaa7d71923186b"
+ },
+ "random-color": {
+  "name": "Генератор случайных цветов",
+  "srcHash": "f19ae06597ad7eba79b0e2be486d977952b6a3d6e308e098fb6671701081fb49"
+ },
+ "random-name": {
+  "name": "Генератор случайных имён",
+  "srcHash": "ebcfbf49c2e7788131883960377312b79c293412573c12da105576f8ee05c604"
+ },
+ "random-picker": {
+  "name": "Случайный выбор",
+  "srcHash": "375003f13326a0983baf64d1722eb02615a85bb2d3ed3fa3a3a66a36649facdc"
+ },
+ "dice-roller": {
+  "name": "Бросок кубиков",
+  "srcHash": "75520b192dcdc5b15aa37682fb8b34e30b8cd8bcff3ebc6477a9e9bfca8a9d73"
+ },
+ "roman-numerals": {
+  "name": "Конвертер римских чисел",
+  "srcHash": "f610edf4eec7193043655a22fa69933b901d9975045d0118e56a39fda3cb54e9"
+ },
+ "number-to-words": {
+  "name": "Число прописью",
+  "srcHash": "e1293ff5859e1d09ddd4acb8dd3722a43c1f9421fbaa28817da34c5da7d5d9f3"
+ },
+ "amount-in-words": {
+  "name": "Сумма прописью",
+  "srcHash": "c1fbc8d4973cde09f53bba6ecf807cbb77169646bea41a16f94b94791d961747"
+ },
+ "bmi-calculator": {
+  "name": "Калькулятор ИМТ BMI",
+  "srcHash": "093ae253a5db358d9b79d9bf8dcec16ed5bedc2d435a9afa161da4beb00c4382"
+ },
+ "calorie-calculator": {
+  "name": "Калькулятор калорий",
+  "srcHash": "96d558064aca127882885083f656698d145a05d2a86a69856050cb421dfad004"
+ },
+ "age-calculator": {
+  "name": "Калькулятор возраста",
+  "srcHash": "771cca3cb610954b3cc1c401d28e38a7292d134d247db569a38bd8b29707ab80"
+ },
+ "pace-calculator": {
+  "name": "Калькулятор темпа бега",
+  "srcHash": "2d8f9bfe6c4052ef25ef90310cdf5a77d767ba90a146baed70d3240ff1f8e2f0"
+ },
+ "tone-generator": {
+  "name": "Генератор тона",
+  "srcHash": "050339e411683b6ff2467b973e1b5b5b6b4f3a1f186b095a46cc6e2bea73a022"
+ },
+ "noise-generator": {
+  "name": "Генератор шума",
+  "srcHash": "92ab4997e6aaa313e5715402ec3b182e7e04dc662bdaf34e9e85e8aea641ae5c"
+ },
+ "metronome": {
+  "name": "Метроном",
+  "srcHash": "3634f1227eddd94bde97ddff138a4d7dde0e0774468f81cde68afcab6f9a6c6d"
+ },
+ "screenshot-studio": {
+  "name": "Студия скриншотов",
+  "srcHash": "edd707b2f11159838f534210392f6898ee35eacca5e94ca28f62ff2720a3db15"
+ },
+ "image-rotate": {
+  "name": "Поворот изображения",
+  "srcHash": "42474273630f8fcb2fe1341d4bcfc22690cb96abe368c62fc1bad647b9fe9a23"
+ },
+ "image-metadata": {
+  "name": "Просмотрщик метаданных изображения",
+  "srcHash": "a4fe47165a0d93697109426827b45465727942d1e603782b7d68fc7c6977cd1c"
+ },
+ "remove-metadata": {
+  "name": "Удаление метаданных изображения",
+  "srcHash": "1b49ff96cee65b24a7758ad8665a71005dca2acd907b6b7b8ac5cae715423a4e"
+ },
+ "image-optimizer": {
+  "name": "Оптимизатор изображений",
+  "srcHash": "b237fe3b9c7cae6d9c0ed45d22b9d7e8a8c6d5a52676129ba9ebbbb34012574c"
+ },
+ "batch-images": {
+  "name": "Пакетная обработка изображений",
+  "srcHash": "395503f5a2fb446c903ce6f5c0a968bef83400ab05fa37e31e57ce7d97c99ce5"
+ },
+ "batch-resize": {
+  "name": "Пакетное изменение размера изображений",
+  "srcHash": "3e38212a29c6af701d1ff148baa29fbb2941693b50e875254172b08986f3077b"
+ },
+ "batch-convert": {
+  "name": "Пакетная конвертация изображений",
+  "srcHash": "8a67d22d64b4bc4546427de12f47de4968acfcca0ef60ed6837c1602ca6eb943"
+ },
+ "batch-compress": {
+  "name": "Пакетное сжатие изображений",
+  "srcHash": "15aece1d35bb6fd253b563d74d6ece067a1a2aace8d9773c7a974553ebf6c63f"
+ },
+ "image-redact": {
+  "name": "Скрытие данных на изображении",
+  "srcHash": "6400cbd02e05948d7b847f7b8ae1ca46bb2fb32b8b734d90e3c044e0e43ccf2d"
+ },
+ "image-pixelate": {
+  "name": "Пикселизация изображения",
+  "srcHash": "da7af560f37beb20b7de3af04a468409052404f495de9c83da12e363de3d8619"
+ },
+ "image-split": {
+  "name": "Разделитель изображения",
+  "srcHash": "c300bcb8a771d651ce53025d3c2c50aa31c5753646ab05bed35110de07c3e46b"
+ },
+ "image-combine": {
+  "name": "Объединение изображений",
+  "srcHash": "d90490f41f7c4bb427b561d7929aed4b28a08cb4757b363e913f00244a4fc174"
+ },
+ "contact-sheet": {
+  "name": "Создатель контактного листа",
+  "srcHash": "3a0a18a4853d89abc844a4ddacbd77a8c5f6eaa2090e64e718ac0aad579ddc37"
+ },
+ "color-extractor": {
+  "name": "Извлечение цвета",
+  "srcHash": "3a99532784454abf8cef07bc2db342bcf9f44722ebb84d837227c06fec843108"
+ },
+ "image-palette": {
+  "name": "Палитра цветов изображения",
+  "srcHash": "2bff5c340b1bcb85f586a6acd8ecbcc7aac0097a6f9fe970287a63035dce389f"
+ },
+ "image-dimensions": {
+  "name": "Проверка размеров изображения",
+  "srcHash": "8bb03e90721c19e9281a7577836825a51e24abf16a5562a4ba5873a4911d4da2"
+ },
+ "image-compare": {
+  "name": "Слайдер сравнения изображений",
+  "srcHash": "3d266c9c1ab77eaa2eba26e659236f419d5b001fcb83e43f3448f815e8351491"
+ },
+ "image-watermark": {
+  "name": "Добавление водяного знака",
+  "srcHash": "a8f1e3a3da712289ff3330cca2630a02bc1cca8538973ab9b24afa4a7e7159c1"
+ },
+ "images-to-pdf": {
+  "name": "Изображения в PDF",
+  "srcHash": "6cef8cefc1feda764ace64ed26837e5510a4ee41b137920fd0206c21c3d618dc"
+ },
+ "image-filters": {
+  "name": "Фильтры изображения",
+  "srcHash": "77b717a4ea5f2f00ac7e797c273215c497d99ef657fdc7d39311e983677b805f"
+ },
+ "image-effects": {
+  "name": "Студия эффектов изображения",
+  "srcHash": "36b40a4d99d78119af05b9aee5b242f4c406e5c58496a80a42ad44b7ab91427b"
+ },
+ "grayscale-image": {
+  "name": "Чёрно-белое изображение",
+  "srcHash": "aae9309b3a7ac762db4faa126219e7178902341c459580937b4c48e58a8eb894"
+ },
+ "sepia-filter": {
+  "name": "Фильтр сепия",
+  "srcHash": "ce66796d15cc7eb837c6d0f793c2bf3303a117e071b19f6299220e4549b8c31f"
+ },
+ "invert-image": {
+  "name": "Инверсия цветов изображения",
+  "srcHash": "030b981b928be853acfa010a2614bb73945f09f520283c575f1f766cfadbb340"
+ },
+ "duotone-generator": {
+  "name": "Генератор дуотона",
+  "srcHash": "d2e081b3c064d58f9c0861eb19c826c02506132764b96ec3303e2080be636c1b"
+ },
+ "posterize-image": {
+  "name": "Постеризация изображения",
+  "srcHash": "7de71bd0719d9317d3d1f915fd10cb35f4ccf367e1993b1cb375fc5254f1bc26"
+ },
+ "threshold-image": {
+  "name": "Пороговая обработка изображения",
+  "srcHash": "803ef6e38a39bf4924c5e22dce1ae5070d24ec67379e8d4ac9ccece462677d49"
+ },
+ "emboss-image": {
+  "name": "Тиснение изображения",
+  "srcHash": "9b1310e1b25b491d8312563fa2cc681437cf12502a62a1aff2038fe4953c8da2"
+ },
+ "edge-detection": {
+  "name": "Выделение краёв",
+  "srcHash": "c88fea6c9ddf948e74fc8a7658ef228cc6c581c8337f169fe6dff0f79fd81eb4"
+ },
+ "photo-to-sketch": {
+  "name": "Фото в эскиз",
+  "srcHash": "59af06af822a111f4b6ed3977237929a312aa6944e49dcfb9796c449ee52b460"
+ },
+ "halftone-generator": {
+  "name": "Генератор полутонов",
+  "srcHash": "1acb5a233977368d43d84ab4f131ccb7d72215c87d1671dbd6476988307c5b0f"
+ },
+ "pixel-art-maker": {
+  "name": "Создатель пиксель-арта",
+  "srcHash": "a044095bb121f67acbfb0810b386e607fdaa2ea1a5bdc12f85c65b48b8a40a19"
+ },
+ "colorize-image": {
+  "name": "Раскрашивание изображения",
+  "srcHash": "858ce8a868b450b40c8cd54ad8fd120b262cd665f5fcf2349d18a39457a0ed93"
+ },
+ "vignette-effect": {
+  "name": "Эффект виньетки",
+  "srcHash": "4e658a485d45f3e81d764bfe1d15be65885fd4eeac3df4eb077756db3c29e430"
+ },
+ "film-grain": {
+  "name": "Эффект плёночного зерна",
+  "srcHash": "5ab130fa4e260fb53a41445a9d0453fc139ba08e8eb2ee10a49415f62f6d9aee"
+ },
+ "blur-image": {
+  "name": "Размытие изображения",
+  "srcHash": "fba031c213228f06052d35498c76a1e0c5171655579e8b18c2b5df314354286f"
+ },
+ "sharpen-image": {
+  "name": "Повышение резкости изображения",
+  "srcHash": "d07b9f428bbf66e29338552bf94369549ce7b0e33457274f7ff78fbaf6afd25e"
+ },
+ "gamma-correction": {
+  "name": "Гамма-коррекция",
+  "srcHash": "bfcf9e721d92e03295c5ebf9edf9d0ec8dd75147f2e7c13c49a1c7318796d259"
+ },
+ "hue-shift": {
+  "name": "Сдвиг оттенка",
+  "srcHash": "b52ea66572638b74446b00a38de3a65a8527ce5b395c86e3c0237b84c364643c"
+ },
+ "solarize-image": {
+  "name": "Соляризация изображения",
+  "srcHash": "70e6500a98b872e8231dfa5fd4a835da1feb2e3d7f784756a9979e6c18d1be32"
+ },
+ "image-color-blindness": {
+  "name": "Симуляция дальтонизма на изображении",
+  "srcHash": "8ae57832a9ddbe40b780752454eefa3b340b22712c6972a20f1795beeb20cb62"
+ },
+ "image-viewer": {
+  "name": "Просмотрщик изображений",
+  "srcHash": "0944ad38232eab9a060661c2e8dc7eb5f36ba768c637d83b9697bdb208756af8"
+ },
+ "image-transform": {
+  "name": "Трансформация изображения",
+  "srcHash": "8a8428fe8b2e4eb0d5643245906e5ad7cc03f647d5116c4fa65a7c496a60c4ad"
+ },
+ "image-flip": {
+  "name": "Отражение изображения",
+  "srcHash": "485c6908a8aea95e04db927ad0f1b131e153eb21bd20137fa7763a4beb401621"
+ },
+ "batch-rotate": {
+  "name": "Пакетный поворот изображений",
+  "srcHash": "a0b9cfd796f54ac36bfb8e05ca702925c2ff7bc5e921f0310e685faf7dec22c4"
+ },
+ "batch-crop": {
+  "name": "Пакетная обрезка изображений",
+  "srcHash": "8b0eb271a32819cee4db688ce5ee1dd1278e01c5648917c7455fac4dd56f4377"
+ },
+ "image-border": {
+  "name": "Добавление рамки к изображению",
+  "srcHash": "ab3d82456ea7230cae3a7112ac41dd59e69f0a9469595da60597dc2784ddbe87"
+ },
+ "rounded-corners": {
+  "name": "Скруглённые углы",
+  "srcHash": "fa0536fcc1512732c8d496763524076b93ffe4f9af46190c2f6b5777dc7946fe"
+ },
+ "circle-crop": {
+  "name": "Круглая обрезка",
+  "srcHash": "d16f90b4bbecfde5a060231d41d84d0e4be95732a6c4aa19d5fba0e1d4141960"
+ },
+ "screenshot-stitch-vertical": {
+  "name": "Склейка скриншотов по вертикали",
+  "srcHash": "b220fa95fc9dadd5f0f2525189841dcf56a2bb2d8c9c7b3094fd3c02c9af2ad4"
+ },
+ "screenshot-stitch-horizontal": {
+  "name": "Склейка скриншотов рядом",
+  "srcHash": "29e38a6a4ed9f84596995f0d9ac49d920ae9ad28f7a8a1c7f821c2444e23772a"
+ },
+ "browser-mockup": {
+  "name": "Генератор мокапа браузера",
+  "srcHash": "b26f4e416300a15ebcb2f93f45a00f03375ceef11267b839aa0306245b76e088"
+ },
+ "macos-window-frame": {
+  "name": "Рамка окна macOS",
+  "srcHash": "a2570195163bba36bae62bd214a2e101de024dda65e259bd2be4d71ac35f5ffb"
+ },
+ "windows-window-frame": {
+  "name": "Рамка окна Windows",
+  "srcHash": "44847325d5deda730a0af67870605deca76c8fd03310f021b6a51c4d02689ede"
+ },
+ "phone-mockup": {
+  "name": "Генератор мокапа телефона",
+  "srcHash": "e13ce34bd5f8eeef8c1953a30c230b2aeeb829d6959fc61333aa6b2f78ac979c"
+ },
+ "laptop-mockup": {
+  "name": "Генератор мокапа ноутбука",
+  "srcHash": "8da9f13ffa52f724003cc5d9e4637c02226f5b1211285a2122f0f67a98fdd28b"
+ },
+ "jpg-to-png": {
+  "name": "JPG в PNG",
+  "srcHash": "2b455c24e59ee618402da3819d54531ff0b5a7f06318322c93ecb42caa65cfe9"
+ },
+ "png-to-jpg": {
+  "name": "PNG в JPG",
+  "srcHash": "9e2eef67185328e830f447cfedc7c1463002efd769edd8c4d25923dbcc3507f0"
+ },
+ "jpg-to-webp": {
+  "name": "JPG в WebP",
+  "srcHash": "1e67451d335887ace17280bc990cb6b7586ba1ab92ffd625b42e7926630ac2ca"
+ },
+ "png-to-webp": {
+  "name": "PNG в WebP",
+  "srcHash": "6c9410143dd50073f423cc2ccd908242df02de94c8f37129b28a81224cdd5174"
+ },
+ "webp-to-jpg": {
+  "name": "WebP в JPG",
+  "srcHash": "670a9097dec814c1d00e8e9bc6197a2fdbeef7d689e53049816ced6ff58c9414"
+ },
+ "webp-to-png": {
+  "name": "WebP в PNG",
+  "srcHash": "781a17cb5ec0e724d809288cf8e82c53d3a38c7b0d454205a8def1fd8ab909b0"
+ },
+ "avif-to-jpg": {
+  "name": "AVIF в JPG",
+  "srcHash": "bf7029d4753fba094edc7c211a30dc1a9679b97075e10f930c71f7efb324fcac"
+ },
+ "avif-to-png": {
+  "name": "AVIF в PNG",
+  "srcHash": "39ae58a2f0bb537c04252449894c07f234f4574aab6e743c299a6c55335e4e54"
+ },
+ "bmp-to-png": {
+  "name": "BMP в PNG",
+  "srcHash": "806ed244be5465539ab86d48e984f26a96a1962da019570ab73d715d0321ffdb"
+ },
+ "gif-to-png": {
+  "name": "GIF в PNG",
+  "srcHash": "8f32399718517ea0efb09bb291c6eb581ceb6a72172b52e5ab1b7234817cc85a"
+ },
+ "gif-maker": {
+  "name": "Создатель GIF",
+  "srcHash": "af32de0ef556cd296b8b8381dbf3f7a035e322a41b01cf4376f2185a5bd04090"
+ },
+ "text-favicon": {
+  "name": "Генератор Favicon из текста",
+  "srcHash": "97a8f15c21449f90e1dd0b13d09b193c5e8f8c021af7d667d0d9d1c531f1fd7b"
+ },
+ "image-to-ico": {
+  "name": "Изображение в ICO",
+  "srcHash": "39412066501f0c8454cde2733440eda4c5d75c38911f65a40dc4194646aa35e7"
+ },
+ "remove-background": {
+  "name": "Удаление фона",
+  "srcHash": "4533127d44324f636c52ff82c95132045c9551c1d76113b683d188a80d1aa6ca"
+ },
+ "remove-white-background": {
+  "name": "Удаление белого фона",
+  "srcHash": "2ea2e2d571b3a5c813099974c640358192d8d4095e52c4d75455230b6cb23ba1"
+ },
+ "signature-extractor": {
+  "name": "Извлечение подписи",
+  "srcHash": "65aa45a6eb452f5852c6fd950d9216ebf805cc4aa0b0682b33e47b68088c0d45"
+ },
+ "green-screen-remover": {
+  "name": "Удаление хромакея",
+  "srcHash": "fbbdd158a8de08989e8e4ce5578b423ad9682594ecf9630f617691da996ee8d1"
+ },
+ "meme-generator": {
+  "name": "Генератор мемов",
+  "srcHash": "02438a96157bbd4444edb97a0eb8dc778eac6836ef96e24fcef00c6fc1c253e8"
+ },
+ "add-caption": {
+  "name": "Добавление подписи к изображению",
+  "srcHash": "faff39ee0ce7fdfc9a8d7e7c9b334be35017f1179c4b5ad20d45e24655260ac5"
+ },
+ "add-text-to-image": {
+  "name": "Добавление текста к изображению",
+  "srcHash": "6712a9204bd5750368b0dbba20b5cd5a8776772fd16addf7b31727ddec319c02"
+ },
+ "pdf-to-images": {
+  "name": "PDF в изображения",
+  "srcHash": "644fd5461a6fc0f54afb4d853c5f5a5b9ed4e945e2957b3e173b092dd7fb7af6"
+ },
+ "pdf-images": {
+  "name": "Извлечение изображений из PDF",
+  "srcHash": "7b9d53e9446b09a6652276dc48c2816934164ef1275ff3dd2356fc5f63c12ae4"
+ },
+ "svg-to-png": {
+  "name": "SVG в PNG",
+  "srcHash": "1f1eb20e97fe5dd52928d33dd5bac2fb429a43f37889e874a89d28d35054a198"
+ },
+ "color-blindness-simulator": {
+  "name": "Симулятор дальтонизма",
+  "srcHash": "8ae57832a9ddbe40b780752454eefa3b340b22712c6972a20f1795beeb20cb62"
+ },
+ "background-generator": {
+  "name": "Генератор фона",
+  "srcHash": "3ad8d43eb00863490ace26187f8b1572238abb56ef65292d5c2e9b52a5fb4133"
+ },
+ "mesh-gradient-generator": {
+  "name": "Генератор сетчатого градиента",
+  "srcHash": "d2541060d7bc30e6a8c1a57c5e73451172ff5a51dfd72858c7f25cf4300a6567"
+ },
+ "pattern-generator": {
+  "name": "Генератор узоров",
+  "srcHash": "4a290ea5092269e2863b11c1eb04f349188bf23cf82c392a8ddc6cfcb19774ac"
+ },
+ "noise-texture-generator": {
+  "name": "Генератор шумовой текстуры",
+  "srcHash": "a7667c5a4c7902f64369e20e1e5a16fe4556593537d7da61737559ee1fff8a8e"
+ },
+ "css-pattern-generator": {
+  "name": "Генератор узоров CSS",
+  "srcHash": "50f5a9fed91031257b71e155298ab5ed448fbfe2132448b8998cd611186675a5"
+ },
+ "gif-frames": {
+  "name": "Извлечение кадров GIF",
+  "srcHash": "664406fdf0afdb59445b25a8f8849125e99a0eb9a00517ff3139509ca9d285ab"
+ },
+ "webcam-photo": {
+  "name": "Фотобудка с веб-камерой",
+  "srcHash": "12709b668934f3b8bbf79543a0cb255c7c71fd51f568800cbeaaa04b5e2a350a"
+ },
+ "pdf-studio": {
+  "name": "Студия PDF",
+  "srcHash": "e73bd2f865153c3ddb8960c449748c69fc4094a175e2b40f6051e69183cb64fd"
+ },
+ "pdf-viewer": {
+  "name": "Просмотрщик PDF",
+  "srcHash": "0e4041631186c0a4069d437a8986a3999392f1e299f7b12da9edc00b203b3a89"
+ },
+ "pdf-extract": {
+  "name": "Извлечение страниц PDF",
+  "srcHash": "fab4df71f7fcd609199e580a171d6ee4832812e2037d77eed100985e78d5eea7"
+ },
+ "pdf-delete-pages": {
+  "name": "Удаление страниц PDF",
+  "srcHash": "b4c51942daa5fd4549f1d1b2c2e00da988c37e7abb97d0f1ef3853217641da5b"
+ },
+ "pdf-reorder": {
+  "name": "Изменение порядка страниц PDF",
+  "srcHash": "5c3de41327e8749fe54586a061467a9f2e85d9ade7b951e7ebcbc2d173ad97f4"
+ },
+ "pdf-rotate": {
+  "name": "Поворот PDF",
+  "srcHash": "1eccabbce83879ee325aae8e589f8ec3f40961c6f190b6c74baf64dbbec99f24"
+ },
+ "pdf-duplicate": {
+  "name": "Дублирование страниц PDF",
+  "srcHash": "3b537239e798c8867b21f0f38b79d3bb1ce0f1746818666abd090a64f68cf4f0"
+ },
+ "pdf-reverse": {
+  "name": "Обратный порядок страниц PDF",
+  "srcHash": "5a4ab6a0a6a4fe6f86730e141420f41ef0fad638cc1272d42c7747d9050fb58a"
+ },
+ "pdf-organizer": {
+  "name": "Организатор PDF",
+  "srcHash": "aa9e67bd1b6e284c30196eabc69080fc584c332504eb7d4eca462fe7486f635e"
+ },
+ "pdf-annotate": {
+  "name": "Аннотации в PDF",
+  "srcHash": "aec3afc070e5f9afa08d8f56a3387120c03153cd9b18ead34d46fcecf15783af"
+ },
+ "pdf-sign": {
+  "name": "Подписание PDF",
+  "srcHash": "1bf93e215df92dc108b8b9d6e1fcf9de8163c931d34318aff9b38502a82c011d"
+ },
+ "pdf-inspector": {
+  "name": "Инспектор PDF",
+  "srcHash": "972d409658da5e1148a736eadf4e89699a4837789601485f46133cce9b3e6ca7"
+ },
+ "pdf-remove-metadata": {
+  "name": "Удаление метаданных PDF",
+  "srcHash": "cc6013ec7995c1881a0abfe3f4d383834895550e82cc17fe75ec338efb1cc090"
+ },
+ "pdf-size-analyzer": {
+  "name": "Анализатор размера PDF",
+  "srcHash": "044076a155d82aa55c2d7bae1dcbc1d99ea1eeecaacbd229639fc43e484ef41e"
+ },
+ "pdf-watermark": {
+  "name": "Водяной знак PDF",
+  "srcHash": "4855d5e337e1cb2f016a46ca3bcf6b55d9de34a244ad40b593106b41ea704614"
+ },
+ "pdf-page-numbers": {
+  "name": "Номера страниц PDF",
+  "srcHash": "f403c57aba2e4e69d5dbbd6e9377f5cf2c55971f7aaa1633e148591ec36f101d"
+ },
+ "pdf-screenshot": {
+  "name": "Скриншот PDF",
+  "srcHash": "638928aabafb7522e27c66602c2837916d5de73e6e031828fd65cd1d894b7eab"
+ },
+ "pdf-delete-blank": {
+  "name": "Удаление пустых страниц PDF",
+  "srcHash": "42f71a85f57648ef25e3493f3496de29ee0001663d6c631145b12141be472fc7"
+ },
+ "pdf-compare": {
+  "name": "Сравнение PDF",
+  "srcHash": "f3691c3a4fee8caae7acb6509f2fe5d906043d6bf658c16e032ad42aeadbb94d"
+ },
+ "pdf-redact": {
+  "name": "Скрытие данных в PDF",
+  "srcHash": "1437d196213cde286c8b157dc4875af3a510e8692c3acb49c09ec8a498b61762"
+ },
+ "pdf-header-footer": {
+  "name": "Колонтитулы PDF",
+  "srcHash": "29532b68ddb022a4ecdbb912780c08affe16ce0619325264192f2f11bac3690d"
+ },
+ "pdf-add-date": {
+  "name": "Добавление даты в PDF",
+  "srcHash": "754388d5c182fb71d9bafbb466df4742a78d26856891349121b03ecbbf596323"
+ },
+ "pdf-bates": {
+  "name": "Нумерация Бейтса",
+  "srcHash": "ab0b2817dc431daad8dbcf178f941720f390af62449d3771032dcd0896aa19a1"
+ },
+ "pdf-flatten": {
+  "name": "Сведение полей формы в PDF",
+  "srcHash": "86c838d2d497044e05e3fee2f6dbc6f2cc9a59c7b84080844b3be1ca98420b8e"
+ },
+ "pdf-structure": {
+  "name": "Структура PDF",
+  "srcHash": "d923de6996c836fe1b93f95844a5b7e2109559f287f3184494bb07907ac8d66c"
+ },
+ "pdf-page-counter": {
+  "name": "Счётчик страниц PDF",
+  "srcHash": "3af1cc444b752670f6cd2e7ac74cdca35b10277452919b28f66bbdba8bf04c3b"
+ },
+ "pdf-page-dimensions": {
+  "name": "Размеры страниц PDF",
+  "srcHash": "df9276bbda7c987989ac024f0ab9dbc3571f7af0cf44d4aed94f1e26f1e02e5c"
+ },
+ "pdf-version": {
+  "name": "Версия PDF",
+  "srcHash": "52a56c73c65f087160c26d5fbcc8f11a89b35f8ecae7b399e2eecdcf4bf46e51"
+ },
+ "pdf-fonts": {
+  "name": "Шрифты PDF",
+  "srcHash": "c5751f79a80a4502487403c37edb1ca7c35557a486bc49bc18bb1250f2e235e0"
+ },
+ "pdf-attachments": {
+  "name": "Вложения PDF",
+  "srcHash": "1891be82430145c2a67d5cd728ef85f0c69bf4cc8bd8f44c659931f787b8fa4b"
+ },
+ "pdf-color-space": {
+  "name": "Цветовое пространство PDF",
+  "srcHash": "2103b9cde09e0e5b7bf3fd25e42dfc5454b2e69c9fa21597919cd1148d7cbfab"
+ },
+ "docx-to-pdf": {
+  "name": "DOCX в PDF",
+  "srcHash": "b478b05899bc5e074fb0587e837687fb0277c603ceddc3abc71740bd075e2dc3"
+ },
+ "pptx-to-pdf": {
+  "name": "PPTX в PDF",
+  "srcHash": "c0c3a98a3f8dedbf8cd1153f833e7d27e9ea524c58813a97eda283f6b05c6b80"
+ },
+ "pdf-word-counter": {
+  "name": "Счётчик слов в PDF",
+  "srcHash": "8914e55ebcec04031c668617c8102b823ca676cb9e8bceaf5a14a9ac99aaafb8"
+ },
+ "pdf-to-html": {
+  "name": "PDF в HTML",
+  "srcHash": "bfcc725376acd40ae5318e89cfb0720367fec5fc880631621eeb4e45a9c56a77"
+ },
+ "pdf-presentation": {
+  "name": "Презентация PDF",
+  "srcHash": "68c3de594ff4acfa77c66caa97d4ea0c075651858b71b311f35448b91a4ddc77"
+ },
+ "pdf-to-jpg": {
+  "name": "PDF в JPG",
+  "srcHash": "f84d053c33440801addf114948a76184429c3a3814d8a585dfc09123bfdda222"
+ },
+ "pdf-to-png": {
+  "name": "PDF в PNG",
+  "srcHash": "18362545fcb809bcc98c92f3eb706811775a60701ab373ed68f04a3d5f5020fc"
+ },
+ "pdf-to-webp": {
+  "name": "PDF в WebP",
+  "srcHash": "454bc19501fdf18189dae53cc69eb63beace3b2e315f3c92d2a36ac40c19c287"
+ },
+ "pdf-extract-odd-even": {
+  "name": "Извлечение чётных и нечётных страниц",
+  "srcHash": "7cfd6273da5cbe2b90c96597a6ff41d53afa1bbff633813d016425195486bb76"
+ },
+ "pdf-unlock": {
+  "name": "Разблокировка PDF",
+  "srcHash": "893947d82dedcc6ee8ecac40ef92d9b94f5f8aad4d7cd8cf0a04564fe48f97f8"
+ },
+ "pdf-protect": {
+  "name": "Защита PDF",
+  "srcHash": "dae6c607e963f49c7387694525c9ec60edf53b81265c754d8c662507e7ee619c"
+ },
+ "pdf-change-password": {
+  "name": "Смена пароля PDF",
+  "srcHash": "9557e739390e8c2035c4796201ca9e01689f2a171401c19419d314d2b0ac1fbc"
+ },
+ "pdf-restrict": {
+  "name": "Ограничение доступа PDF",
+  "srcHash": "30013ef4358474ae8cbb45a08fed1a153b9330fbad02f2bd279a7698c84a5d1c"
+ },
+ "pdf-n-up": {
+  "name": "Раскладка страниц PDF на листе",
+  "srcHash": "36ce652914a902c2bf9ec50c8ddb62388ac7a7c241122b099af2da74e8aa23a4"
+ },
+ "pdf-booklet": {
+  "name": "Брошюра PDF",
+  "srcHash": "953f94f7f6aab3a41969dc3893943dea1a7c63212ffc3696609cb1ed618d5c34"
+ },
+ "pdf-crop": {
+  "name": "Обрезка PDF",
+  "srcHash": "dc4bdbce825fdd86468bea810b71bc532503685f9d3db91ef942678cdf1f7184"
+ },
+ "pdf-resize": {
+  "name": "Изменение размера страниц PDF",
+  "srcHash": "f039f9dab0da730265029d4ac2bf04a824f2349b498abae72511b43b50d35a38"
+ },
+ "pdf-margins": {
+  "name": "Поля PDF",
+  "srcHash": "95a5e9c0a6ab0acdc43ae965d0b3c37f993b9b6e99ff181ce71b0e6356b0ce33"
+ },
+ "pdf-interleave": {
+  "name": "Чередование страниц PDF",
+  "srcHash": "66e4e8a85c5ca48bcac876cca553c14328125b9e0899407eeebe174ed8311971"
+ },
+ "batch-rename": {
+  "name": "Пакетное переименование файлов",
+  "srcHash": "8d1dfd7c364ff874e4cdfc628cd16909f19225cfca65448a417255d2a84caa4c"
+ },
+ "decrypt-file": {
+  "name": "Расшифровка файла",
+  "srcHash": "873df7539d9901191e9179049e9fee065e249e8e3133214deb3f97b18b1cbe66"
+ },
+ "duplicate-files": {
+  "name": "Поиск дубликатов файлов",
+  "srcHash": "5ca85764681143c02827000d474d0867fdab941d963e5415e4b3a6aef4aed52f"
+ },
+ "encrypt-file": {
+  "name": "Шифрование файла",
+  "srcHash": "b6157240212420de9e82744c567c510a75e9461f44b36637d8c9ca856f2d5c51"
+ },
+ "file-compare": {
+  "name": "Сравнение файлов",
+  "srcHash": "c0407d92224e63279fa9ac562fc6a04cae37b869a33f7a7fc4a4a16bfb44e038"
+ },
+ "file-inspector": {
+  "name": "Инспектор файла",
+  "srcHash": "2bee19d8f718f01af88eaf6c74bb61bfd54bcdea1b9643494400f566f26f6829"
+ },
+ "file-size-analyzer": {
+  "name": "Анализатор размера файла",
+  "srcHash": "1a45da88dddd7c574fbfece8e204483d8d0b3711d64c90c01e3c3fe74872565c"
+ },
+ "file-type-detector": {
+  "name": "Определение типа файла",
+  "srcHash": "75f367d74895da1a5ac2976fd1d00d62f8fbb13730b82df799f34ecff8b34b96"
+ },
+ "folder-inspector": {
+  "name": "Инспектор папки",
+  "srcHash": "962739835f7f2ced569073f3932776bf5f36c6333ac0928b4702d4cd7415246b"
+ },
+ "zip-browser": {
+  "name": "Просмотр ZIP-архива",
+  "srcHash": "1be3b3c9cede711a58ea7076e3aa4a6cbabad872ed27541fdd4f68d1d2e1fcd8"
+ },
+ "zip-tool": {
+  "name": "Инструмент ZIP",
+  "srcHash": "4d372eb407ffb1a563873051fabd275ac11e7469cccde45a58c6c07c6c11ec90"
+ },
+ "palette-generator": {
+  "name": "Генератор палитр",
+  "srcHash": "b0fbf1dc2928ef441ee4b6ef02d354230c74b652a3f418e65addb116396cd0f7"
+ },
+ "gradient-generator": {
+  "name": "Генератор градиентов",
+  "srcHash": "92234a9a7dce90a35b1a47aabf46ada2ae3626d0e0d5509debcd581853892923"
+ },
+ "css-shadow": {
+  "name": "Генератор теней CSS",
+  "srcHash": "52d7870192ac11f5c727188cca077a04167699897222f1e83559fc80add914be"
+ },
+ "border-radius": {
+  "name": "Генератор радиуса скругления",
+  "srcHash": "2098b5a0bbb9f29ecf724596b9559583514281daa35bf66b5a697cb3066407ce"
+ },
+ "type-scale": {
+  "name": "Калькулятор типографической шкалы",
+  "srcHash": "fbb8dbb2850492a37dc1592e49f80cff5ea51c51cfdae1b6ac1fcb9d64e59369"
+ },
+ "font-pairing": {
+  "name": "Поиск пар шрифтов",
+  "srcHash": "70edeaebeae2863d17b72992e28b603f47aa4ace0499e0e8895700ca7e6a867a"
+ },
+ "font-inspector": {
+  "name": "Инспектор шрифта",
+  "srcHash": "3f647f8d2516c36644def8cc4f968081a62afe989137cc276fed7977c6f4cfab"
+ },
+ "svg-tools": {
+  "name": "Инструменты SVG",
+  "srcHash": "e3cc554a67ede60eae041e019aabf138632770d5543106872f972a196e394d8b"
+ },
+ "svg-optimizer": {
+  "name": "Оптимизатор SVG",
+  "srcHash": "d630668ba6784414b50903e0c07998dad0f0f14125ecf8c193b50da6aeda26e5"
+ },
+ "svg-inspector": {
+  "name": "Инспектор SVG",
+  "srcHash": "8f0250c1608e11e12c8b20ee3476ee4d38fb47111eb175c219de600d8885fe26"
+ },
+ "spacing-calculator": {
+  "name": "Калькулятор отступов",
+  "srcHash": "5474c013299c0b0e3f11d2161afae6e99a8a864423afba8803ca52a938f8777a"
+ },
+ "text-shadow-generator": {
+  "name": "Генератор тени текста",
+  "srcHash": "4c8512e533e48196b500aac34fe91a48a8e09987c877e18fd1eeb34e1471e4dd"
+ },
+ "glassmorphism-generator": {
+  "name": "Генератор глассморфизма",
+  "srcHash": "456caaec13aeefd1d694698ffa35ce1e44698fb3e61d373c7b1d433c7cbf330c"
+ },
+ "neumorphism-generator": {
+  "name": "Генератор неоморфизма",
+  "srcHash": "855ad977ca7243e985e44661e1904a79000b3d74655895ae1347030842a914a7"
+ },
+ "neo-brutalism-generator": {
+  "name": "Генератор необрутализма",
+  "srcHash": "4602ee6eeaf04f4d55e3d1f7fa1b7f7a5968da75b98736a2ad2b9d94c99cf7af"
+ },
+ "css-button-generator": {
+  "name": "Генератор кнопок CSS",
+  "srcHash": "f579ef94c4eec471ec052f856b1c1a1ee6b8429a255c4cd382f9f1b7f0887471"
+ },
+ "css-blob-generator": {
+  "name": "Генератор блобов CSS",
+  "srcHash": "ac483418fb189af93567c3c814c09462baff12d7f02b3c5ac2e776a3bbc3f516"
+ },
+ "css-noise-generator": {
+  "name": "Генератор шума CSS",
+  "srcHash": "48f7c873f3f03a78b1425212a904fd3f956905822c7552ad912690ad413e7ad4"
+ },
+ "responsive-font-calculator": {
+  "name": "Калькулятор адаптивного шрифта",
+  "srcHash": "839760ef2887708cd6c5af82dd9531817db83bea193468adf35e39e3c7e3dab3"
+ },
+ "invoice-generator": {
+  "name": "Генератор счетов",
+  "srcHash": "a1878f08f03ed4be4d652a1b49209ff43114cf8aaf6b219e5655e86467c03da8"
+ },
+ "resume-builder": {
+  "name": "Конструктор резюме",
+  "srcHash": "ab3797b3ed2abfeb2ccd6240f8ebe87aaba75a0d862aca6e1f98ad6e00e15a41"
+ },
+ "receipt-generator": {
+  "name": "Генератор квитанций",
+  "srcHash": "69f55aae93fc6a93cec946859e2e889d77ce51213fa04f5d84fe91ab05b0813c"
+ },
+ "quote-generator": {
+  "name": "Генератор коммерческих предложений",
+  "srcHash": "006fce8a89bc8b4827a5869f4b2b30c47d8b5e4e83bff3cd06476efef33ad644"
+ },
+ "bill-generator": {
+  "name": "Генератор счёта на оплату",
+  "srcHash": "bb1fff293a8ef952b18248e85037a65f6237783176449ac75b24db3d41dcb259"
+ },
+ "expense-report": {
+  "name": "Генератор отчёта о расходах",
+  "srcHash": "e36cd1ee976cff7fdc1535d11480fabfc21d6d8e73d9c2e1e92703c10529bc0c"
+ },
+ "packing-slip": {
+  "name": "Генератор упаковочного листа",
+  "srcHash": "6a97929a468ad66c6670c4c144458a53401cb4e411b346028cb5ea60d46011d7"
+ },
+ "profit-margin": {
+  "name": "Калькулятор маржи прибыли",
+  "srcHash": "e27d89c596e5ef486d7f16b1cd96e8bfe31fa5806c14c6d8a85885e506a61539"
+ },
+ "markup-calculator": {
+  "name": "Калькулятор наценки",
+  "srcHash": "3caabea101c4298f82b710a4bc6670e0bbbdc2f80c46876dbbafa6b2a403c2cb"
+ },
+ "break-even-calculator": {
+  "name": "Калькулятор точки безубыточности",
+  "srcHash": "3e2b4ba0968be7b0694f0aaa2ad75f955782969728c94c9a8bb27741a16edc3d"
+ },
+ "revenue-calculator": {
+  "name": "Калькулятор выручки",
+  "srcHash": "06dab5cace782175bb6a4a7e0ec47b5f509630cb25369f6a75f2ca329c952698"
+ },
+ "commission-calculator": {
+  "name": "Калькулятор комиссии",
+  "srcHash": "f29748be1ea9c6144e3ebbcd78de849dbc0af608deea5aac4aea6ebaed34d610"
+ },
+ "roas-calculator": {
+  "name": "Калькулятор отдачи ROAS",
+  "srcHash": "59924c709b4c1626f518eb73444ffc86268f13f068e8f2c3478202135fa51326"
+ },
+ "conversion-rate": {
+  "name": "Калькулятор конверсии",
+  "srcHash": "46ec51b95fa9725189fc8e91a6777b51b7d7e1745560b2af0e28de42894d38ef"
+ },
+ "ctr-calculator": {
+  "name": "Калькулятор кликабельности CTR",
+  "srcHash": "ffcb2d2fe987d27a12321b86328d7cd8616e196857c7f7d6c0577ef996b26f4e"
+ },
+ "cpm-calculator": {
+  "name": "Калькулятор цены за 1000 показов CPM",
+  "srcHash": "ad49cbaf2c37fc2500477912f474dfe69e69a522683105ae160c311deddebfb9"
+ },
+ "cpc-calculator": {
+  "name": "Калькулятор цены клика CPC",
+  "srcHash": "c68f1dac037b2e6cd0bfabbf65071c56caffd5ae579df7ed7caf7ee4edf78049"
+ },
+ "invoice-hours": {
+  "name": "Калькулятор часов для счёта",
+  "srcHash": "2d4a12769910bb998ab69b4b2680b6daf59878fbd269ce9c3b5acc6de0c0ed34"
+ },
+ "purchase-order": {
+  "name": "Генератор заказа на покупку",
+  "srcHash": "2b7e154ef72a48340ca1703f65214dd9b8c56030b1aa5cc4d55e4aa13b6ffda1"
+ },
+ "proforma-invoice": {
+  "name": "Генератор счёта-проформы",
+  "srcHash": "e61e24db56090a999f440dc8b11b9bf3d5d31469970c50a61e0fa93ff03b283d"
+ },
+ "credit-note": {
+  "name": "Генератор кредит-ноты",
+  "srcHash": "e583d9aa82972fa00b2a1582651813a4999ba0c5c3bf551791bf0626d04fe65c"
+ },
+ "social-image-maker": {
+  "name": "Создатель изображений для соцсети",
+  "srcHash": "58b593fe85b6e6bcb065222b2a090cae018ecf1bd8ea27e197045a532c8cdb9a"
+ },
+ "social-image-resizer": {
+  "name": "Изменение размера изображений соцсети",
+  "srcHash": "ffe0de2e2bc56dacb8374843b2d2ed0708a5975853ca2b77aba69211fda12d70"
+ },
+ "instagram-post-image": {
+  "name": "Изображение поста Instagram",
+  "srcHash": "01266339c9e630d638c7d98a5ac1ed2700dc1226902e7ca37facbfe1567bba16"
+ },
+ "instagram-story-image": {
+  "name": "Изображение истории Instagram",
+  "srcHash": "0c1b044f38adc95256a4c8bf1222922573f7c89f23b609c5443e9794d115178f"
+ },
+ "x-post-image": {
+  "name": "Изображение поста X",
+  "srcHash": "fa602ca9dd09b5ecd58644cf0e2c3e8b176ba631f1cfd05ee8aa43a4c15e207b"
+ },
+ "x-header-image": {
+  "name": "Изображение шапки X",
+  "srcHash": "4a08b484c61d41a1d3dd6470283229b609fed19c5232c0dfe960d9dee4454bc2"
+ },
+ "linkedin-post-image": {
+  "name": "Изображение поста LinkedIn",
+  "srcHash": "672567b6fabb91d097fa1e9dde2bf9897a9465c6649d94535e843aaa2e4b43e0"
+ },
+ "linkedin-banner-image": {
+  "name": "Изображение баннера LinkedIn",
+  "srcHash": "289951b62ed8d99598649f0f17fe2b720d67ef1fef6f18298520bf3f50a15aaf"
+ },
+ "youtube-thumbnail-image": {
+  "name": "Создатель превью YouTube",
+  "srcHash": "bc25508991bd5348e1497064fadc7a4fbd08a7ba61d5961531253badfe6e6b77"
+ },
+ "youtube-banner-image": {
+  "name": "Изображение баннера YouTube",
+  "srcHash": "a57c0541dbbfe0066469a01ba6364ecfda3e461bd3e1902c23befe7dc4a8fcd9"
+ },
+ "profile-picture-maker": {
+  "name": "Создатель фото профиля",
+  "srcHash": "2473a3ef755b56844ff902a102b3627300cccf76ed75ce1cade6d0a5b8c7bc6a"
+ },
+ "social-character-counter": {
+  "name": "Счётчик символов для соцсетей",
+  "srcHash": "6632ca1a33e7280651dea23aa720c45fdd1ddbe4987889a96bc338da1acc86bf"
+ },
+ "caption-formatter": {
+  "name": "Форматтер подписей",
+  "srcHash": "94d2a74064c47d1e3453eb5a0bbe9573af430cbf2960668db3725ffc574c60e0"
+ },
+ "line-break-formatter": {
+  "name": "Форматтер разрывов строк",
+  "srcHash": "261925e9da1a8687d0d4f79868e7383bca129b7253096835f76ac9af0d77687e"
+ },
+ "hashtag-formatter": {
+  "name": "Форматтер хештегов",
+  "srcHash": "6a39df93af1e8f7654293a6270b99726cef357dfc1555546655cc443a62a73fd"
+ },
+ "thread-splitter": {
+  "name": "Разделение треда на посты",
+  "srcHash": "14d5d5001ba243856b92867045e58749f54241250697606629af8d504b1db843"
+ },
+ "passphrase-generator": {
+  "name": "Генератор парольных фраз",
+  "srcHash": "8c7ba3ef8a84d7de638ac184284ea12ac6c133ca909c1edf992f2bc4a9b08224"
+ },
+ "pin-generator": {
+  "name": "Генератор PIN-кодов",
+  "srcHash": "dc72773f528a7c83a177703e79caefae139d8b44428724d509667383347b3f5e"
+ },
+ "random-hex": {
+  "name": "Генератор случайного Hex",
+  "srcHash": "95e2989b728a279950439c637016575f975677531592174e5cdd3497e786382d"
+ },
+ "random-base64": {
+  "name": "Генератор случайного Base64",
+  "srcHash": "d966358cb63cfe498f1e7fb9a0fac65f9c3dac1fc99199be8b8ea950e88680a8"
+ },
+ "jwt-inspect": {
+  "name": "Инспектор JWT",
+  "srcHash": "9e52790d6bfc7fa008ff534ccaed0aa13edf7ee525218ebd664d778c33a25f6e"
+ },
+ "exif-viewer": {
+  "name": "Просмотрщик EXIF",
+  "srcHash": "12ff5b64aed809bbeba3eb46224fdc45d64df6391d6a7d46884db6bfe46aa54a"
+ },
+ "exif-remover": {
+  "name": "Удаление EXIF",
+  "srcHash": "7106533549eb6542ee9dd1326a05d07755f5885810d8265e3066e7f30dca1a09"
+ },
+ "audio-inspector": {
+  "name": "Инспектор аудио",
+  "srcHash": "b6b37f6902f8549f221b4d7b400e0345d0df43b83601c624d92a7ad272bc7578"
+ },
+ "audio-waveform": {
+  "name": "Волновая форма аудио",
+  "srcHash": "f9f7d3b098606099f0ebeacad3e86c1d35e244aa9e04f316ce93e9ae1ac68218"
+ },
+ "audio-spectrogram": {
+  "name": "Спектрограмма аудио",
+  "srcHash": "c9102e336c7a24010ed77a872e70a5da92c91e7d437ae35031282dbae742a1b5"
+ },
+ "audio-trimmer": {
+  "name": "Обрезка аудио",
+  "srcHash": "15a51da050f8cf4d9e0cf5f851d7fb01c121b106a84f5e256b7a0f65682aa70f"
+ },
+ "audio-volume": {
+  "name": "Громкость аудио",
+  "srcHash": "1b8ee85b77708160372f382d9e4e73e6072850c26a04f5049d18fee47a0b2a63"
+ },
+ "audio-fade": {
+  "name": "Затухание и нарастание аудио",
+  "srcHash": "15c9e5acb471f331bd1b90661ad73b2240f05fc17515522756618c0e065277f2"
+ },
+ "audio-speed": {
+  "name": "Скорость аудио",
+  "srcHash": "aee2a47692bd27634cad420144e81545485cef123352f5e3e5fa876cdbf35025"
+ },
+ "audio-tempo": {
+  "name": "Темп аудио",
+  "srcHash": "bf897fa8ecb474d0ee1c379f5cec087a5ac1e8e12226118c2c5d716c4ca11104"
+ },
+ "audio-pitch": {
+  "name": "Изменение высоты звука",
+  "srcHash": "5203c6c7fe27e66ecc5ea9df34b99e8d6d911f5e24a9095c3f7bda242ad5a633"
+ },
+ "reverse-audio": {
+  "name": "Реверс аудио",
+  "srcHash": "b2eddae3a717c6afd2f1e5ff39416052e14d84a94cddac9a6550d4d995a63ec1"
+ },
+ "normalize-audio": {
+  "name": "Нормализация аудио",
+  "srcHash": "f5298327c322b5eebc58e24bfde25656c4a8c5d2f62ebe1ee51f72ed01429cf5"
+ },
+ "remove-silence": {
+  "name": "Удаление тишины",
+  "srcHash": "8028c43c27d8d9979de7ee997fc5bad18f07f46808680ffe86ae3595a3eb95ff"
+ },
+ "stereo-to-mono": {
+  "name": "Стерео в моно",
+  "srcHash": "2dedff410f9356d05dd643b2477fe540ec27ef8f67c427bf20fc7f64085a4aa5"
+ },
+ "audio-converter": {
+  "name": "Конвертер аудио",
+  "srcHash": "37726ceeb8828dbaf69e3f0e6727dbb0e8c6b276a3c76b56c61534142f4dbeea"
+ },
+ "audio-joiner": {
+  "name": "Объединение аудио",
+  "srcHash": "1348972e5c91b86b3265e2c65f03cf90cf70b0ccf972d69686d2c5674776b02c"
+ },
+ "extract-audio": {
+  "name": "Извлечение аудио из видео",
+  "srcHash": "ef471703d39a1d9d05fee335f2c0bb64d2527c5fa9b60924c359c2ca799f1360"
+ },
+ "frequency-sweep": {
+  "name": "Развёртка частоты",
+  "srcHash": "ecc2b9a93d0ce3ac86293b7331fe113e179b1aca29fbf96b5cc8ab58a65e0690"
+ },
+ "binaural-beats": {
+  "name": "Бинауральные биения",
+  "srcHash": "fa8180250ddce8f9ac4c707666f07b85654c2c8c8bbb607ddb787e4b3827de0b"
+ },
+ "dtmf-generator": {
+  "name": "Генератор DTMF",
+  "srcHash": "c6e6fbf25d5881372d389c37487e4e3a8087e47061fd622811337fb9248dd0ae"
+ },
+ "video-inspector": {
+  "name": "Инспектор видео",
+  "srcHash": "c0e25e2c5ecb1980adad1dedbb332f792e359318d853bfd254b3c9c26b226c37"
+ },
+ "video-frames": {
+  "name": "Кадры видео",
+  "srcHash": "3c50967d300136e3a7ad93e03f43dd8c3e3ddc035a819dab5a75c7d01316695a"
+ },
+ "video-thumbnails": {
+  "name": "Миниатюры видео",
+  "srcHash": "2a15ae206631e0b2b6b96698ece5930c08fae3992c58d3a6001f0c419424c771"
+ },
+ "video-to-gif": {
+  "name": "Видео в GIF",
+  "srcHash": "4abd5ab74c35be5db6e874da9c6ab8c420f019c6de541313d9c0d8e490a0e865"
+ },
+ "gif-maker-media": {
+  "name": "Создатель GIF из фото",
+  "srcHash": "238e7b83953f01ca7ecde3dfcabbe3acb61101df6868a61bd1de2ddd07fa29ae"
+ },
+ "video-trim": {
+  "name": "Обрезка видео",
+  "srcHash": "b957c19fd5c135b489fbb0a2aa5c29bf789b138d1006e11a8de68269022ae9cc"
+ },
+ "video-crop": {
+  "name": "Кадрирование видео",
+  "srcHash": "046d8237d4d3f7b233b4c8c02a6e0f0bac03a5c178e03dda3f746bc7e9a3d6f9"
+ },
+ "video-resize": {
+  "name": "Изменение размера видео",
+  "srcHash": "84cc6e20e6df42a41cd6c2d613161dd98b8fd0771e7f35d03ace3306f1c64b3b"
+ },
+ "video-rotate": {
+  "name": "Поворот видео",
+  "srcHash": "4b1b3fca89e95d804dfe2ebb8d11a8ad309645ad4f345b92d8ad4c226310d401"
+ },
+ "video-compress": {
+  "name": "Компрессор видео",
+  "srcHash": "b0465f66d9d1decafe047cce0cd079c8644018a650c71888c1f6534b2c68df2f"
+ },
+ "video-speed": {
+  "name": "Скорость видео",
+  "srcHash": "4439901f7d616e8e28c4e7fd2a35056336ee9b7600e91dbd6b89ed1a4d5a1973"
+ },
+ "mute-video": {
+  "name": "Отключение звука видео",
+  "srcHash": "48ed61cb480263394c8672df598755c4e7da911b61573c550a4377ff58c669b3"
+ },
+ "video-converter": {
+  "name": "Конвертер видео",
+  "srcHash": "ae823abf8bbbd69a7f8aad5007620dad5efb14907939f2d05de28e12a8263c35"
+ },
+ "screen-recorder": {
+  "name": "Запись экрана",
+  "srcHash": "c39ecee63846b1f49deb356e43324c3f0c46bb2711d5bedd40c188085368674d"
+ },
+ "webcam-recorder": {
+  "name": "Запись с веб-камеры",
+  "srcHash": "967fdded43e51ec1e88c4e50bdbb7c1a1242f9be1eda95b59da494fae7923198"
+ },
+ "voice-recorder": {
+  "name": "Диктофон",
+  "srcHash": "793bc77809b5eb8f11097eebb6b00159f9460fc0979750e5443956108da2e027"
+ },
+ "pdf-stamp": {
+  "name": "Штамп PDF",
+  "srcHash": "37201237f7ddd6d33bceb5b91b666778096e4e8f5450cac14285073e30a88a55"
+ },
+ "pdf-page-size": {
+  "name": "Размер страниц PDF",
+  "srcHash": "9017186101a969d13ed4c6f1a4b89219ec89bc4f17ff4c638a397767b0b5c2de"
+ },
+ "heic-to-jpg": {
+  "name": "HEIC в JPG",
+  "srcHash": "0013ad2f7e9754e8f862180e6ca7022c8561b70e1b1ab30c12d3e514eaf6f895"
+ },
+ "screenshot-mockup": {
+  "name": "Мокап скриншота",
+  "srcHash": "be97cf722669e48b97b81a071d2aa7f5b3e7656a63eea8783eb7956682ca37b9"
+ },
+ "extract-text": {
+  "name": "Извлечение из текста",
+  "srcHash": "06343f39ef009ac9ad7391fea520f32993dc060ef3978a35a6e8dceaf41a4699"
+ },
+ "http-request-generator": {
+  "name": "Генератор кода запросов HTTP",
+  "srcHash": "dd6621c34085c677efd90dd26f26700fdbcfed8cd787b0975da1e8f0b35c8ee4"
+ },
+ "repetition-finder": {
+  "name": "Поиск повторов",
+  "srcHash": "26ef422fd52e8ddad754a5b21e1f5caad5da5799da214ae44509b297dfde2cec"
+ },
+ "timers": {
+  "name": "Таймеры",
+  "srcHash": "cca94c56deb8a8625aee7e0eb571652767d82517c40b81adac180da20e01f8c7"
+ },
+ "batch-studio": {
+  "name": "Студия пакетной обработки",
+  "srcHash": "2702490dc83af6cba9d29604c65ffa65cd53ba900b00a21c7af6e2d0a663cf79"
+ },
+ "marketing-rates": {
+  "name": "Маркетинговые показатели",
+  "srcHash": "ceed0598e4469e6b10fa643ff9ad2f911b915f937c1fad5671e08ddfd5788a6f"
+ }
+}
