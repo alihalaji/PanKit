@@ -1,0 +1,4003 @@
+{
+  "_meta": {
+    "language": "hi",
+    "version": "full",
+    "source": "data/i18n/tm-pilot2.json",
+    "engine": "llm-direct",
+    "tools": 375
+  },
+  "_languageFlags": {
+    "bho": {
+      "noindex": true,
+      "canonicalTo": "hi",
+      "inSitemap": false,
+      "note": "Publish noindex + canonical to hi until a native speaker reviews; excluded from sitemap until then."
+    },
+    "mai": {
+      "noindex": true,
+      "canonicalTo": "hi",
+      "inSitemap": false,
+      "note": "Publish noindex + canonical to hi until a native speaker reviews; excluded from sitemap until then."
+    }
+  },
+  "templates": {
+    "business": {
+      "steps": [
+        "विवरण भरें।",
+        "रीयल-टाइम कुल योग और पूर्वावलोकन जाँचें।",
+        "अपना दस्तावेज़ डाउनलोड करें।"
+      ],
+      "srcHash": "b07926982d0251e2328735c638c6560dc843d2339ed1e11a33858106b56a66bf",
+      "engine": "llm-direct"
+    },
+    "data": {
+      "steps": [
+        "अपना डेटा पेस्ट करें, या फ़ाइल यहाँ खींचें — या कोई चुनें।",
+        "संचालन और विकल्प चुनें।",
+        "परिणाम कॉपी करें या डाउनलोड करें।"
+      ],
+      "srcHash": "c00c7d46debb08c092451cd62602ad5316c6bd0a91fbb79e7a5768afbfe95339",
+      "engine": "llm-direct"
+    },
+    "design": {
+      "steps": [
+        "रंग या मान चुनें।",
+        "नियंत्रण समायोजित करें और रीयल-टाइम में पूर्वावलोकन करें।",
+        "CSS कॉपी करें या छवि डाउनलोड करें।"
+      ],
+      "srcHash": "5e4449d8cc4ff2db69d87f59ad88736a642ad43f45ede289f0d57bd76064aa39",
+      "engine": "llm-direct"
+    },
+    "developer": {
+      "steps": [
+        "अपना कोड या टेक्स्ट पेस्ट करें।",
+        "फ़ॉर्मेट चुनें और विकल्प समायोजित करें।",
+        "परिणाम कॉपी करें या डाउनलोड करें।"
+      ],
+      "srcHash": "0833d213c05c546cf6de6fff9d994e6adb82d33e6b5716f74d2200e51aefe250",
+      "engine": "llm-direct"
+    },
+    "files": {
+      "steps": [
+        "अपनी फ़ाइलें यहाँ खींचें, या कोई फ़ाइल चुनें।",
+        "उनके साथ क्या करना है, चुनें।",
+        "परिणाम डाउनलोड करें।"
+      ],
+      "srcHash": "e42d3a0bef7d3de67e52cf6bc9cea834072ed0adadb5f8faaef21cd36fe72a17",
+      "engine": "llm-direct"
+    },
+    "images": {
+      "steps": [
+        "अपनी छवि यहाँ खींचें, या कोई फ़ाइल चुनें।",
+        "सेटिंग समायोजित करें और परिणाम का पूर्वावलोकन करें।",
+        "तैयार छवि डाउनलोड करें।"
+      ],
+      "srcHash": "ee6cc9f6b4a58a4f4d213a19f2a52985515fb92ac21039889bbd50828bc35514",
+      "engine": "llm-direct"
+    },
+    "media": {
+      "steps": [
+        "अपनी ऑडियो या वीडियो फ़ाइल यहाँ खींचें, या कोई फ़ाइल चुनें।",
+        "उसे ट्रिम करें या सेटिंग समायोजित करें।",
+        "एक्सपोर्ट करें और परिणाम डाउनलोड करें।"
+      ],
+      "srcHash": "ce46e011a39f0b8e4ebce0bf432ee3b3eb321416884c7212be260d22e6a4f7de",
+      "engine": "llm-direct"
+    },
+    "pdf": {
+      "steps": [
+        "अपना PDF यहाँ खींचें, या कोई फ़ाइल चुनें।",
+        "पेज और विकल्प चुनें।",
+        "तैयार PDF डाउनलोड करें।"
+      ],
+      "srcHash": "082753d3e8f55addcc46d1baa3bb233c765b6e5eb2e246cad9e22e61ccd3efd6",
+      "engine": "llm-direct"
+    },
+    "security": {
+      "steps": [
+        "अपने विकल्प सेट करें — या जाँचने के लिए कोई मान पेस्ट करें।",
+        "उसे बनाएँ, या यहीं जाँचें।",
+        "मान कॉपी करें, या साफ़ की गई फ़ाइल डाउनलोड करें।"
+      ],
+      "srcHash": "01e9dde80479864f699021a71f29b3220994430eb27e81e399523a31b573c698",
+      "engine": "llm-direct"
+    },
+    "social": {
+      "steps": [
+        "अपनी फ़ोटो यहाँ खींचें, या कोई फ़ाइल चुनें, और अपनी हेडलाइन जोड़ें।",
+        "प्लेटफ़ॉर्म और आकार चुनें।",
+        "तैयार छवि डाउनलोड करें।"
+      ],
+      "srcHash": "916e5337577946d50eec372b22ab775e11fbcf9677a04723172171a3ba9fc041",
+      "engine": "llm-direct"
+    },
+    "text": {
+      "steps": [
+        "अपना टेक्स्ट पेस्ट करें।",
+        "संचालन चुनें।",
+        "परिणाम कॉपी करें।"
+      ],
+      "srcHash": "945d043e035a1d6154e64ed68cfd9e183f0011b1ba4beac4f48b3f774945b800",
+      "engine": "llm-direct"
+    },
+    "utilities": {
+      "steps": [
+        "अपना मान दर्ज करें।",
+        "इकाइयाँ या विकल्प समायोजित करें।",
+        "उत्तर पढ़ें — या उसे कॉपी करें और डाउनलोड करें।"
+      ],
+      "srcHash": "09871a0930cabc5ad8615ea70a80bf13c5a56c356a40395c547e8877bdc0ea94",
+      "engine": "llm-direct"
+    },
+    "text-in-text-out": {
+      "steps": [
+        "अपना टेक्स्ट पेस्ट करें।",
+        "विकल्प चुनें।",
+        "परिणाम कॉपी करें।"
+      ],
+      "srcHash": "79b2646d38f9fca99f8ad00650628d12a9fcd4ead22850e66aaa3729d9c0c7ec",
+      "engine": "llm-direct"
+    },
+    "file-in-text-out": {
+      "steps": [
+        "अपनी फ़ाइल यहाँ खींचें, या कोई फ़ाइल चुनें।",
+        "विकल्प चुनें।",
+        "परिणाम कॉपी करें या डाउनलोड करें।"
+      ],
+      "srcHash": "c2d82401492ac4280e016b6799b835bd3a90e54062229bd2619f0133c6a2bde9",
+      "engine": "llm-direct"
+    },
+    "inspect-analyze": {
+      "steps": [
+        "अपनी फ़ाइल यहाँ खींचें, या कोई फ़ाइल चुनें।",
+        "विश्लेषण की प्रतीक्षा करें।",
+        "परिणाम पढ़ें।"
+      ],
+      "srcHash": "45b7b38dd4e4996ae6bda851679f2db9461bcf6ad726bb45b90efa34821353d8",
+      "engine": "llm-direct"
+    },
+    "generate-from-options": {
+      "steps": [
+        "विकल्प सेट करें।",
+        "उसे बनाएँ और परिणाम का पूर्वावलोकन करें।",
+        "उसे कॉपी करें या डाउनलोड करें।"
+      ],
+      "srcHash": "43fb1a10b43bf9d35b2654507d5b7db937d9507db828a4036110cb6e0ea8f427",
+      "engine": "llm-direct"
+    },
+    "generate-from-content": {
+      "steps": [
+        "अपनी सामग्री दर्ज करें और विकल्प सेट करें।",
+        "उसे बनाएँ और परिणाम का पूर्वावलोकन करें।",
+        "उसे कॉपी करें या डाउनलोड करें।"
+      ],
+      "srcHash": "4a2757ce02bc7671ac745d197ec40d912650c529818ad16ff7d97115b267836c",
+      "engine": "llm-direct"
+    },
+    "record": {
+      "steps": [
+        "जब आपका ब्राउज़र पूछे, तो पहुँच की अनुमति दें।",
+        "रिकॉर्डिंग शुरू करें, फिर उसे रोकें।",
+        "परिणाम डाउनलोड करें।"
+      ],
+      "srcHash": "dd11add2e8dfcf91ce6e565c10707d5414d5f65548fe855547ffecaa195305b1",
+      "engine": "llm-direct"
+    },
+    "take-photo": {
+      "steps": [
+        "जब आपका ब्राउज़र पूछे, तो पहुँच की अनुमति दें।",
+        "फ़ोटो लें।",
+        "छवि डाउनलोड करें।"
+      ],
+      "srcHash": "59da2afba41462d906ae4bdcd7c593e60e292e23640f1842f7e787e5edfc4294",
+      "engine": "llm-direct"
+    },
+    "calculator": {
+      "steps": [
+        "अपने मान दर्ज करें।",
+        "रीयल-टाइम कुल योग जाँचें।",
+        "परिणाम पढ़ें।"
+      ],
+      "srcHash": "0f67ad7cc4ff088108be9bdb746073880795b586787f76cb44e44c897ce13f75",
+      "engine": "llm-direct"
+    },
+    "convert-to-pdf": {
+      "steps": [
+        "अपनी सामग्री जोड़ें, या अपनी फ़ाइल यहाँ खींचें।",
+        "विकल्प चुनें।",
+        "PDF डाउनलोड करें।"
+      ],
+      "srcHash": "3d09641c8d52a0cc542c328cbab5ee11b47fbf3c2794bacf9444a01789ddeae2",
+      "engine": "llm-direct"
+    },
+    "file-in-file-out": {
+      "steps": [
+        "अपनी फ़ाइलें यहाँ खींचें, या कोई फ़ाइल चुनें।",
+        "विकल्प चुनें।",
+        "परिणाम डाउनलोड करें।"
+      ],
+      "srcHash": "c142b20252e77d1c32527e4a4524e6aba40af365d10b2fa248c1d8f90e68448f",
+      "engine": "llm-direct"
+    },
+    "scan": {
+      "steps": [
+        "कैमरे की पहुँच की अनुमति दें, या कोई छवि यहाँ खींचें।",
+        "कोड के डिकोड होने की प्रतीक्षा करें।",
+        "डिकोड किया गया टेक्स्ट कॉपी करें।"
+      ],
+      "srcHash": "6f3cdde36f8fa064d313de6bc613230d31f65380128b387957593d46d583f790",
+      "engine": "llm-direct"
+    },
+    "text-in-image-out": {
+      "steps": [
+        "अपना कोड या टेक्स्ट पेस्ट करें।",
+        "उसे स्टाइल करें और परिणाम का पूर्वावलोकन करें।",
+        "छवि डाउनलोड करें।"
+      ],
+      "srcHash": "c9edf0b1d92730b765aee00771ad930f07957178a17f6ca66f6722e00ec7c660",
+      "engine": "llm-direct"
+    }
+  },
+  "privacyLines": {
+    "standard": {
+      "text": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+      "srcHash": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b",
+      "engine": "llm-direct"
+    },
+    "httpClient": {
+      "text": "आपकी फ़ाइलें आपके डिवाइस पर रहती हैं। यह टूल आपके द्वारा लिखे गए अनुरोध भेजता है।",
+      "srcHash": "246f1089ca846dd4e4b2486b93b71814feae0a4dc4321d618cf1df23199194fe",
+      "engine": "llm-direct"
+    }
+  },
+  "photo-editor": {
+    "desc": "एक कैनवास पर ब्राइटनेस, कंट्रास्ट, सैचुरेशन, ह्यू, रोटेट, फ़्लिप और फ़िल्टर।",
+    "srcHash": "aebc78214e8151d29a4ba28d6fabe1d4c9beab92cd053ad4a47e5fac09de78f7",
+    "srcHashes": {
+      "desc": "aebc78214e8151d29a4ba28d6fabe1d4c9beab92cd053ad4a47e5fac09de78f7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-compress": {
+    "desc": "क्वालिटी स्लाइडर और रीयल-टाइम पहले/बाद के आकारों के साथ JPG, PNG और WebP छोटा करें।",
+    "srcHash": "fba6c502d2a2bb4b0854fa46118f7263d10c03738a137090d55559dbeb848fe6",
+    "srcHashes": {
+      "desc": "fba6c502d2a2bb4b0854fa46118f7263d10c03738a137090d55559dbeb848fe6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "ocr-text": {
+    "desc": "छवियों और स्कैन किए गए PDF से संपादन योग्य टेक्स्ट निकालें, सीधे अपने ब्राउज़र में। वैकल्पिक खोजने योग्य PDF एक्सपोर्ट।",
+    "srcHash": "9d52cf5e3588911453e441363fa1a25223ea9f6c0ae37cb6ecce3b6242af7195",
+    "srcHashes": {
+      "desc": "9d52cf5e3588911453e441363fa1a25223ea9f6c0ae37cb6ecce3b6242af7195",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-convert": {
+    "desc": "एक क्लिक में PNG, JPEG और WebP के बीच छवियाँ रूपांतरित करें।",
+    "srcHash": "9566184ea9ef1c56cdc1973111691e1880badd63768d179092d153d37e956b00",
+    "srcHashes": {
+      "desc": "9566184ea9ef1c56cdc1973111691e1880badd63768d179092d153d37e956b00",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-crop": {
+    "desc": "मुक्त क्षेत्र या पूर्वनिर्धारित आस्पेक्ट अनुपात — 1:1, 4:3, 16:9 और अधिक — में क्रॉप करें।",
+    "srcHash": "623ce2c49331951746af0fd48eb9a18b7fc0d8cb4b0eacb279f2aa2c60dce2f8",
+    "srcHashes": {
+      "desc": "623ce2c49331951746af0fd48eb9a18b7fc0d8cb4b0eacb279f2aa2c60dce2f8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-resize": {
+    "desc": "पिक्सेल या प्रतिशत से आकार बदलें, आस्पेक्ट लॉक और आकार अनुमान के साथ।",
+    "srcHash": "b25f9eb71a80eac00eb896c666db1d7ab4686c98d08e9efe6a186bbf592df883",
+    "srcHashes": {
+      "desc": "b25f9eb71a80eac00eb896c666db1d7ab4686c98d08e9efe6a186bbf592df883",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-merge": {
+    "desc": "अपनी चुनी हुई क्रम में कई PDF को एक फ़ाइल में मिलाएँ।",
+    "srcHash": "882f564097f549d8b58982a43e7f4bac9a9f90e07b635df44b64238833e3ab4f",
+    "srcHashes": {
+      "desc": "882f564097f549d8b58982a43e7f4bac9a9f90e07b635df44b64238833e3ab4f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-split": {
+    "desc": "पेज रेंज निकालें या PDF को अलग-अलग फ़ाइलों में बाँटें, डाउनलोड के लिए ज़िप किया हुआ।",
+    "srcHash": "b2c1be82809c20d5d91a14cd1182fe1d957692dcd14a346c04258037009cc937",
+    "srcHashes": {
+      "desc": "b2c1be82809c20d5d91a14cd1182fe1d957692dcd14a346c04258037009cc937",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-compress": {
+    "desc": "स्ट्रीम कंप्रेशन के साथ PDF दोबारा बनाएँ और बचत बताएँ।",
+    "srcHash": "c9358b3e14e892caec6763c83587c9890317a3a0e4b1edbba95ea4e36b3d2c62",
+    "srcHashes": {
+      "desc": "c9358b3e14e892caec6763c83587c9890317a3a0e4b1edbba95ea4e36b3d2c62",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-editor": {
+    "desc": "किसी भी पेज पर टेक्स्ट जोड़ें, पेज घुमाएँ और पेज हटाएँ, फिर डाउनलोड करें।",
+    "srcHash": "35465f41395b42c3f1aaaa9072e412a5f4028a85e5f63c037407fb0c352284e4",
+    "srcHashes": {
+      "desc": "35465f41395b42c3f1aaaa9072e412a5f4028a85e5f63c037407fb0c352284e4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "csv-studio": {
+    "desc": "CSV खोलें, उसे तालिका के रूप में देखें, सॉर्ट, फ़िल्टर और साफ़ करें, फिर एक्सपोर्ट करें।",
+    "srcHash": "c065b3ca9262dcaabd04499481cc45e3f87509c95be6fca644456d3f1a48f060",
+    "srcHashes": {
+      "desc": "c065b3ca9262dcaabd04499481cc45e3f87509c95be6fca644456d3f1a48f060",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "csv-to-json": {
+    "desc": "CSV को JSON ऑब्जेक्ट्स की सरणी में रूपांतरित करें, डिलिमिटर और हेडर विकल्पों के साथ।",
+    "srcHash": "6ff5479a3c3788c09636b846e91d896f273fbd92445b8300397abc40652da6ee",
+    "srcHashes": {
+      "desc": "6ff5479a3c3788c09636b846e91d896f273fbd92445b8300397abc40652da6ee",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "json-formatter": {
+    "desc": "JSON को फ़ॉर्मेट करें, ब्यूटिफ़ाई करें या मिनिफ़ाई करें — इंडेंटेशन आपके नियंत्रण में।",
+    "srcHash": "915dbcdd881775e5da239424e2091723f5f25644da0c6ccd6f51799fac9995dd",
+    "srcHashes": {
+      "desc": "915dbcdd881775e5da239424e2091723f5f25644da0c6ccd6f51799fac9995dd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "json-validator": {
+    "desc": "JSON की जाँच करें और किसी भी त्रुटि की सटीक पंक्ति और कॉलम बताएँ।",
+    "srcHash": "c4b166e75a33a579a87c93bfe759136fc88196d51be517717e23985ab494ddb5",
+    "srcHashes": {
+      "desc": "c4b166e75a33a579a87c93bfe759136fc88196d51be517717e23985ab494ddb5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "regex-tester": {
+    "desc": "नियमित व्यंजकों को रीयल-टाइम में जाँचें, हाइलाइट किए गए मैच और कैप्चर ग्रुप के साथ।",
+    "srcHash": "4bb97483f972172c17c03577fa364bfbae47f8d8c6e5487b2a93dcfcdbbae491",
+    "srcHashes": {
+      "desc": "4bb97483f972172c17c03577fa364bfbae47f8d8c6e5487b2a93dcfcdbbae491",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "base64": {
+    "desc": "टेक्स्ट और फ़ाइलों के लिए Base64 एन्कोड और डिकोड करें, URL-सुरक्षित विकल्प सहित।",
+    "srcHash": "6a5485d3bd472f9f4a120d0e39fe79dcd79c27890abb4f26007692931527d61d",
+    "srcHashes": {
+      "desc": "6a5485d3bd472f9f4a120d0e39fe79dcd79c27890abb4f26007692931527d61d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "password-generator": {
+    "desc": "Web Crypto API से मज़बूत रैंडम पासवर्ड बनाएँ, स्ट्रेंथ मीटर के साथ।",
+    "srcHash": "68bec932e54a0fd87eabdc8828744debdc0dad80d993bf1b290fd5f834052eb9",
+    "srcHashes": {
+      "desc": "68bec932e54a0fd87eabdc8828744debdc0dad80d993bf1b290fd5f834052eb9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "qr-generator": {
+    "desc": "किसी भी टेक्स्ट या लिंक को QR कोड में बदलें और PNG के रूप में डाउनलोड करें।",
+    "srcHash": "31345993813f1dd0bc91b9305f8f712c30fcf15d31564301699c37ca98078e1f",
+    "srcHashes": {
+      "desc": "31345993813f1dd0bc91b9305f8f712c30fcf15d31564301699c37ca98078e1f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "word-counter": {
+    "desc": "शब्द, वर्ण, वाक्य, अनुच्छेद, पढ़ने का समय और शीर्ष शब्द।",
+    "srcHash": "f9fa70356cb938179429adef3e9ab4b06f5eb83e72fcb8c9e9653b5288b572f1",
+    "srcHashes": {
+      "desc": "f9fa70356cb938179429adef3e9ab4b06f5eb83e72fcb8c9e9653b5288b572f1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "unit-converter": {
+    "desc": "लंबाई, वज़न, तापमान, गति, क्षेत्रफल, आयतन और डेटा — तुरंत रूपांतरित करें।",
+    "srcHash": "e1ba25ccbb47ba20c0faeb16074add41c257732d0aaa61a035604058205ecdde",
+    "srcHashes": {
+      "desc": "e1ba25ccbb47ba20c0faeb16074add41c257732d0aaa61a035604058205ecdde",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "timestamp-converter": {
+    "desc": "Unix टाइमस्टैंप को तारीख़ों में और वापस रूपांतरित करें, सेकंड या मिलीसेकंड में।",
+    "srcHash": "6670e5cd2d66fd7b5da5bb8f4a7b640826d1934e03782f22862631b737ce7edb",
+    "srcHashes": {
+      "desc": "6670e5cd2d66fd7b5da5bb8f4a7b640826d1934e03782f22862631b737ce7edb",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "uuid-generator": {
+    "desc": "बड़ी संख्या में रैंडम UUID v4 मान बनाएँ और एक क्लिक में कॉपी करें।",
+    "srcHash": "7cff3b4f917605b1b552233d57470e0de43b7286ba9e69eca6885bb735d2469f",
+    "srcHashes": {
+      "desc": "7cff3b4f917605b1b552233d57470e0de43b7286ba9e69eca6885bb735d2469f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "color-tools": {
+    "desc": "रंग चुनें, HEX / RGB / HSL रूपांतरित करें, शेड बनाएँ और कंट्रास्ट जाँचें।",
+    "srcHash": "fdafcc9cd969ce66e00247f93fdace186dc8cdc34b7a6daadf45753b60e8308e",
+    "srcHashes": {
+      "desc": "fdafcc9cd969ce66e00247f93fdace186dc8cdc34b7a6daadf45753b60e8308e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "markdown-editor": {
+    "desc": "Markdown लिखें, रीयल-टाइम पूर्वावलोकन, शब्द गिनती और साथ-साथ HTML एक्सपोर्ट के साथ।",
+    "srcHash": "670d4b1620c210a1555e5fca559ce9e6fef0d5b26c033dea99ac1257fd987bac",
+    "srcHashes": {
+      "desc": "670d4b1620c210a1555e5fca559ce9e6fef0d5b26c033dea99ac1257fd987bac",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "text-cleaner": {
+    "desc": "एक ही बार में अतिरिक्त स्पेस, खाली पंक्तियाँ, डुप्लिकेट पंक्तियाँ और पीछे का व्हाइटस्पेस हटाएँ।",
+    "srcHash": "410b19a1b41fdb8d5d2a887ffe26e36d81cb65ce466ad0827d52ae3720362305",
+    "srcHashes": {
+      "desc": "410b19a1b41fdb8d5d2a887ffe26e36d81cb65ce466ad0827d52ae3720362305",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "text-analyzer": {
+    "desc": "गहरे आँकड़े: पठनीयता, औसत शब्द लंबाई, सबसे लंबे शब्द, वाक्य लंबाई और घनत्व।",
+    "srcHash": "0d987d16cb56c9486d62638c403444ce85dd5b62b266f983133c6086f105dbf2",
+    "srcHashes": {
+      "desc": "0d987d16cb56c9486d62638c403444ce85dd5b62b266f983133c6086f105dbf2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "character-counter": {
+    "desc": "स्पेस सहित और बिना वर्ण, बाइट, पंक्तियाँ और X, LinkedIn आदि की सीमाएँ।",
+    "srcHash": "b33d6956889c73fc0ebedd482ef77432a875fa3f76f7120049ea03622d3e7e60",
+    "srcHashes": {
+      "desc": "b33d6956889c73fc0ebedd482ef77432a875fa3f76f7120049ea03622d3e7e60",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "remove-duplicate-lines": {
+    "desc": "पहली या अंतिम उपस्थिति रखते हुए पंक्तियों के डुप्लिकेट हटाएँ, वैकल्पिक रूप से केस अनदेखा करें।",
+    "srcHash": "2bd44df9b52c375c4f33174f231efb38586cddd540c6a37984f74717340424a6",
+    "srcHashes": {
+      "desc": "2bd44df9b52c375c4f33174f231efb38586cddd540c6a37984f74717340424a6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "sort-lines": {
+    "desc": "पंक्तियाँ A–Z, Z–A, लंबाई या संख्यात्मक रूप से सॉर्ट करें, केस और प्राकृतिक विकल्पों के साथ।",
+    "srcHash": "32109fe88c3fa7b397e1b5443360c69b041db6a03f7f44338c96f63d6e3dbf9c",
+    "srcHashes": {
+      "desc": "32109fe88c3fa7b397e1b5443360c69b041db6a03f7f44338c96f63d6e3dbf9c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "reverse-lines": {
+    "desc": "पंक्तियों का क्रम पलटें, या हर पंक्ति और हर वर्ण को उल्टा करें।",
+    "srcHash": "8663a4f5a0136eb33c0ac7dabc16aa4fd2764145e2049b9447ff237944ca5a80",
+    "srcHashes": {
+      "desc": "8663a4f5a0136eb33c0ac7dabc16aa4fd2764145e2049b9447ff237944ca5a80",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "remove-empty-lines": {
+    "desc": "खाली और केवल-व्हाइटस्पेस पंक्तियाँ हटाएँ, या कई खाली पंक्तियों को एक में समेटें।",
+    "srcHash": "bda2c507332b85b5ac989f19a936a7b1fbee4cde2bc04c4995417bb03d3246b6",
+    "srcHashes": {
+      "desc": "bda2c507332b85b5ac989f19a936a7b1fbee4cde2bc04c4995417bb03d3246b6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "case-converter": {
+    "desc": "एक क्लिक में UPPER, lower, Title, Sentence, aLtErNaTiNg और अधिक में रूपांतरित करें।",
+    "srcHash": "a2b680f655cd19a43bb85107200102af6a735c35eeb832de916bdf6d91d16c22",
+    "srcHashes": {
+      "desc": "a2b680f655cd19a43bb85107200102af6a735c35eeb832de916bdf6d91d16c22",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "slug-generator": {
+    "desc": "शीर्षकों को साफ़ URL स्लग में बदलें — ट्रांसलिटरेटेड, लोअरकेस और हाइफ़नयुक्त।",
+    "srcHash": "e9fd4ec20a77d3fb8106cc0220ef319c7c4409505a3312b1164bff09e8f1c01f",
+    "srcHashes": {
+      "desc": "e9fd4ec20a77d3fb8106cc0220ef319c7c4409505a3312b1164bff09e8f1c01f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "lorem-ipsum": {
+    "desc": "प्लेसहोल्डर अनुच्छेद, वाक्य या शब्द बनाएँ — क्लासिक या हिपस्टर-मुक्त सादा।",
+    "srcHash": "283184823e90f78721b77521fe38ece2cfb9567d1d438477ad4187d57ea33b8b",
+    "srcHashes": {
+      "desc": "283184823e90f78721b77521fe38ece2cfb9567d1d438477ad4187d57ea33b8b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "text-diff": {
+    "desc": "दो टेक्स्ट के बीच शब्द-दर-शब्द और पंक्ति-दर-पंक्ति अंतर, हाइलाइट किया हुआ।",
+    "srcHash": "fc600913186007f533a2ecb2b316ccb53c6e251a2b3d814cf504f428d2faf52a",
+    "srcHashes": {
+      "desc": "fc600913186007f533a2ecb2b316ccb53c6e251a2b3d814cf504f428d2faf52a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "find-replace": {
+    "desc": "सादे, regex, केस-संवेदनशील और पूरे-शब्द मोड के साथ टेक्स्ट खोजें और बदलें।",
+    "srcHash": "ba23b082e2aa4e2e7288ee53280d618653b26c183bbbcaa026b62fd22bad6782",
+    "srcHashes": {
+      "desc": "ba23b082e2aa4e2e7288ee53280d618653b26c183bbbcaa026b62fd22bad6782",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "line-numbers": {
+    "desc": "कस्टम शुरुआत, पैडिंग और सेपरेटर के साथ हर पंक्ति की संख्या डालें — या संख्याएँ हटाएँ।",
+    "srcHash": "52098a51ba27d82551065d46e2e5d518a39176b3f2aa77a5267986e2bf5b3da4",
+    "srcHashes": {
+      "desc": "52098a51ba27d82551065d46e2e5d518a39176b3f2aa77a5267986e2bf5b3da4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "whitespace-visualizer": {
+    "desc": "स्पेस, टैब और लाइन ब्रेक को प्रतीकों से दृश्यमान बनाएँ ताकि फ़ॉर्मेटिंग बग दिख जाएँ।",
+    "srcHash": "3a71213595effd86a32830f607c63c969f6a2b51fb2c9a65fee897464b63aa85",
+    "srcHashes": {
+      "desc": "3a71213595effd86a32830f607c63c969f6a2b51fb2c9a65fee897464b63aa85",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "html-to-markdown": {
+    "desc": "HTML को वापस पठनीय markdown में रूपांतरित करें — हेडिंग, लिंक, सूचियाँ और ज़ोर।",
+    "srcHash": "d1558868f7b1f15a2b70b327f8dc965706cc82dcf156a1621f12b1a4bdc4bf28",
+    "srcHashes": {
+      "desc": "d1558868f7b1f15a2b70b327f8dc965706cc82dcf156a1621f12b1a4bdc4bf28",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "markdown-toc": {
+    "desc": "अपने markdown हेडिंग से लिंक वाली विषय-सूची बनाएँ।",
+    "srcHash": "1ca084a5f035d2a63d505285f69aea05bdeaf5359203ff29157c7a456e2aa215",
+    "srcHashes": {
+      "desc": "1ca084a5f035d2a63d505285f69aea05bdeaf5359203ff29157c7a456e2aa215",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "markdown-link-extractor": {
+    "desc": "markdown फ़ाइल में हर लिंक को उसके टेक्स्ट, URL और शीर्षक के साथ सूचीबद्ध करें।",
+    "srcHash": "1b64cc384c55ce916754058d658cc70976255046287b884c88aa70811fa2a206",
+    "srcHashes": {
+      "desc": "1b64cc384c55ce916754058d658cc70976255046287b884c88aa70811fa2a206",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "markdown-formatter": {
+    "desc": "Markdown साफ़ करें: सुसंगत हेडिंग, सूचियाँ, स्पेसिंग और पीछे की नई पंक्तियाँ।",
+    "srcHash": "e3ae6a7bf871b823339e807c4284b379898a72d20c139e019c2eaffa510678c5",
+    "srcHashes": {
+      "desc": "e3ae6a7bf871b823339e807c4284b379898a72d20c139e019c2eaffa510678c5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "shuffle-lines": {
+    "desc": "उचित Fisher–Yates शफ़ल से पंक्तियों का क्रम रैंडमाइज़ करें।",
+    "srcHash": "887eeec70b93d9082b22c30cd4dc624cdd465ac7ca47e04b78b9ff92e1bbc2e9",
+    "srcHashes": {
+      "desc": "887eeec70b93d9082b22c30cd4dc624cdd465ac7ca47e04b78b9ff92e1bbc2e9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "trim-whitespace": {
+    "desc": "हर पंक्ति या पूरे टेक्स्ट से आगे-पीछे का व्हाइटस्पेस ट्रिम करें।",
+    "srcHash": "b2c66213c724e07ce4d58b57656ee31d75f3f621ac9be33d6141688853381061",
+    "srcHashes": {
+      "desc": "b2c66213c724e07ce4d58b57656ee31d75f3f621ac9be33d6141688853381061",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "remove-extra-spaces": {
+    "desc": "कई स्पेस और टैब को पंक्ति दर पंक्ति एकल स्पेस में समेटें।",
+    "srcHash": "c1bca1d44cedd3adec704337dfbaff3120a107215ac0bbf20f6e1f3fbee37cd2",
+    "srcHashes": {
+      "desc": "c1bca1d44cedd3adec704337dfbaff3120a107215ac0bbf20f6e1f3fbee37cd2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "strip-html-tags": {
+    "desc": "सभी HTML टैग हटाएँ और एंटिटी डिकोड करें, सादा पठनीय टेक्स्ट छोड़ें।",
+    "srcHash": "59ab84a81cae4b9f732d8eae084ce024006ee83763417642aecd9b58f1cc1f2d",
+    "srcHashes": {
+      "desc": "59ab84a81cae4b9f732d8eae084ce024006ee83763417642aecd9b58f1cc1f2d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "smart-quotes": {
+    "desc": "सीधे कोट को घुमावदार टाइपोग्राफ़िक कोट, डैश और इलिप्सिस में बदलें।",
+    "srcHash": "869dfe2b28165bdc801de01929c78ba8e602dea0397382fb80f6c64fcb4e09c7",
+    "srcHashes": {
+      "desc": "869dfe2b28165bdc801de01929c78ba8e602dea0397382fb80f6c64fcb4e09c7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "fancy-text-generator": {
+    "desc": "बायो और पोस्ट के लिए बोल्ड, इटैलिक, स्क्रिप्ट, बबल और 10+ Unicode शैलियाँ बनाएँ।",
+    "srcHash": "d85e34329aa2c1ea2fdd0ca10e96e340c57cf816f34f6daca4a0255277b732d6",
+    "srcHashes": {
+      "desc": "d85e34329aa2c1ea2fdd0ca10e96e340c57cf816f34f6daca4a0255277b732d6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "fancy-to-plain-text": {
+    "desc": "Unicode फ़ैंसी फ़ॉन्ट को वापस सादे ASCII टेक्स्ट में बदलें जिसे आप खोज और सॉर्ट कर सकें।",
+    "srcHash": "e21fe03048e506f20b333440c3f56a5fb7375d5d709c9356618481935509d2c8",
+    "srcHashes": {
+      "desc": "e21fe03048e506f20b333440c3f56a5fb7375d5d709c9356618481935509d2c8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "unicode-inspector": {
+    "desc": "हर वर्ण का निरीक्षण करें: कोड पॉइंट, UTF-8 / UTF-16 बाइट, ब्लॉक और श्रेणी।",
+    "srcHash": "6e4cb77e72bc0555d4635343852c3ccd0b719c59099a1c994ee44cabe20a6663",
+    "srcHashes": {
+      "desc": "6e4cb77e72bc0555d4635343852c3ccd0b719c59099a1c994ee44cabe20a6663",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-to-ascii": {
+    "desc": "किसी भी छवि को समायोज्य चौड़ाई और वर्ण रैंप के साथ ASCII आर्ट में बदलें।",
+    "srcHash": "f1b22c9e97464df475cc78e6d0737dd311a0d914d3f6649238d02ef44b5f66ff",
+    "srcHashes": {
+      "desc": "f1b22c9e97464df475cc78e6d0737dd311a0d914d3f6649238d02ef44b5f66ff",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-to-text": {
+    "desc": "PDF फ़ाइल से पठनीय टेक्स्ट स्ट्रिंग निकालें, पूरी तरह अपने ब्राउज़र में।",
+    "srcHash": "6b65927da2b5e612b18337f2491318c08a13f6fa9647771dd5f72218ed7446e4",
+    "srcHashes": {
+      "desc": "6b65927da2b5e612b18337f2491318c08a13f6fa9647771dd5f72218ed7446e4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "text-to-pdf": {
+    "desc": "सादे टेक्स्ट को रैपिंग और पेज नंबर के साथ साफ़, पेजिनेटेड PDF में बदलें।",
+    "srcHash": "4ad2df59f2e2b12504b1aad866a7407e8c912220c484c152e12348e6ff24b9ce",
+    "srcHashes": {
+      "desc": "4ad2df59f2e2b12504b1aad866a7407e8c912220c484c152e12348e6ff24b9ce",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "markdown-to-pdf": {
+    "desc": "Markdown को फ़ॉर्मेटेड PDF के रूप में रेंडर करें — हेडिंग के आकार, इंडेंटेड सूचियाँ, मोनो कोड।",
+    "srcHash": "fdfca9da913190ea673fe8769c348a569abdc7b114e348a60464060ac0789784",
+    "srcHashes": {
+      "desc": "fdfca9da913190ea673fe8769c348a569abdc7b114e348a60464060ac0789784",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "text-redactor": {
+    "desc": "साझा करने से पहले टेक्स्ट से ईमेल, फ़ोन, URL, कार्ड नंबर और नाम छिपाएँ।",
+    "srcHash": "ef1a0005663ef64cbb7f554fd4bf6a501ae853acaffe9ef7629cf03e0d6d117d",
+    "srcHashes": {
+      "desc": "ef1a0005663ef64cbb7f554fd4bf6a501ae853acaffe9ef7629cf03e0d6d117d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "encrypt-text": {
+    "desc": "पासवर्ड से टेक्स्ट एन्क्रिप्ट करें (XOR स्ट्रीम + Base64) — उसी पासवर्ड से डिक्रिप्ट करें।",
+    "srcHash": "cb4cb3618f6c7f4897dabae03f04d61f2c8eb6a57252e12bac21411bf1434011",
+    "srcHashes": {
+      "desc": "cb4cb3618f6c7f4897dabae03f04d61f2c8eb6a57252e12bac21411bf1434011",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "decrypt-text": {
+    "desc": "Toolnest Encrypt Text से एन्क्रिप्ट किए गए टेक्स्ट को उसी पासवर्ड से डिक्रिप्ट करें।",
+    "srcHash": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
+    "srcHashes": {
+      "desc": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "csv-analyzer": {
+    "desc": "हर कॉलम का प्रोफ़ाइल बनाएँ — प्रकार, गुम मान, अद्वितीय मान, संख्यात्मक सीमाएँ और शीर्ष मान।",
+    "srcHash": "d3bd3b6a5a93703d0e2d1c7530bd51a3c2106ca3752cc8af07214c948543d89e",
+    "srcHashes": {
+      "desc": "d3bd3b6a5a93703d0e2d1c7530bd51a3c2106ca3752cc8af07214c948543d89e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "csv-chart": {
+    "desc": "CSV कॉलम को बार, लाइन या पाई चार्ट (SVG) में बदलें जिसे आप डाउनलोड कर सकते हैं।",
+    "srcHash": "a71fd1dcf21fa7b8972712ea0d3b339627db46229f9cc9d52e2026a873e32d15",
+    "srcHashes": {
+      "desc": "a71fd1dcf21fa7b8972712ea0d3b339627db46229f9cc9d52e2026a873e32d15",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "csv-cleaner": {
+    "desc": "सेल ट्रिम करें, खाली और डुप्लिकेट पंक्तियाँ हटाएँ, हेडर सामान्य करें और अंतराल भरें।",
+    "srcHash": "00a32dedc77b63374d87a5cffa3321dd21ccf527a93b40656f001599b9bed2fa",
+    "srcHashes": {
+      "desc": "00a32dedc77b63374d87a5cffa3321dd21ccf527a93b40656f001599b9bed2fa",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "csv-duplicates": {
+    "desc": "डुप्लिकेट पंक्तियाँ, या किसी एक कॉलम के आधार पर डुप्लिकेट, गिनती सहित खोजें।",
+    "srcHash": "f73bf412dd3f9ae01fb38d342f784d9dad96c79579d85a4bf985cee7962655dc",
+    "srcHashes": {
+      "desc": "f73bf412dd3f9ae01fb38d342f784d9dad96c79579d85a4bf985cee7962655dc",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "csv-formatter": {
+    "desc": "अपनी पसंद के डिलिमिटर, कोटिंग और ट्रिमिंग के साथ CSV दोबारा जारी करें।",
+    "srcHash": "774dddf787f06510de1392ca8ed8f6fc039fef808cb0c280ee5b65c44e07a5ab",
+    "srcHashes": {
+      "desc": "774dddf787f06510de1392ca8ed8f6fc039fef808cb0c280ee5b65c44e07a5ab",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "csv-merge-columns": {
+    "desc": "अपनी पसंद के किसी भी सेपरेटर से दो कॉलम जोड़कर नया कॉलम बनाएँ।",
+    "srcHash": "5265c2520973d6f9487dc84e7d81752796c1780f6aafedfcec8c3cbc511c717a",
+    "srcHashes": {
+      "desc": "5265c2520973d6f9487dc84e7d81752796c1780f6aafedfcec8c3cbc511c717a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "csv-missing": {
+    "desc": "साफ़ करने से पहले प्रति कॉलम और प्रति पंक्ति गुम और खाली मानों का नक्शा बनाएँ।",
+    "srcHash": "237cd3a5d97a962f3588941c987058b5f2bcba1388c40957f7f9f5ddb644bb52",
+    "srcHashes": {
+      "desc": "237cd3a5d97a962f3588941c987058b5f2bcba1388c40957f7f9f5ddb644bb52",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "csv-split-column": {
+    "desc": "एक कॉलम को डिलिमिटर से कई कॉलम में बाँटें — पूर्वावलोकन और एक्सपोर्ट करें।",
+    "srcHash": "22336c201e8f1956dfabcdbfd552322c0101b9fd88aba9c5d63b9171ccc7a508",
+    "srcHashes": {
+      "desc": "22336c201e8f1956dfabcdbfd552322c0101b9fd88aba9c5d63b9171ccc7a508",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "csv-to-sql": {
+    "desc": "CSV डेटा से CREATE TABLE और INSERT स्टेटमेंट बनाएँ।",
+    "srcHash": "783b605b104d817d9713e5bc1cbc72332cf73d5043f620335311f80058a22afd",
+    "srcHashes": {
+      "desc": "783b605b104d817d9713e5bc1cbc72332cf73d5043f620335311f80058a22afd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "csv-validator": {
+    "desc": "संरचना जाँचें: असमान पंक्तियाँ, डुप्लिकेट हेडर, खाली पंक्तियाँ और गुम सेल।",
+    "srcHash": "26de32213999c15b58f917944e6d06b66cdb136f99c467b91e4ca380bbe2fefd",
+    "srcHashes": {
+      "desc": "26de32213999c15b58f917944e6d06b66cdb136f99c467b91e4ca380bbe2fefd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "json-diff": {
+    "desc": "दो JSON दस्तावेज़ों का संरचनात्मक अंतर — जोड़े गए, हटाए गए और बदले गए पाथ।",
+    "srcHash": "276d086bbcdfd5839279d4277d73ac77eef69f256fd73d5212de1e5fdb61d96e",
+    "srcHashes": {
+      "desc": "276d086bbcdfd5839279d4277d73ac77eef69f256fd73d5212de1e5fdb61d96e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "json-escape": {
+    "desc": "किसी स्ट्रिंग में एम्बेड करने के लिए JSON एस्केप करें — कोट, बैकस्लैश और कंट्रोल वर्ण।",
+    "srcHash": "7904eb71b3e23ff809e47a83c015c032ceb8562c978773e874de0588781f34f6",
+    "srcHashes": {
+      "desc": "7904eb71b3e23ff809e47a83c015c032ceb8562c978773e874de0588781f34f6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "json-unescape": {
+    "desc": "एस्केप किए गए JSON स्ट्रिंग को वापस पठनीय, सुंदर JSON में बदलें।",
+    "srcHash": "7f3e3cd1d4c1f178be735b81ab6b8534a148be22095e227e251aa6d903308c11",
+    "srcHashes": {
+      "desc": "7f3e3cd1d4c1f178be735b81ab6b8534a148be22095e227e251aa6d903308c11",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "json-flatten": {
+    "desc": "नेस्टेड JSON को user.address.city जैसे डॉट-नोटेशन कीज़ में फ़्लैट करें।",
+    "srcHash": "f01161d66021883ae6bd72cdca6d754cebd7dfc0289862f434a9ee41673917a1",
+    "srcHashes": {
+      "desc": "f01161d66021883ae6bd72cdca6d754cebd7dfc0289862f434a9ee41673917a1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "json-unflatten": {
+    "desc": "फ़्लैट किए गए डॉट-नोटेशन कीज़ से नेस्टेड ऑब्जेक्ट और सरणियाँ दोबारा बनाएँ।",
+    "srcHash": "26fa717254b9feb7df74106b8bee417e7ac748468b349a45e8914b252b31417d",
+    "srcHashes": {
+      "desc": "26fa717254b9feb7df74106b8bee417e7ac748468b349a45e8914b252b31417d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "json-path": {
+    "desc": "$.users[0].name जैसे पाथ से JSON क्वेरी करें — साथ ही पूर्ण पाथ इंडेक्स।",
+    "srcHash": "e4c555a7dc90124b7a5b7c606969d0b712893c0599139b457bc81d166ad0af69",
+    "srcHashes": {
+      "desc": "e4c555a7dc90124b7a5b7c606969d0b712893c0599139b457bc81d166ad0af69",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "json-schema": {
+    "desc": "नमूना दस्तावेज़ से JSON Schema (draft-07 शैली) बनाएँ।",
+    "srcHash": "0e1ab6b33e6a34551c335996609e9ad228b9857f9b49bb5cb0d4fc5c2616e361",
+    "srcHashes": {
+      "desc": "0e1ab6b33e6a34551c335996609e9ad228b9857f9b49bb5cb0d4fc5c2616e361",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "json-studio": {
+    "desc": "फ़ॉर्मेट, जाँच, आँकड़े देखें और ट्री खोजें — JSON सब कुछ एक जगह।",
+    "srcHash": "d298e851c12a76e6b2854b81e4655aa6f8fbdc7ae6cea158e58076e15ffe45be",
+    "srcHashes": {
+      "desc": "d298e851c12a76e6b2854b81e4655aa6f8fbdc7ae6cea158e58076e15ffe45be",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "json-to-csv": {
+    "desc": "JSON ऑब्जेक्ट्स की सरणी को सभी कीज़ के संयुक्त सेट के साथ CSV में रूपांतरित करें।",
+    "srcHash": "c0a1fc651a6a6a92808b5abd24bf562aae78ac055156cc1b0175072bd5fad99a",
+    "srcHashes": {
+      "desc": "c0a1fc651a6a6a92808b5abd24bf562aae78ac055156cc1b0175072bd5fad99a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "json-to-sql": {
+    "desc": "JSON सरणी से CREATE TABLE और INSERT स्टेटमेंट बनाएँ।",
+    "srcHash": "15c3fbe99c0aa6a95e2ec6254376bda08b933483eee1041cb6031affa2317145",
+    "srcHashes": {
+      "desc": "15c3fbe99c0aa6a95e2ec6254376bda08b933483eee1041cb6031affa2317145",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "json-to-typescript": {
+    "desc": "नमूना JSON से TypeScript इंटरफ़ेस अनुमानित करें, नेस्टेड प्रकारों सहित।",
+    "srcHash": "8221c8ad33124a91caf136b91f4e1008c0580770cc2e37ddd75c6884b2401e7c",
+    "srcHashes": {
+      "desc": "8221c8ad33124a91caf136b91f4e1008c0580770cc2e37ddd75c6884b2401e7c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "mock-data-generator": {
+    "desc": "फ़ील्ड दर फ़ील्ड मॉक डेटासेट बनाएँ और CSV या JSON के रूप में एक्सपोर्ट करें।",
+    "srcHash": "caea61dc7eaf52d073929e67fba68e8d398198c026fb1e5e33f1206bd4ef8c13",
+    "srcHashes": {
+      "desc": "caea61dc7eaf52d073929e67fba68e8d398198c026fb1e5e33f1206bd4ef8c13",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "percentile-calculator": {
+    "desc": "नियरस्ट-रैंक और इंटरपोलेशन से पर्सेंटाइल, क्वार्टाइल और IQR सहित।",
+    "srcHash": "5aaa6c5187f3b99cb0c51c79592b0ca1ea30a276caa940ff219322dd3ec40bff",
+    "srcHashes": {
+      "desc": "5aaa6c5187f3b99cb0c51c79592b0ca1ea30a276caa940ff219322dd3ec40bff",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "standard-deviation": {
+    "desc": "चरण-दर-चरण तालिका के साथ जनसंख्या और नमूना मानक विचलन।",
+    "srcHash": "44d7b2413888ea3e75069383385665bc92abbe67db1b64985022d004a3dbd13d",
+    "srcHashes": {
+      "desc": "44d7b2413888ea3e75069383385665bc92abbe67db1b64985022d004a3dbd13d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "statistics-calculator": {
+    "desc": "संख्याओं की किसी भी सूची के लिए माध्य, माध्यिका, बहुलक, प्रसरण, क्वार्टाइल और बहुत कुछ।",
+    "srcHash": "c07de9c56cd573224bce830e1b1505ca536ac51d8ace8ff0dc5cfb8d9faba5d8",
+    "srcHashes": {
+      "desc": "c07de9c56cd573224bce830e1b1505ca536ac51d8ace8ff0dc5cfb8d9faba5d8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "yaml-json": {
+    "desc": "YAML को JSON में और JSON को वापस YAML में रूपांतरित करें — पूरी तरह स्थानीय रूप से चलता है।",
+    "srcHash": "a5a8e52e806fde7ffbf76ebea7e7f9da9517d28d3d72dac8e0da5d044cf03bec",
+    "srcHashes": {
+      "desc": "a5a8e52e806fde7ffbf76ebea7e7f9da9517d28d3d72dac8e0da5d044cf03bec",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "regex-library": {
+    "desc": "व्यवहार में जाँचे गए regex पैटर्न की खोज योग्य लाइब्रेरी — ईमेल, URL, तारीख़ें, IP और बहुत कुछ, कॉपी करने योग्य।",
+    "srcHash": "5a997f568f9bb9e9a97ecf1de23f9d940920caababcd29d164d7b04adaaa3cdd",
+    "srcHashes": {
+      "desc": "5a997f568f9bb9e9a97ecf1de23f9d940920caababcd29d164d7b04adaaa3cdd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "url-encoder": {
+    "desc": "URL या एकल घटकों को प्रतिशत-एन्कोड करें ताकि लिंक कॉपी, पेस्ट और ट्रांज़िट में सुरक्षित रहें।",
+    "srcHash": "9397ecd090f49009ebf8178b7b68d504af38435b94331ebaae75362388fe6e9a",
+    "srcHashes": {
+      "desc": "9397ecd090f49009ebf8178b7b68d504af38435b94331ebaae75362388fe6e9a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "html-entities": {
+    "desc": "टेक्स्ट को HTML एंटिटी के रूप में एन्कोड करें — नामित, दशमलव या हेक्साडेसिमल संदर्भ।",
+    "srcHash": "79dc760f607a0206b3e5ac1c627b5f86ecd42923feb1f0d3327d3834a8fc89f0",
+    "srcHashes": {
+      "desc": "79dc760f607a0206b3e5ac1c627b5f86ecd42923feb1f0d3327d3834a8fc89f0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "hash-generator": {
+    "desc": "किसी भी टेक्स्ट के MD5, SHA-1, SHA-256, SHA-384 और SHA-512 हैश, स्थानीय रूप से गणना किए हुए।",
+    "srcHash": "ca1043e52702c808e4a8fa9ffad47546bd21ec6bf89c522927e862f20c19f121",
+    "srcHashes": {
+      "desc": "ca1043e52702c808e4a8fa9ffad47546bd21ec6bf89c522927e862f20c19f121",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "nanoid-generator": {
+    "desc": "कस्टम लंबाई और वर्णमाला के साथ कॉम्पैक्ट, URL-अनुकूल अद्वितीय ID बनाएँ।",
+    "srcHash": "879b57b6c4bc65eca25c57528465a7a405d41d7f550f0c0bfedd327243c3a794",
+    "srcHashes": {
+      "desc": "879b57b6c4bc65eca25c57528465a7a405d41d7f550f0c0bfedd327243c3a794",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "unix-timestamp": {
+    "desc": "वर्तमान Unix समय, रीयल-टाइम में अपडेट — साथ ही किसी भी टाइमस्टैंप को हर तारीख़ फ़ॉर्मेट में बदलें।",
+    "srcHash": "503c510e1af5147155ee609ef070b5a255998b28365ebb0a8e692e22423ef65c",
+    "srcHashes": {
+      "desc": "503c510e1af5147155ee609ef070b5a255998b28365ebb0a8e692e22423ef65c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "sql-formatter": {
+    "desc": "पठनीयता के लिए अपरकेस कीवर्ड और प्रति पंक्ति एक क्लॉज़ के साथ SQL फ़ॉर्मेट करें।",
+    "srcHash": "7b1f77cf3227f57ca0cafa97f42dc6d8d69dbecc75828a4b5a9d227b07a3971f",
+    "srcHashes": {
+      "desc": "7b1f77cf3227f57ca0cafa97f42dc6d8d69dbecc75828a4b5a9d227b07a3971f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "yaml-formatter": {
+    "desc": "सुसंगत 2-स्पेस इंडेंटेशन और साफ़ संरचना के साथ YAML दोबारा जारी करें।",
+    "srcHash": "ae7b1053c1f31b3817327bbf74f9cd1565b4f811ace4e5982beeaa0caddb03dc",
+    "srcHashes": {
+      "desc": "ae7b1053c1f31b3817327bbf74f9cd1565b4f811ace4e5982beeaa0caddb03dc",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "xml-formatter": {
+    "desc": "उचित इंडेंटेशन के साथ XML को सुंदर प्रिंट करें, और ख़राब मार्कअप पकड़ें।",
+    "srcHash": "473710534846893924b496cfa26f86de8574d23319e6195dfff02f6a600fa9dd",
+    "srcHashes": {
+      "desc": "473710534846893924b496cfa26f86de8574d23319e6195dfff02f6a600fa9dd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "xml-validator": {
+    "desc": "XML की सुगठितता जाँचें और पार्सर की त्रुटि का सटीक स्थान बताएँ।",
+    "srcHash": "8414f722734f3f3a2d0d1ef1977d20643ce7fa719ca70fa10fe6841b2fe65713",
+    "srcHashes": {
+      "desc": "8414f722734f3f3a2d0d1ef1977d20643ce7fa719ca70fa10fe6841b2fe65713",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "cron-helper": {
+    "desc": "cron व्यंजक बनाएँ, उन्हें सादे अंग्रेज़ी में पढ़ें और अगले रन का पूर्वावलोकन करें।",
+    "srcHash": "6c9c1df2bf326021d74abfe2de5f1ee1ac185cefaaeee749b0a01867106bc439",
+    "srcHashes": {
+      "desc": "6c9c1df2bf326021d74abfe2de5f1ee1ac185cefaaeee749b0a01867106bc439",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "http-status": {
+    "desc": "HTTP स्टेटस कोड का खोज योग्य संदर्भ — प्रत्येक का अर्थ और उपयोग का समय।",
+    "srcHash": "6bde912081910966f267cbe99707b76550fa2fe55e3f329a978854720cdedf1f",
+    "srcHashes": {
+      "desc": "6bde912081910966f267cbe99707b76550fa2fe55e3f329a978854720cdedf1f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "mime-lookup": {
+    "desc": "फ़ाइल एक्सटेंशन से MIME प्रकार खोजें, या MIME प्रकार के लिए एक्सटेंशन खोजें।",
+    "srcHash": "f4b3c6c26867c643caa4f529aa7c4740eab2a95709c0e6bd379841810d4fffc1",
+    "srcHashes": {
+      "desc": "f4b3c6c26867c643caa4f529aa7c4740eab2a95709c0e6bd379841810d4fffc1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "user-agent": {
+    "desc": "अपना यूज़र एजेंट देखें, पार्स किया हुआ — या किसी भी UA स्ट्रिंग को पेस्ट करके तोड़ें।",
+    "srcHash": "2ec0bb9e154015af6979390d9a01e971aea3e31ba33715da0c87f43fa5039f7c",
+    "srcHashes": {
+      "desc": "2ec0bb9e154015af6979390d9a01e971aea3e31ba33715da0c87f43fa5039f7c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "browser-info": {
+    "desc": "आपका ब्राउज़र, स्क्रीन, विंडो, भाषा, टाइमज़ोन और हार्डवेयर — सब वर्तमान, एक तालिका में।",
+    "srcHash": "c75533796ed55a51a346d5aeea7b52c605e371d64eab4567959bed547cbbe03d",
+    "srcHashes": {
+      "desc": "c75533796ed55a51a346d5aeea7b52c605e371d64eab4567959bed547cbbe03d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "keyboard-tester": {
+    "desc": "कोई भी कुंजी दबाकर उसकी key, code और keyCode मान देखें, प्रेस इतिहास के साथ।",
+    "srcHash": "6b64da106517a4d2b0a55e6d9a45ee1ad2abfa63217d87b588323fe82ebde2da",
+    "srcHashes": {
+      "desc": "6b64da106517a4d2b0a55e6d9a45ee1ad2abfa63217d87b588323fe82ebde2da",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "hex-encoder": {
+    "desc": "टेक्स्ट को हेक्साडेसिमल बाइट के रूप में एन्कोड करें, स्पेसिंग और केस विकल्पों के साथ।",
+    "srcHash": "c0b73e98b91aaa1e485ef2790fbdd11b2e9eb621b2922ef406d4afda251db800",
+    "srcHashes": {
+      "desc": "c0b73e98b91aaa1e485ef2790fbdd11b2e9eb621b2922ef406d4afda251db800",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "binary-converter": {
+    "desc": "टेक्स्ट को बाइनरी में और वापस रूपांतरित करें, या संख्याओं को बाइनरी में बदलें।",
+    "srcHash": "85ae61915b1437e9bc6a65c6f51177307ac5fb98848f5962a98e31ae6b9454a3",
+    "srcHashes": {
+      "desc": "85ae61915b1437e9bc6a65c6f51177307ac5fb98848f5962a98e31ae6b9454a3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "ascii-converter": {
+    "desc": "टेक्स्ट को ASCII कोड (दशमलव या हेक्स) में और कोड को वापस टेक्स्ट में रूपांतरित करें।",
+    "srcHash": "ae0721cfef4d968b775192ad3da73c7e3eec15d41043f368aaf2e2d0a92dda8f",
+    "srcHashes": {
+      "desc": "ae0721cfef4d968b775192ad3da73c7e3eec15d41043f368aaf2e2d0a92dda8f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "octal-converter": {
+    "desc": "टेक्स्ट को ऑक्टल बाइट कोड में और वापस रूपांतरित करें।",
+    "srcHash": "db924b474d8429f9771ffab3ddee6a92cb5a48d4654b9e163e3831bdb4c995af",
+    "srcHashes": {
+      "desc": "db924b474d8429f9771ffab3ddee6a92cb5a48d4654b9e163e3831bdb4c995af",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "unicode-converter": {
+    "desc": "टेक्स्ट को \\uXXXX अनुक्रमों के रूप में एस्केप करें और उन्हें वापस वर्णों में अनएस्केप करें।",
+    "srcHash": "606ec2c82d66966e437494822537c709073ba9b602e6b6156825a4aa50a1055d",
+    "srcHashes": {
+      "desc": "606ec2c82d66966e437494822537c709073ba9b602e6b6156825a4aa50a1055d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "code-point-converter": {
+    "desc": "हर वर्ण के Unicode कोड पॉइंट सूचीबद्ध करें, या कोड पॉइंट से टेक्स्ट बनाएँ।",
+    "srcHash": "5c69164cd05a8749c2fa2e23d8a4ff20368d5aa913eba166f6cb2fd83bd6e014",
+    "srcHashes": {
+      "desc": "5c69164cd05a8749c2fa2e23d8a4ff20368d5aa913eba166f6cb2fd83bd6e014",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "base32-encoder": {
+    "desc": "RFC 4648 Base32 एन्कोड और डिकोड करें — TOTP सीक्रेट के पीछे की वर्णमाला।",
+    "srcHash": "1773214326e872e6cb19e1ddc975cee2b67512bb2c2cd8d5e82ecd72fee1f807",
+    "srcHashes": {
+      "desc": "1773214326e872e6cb19e1ddc975cee2b67512bb2c2cd8d5e82ecd72fee1f807",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "rot13": {
+    "desc": "टेक्स्ट पर ROT13 (या कोई भी ROT-N शिफ़्ट) लागू करें — एन्कोडिंग और डिकोडिंग एक ही चरण हैं।",
+    "srcHash": "eea0a19fd87c4ec4b847838b319c147740670dc84309dcc147fce4a1cbcfd8de",
+    "srcHashes": {
+      "desc": "eea0a19fd87c4ec4b847838b319c147740670dc84309dcc147fce4a1cbcfd8de",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "morse-code": {
+    "desc": "टेक्स्ट को मोर्स कोड में और मोर्स को वापस टेक्स्ट में अनुवाद करें, स्पेसिंग विकल्पों के साथ।",
+    "srcHash": "f3944633154459f7af0be1c126155a080335bc679883fa2d67ac6d4d43bf9777",
+    "srcHashes": {
+      "desc": "f3944633154459f7af0be1c126155a080335bc679883fa2d67ac6d4d43bf9777",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "url-parser": {
+    "desc": "URL को प्रोटोकॉल, होस्ट, पोर्ट, पाथ, क्वेरी पैरामीटर और हैश में तोड़ें।",
+    "srcHash": "4e76ce57890e5b6a919a3a8a57d5b4bfefbf058ddd969a391a2074b3e6e22898",
+    "srcHashes": {
+      "desc": "4e76ce57890e5b6a919a3a8a57d5b4bfefbf058ddd969a391a2074b3e6e22898",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "url-cleaner": {
+    "desc": "किसी भी लिंक से ट्रैकिंग पैरामीटर हटाएँ — utm, fbclid, gclid और साथी।",
+    "srcHash": "2e2b5898f105e88ec88a5f1a4a79cb40d10b8b0be4b07730882b647b7498fe53",
+    "srcHashes": {
+      "desc": "2e2b5898f105e88ec88a5f1a4a79cb40d10b8b0be4b07730882b647b7498fe53",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "utm-cleaner": {
+    "desc": "URL से केवल utm_* पैरामीटर हटाएँ, बाकी सब कुछ रखते हुए।",
+    "srcHash": "6d9525799973d43140c347295ef5b6e7073af5b70cc937268da5eba8c5593aaa",
+    "srcHashes": {
+      "desc": "6d9525799973d43140c347295ef5b6e7073af5b70cc937268da5eba8c5593aaa",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "query-string-builder": {
+    "desc": "कुंजी/मान जोड़ों से क्वेरी स्ट्रिंग बनाएँ, सही प्रतिशत-एन्कोडिंग के साथ।",
+    "srcHash": "d74b4bd7dc4b3e9d4c01a21e7a0313037309812aac66b126c42e348517293400",
+    "srcHashes": {
+      "desc": "d74b4bd7dc4b3e9d4c01a21e7a0313037309812aac66b126c42e348517293400",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "query-string-parser": {
+    "desc": "क्वेरी स्ट्रिंग या URL को साफ़ तालिका और JSON में पार्स करें।",
+    "srcHash": "1e748a1475d6f953a9d5a3968498ac13d482952f2253a4b568af4c7af40d06c8",
+    "srcHashes": {
+      "desc": "1e748a1475d6f953a9d5a3968498ac13d482952f2253a4b568af4c7af40d06c8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "utm-builder": {
+    "desc": "utm_source, medium, campaign, term और content के साथ कैंपेन URL बनाएँ।",
+    "srcHash": "ea96aaeb3addb1d2c8753766fde51901f7128b9b26c254144274789bed2411b4",
+    "srcHashes": {
+      "desc": "ea96aaeb3addb1d2c8753766fde51901f7128b9b26c254144274789bed2411b4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "http-client": {
+    "desc": "अपने ब्राउज़र से असली HTTP अनुरोध भेजें और स्टेटस, हेडर और बॉडी जाँचें।",
+    "srcHash": "1706f6a2d0cb4adbf98230755d64f5ec520a1ff371da18ad204ff3039842b030",
+    "srcHashes": {
+      "desc": "1706f6a2d0cb4adbf98230755d64f5ec520a1ff371da18ad204ff3039842b030",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "http-headers-reference": {
+    "desc": "सामान्य HTTP अनुरोध और प्रतिक्रिया हेडर का खोज योग्य संदर्भ।",
+    "srcHash": "26d1e0abdfbf8c88dde9e81a4d9b3eaf27d9f7d1784b9b264116955afa43f69a",
+    "srcHashes": {
+      "desc": "26d1e0abdfbf8c88dde9e81a4d9b3eaf27d9f7d1784b9b264116955afa43f69a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "git-commands": {
+    "desc": "खोज योग्य Git चीट शीट — सादे-अंग्रेज़ी स्पष्टीकरणों के साथ रोज़मर्रा के कमांड।",
+    "srcHash": "d4c650f08b447bb4a94a09bd8d2ff24a6f379b9947e425442c354d160f6e4d56",
+    "srcHashes": {
+      "desc": "d4c650f08b447bb4a94a09bd8d2ff24a6f379b9947e425442c354d160f6e4d56",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "ascii-table": {
+    "desc": "डेटा की पंक्तियों को साफ़ ASCII / Markdown तालिका में बदलें।",
+    "srcHash": "0aedc9d49020a93ed72c8068fbd0dd6d06b44929fddb23d34f1c6e7f4af19ede",
+    "srcHashes": {
+      "desc": "0aedc9d49020a93ed72c8068fbd0dd6d06b44929fddb23d34f1c6e7f4af19ede",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "gitignore-generator": {
+    "desc": "Node, Python, Go, Rust और अधिक के लिए टेम्पलेट से .gitignore बनाएँ।",
+    "srcHash": "598f5b786d0c863a2e1472ec8b066cd9c1b15adfd279d7415695f3674ffa1aa5",
+    "srcHashes": {
+      "desc": "598f5b786d0c863a2e1472ec8b066cd9c1b15adfd279d7415695f3674ffa1aa5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "conventional-commit": {
+    "desc": "Conventional Commits संदेश बनाएँ — प्रकार, दायरा, ब्रेकिंग परिवर्तन और बॉडी।",
+    "srcHash": "bf7c90575292aaf1931550331dee9e41ab07bb89b26c98823b54365793c6dedd",
+    "srcHashes": {
+      "desc": "bf7c90575292aaf1931550331dee9e41ab07bb89b26c98823b54365793c6dedd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "git-branch-name": {
+    "desc": "कार्य विवरण को टाइप प्रीफ़िक्स के साथ साफ़ ब्रांच नाम में बदलें।",
+    "srcHash": "e00eac8aa078a51564a4c280c97191406d74794d27ed960bba745def7159c7f3",
+    "srcHashes": {
+      "desc": "e00eac8aa078a51564a4c280c97191406d74794d27ed960bba745def7159c7f3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "semver-calculator": {
+    "desc": "सिमैंटिक वर्शन बढ़ाएँ — मेजर, माइनर, पैच और प्रीरिलीज़ — और हर परिणाम देखें।",
+    "srcHash": "ada8acb1394395a0338c4a0bf548062d2aef9fcac0f23ff4f4c33b9433f104f6",
+    "srcHashes": {
+      "desc": "ada8acb1394395a0338c4a0bf548062d2aef9fcac0f23ff4f4c33b9433f104f6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "semver-parser": {
+    "desc": "सिमैंटिक वर्शन को उसके घटकों में पार्स और सत्यापित करें।",
+    "srcHash": "de7976d342bb2c2c3f8631394b16150a3d24047619ce95c7eb9116b5377939ef",
+    "srcHashes": {
+      "desc": "de7976d342bb2c2c3f8631394b16150a3d24047619ce95c7eb9116b5377939ef",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "github-url-parser": {
+    "desc": "GitHub URL को ओनर, रेपो, ब्रांच, पाथ और पेज प्रकार में तोड़ें।",
+    "srcHash": "fc2287f8912370c36f0a4cf0a0058bbed88c307de368dd8d1bc16e7391db3067",
+    "srcHashes": {
+      "desc": "fc2287f8912370c36f0a4cf0a0058bbed88c307de368dd8d1bc16e7391db3067",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "sql-in-clause": {
+    "desc": "मानों की सूची को कोटेड, खंडित SQL IN (...) क्लॉज़ में बदलें।",
+    "srcHash": "84697bc6b1d2e313c5bf0fcec0b3bc8163237db00884c80eeff5a88190fa1336",
+    "srcHashes": {
+      "desc": "84697bc6b1d2e313c5bf0fcec0b3bc8163237db00884c80eeff5a88190fa1336",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "mock-json": {
+    "desc": "सरल फ़ील्ड सूची से यथार्थवादी मॉक JSON बनाएँ — नाम, ईमेल, संख्याएँ और बहुत कुछ।",
+    "srcHash": "76af34032bfe4cb153a6fb29e4e9da6416cf8b50bd21d50db427d0e1a29e1f26",
+    "srcHashes": {
+      "desc": "76af34032bfe4cb153a6fb29e4e9da6416cf8b50bd21d50db427d0e1a29e1f26",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "html-formatter": {
+    "desc": "तत्वों और टेक्स्ट के लिए सुसंगत इंडेंटेशन के साथ HTML को सुंदर प्रिंट करें।",
+    "srcHash": "8944699cdae128d44f480e3e84a4a59260be2cbfc2313fa8826a65e0a9e29861",
+    "srcHashes": {
+      "desc": "8944699cdae128d44f480e3e84a4a59260be2cbfc2313fa8826a65e0a9e29861",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "css-formatter": {
+    "desc": "प्रति पंक्ति एक डिक्लेरेशन और साफ़ सिलेक्टर के साथ CSS को सुंदर प्रिंट करें।",
+    "srcHash": "d5dd0b654bff0e9df129d3c6e8495a1b900ba55276b65367a89b200ce8e2e8da",
+    "srcHashes": {
+      "desc": "d5dd0b654bff0e9df129d3c6e8495a1b900ba55276b65367a89b200ce8e2e8da",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "html-playground": {
+    "desc": "एक फ़ाइल में HTML, CSS और JS लिखें और सैंडबॉक्स्ड फ़्रेम में रीयल-टाइम पूर्वावलोकन करें।",
+    "srcHash": "aa8bbc4d9111461e3443456d854829b769e3fcce01ed3a2aad8b432b1d2caf90",
+    "srcHashes": {
+      "desc": "aa8bbc4d9111461e3443456d854829b769e3fcce01ed3a2aad8b432b1d2caf90",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "javascript-playground": {
+    "desc": "सैंडबॉक्स्ड फ़्रेम में JavaScript चलाएँ और उसका कंसोल आउटपुट कैप्चर करें।",
+    "srcHash": "191539c9a8c8855ec57efc5338d78036dd337db77d495107a44a9386e3f8ae3c",
+    "srcHashes": {
+      "desc": "191539c9a8c8855ec57efc5338d78036dd337db77d495107a44a9386e3f8ae3c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "regex-escape": {
+    "desc": "टेक्स्ट एस्केप करें ताकि वह regex में शाब्दिक रूप से मेल खाए — या एस्केप की गई स्ट्रिंग को अनएस्केप करें।",
+    "srcHash": "5737f175d8d422aa16c2bf64a474be2602bff1d1cfc175a8fa767e31682bd8c1",
+    "srcHashes": {
+      "desc": "5737f175d8d422aa16c2bf64a474be2602bff1d1cfc175a8fa767e31682bd8c1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "regex-splitter": {
+    "desc": "टेक्स्ट को नियमित व्यंजक से बाँटें और टुकड़े देखें, प्रति पंक्ति एक।",
+    "srcHash": "4ae1c862dc636510576077e7f863ab5c5c4221608cfde0ed54d4b38f644592fe",
+    "srcHashes": {
+      "desc": "4ae1c862dc636510576077e7f863ab5c5c4221608cfde0ed54d4b38f644592fe",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "regex-match-extractor": {
+    "desc": "टेक्स्ट से हर regex मैच निकालें — पूर्ण मैच या कैप्चर ग्रुप।",
+    "srcHash": "22dbe377d9ea2f0f63f03784542aff1729a4efd10ed5f5de43790266e81187dd",
+    "srcHashes": {
+      "desc": "22dbe377d9ea2f0f63f03784542aff1729a4efd10ed5f5de43790266e81187dd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "jwt-generator": {
+    "desc": "अपने सीक्रेट से HS256 JSON Web Token बनाएँ और हस्ताक्षर करें, स्थानीय रूप से।",
+    "srcHash": "6af270f19582bb4485e6a5def975a23f4a95a415180eb9c2b75a73f77d71c673",
+    "srcHashes": {
+      "desc": "6af270f19582bb4485e6a5def975a23f4a95a415180eb9c2b75a73f77d71c673",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "subnet-calculator": {
+    "desc": "किसी भी IPv4 पते और प्रीफ़िक्स के लिए नेटवर्क, ब्रॉडकास्ट, होस्ट रेंज और गिनती।",
+    "srcHash": "6ba3efbcd3c404c1a4936050651eef95f949b10994786ea74375947dd42f3854",
+    "srcHashes": {
+      "desc": "6ba3efbcd3c404c1a4936050651eef95f949b10994786ea74375947dd42f3854",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "cidr-splitter": {
+    "desc": "नया प्रीफ़िक्स लंबाई चुनकर नेटवर्क को छोटे सबनेट में बाँटें।",
+    "srcHash": "9c32158312a73d91897d555d71216b9ae2e093cfd6780ef487e92a3ffb8b35e0",
+    "srcHashes": {
+      "desc": "9c32158312a73d91897d555d71216b9ae2e093cfd6780ef487e92a3ffb8b35e0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "ip-range-to-cidr": {
+    "desc": "IP रेंज को CIDR ब्लॉकों के सबसे छोटे सेट में बदलें जो उसे कवर करे।",
+    "srcHash": "808fa53f2455934387c784b9bbc7902f192190fed43628204d2c4d60cbec3f8a",
+    "srcHashes": {
+      "desc": "808fa53f2455934387c784b9bbc7902f192190fed43628204d2c4d60cbec3f8a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "ipv6-calculator": {
+    "desc": "IPv6 पतों को विस्तृत करें, संपीड़ित करें और सत्यापित करें, पते के प्रकार की जाँच के साथ।",
+    "srcHash": "d7e6fbfb91c36934ef28e1a680e541b2536df159e533c2e7f29d556d1e26c3fa",
+    "srcHashes": {
+      "desc": "d7e6fbfb91c36934ef28e1a680e541b2536df159e533c2e7f29d556d1e26c3fa",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "ip-converter": {
+    "desc": "IPv4 पते को पूर्णांक, हेक्स, बाइनरी और ऑक्टल रूपों में रूपांतरित करें — और वापस।",
+    "srcHash": "c6821cdbbb4d3b8eb2dd72fc8fd29e2462389d1984b88e15339356b8fea8ea8c",
+    "srcHashes": {
+      "desc": "c6821cdbbb4d3b8eb2dd72fc8fd29e2462389d1984b88e15339356b8fea8ea8c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "chmod-calculator": {
+    "desc": "Unix अनुमतियाँ दृश्य रूप से बनाएँ — सिंबॉलिक और ऑक्टल एक साथ अपडेट होते हैं।",
+    "srcHash": "d81c7ce9be70ab97efb3e8d46f23b1731cbdd6b05fce1bba93c3d8d6de626e3a",
+    "srcHashes": {
+      "desc": "d81c7ce9be70ab97efb3e8d46f23b1731cbdd6b05fce1bba93c3d8d6de626e3a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "code-to-image": {
+    "desc": "कोड स्निपेट को विंडो क्रोम और थीम के साथ साफ़ PNG में बदलें।",
+    "srcHash": "8a4fd5e2fa0bdb496b129c85f95f335117d38f89280dcfe4d5fadd62f131523f",
+    "srcHashes": {
+      "desc": "8a4fd5e2fa0bdb496b129c85f95f335117d38f89280dcfe4d5fadd62f131523f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "contrast-checker": {
+    "desc": "दो रंगों के बीच WCAG कंट्रास्ट अनुपात, टेक्स्ट के लिए AA / AAA पास स्तर सहित।",
+    "srcHash": "6e785d3d3434cd03262adf682c5a087607b4193cc33a061b64fddc03e0046e7d",
+    "srcHashes": {
+      "desc": "6e785d3d3434cd03262adf682c5a087607b4193cc33a061b64fddc03e0046e7d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "clamp-generator": {
+    "desc": "न्यूनतम/अधिकतम आकार और व्यूपोर्ट चौड़ाइयों से फ़्लूइड-साइज़ clamp() CSS बनाएँ।",
+    "srcHash": "50b3c75429ee4fb6c2ba7a25bedf8a8fd56c7f19236ebc9cd44affe7ef605797",
+    "srcHashes": {
+      "desc": "50b3c75429ee4fb6c2ba7a25bedf8a8fd56c7f19236ebc9cd44affe7ef605797",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "hex-viewer": {
+    "desc": "कोई भी फ़ाइल खोलें और क्लासिक हेक्स डंप देखें — ऑफ़सेट, बाइट और ASCII।",
+    "srcHash": "260cfd284b938fea88a769c49eff29c3bcc545a44408f0a4f23356c65aa68474",
+    "srcHashes": {
+      "desc": "260cfd284b938fea88a769c49eff29c3bcc545a44408f0a4f23356c65aa68474",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "px-to-rem": {
+    "desc": "किसी भी रूट फ़ॉन्ट आकार के विरुद्ध पिक्सेल को rem (और वापस) में रूपांतरित करें, तालिका सहित।",
+    "srcHash": "58d0c58449a0433ee3530706d88b5560601d667f39ae112193e655f7e8b5fbe5",
+    "srcHashes": {
+      "desc": "58d0c58449a0433ee3530706d88b5560601d667f39ae112193e655f7e8b5fbe5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "grid-calculator": {
+    "desc": "कंटेनर चौड़ाई, कॉलम और गैप से CSS ग्रिड ट्रैक निकालें — CSS सहित।",
+    "srcHash": "ad0ee7ca53d163da8d9903caf9337eba86a525ae48aaf9bb823cab2181149994",
+    "srcHashes": {
+      "desc": "ad0ee7ca53d163da8d9903caf9337eba86a525ae48aaf9bb823cab2181149994",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "golden-ratio": {
+    "desc": "किसी भी प्रारंभिक संख्या से स्वर्णिम-अनुपात अनुक्रम और φ-आधारित टाइप स्केल।",
+    "srcHash": "78601e20583e7fbad96d25a198631d14557238ea40d19981b0c2ee3d3ca8d66b",
+    "srcHashes": {
+      "desc": "78601e20583e7fbad96d25a198631d14557238ea40d19981b0c2ee3d3ca8d66b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "number-base-converter": {
+    "desc": "संख्याओं को बाइनरी, ऑक्टल, दशमलव, हेक्स और किसी भी आधार 2–36 के बीच रूपांतरित करें।",
+    "srcHash": "6ceedceead50d8b9320ba066082ed0b98b75ca6e0132763908ff5227264b02d3",
+    "srcHashes": {
+      "desc": "6ceedceead50d8b9320ba066082ed0b98b75ca6e0132763908ff5227264b02d3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "random-string": {
+    "desc": "अपनी पसंद के वर्ण सेट और लंबाई के साथ रैंडम स्ट्रिंग बनाएँ।",
+    "srcHash": "9cb818d9755bfd9a40648a32fff8ab5b6cc72023840a1b476c3c30a5dde63525",
+    "srcHashes": {
+      "desc": "9cb818d9755bfd9a40648a32fff8ab5b6cc72023840a1b476c3c30a5dde63525",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "secret-generator": {
+    "desc": "बाइट लंबाई के अनुसार हेक्स या Base64 के रूप में API सीक्रेट और टोकन बनाएँ।",
+    "srcHash": "5f0f66fd1cee847866ad6d33194d844dec49b1fcccf9f4c4460740b1391a8ac7",
+    "srcHashes": {
+      "desc": "5f0f66fd1cee847866ad6d33194d844dec49b1fcccf9f4c4460740b1391a8ac7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "file-hash": {
+    "desc": "किसी भी फ़ाइल के लिए SHA और MD5 चेकसम — स्थानीय रूप से गणना किए हुए, फ़ाइल कभी बाहर नहीं जाती।",
+    "srcHash": "5329e0dbd2a1c4531f9a6f8ba39a7063d01dbc7541d27147a511513df5464aac",
+    "srcHashes": {
+      "desc": "5329e0dbd2a1c4531f9a6f8ba39a7063d01dbc7541d27147a511513df5464aac",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "totp-generator": {
+    "desc": "Base32 सीक्रेट से वर्तमान TOTP कोड बनाएँ, ऑथेंटिकेटर ऐप की तरह।",
+    "srcHash": "69dbb138a809cf912cd65fe5bf547757d714230c6e4489b5a28ac7e0bc3e18d4",
+    "srcHashes": {
+      "desc": "69dbb138a809cf912cd65fe5bf547757d714230c6e4489b5a28ac7e0bc3e18d4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "key-pair-generator": {
+    "desc": "Web Crypto से ECDSA या RSA कुंजी जोड़े बनाएँ — PEM और JWK एक्सपोर्ट।",
+    "srcHash": "c770532e2a6f743afb6310c95e45a0b4b01459c027f6edcb03227121490b29a8",
+    "srcHashes": {
+      "desc": "c770532e2a6f743afb6310c95e45a0b4b01459c027f6edcb03227121490b29a8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "ssh-key-generator": {
+    "desc": "SSH कुंजी जोड़ा बनाएँ — OpenSSH पब्लिक की लाइन और PEM प्राइवेट की।",
+    "srcHash": "1c2da1ccaf7ec41b47fbe231250b78ceff4af2520b74c0eca8b4dd6306924bb2",
+    "srcHashes": {
+      "desc": "1c2da1ccaf7ec41b47fbe231250b78ceff4af2520b74c0eca8b4dd6306924bb2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "favicon-generator": {
+    "desc": "अक्षर चिह्न और रंगों से फ़ेविकॉन PNG और असली favicon.ico बनाएँ।",
+    "srcHash": "a92540d5dee61f31f0f216b82e2caf7dc443c0369ce0038642fe77658086fabf",
+    "srcHashes": {
+      "desc": "a92540d5dee61f31f0f216b82e2caf7dc443c0369ce0038642fe77658086fabf",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "app-icon-generator": {
+    "desc": "iOS और Android द्वारा माँगे गए आकारों में ऐप आइकन PNG बनाएँ।",
+    "srcHash": "f497a913c4af99d116468312faf249d5fbfe2a3a489ead898ac33564666688d5",
+    "srcHashes": {
+      "desc": "f497a913c4af99d116468312faf249d5fbfe2a3a489ead898ac33564666688d5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "sprite-sheet-generator": {
+    "desc": "छवियों को एक स्प्राइट शीट में मिलाएँ और CSS पोज़िशन पाएँ।",
+    "srcHash": "9dbeaad82eb588ca2c5c372801e3ee10ec5c0911159b21259df72647722042a5",
+    "srcHashes": {
+      "desc": "9dbeaad82eb588ca2c5c372801e3ee10ec5c0911159b21259df72647722042a5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "placeholder-image": {
+    "desc": "अपने रंगों और लेबल के साथ किसी भी आकार की प्लेसहोल्डर छवियाँ बनाएँ।",
+    "srcHash": "d6b87a4edfcad08cb76378c43fc0395652630aa52e3589acf53e0be16fb0bace",
+    "srcHashes": {
+      "desc": "d6b87a4edfcad08cb76378c43fc0395652630aa52e3589acf53e0be16fb0bace",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-to-base64": {
+    "desc": "छवि फ़ाइल को Base64 डेटा URL में रूपांतरित करें, img और CSS स्निपेट सहित।",
+    "srcHash": "5b86391abed85a5d81358ce5145c953270a6ce626eb391161b182ffd8fba5957",
+    "srcHashes": {
+      "desc": "5b86391abed85a5d81358ce5145c953270a6ce626eb391161b182ffd8fba5957",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "html-to-pdf": {
+    "desc": "HTML को पेजिनेटेड PDF में रूपांतरित करें — हेडिंग, सूचियों और टेक्स्ट के रूप में संरचना सुरक्षित।",
+    "srcHash": "c3abbf29251e7a117d2d47e786da9ca73961369f35831d07bf6c237871de7087",
+    "srcHashes": {
+      "desc": "c3abbf29251e7a117d2d47e786da9ca73961369f35831d07bf6c237871de7087",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "og-image-maker": {
+    "desc": "कैनवास पर 1200×630 Open Graph छवि डिज़ाइन करें और PNG डाउनलोड करें।",
+    "srcHash": "e850a97b70e8c173ed4e0c600226c0e30a299e0ab9bea8118de3f606221b0bd9",
+    "srcHashes": {
+      "desc": "e850a97b70e8c173ed4e0c600226c0e30a299e0ab9bea8118de3f606221b0bd9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "aspect-ratio": {
+    "desc": "आस्पेक्ट अनुपात निकालें, W:H को उसके सरलतम रूप में घटाएँ और आयाम आनुपातिक रूप से स्केल करें।",
+    "srcHash": "1584b0d76fb16c54d02e87b4c26ce7099198396ff37ed910450331a654084367",
+    "srcHashes": {
+      "desc": "1584b0d76fb16c54d02e87b4c26ce7099198396ff37ed910450331a654084367",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "resolution-calculator": {
+    "desc": "किसी भी रिज़ॉल्यूशन के लिए पिक्सेल, मेगापिक्सेल, आस्पेक्ट अनुपात और सामान्य नाम, साथ ही स्केल किए गए आकार।",
+    "srcHash": "73098d88376c54202d700623f0b2a5fcf0e6935d85d712ecceba2aa0bb276f72",
+    "srcHashes": {
+      "desc": "73098d88376c54202d700623f0b2a5fcf0e6935d85d712ecceba2aa0bb276f72",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "scientific-calculator": {
+    "desc": "असली व्यंजक कैलकुलेटर: त्रिकोणमिति, लॉग, मूल, घात, फैक्टोरियल और प्रतिशत, DEG या RAD।",
+    "srcHash": "b2e40f08f263b9e46ab9853996cfe1af62393751f2a0f57f714b5e0222e23a75",
+    "srcHashes": {
+      "desc": "b2e40f08f263b9e46ab9853996cfe1af62393751f2a0f57f714b5e0222e23a75",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "percentage-calculator": {
+    "desc": "तीन प्रतिशत प्रश्न एक साथ हल: % कितना, कितने % के रूप में, और उल्टा प्रतिशत।",
+    "srcHash": "449dfb3cbdfc8a4cb51651d36d3ed8fcb7726d1247a512247b58ae6f494b4ec3",
+    "srcHashes": {
+      "desc": "449dfb3cbdfc8a4cb51651d36d3ed8fcb7726d1247a512247b58ae6f494b4ec3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "percentage-change": {
+    "desc": "दो मानों के बीच परिवर्तन प्रतिशत के रूप में, गुणक और उल्टी जाँच के साथ।",
+    "srcHash": "a6711e11ec4eb8b90c86e769801f4b8fdb0cc18aa6509dbdb37d596d43c895a4",
+    "srcHashes": {
+      "desc": "a6711e11ec4eb8b90c86e769801f4b8fdb0cc18aa6509dbdb37d596d43c895a4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "ratio-calculator": {
+    "desc": "अनुपात सरल करें, पूरे का हिस्सा देखें, और अनुपात को किसी भी कुल तक स्केल करें।",
+    "srcHash": "07a942781e2297b6ae511ff06aad493a548856f922023fe8643e1b0dd9d3399d",
+    "srcHashes": {
+      "desc": "07a942781e2297b6ae511ff06aad493a548856f922023fe8643e1b0dd9d3399d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "proportion-calculator": {
+    "desc": "गुम मान के लिए A : B = C : D हल करें, क्रॉस-प्रोडक्ट जाँच के साथ।",
+    "srcHash": "1b005bcef3c81a5c52f375f706992857bd5bd0edc7a0f06c2ad777081ad19703",
+    "srcHashes": {
+      "desc": "1b005bcef3c81a5c52f375f706992857bd5bd0edc7a0f06c2ad777081ad19703",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "weighted-average": {
+    "desc": "मान–भार जोड़ों से भारित माध्य, सादे औसत से तुलना सहित।",
+    "srcHash": "49781e01fc9b7e4690d25ae0aa4427f835b58a2ca8116949979ad622876dc196",
+    "srcHashes": {
+      "desc": "49781e01fc9b7e4690d25ae0aa4427f835b58a2ca8116949979ad622876dc196",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "prime-checker": {
+    "desc": "क्या यह अभाज्य है? पूर्ण गुणनखंड, सभी भाजक, और अगली व पिछली अभाज्य संख्याएँ।",
+    "srcHash": "0c515fa1307345ea799de948bf265cf164c200fde4bf4b4c69857aa666c7b84e",
+    "srcHashes": {
+      "desc": "0c515fa1307345ea799de948bf265cf164c200fde4bf4b4c69857aa666c7b84e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "gcd-lcm": {
+    "desc": "दो या अधिक संख्याओं के लिए महत्तम समापवर्तक और लघुत्तम समापवर्त्य।",
+    "srcHash": "e1ebc6c862e3525d1d257893f5a1bc5640b3415c03eda26a66c52a3254b80e2e",
+    "srcHashes": {
+      "desc": "e1ebc6c862e3525d1d257893f5a1bc5640b3415c03eda26a66c52a3254b80e2e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "factorial-calculator": {
+    "desc": "BigInt के साथ सटीक फैक्टोरियल — अंक, पीछे के शून्य और 5000! तक का पूरा मान।",
+    "srcHash": "688a30ad9f65ed947b1345eee127963462286bb39e80b3290d7a444c86aa8e27",
+    "srcHashes": {
+      "desc": "688a30ad9f65ed947b1345eee127963462286bb39e80b3290d7a444c86aa8e27",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "exponent-calculator": {
+    "desc": "किसी भी आधार और घातांक में घात, साथ ही वर्ग, घन, मूल और घात तालिका।",
+    "srcHash": "ba157d941eb70e9dfd9aa83d782077e4934414fefbbfbe2ba9efce61c9d99f79",
+    "srcHashes": {
+      "desc": "ba157d941eb70e9dfd9aa83d782077e4934414fefbbfbe2ba9efce61c9d99f79",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "logarithm-calculator": {
+    "desc": "किसी भी आधार में लॉगरिदम, ln, log10 और log2 के साथ।",
+    "srcHash": "9a4f35c05fb64569999b81e77d42f71438581ac62a9b2f9d52a087f4160f6908",
+    "srcHashes": {
+      "desc": "9a4f35c05fb64569999b81e77d42f71438581ac62a9b2f9d52a087f4160f6908",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "modulo-calculator": {
+    "desc": "मॉड्यूलो और शेषफल सही तरीके से — फ़्लोर मॉड बनाम ट्रंकेटेड शेषफल, समझाया हुआ।",
+    "srcHash": "5d39e346f254e4b7721082b5fa7c3bfa29dcf59ef4b3fc784d89834d25db9dd0",
+    "srcHashes": {
+      "desc": "5d39e346f254e4b7721082b5fa7c3bfa29dcf59ef4b3fc784d89834d25db9dd0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "quadratic-solver": {
+    "desc": "ax² + bx + c हल करें: वास्तविक या सम्मिश्र मूल, विविक्तकर, शीर्ष और अंतःखंड।",
+    "srcHash": "d659f9cff5764e6ed069470c47c90ee861d41a2d5575d169f5012defebb46500",
+    "srcHashes": {
+      "desc": "d659f9cff5764e6ed069470c47c90ee861d41a2d5575d169f5012defebb46500",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "fraction-calculator": {
+    "desc": "भिन्न जोड़ें, घटाएँ, गुणा करें, भाग दें और सरल करें — मिश्रित संख्याएँ और दशमलव सहित।",
+    "srcHash": "d062f563061d02f6b2fa2ddd08cc905ef07417b47907b2a124666408ca42d4b3",
+    "srcHashes": {
+      "desc": "d062f563061d02f6b2fa2ddd08cc905ef07417b47907b2a124666408ca42d4b3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "simple-interest": {
+    "desc": "केवल मूलधन पर ब्याज: I = P × r × t, प्रति वर्ष और प्रति माह विभाजन सहित।",
+    "srcHash": "9d54d7215ab319dc75c8397c6219387b79cfb80873f2fe94418b97f9fdcebcdd",
+    "srcHashes": {
+      "desc": "9d54d7215ab319dc75c8397c6219387b79cfb80873f2fe94418b97f9fdcebcdd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "compound-interest": {
+    "desc": "वार्षिक से दैनिक तक चक्रवृद्धि वृद्धि, वैकल्पिक मासिक योगदान, वर्ष-दर-वर्ष तालिका।",
+    "srcHash": "87c70047c19389e14a89be0a7541def3e39b9d8689e0b22b4b9a0b7fbfb41ce4",
+    "srcHashes": {
+      "desc": "87c70047c19389e14a89be0a7541def3e39b9d8689e0b22b4b9a0b7fbfb41ce4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "cagr-calculator": {
+    "desc": "दो मानों के बीच चक्रवृद्धि वार्षिक वृद्धि दर, कुल वृद्धि और दोगुना होने के समय के साथ।",
+    "srcHash": "3f03117f3f4ca4029c53a7988eccdf239715928ad903c0a96fb9cefa5b6d38cf",
+    "srcHashes": {
+      "desc": "3f03117f3f4ca4029c53a7988eccdf239715928ad903c0a96fb9cefa5b6d38cf",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "loan-calculator": {
+    "desc": "किसी भी ऋण के लिए मासिक भुगतान, कुल ब्याज और वर्ष-दर-वर्ष शेष।",
+    "srcHash": "a211755ffb6ec99105ba0afbfe11772559248a434371b5515ec4df88ffadd862",
+    "srcHashes": {
+      "desc": "a211755ffb6ec99105ba0afbfe11772559248a434371b5515ec4df88ffadd862",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "emi-calculator": {
+    "desc": "कुल देय राशि और पहले महीने के ब्याज विभाजन सहित समान मासिक किस्त।",
+    "srcHash": "7d3abdf3ee6a9fdc585b3a2737afdf6cd12ebd02cd36e2b96590b6a48e616cd7",
+    "srcHashes": {
+      "desc": "7d3abdf3ee6a9fdc585b3a2737afdf6cd12ebd02cd36e2b96590b6a48e616cd7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "mortgage-calculator": {
+    "desc": "पूरी मासिक तस्वीर: मूलधन व ब्याज के साथ संपत्ति कर और बीमा।",
+    "srcHash": "23275d94ecddd4700bf180fba4bb7db21852481bd736be9cb0c06d9d08d8db90",
+    "srcHashes": {
+      "desc": "23275d94ecddd4700bf180fba4bb7db21852481bd736be9cb0c06d9d08d8db90",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "discount-calculator": {
+    "desc": "प्रतिशत छूट, स्टैक्ड अतिरिक्त छूट और बाद में जोड़ा गया टैक्स — प्रभावी % छूट देखें।",
+    "srcHash": "5d7a165c15c4a24bd7eff5be9d80cbd66943d8752f622801f3329ff8c5b6cdf5",
+    "srcHashes": {
+      "desc": "5d7a165c15c4a24bd7eff5be9d80cbd66943d8752f622801f3329ff8c5b6cdf5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "split-bill": {
+    "desc": "टैक्स और टिप सहित बिल को प्रति व्यक्ति निष्पक्ष रूप से बाँटें।",
+    "srcHash": "92169d68e0361fc4afb77b7604e8827d445f50cdc476dc43fd9abaf0b11c7bd3",
+    "srcHashes": {
+      "desc": "92169d68e0361fc4afb77b7604e8827d445f50cdc476dc43fd9abaf0b11c7bd3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "vat-calculator": {
+    "desc": "किसी भी दर पर नेट मूल्य में VAT जोड़ें या ग्रॉस मूल्य से हटाएँ।",
+    "srcHash": "d44bde81f2bfdbef39553aba2921395e6ba7caa80f1f8b3000f15d4a4617127f",
+    "srcHashes": {
+      "desc": "d44bde81f2bfdbef39553aba2921395e6ba7caa80f1f8b3000f15d4a4617127f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "unit-price": {
+    "desc": "दो पैक आकारों की तुलना प्रति इकाई असली मूल्य से करें और देखें कि कौन वास्तव में जीतता है।",
+    "srcHash": "9c7af2097a23c42e6e9953edb62451ccc5bd11dc94c4e4ee0ca8047ed07619a7",
+    "srcHashes": {
+      "desc": "9c7af2097a23c42e6e9953edb62451ccc5bd11dc94c4e4ee0ca8047ed07619a7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "sip-calculator": {
+    "desc": "वैकल्पिक वार्षिक वृद्धि के साथ मासिक निवेश चक्रवृद्धि, वर्ष-दर-वर्ष तालिका सहित।",
+    "srcHash": "7f2883325714122f1e19d77c2ad363284e75886a5d7bedc055467a1c2e91733f",
+    "srcHashes": {
+      "desc": "7f2883325714122f1e19d77c2ad363284e75886a5d7bedc055467a1c2e91733f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "inflation-calculator": {
+    "desc": "आज का पैसा मुद्रास्फीति के बाद कितना खर्च होगा — और निष्क्रिय नकदी कितनी बचेगी।",
+    "srcHash": "e404406ab6a2e97b0cecc0da7f900645a4efc8620ffeaee330e9a257fc078190",
+    "srcHashes": {
+      "desc": "e404406ab6a2e97b0cecc0da7f900645a4efc8620ffeaee330e9a257fc078190",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "savings-goal": {
+    "desc": "लक्ष्य तक पहुँचने के लिए आवश्यक सटीक मासिक बचत, जो आपके पास पहले से है उसकी वृद्धि गिनते हुए।",
+    "srcHash": "711055ffc0653eab05452397889318bf22ed044fb4e80271ad43c1c81cd0b023",
+    "srcHashes": {
+      "desc": "711055ffc0653eab05452397889318bf22ed044fb4e80271ad43c1c81cd0b023",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "rule-of-72": {
+    "desc": "किसी भी दर पर पैसा कितनी तेज़ी से दोगुना होता है — 72 शॉर्टकट बनाम सटीक लॉगरिदम, साथ ही 114 व 144।",
+    "srcHash": "bcfd585ae8190e0db306e9528b5f576642aa26e3d594cbb05b97b75979331bf2",
+    "srcHashes": {
+      "desc": "bcfd585ae8190e0db306e9528b5f576642aa26e3d594cbb05b97b75979331bf2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "salary-calculator": {
+    "desc": "वेतन को प्रति घंटा, दैनिक, साप्ताहिक, मासिक और वार्षिक के बीच रूपांतरित करें, कर-पश्चात दृश्य के साथ।",
+    "srcHash": "9534427fbcc6ee3728ab692bc6e0e5a221bd7bf8e9ecdda0bc4e02e2850c4517",
+    "srcHashes": {
+      "desc": "9534427fbcc6ee3728ab692bc6e0e5a221bd7bf8e9ecdda0bc4e02e2850c4517",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "roi-calculator": {
+    "desc": "निवेश पर प्रतिफल प्रतिशत के रूप में, प्राप्त धन, और वार्षिक दर।",
+    "srcHash": "ce44610fbc05ae7700525d527df96782028e48960a0b7e211240cbfc2cce9777",
+    "srcHashes": {
+      "desc": "ce44610fbc05ae7700525d527df96782028e48960a0b7e211240cbfc2cce9777",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "freelance-rate-calculator": {
+    "desc": "कर और खर्चों के बाद अपने लक्षित आय तक पहुँचने वाली प्रति-घंटा और दैनिक दर निकालें।",
+    "srcHash": "d66ff35e4c382e76fe49025b83c0431e3f76102461a427893253e9f3d3286714",
+    "srcHashes": {
+      "desc": "d66ff35e4c382e76fe49025b83c0431e3f76102461a427893253e9f3d3286714",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "fuel-cost-calculator": {
+    "desc": "दूरी और माइलेज से यात्रा ईंधन लागत — L/100km, MPG (US व UK) या km/L।",
+    "srcHash": "0c1cdf33e7b5cb1cef548fb9f52eb7bb01b9f56415c8c956cb1c7403ef7c89eb",
+    "srcHashes": {
+      "desc": "0c1cdf33e7b5cb1cef548fb9f52eb7bb01b9f56415c8c956cb1c7403ef7c89eb",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "electricity-cost-calculator": {
+    "desc": "वॉट, घंटे और आपके kWh मूल्य से किसी भी उपकरण की प्रति दिन, माह और वर्ष लागत।",
+    "srcHash": "5511ede2d4fe7756cf5c02d13edf759fddd8b79aada70bb3f582ceda03679cd9",
+    "srcHashes": {
+      "desc": "5511ede2d4fe7756cf5c02d13edf759fddd8b79aada70bb3f582ceda03679cd9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "add-days": {
+    "desc": "किसी भी तारीख़ में कैलेंडर या व्यावसायिक दिन जोड़ें या घटाएँ।",
+    "srcHash": "d63082d8fbaaa8d01714f13154b73b500a539988651d8f5390a9d929aeefee7a",
+    "srcHashes": {
+      "desc": "d63082d8fbaaa8d01714f13154b73b500a539988651d8f5390a9d929aeefee7a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "working-days": {
+    "desc": "दो तारीख़ों के बीच व्यावसायिक दिन, सप्ताहांत और आपकी अपनी छुट्टी सूची को छोड़कर।",
+    "srcHash": "e2eb6edd94c9cf49c0316e3d2d369458666f0bdbdbb2b24d1e88c96c0682061a",
+    "srcHashes": {
+      "desc": "e2eb6edd94c9cf49c0316e3d2d369458666f0bdbdbb2b24d1e88c96c0682061a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "duration-calculator": {
+    "desc": "दो तारीख़-समयों के बीच सटीक अवधि, साथ ही किसी क्षण में घंटे और मिनट जोड़ें।",
+    "srcHash": "3cd846e53b3199303249522186583565ac86460a623278face1728219f9f9f60",
+    "srcHashes": {
+      "desc": "3cd846e53b3199303249522186583565ac86460a623278face1728219f9f9f60",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "time-calculator": {
+    "desc": "अवधियाँ जोड़ें, घटाएँ और स्केल करें, या दो घड़ी समयों के बीच अंतराल निकालें।",
+    "srcHash": "4847a838da70ebea02915fc41153ecba9f3897f20b4101a08a445705261c1923",
+    "srcHashes": {
+      "desc": "4847a838da70ebea02915fc41153ecba9f3897f20b4101a08a445705261c1923",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "timezone-converter": {
+    "desc": "23 टाइम ज़ोन के बीच तारीख़ और समय रूपांतरित करें, दुनिया भर में वही क्षण।",
+    "srcHash": "8a24d9205a045260c295610402e21c6623ea71677cfdb91532c2c2cdef14963b",
+    "srcHashes": {
+      "desc": "8a24d9205a045260c295610402e21c6623ea71677cfdb91532c2c2cdef14963b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "world-clock": {
+    "desc": "23 शहरों और आपके डिवाइस के लिए रीयल-टाइम घड़ियाँ, हर सेकंड अपडेट।",
+    "srcHash": "5b252e4b2c203cd4d583b3721c3becbf84cb6a4ae2e929245398bd6258ab2d0e",
+    "srcHashes": {
+      "desc": "5b252e4b2c203cd4d583b3721c3becbf84cb6a4ae2e929245398bd6258ab2d0e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "week-number": {
+    "desc": "ISO सप्ताह संख्या, तिमाही, वर्ष का दिन और बहुत कुछ — साथ ही किसी भी ISO सप्ताह की तारीख़।",
+    "srcHash": "998a3a425f61587b0cb72b2b0db6ff50f28f56c6c4e39abd9c7855cdce8379c8",
+    "srcHashes": {
+      "desc": "998a3a425f61587b0cb72b2b0db6ff50f28f56c6c4e39abd9c7855cdce8379c8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "iso-8601-formatter": {
+    "desc": "एक क्षण हर मानक फ़ॉर्मेट में: ISO, सप्ताह तारीख़, क्रमसूचक, RFC 2822 और Unix।",
+    "srcHash": "3fe95f70bd5a0256d07537ccf4dced05ce6b132911177812e11ebc0d76110894",
+    "srcHashes": {
+      "desc": "3fe95f70bd5a0256d07537ccf4dced05ce6b132911177812e11ebc0d76110894",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "relative-time": {
+    "desc": "किसी भी क्षण से कितना समय पहले — या कितना बाकी — शब्दों में और सटीक कुल में।",
+    "srcHash": "019c5a0bb2a7c8e3dae971e4f27b12cc3784eb11f00a5a5fa1467e8b3a3fc894",
+    "srcHashes": {
+      "desc": "019c5a0bb2a7c8e3dae971e4f27b12cc3784eb11f00a5a5fa1467e8b3a3fc894",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "qr-scanner": {
+    "desc": "छवि या अपने कैमरे से QR कोड डिकोड करें — सब कुछ आपके डिवाइस पर रहता है।",
+    "srcHash": "e9ec7b52304cefa5819a40ec09382f6439067afa817ec8ed464de62f5cd8b42e",
+    "srcHashes": {
+      "desc": "e9ec7b52304cefa5819a40ec09382f6439067afa817ec8ed464de62f5cd8b42e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "barcode-generator": {
+    "desc": "Code 128, Code 39, EAN-13, EAN-8, UPC-A, ITF-14, MSI और Pharmacode बारकोड PNG के रूप में।",
+    "srcHash": "a56462d32f12a51d73aa9346a22ef7bf0c4a4f085c666b6d64a9e8d0332500ca",
+    "srcHashes": {
+      "desc": "a56462d32f12a51d73aa9346a22ef7bf0c4a4f085c666b6d64a9e8d0332500ca",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "random-number": {
+    "desc": "क्रिप्टोग्राफ़िक रूप से सुरक्षित रैंडम संख्याएँ — सीमाएँ, गिनती, अद्वितीय ड्रॉ और दशमलव।",
+    "srcHash": "4e64181de8565c2e33e2a0ed9f7fbb30f3427036e38fa3245860bfef767db768",
+    "srcHashes": {
+      "desc": "4e64181de8565c2e33e2a0ed9f7fbb30f3427036e38fa3245860bfef767db768",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "random-color": {
+    "desc": "HEX, RGB और हल्कापन के साथ क्लिक करने योग्य स्वैच के रूप में रैंडम रंग।",
+    "srcHash": "f14cfce0aa55b666e4f70e5156a629fd66099302992b3135b15cfab9e35083c6",
+    "srcHashes": {
+      "desc": "f14cfce0aa55b666e4f70e5156a629fd66099302992b3135b15cfab9e35083c6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "random-name": {
+    "desc": "रैंडम व्यक्ति नाम, उपयोगकर्ता नाम, व्यवसाय नाम और टीम नाम।",
+    "srcHash": "8e8ab20d96bf1fcb6c5cb8b7ddd48c1b933ffa09feccab93c700123d557063ee",
+    "srcHashes": {
+      "desc": "8e8ab20d96bf1fcb6c5cb8b7ddd48c1b933ffa09feccab93c700123d557063ee",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "random-picker": {
+    "desc": "सूची से निष्पक्ष विजेता चुनें — या कई — या पूरी सूची शफ़ल करें।",
+    "srcHash": "6c454cbb84432f5ed4fafd10d22b096713c1d18cc00625262de08967043f3093",
+    "srcHashes": {
+      "desc": "6c454cbb84432f5ed4fafd10d22b096713c1d18cc00625262de08967043f3093",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "dice-roller": {
+    "desc": "मॉडिफ़ायर, कुल और उच्चतम/निम्नतम के साथ d4 से d100 पासे फेंकें।",
+    "srcHash": "6421af19643f3fe772ca7d10957f8b9051256297069d90f4491f16c24e9257cd",
+    "srcHashes": {
+      "desc": "6421af19643f3fe772ca7d10957f8b9051256297069d90f4491f16c24e9257cd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "roman-numerals": {
+    "desc": "संख्याओं को रोमन अंकों में और रोमन अंकों को वापस बदलें, सत्यापन के साथ।",
+    "srcHash": "b88e8bb936799cb522a78a024e014401d64c06e130ed78ce8cb8ef5458aaf58a",
+    "srcHashes": {
+      "desc": "b88e8bb936799cb522a78a024e014401d64c06e130ed78ce8cb8ef5458aaf58a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "number-to-words": {
+    "desc": "किसी भी संख्या को अंग्रेज़ी में शब्दों में लिखें — कार्डिनल या ऑर्डिनल, दशमलव सहित।",
+    "srcHash": "248bd9f3ee9cbdb7a9bd95c6bb908a426a2646ec6ad8bda021df294812bd93af",
+    "srcHashes": {
+      "desc": "248bd9f3ee9cbdb7a9bd95c6bb908a426a2646ec6ad8bda021df294812bd93af",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "amount-in-words": {
+    "desc": "चेक, इनवॉइस और अनुबंधों के लिए धन राशियाँ शब्दों में लिखी हुई, 8 मुद्राओं में।",
+    "srcHash": "f0962f4cbb4b000f5f00d522c0d36678479ab74cf36f798e581eb4f2204abb3f",
+    "srcHashes": {
+      "desc": "f0962f4cbb4b000f5f00d522c0d36678479ab74cf36f798e581eb4f2204abb3f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "bmi-calculator": {
+    "desc": "ऊँचाई और वज़न से बॉडी मास इंडेक्स, मीट्रिक या इंपीरियल, आपकी स्वस्थ सीमा के साथ।",
+    "srcHash": "11893cf21058a3b8a8e646f963685a058e8803f5ca994adfc6362dc4fef2b703",
+    "srcHashes": {
+      "desc": "11893cf21058a3b8a8e646f963685a058e8803f5ca994adfc6362dc4fef2b703",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "calorie-calculator": {
+    "desc": "गतिविधि स्तर के अनुसार BMR और दैनिक कैलोरी आवश्यकता (Mifflin–St Jeor), वज़न घटाने और बढ़ाने के लक्ष्यों के साथ।",
+    "srcHash": "072b4a59545ea13f2599c245c267aa4fa1a46904e3d4ef880ab9e4a60590e97d",
+    "srcHashes": {
+      "desc": "072b4a59545ea13f2599c245c267aa4fa1a46904e3d4ef880ab9e4a60590e97d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "age-calculator": {
+    "desc": "वर्ष, माह और दिन में सटीक आयु — कुल जिए गए दिन और आपके अगले जन्मदिन तक की उलटी गिनती।",
+    "srcHash": "f341a349cf6347cf1c460db46ab9e4e1284f02778554cbc866d6eda74763d4ab",
+    "srcHashes": {
+      "desc": "f341a349cf6347cf1c460db46ab9e4e1284f02778554cbc866d6eda74763d4ab",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pace-calculator": {
+    "desc": "दौड़ की गति, समाप्ति समय या दूरी — 5K, 10K, हाफ़ और फुल मैराथन के लिए स्प्लिट सहित।",
+    "srcHash": "25d48c2ab7e98bac8606df165655bbaff1ef8bd3951b0c41e3d0ed75f066dbd6",
+    "srcHashes": {
+      "desc": "25d48c2ab7e98bac8606df165655bbaff1ef8bd3951b0c41e3d0ed75f066dbd6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "tone-generator": {
+    "desc": "20 Hz से 20 kHz तक टेस्ट टोन चलाएँ — चार वेवफ़ॉर्म, नोट नाम और सेंट।",
+    "srcHash": "c7e81d91bf1aff24e3dddfe95ca39966c2b6652cf461075d89637f20e288568a",
+    "srcHashes": {
+      "desc": "c7e81d91bf1aff24e3dddfe95ca39966c2b6652cf461075d89637f20e288568a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "noise-generator": {
+    "desc": "फ़ोकस, नींद और मास्किंग के लिए सफ़ेद, गुलाबी और भूरा शोर — Web Audio से रीयल-टाइम में उत्पन्न।",
+    "srcHash": "1e4e00b1ad5fc54dfdf2b66863301371d83cbe2491091139b39a8dd66fba3db7",
+    "srcHashes": {
+      "desc": "1e4e00b1ad5fc54dfdf2b66863301371d83cbe2491091139b39a8dd66fba3db7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "metronome": {
+    "desc": "स्थिर Web Audio मेट्रोनोम, 30–240 BPM, ज़ोर वाले डाउनबीट और टैप टेम्पो।",
+    "srcHash": "bb4f5d1ead18335488e39e6cdf1384dc4fea3b8df5944d1a18d115e9eb053178",
+    "srcHashes": {
+      "desc": "bb4f5d1ead18335488e39e6cdf1384dc4fea3b8df5944d1a18d115e9eb053178",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "screenshot-studio": {
+    "desc": "स्क्रीनशॉट सजाएँ: पैडिंग, ग्रेडिएंट पृष्ठभूमि, गोल कोने और नरम शैडो।",
+    "srcHash": "00ef0d8b55070e508186e3a1c7be6fef5b0951fd0634cefb91efaac56f9f8d7d",
+    "srcHashes": {
+      "desc": "00ef0d8b55070e508186e3a1c7be6fef5b0951fd0634cefb91efaac56f9f8d7d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-metadata": {
+    "desc": "आयाम, फ़ॉर्मेट और एम्बेडेड EXIF देखें — कैमरा, लेंस, एक्सपोज़र और GPS, यदि मौजूद हों।",
+    "srcHash": "44af0f41e1067d37b6b449c9ca3f3d011b31146ca31a23b8a65b49cff5bf1a80",
+    "srcHashes": {
+      "desc": "44af0f41e1067d37b6b449c9ca3f3d011b31146ca31a23b8a65b49cff5bf1a80",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "remove-metadata": {
+    "desc": "तस्वीर को फिर से एन्कोड करके EXIF और सभी एम्बेडेड मेटाडेटा हटाएँ — स्थान निजी रहता है।",
+    "srcHash": "a34f30995fc5bf721cdbcbe91497d413563e357362ecd5c88bca1741376b9a41",
+    "srcHashes": {
+      "desc": "a34f30995fc5bf721cdbcbe91497d413563e357362ecd5c88bca1741376b9a41",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "batch-images": {
+    "desc": "छवियों के पूरे बैच को एक साथ आकार बदलें, रूपांतरित करें और संपीड़ित करें, ZIP के रूप में डाउनलोड करें।",
+    "srcHash": "0dd1ca94d66a6d5d72cd1584351c87b00e8d284adfeed173036a1e6f9b590e94",
+    "srcHashes": {
+      "desc": "0dd1ca94d66a6d5d72cd1584351c87b00e8d284adfeed173036a1e6f9b590e94",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-redact": {
+    "desc": "फ़ोटो साझा करने से पहले चेहरों, नंबर प्लेटों और निजी विवरणों पर काले बॉक्स खींचें।",
+    "srcHash": "c0a8f859918fc68847dc884524cfe57cb814b48b4bd442ec6e783c07cce6325e",
+    "srcHashes": {
+      "desc": "c0a8f859918fc68847dc884524cfe57cb814b48b4bd442ec6e783c07cce6325e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-pixelate": {
+    "desc": "पूरी छवि या सिर्फ़ एक क्षेत्र को पिक्सेलेट करें — क्लासिक मोज़ेक सेंसर या स्टाइलिश पिक्सेल लुक।",
+    "srcHash": "4f4861e88c0552dec64271536f0649cf22458a63dde9ddf9ed429a6c8bc24ad2",
+    "srcHashes": {
+      "desc": "4f4861e88c0552dec64271536f0649cf22458a63dde9ddf9ed429a6c8bc24ad2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-split": {
+    "desc": "छवि को टाइलों के ग्रिड में काटें — Instagram कैरोसेल और पहेलियों के लिए बिल्कुल सही।",
+    "srcHash": "ac0fffca0e40771c1f141abad32248e4dd9dcaf732eea48a1c703b3a33f62b08",
+    "srcHashes": {
+      "desc": "ac0fffca0e40771c1f141abad32248e4dd9dcaf732eea48a1c703b3a33f62b08",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-combine": {
+    "desc": "दो या अधिक छवियों को बगल में या एक के ऊपर एक जोड़ें, स्पेसिंग और पृष्ठभूमि नियंत्रणों के साथ।",
+    "srcHash": "277bc3bc41cf1e0add47fccd1102c25dc86dd9e320097ba0249e5f748ff9d2c9",
+    "srcHashes": {
+      "desc": "277bc3bc41cf1e0add47fccd1102c25dc86dd9e320097ba0249e5f748ff9d2c9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "contact-sheet": {
+    "desc": "फ़ाइलनामों सहित एक शीट पर कई फ़ोटो व्यवस्थित करें — फ़ोटोग्राफ़र की प्रूफ़ शीट, तुरंत।",
+    "srcHash": "5f75a8ef3996c5e94ecf27f131f28b942fd17b3231320ac09b26a5766cc844d7",
+    "srcHashes": {
+      "desc": "5f75a8ef3996c5e94ecf27f131f28b942fd17b3231320ac09b26a5766cc844d7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "color-extractor": {
+    "desc": "किसी भी पिक्सेल पर क्लिक करके उसका रंग पाएँ, साथ ही छवि के प्रमुख रंग HEX, RGB और HSL के रूप में।",
+    "srcHash": "34e58cd87adf084dfd469692caba6acb42e021d1d10abb416097025b65a00f6c",
+    "srcHashes": {
+      "desc": "34e58cd87adf084dfd469692caba6acb42e021d1d10abb416097025b65a00f6c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-compare": {
+    "desc": "खींचने योग्य वाइप स्लाइडर से दो छवियों की तुलना करें, साथ ही अंतर-हाइलाइट मोड।",
+    "srcHash": "0278d5908926ab1721a1ebe993a263a40cca4e2d1444f89f28816452de5f6b13",
+    "srcHashes": {
+      "desc": "0278d5908926ab1721a1ebe993a263a40cca4e2d1444f89f28816452de5f6b13",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-watermark": {
+    "desc": "छवि पर टेक्स्ट ओवरले करें — कोने में या टाइल में — ओपैसिटी, आकार और रंग नियंत्रणों के साथ।",
+    "srcHash": "77c9314d532e9aefdd518618fd14666370ce2791547e3902b4df2f1ee7051e07",
+    "srcHashes": {
+      "desc": "77c9314d532e9aefdd518618fd14666370ce2791547e3902b4df2f1ee7051e07",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "images-to-pdf": {
+    "desc": "छवियों के सेट को एक PDF में बदलें — पेज पर फ़िट करें या A4 / Letter पेज।",
+    "srcHash": "4632fb0e266193498627b404111ff1b9c4cd164759b6bb6e6934f2d015786c2c",
+    "srcHashes": {
+      "desc": "4632fb0e266193498627b404111ff1b9c4cd164759b6bb6e6934f2d015786c2c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-filters": {
+    "desc": "बारह एक-क्लिक लुक — Vintage, Noir, Vivid, Fade, Chrome और अधिक — तीव्रता के साथ।",
+    "srcHash": "c15c9e8395e47984afb607b21b0ed9410825ff6913b59e4db1027dbd2f5ec7f8",
+    "srcHashes": {
+      "desc": "c15c9e8395e47984afb607b21b0ed9410825ff6913b59e4db1027dbd2f5ec7f8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-effects": {
+    "desc": "एक इफ़ेक्ट पैनल में तापमान, टिंट, फ़ेड, ग्रेन, विग्नेट और शार्पन का संयोजन।",
+    "srcHash": "7c9a710f5651660d99bde231a60f5a224e0780bff4fb866d93a697ac298e227c",
+    "srcHashes": {
+      "desc": "7c9a710f5651660d99bde231a60f5a224e0780bff4fb866d93a697ac298e227c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-viewer": {
+    "desc": "छवि को बड़े में खोलें: ज़ूम, पैन, वास्तविक आकार और साथ में प्रमुख तथ्य।",
+    "srcHash": "846d4cc8c5c2ec0135563d2d4d00e18981075849565294f448bcf03b2865bfc6",
+    "srcHashes": {
+      "desc": "846d4cc8c5c2ec0135563d2d4d00e18981075849565294f448bcf03b2865bfc6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-transform": {
+    "desc": "एक टूल में आकार बदलें, घुमाएँ और फ़्लिप करें, फिर किसी भी फ़ॉर्मेट में एक्सपोर्ट करें।",
+    "srcHash": "850bfb4c639cc5ec1dad68a3d3679249909adfc06ff8f24c0a6b186b74d04389",
+    "srcHashes": {
+      "desc": "850bfb4c639cc5ec1dad68a3d3679249909adfc06ff8f24c0a6b186b74d04389",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "batch-rotate": {
+    "desc": "पूरे बैच को एक ही तरह से घुमाएँ या फ़्लिप करें और ZIP डाउनलोड करें।",
+    "srcHash": "2045d0d2b03a8b48841844201d4da58e47227ca788ba4263acebab2ed19d4865",
+    "srcHashes": {
+      "desc": "2045d0d2b03a8b48841844201d4da58e47227ca788ba4263acebab2ed19d4865",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "batch-crop": {
+    "desc": "छवियों के बैच पर एक ही सापेक्ष क्रॉप — या केंद्र वर्ग — लागू करें, ज़िप के रूप में।",
+    "srcHash": "671549bb237f9f1094e3f5f4cadc9d80a60bd3db3b2e2292e8cb056ee315b66e",
+    "srcHashes": {
+      "desc": "671549bb237f9f1094e3f5f4cadc9d80a60bd3db3b2e2292e8cb056ee315b66e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-border": {
+    "desc": "किसी भी चौड़ाई और रंग का बॉर्डर जोड़ें, वैकल्पिक गोल कोनों और डबल फ़्रेम के साथ।",
+    "srcHash": "93c78643cd20e9b7b86a20dac075f9433f368a17d4dbdcfa5e7ce5a4cade2922",
+    "srcHashes": {
+      "desc": "93c78643cd20e9b7b86a20dac075f9433f368a17d4dbdcfa5e7ce5a4cade2922",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "rounded-corners": {
+    "desc": "छवि के कोनों को पिक्सेल या प्रतिशत से गोल करें — पारदर्शी PNG या भरी हुई पृष्ठभूमि।",
+    "srcHash": "0572438b349bd924076de44c3240aa65b344f88f34c7621907ffdd620709e37f",
+    "srcHashes": {
+      "desc": "0572438b349bd924076de44c3240aa65b344f88f34c7621907ffdd620709e37f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "gif-maker": {
+    "desc": "छवियों की श्रृंखला से एनिमेटेड GIF बनाएँ — देरी, आकार और लूप नियंत्रण।",
+    "srcHash": "dbd35584b2468f3dabf11d79e25734753a8f8d1a24a079ea3d2223ff5abd2e50",
+    "srcHashes": {
+      "desc": "dbd35584b2468f3dabf11d79e25734753a8f8d1a24a079ea3d2223ff5abd2e50",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "image-to-ico": {
+    "desc": "किसी भी छवि को मल्टी-साइज़ Windows .ico फ़ाइल (16, 32, 48, 256) में रूपांतरित करें।",
+    "srcHash": "e0d5a2c972093bf31add1fcb59b177da7da48acc02f7a52384c05b7cebb7d4ba",
+    "srcHashes": {
+      "desc": "e0d5a2c972093bf31add1fcb59b177da7da48acc02f7a52384c05b7cebb7d4ba",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "remove-background": {
+    "desc": "किनारों से फ़्लड-फ़िल करके सादा पृष्ठभूमि हटाएँ — ठोस पृष्ठभूमि पर सबसे अच्छा। बिना AI, बिना अपलोड।",
+    "srcHash": "62eedb0e7e5192213c2c4281431ec93f390fd88b1330a8f03498b49ff95bac12",
+    "srcHashes": {
+      "desc": "62eedb0e7e5192213c2c4281431ec93f390fd88b1330a8f03498b49ff95bac12",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "signature-extractor": {
+    "desc": "काग़ज़ से हस्तलिखित हस्ताक्षर उठाएँ: स्याही तक क्रॉप करें और काग़ज़ को पारदर्शी बनाएँ।",
+    "srcHash": "dd3f07235b535daecfea0a67d71aafea472380ba2629686babfb22fd23b62c5f",
+    "srcHashes": {
+      "desc": "dd3f07235b535daecfea0a67d71aafea472380ba2629686babfb22fd23b62c5f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "green-screen-remover": {
+    "desc": "किसी भी रंग को क्रोमा-की से छवि से हटाएँ — की रंग चुनें, समानता और स्पिल समायोजित करें।",
+    "srcHash": "665e313d6ab9e5422dfa2ca8c0e3a64ea015ce386dfdb36970174e14785e0788",
+    "srcHashes": {
+      "desc": "665e313d6ab9e5422dfa2ca8c0e3a64ea015ce386dfdb36970174e14785e0788",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "add-caption": {
+    "desc": "छवि के ऊपर या नीचे साफ़ कैप्शन बार जोड़ें — क्लासिक कैप्शन वाली फ़ोटो का लुक।",
+    "srcHash": "f0309817a87ba12e0ac2560c86eb0324edced78cd5afb469b315be2c51d5ad35",
+    "srcHashes": {
+      "desc": "f0309817a87ba12e0ac2560c86eb0324edced78cd5afb469b315be2c51d5ad35",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "add-text-to-image": {
+    "desc": "छवि पर कहीं भी टेक्स्ट रखें — स्थिति, आकार, रंग, आउटलाइन और ओपैसिटी।",
+    "srcHash": "4cec282ce48f61550b2a7bbfb4b1ab4d794a281ea527ef8d7602be1d53756d5d",
+    "srcHashes": {
+      "desc": "4cec282ce48f61550b2a7bbfb4b1ab4d794a281ea527ef8d7602be1d53756d5d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-to-images": {
+    "desc": "हर PDF पेज को प्रिंट-तैयार स्केल पर PNG (या JPEG) में रेंडर करें, डाउनलोड के लिए ज़िप किया हुआ।",
+    "srcHash": "a5e3994bc484a5fb558dbc4a6550a11e1f9f035049ef253ae577218328d2ea00",
+    "srcHashes": {
+      "desc": "a5e3994bc484a5fb558dbc4a6550a11e1f9f035049ef253ae577218328d2ea00",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-images": {
+    "desc": "PDF से मूल एम्बेडेड छवियाँ निकालें — फ़ोटो और ग्राफ़िक्स पूर्ण गुणवत्ता में।",
+    "srcHash": "29557d171b4c4dfc1e5cb91b1d6ecd6f6833721cdadedeb7da4e1db49b7d7ea6",
+    "srcHashes": {
+      "desc": "29557d171b4c4dfc1e5cb91b1d6ecd6f6833721cdadedeb7da4e1db49b7d7ea6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "svg-to-png": {
+    "desc": "SVG फ़ाइल या पेस्ट किए गए मार्कअप को किसी भी चौड़ाई पर PNG में रैस्टराइज़ करें, पारदर्शी या रंग पर।",
+    "srcHash": "bf9225e5f831fe02066494d519f63532e620d2708639c82c5c7ae4394f8df98d",
+    "srcHashes": {
+      "desc": "bf9225e5f831fe02066494d519f63532e620d2708639c82c5c7ae4394f8df98d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "color-blindness-simulator": {
+    "desc": "आठों रंग-दृष्टि सिम्युलेशन एक साथ — जाँचें कि डिज़ाइन सभी के लिए पठनीय रहें।",
+    "srcHash": "b38142cd199d7c91efad024f4144171bf5d05cd07a286ff835879c7969214440",
+    "srcHashes": {
+      "desc": "b38142cd199d7c91efad024f4144171bf5d05cd07a286ff835879c7969214440",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "mesh-gradient-generator": {
+    "desc": "क्यूरेटेड पैलेट से नरम, ब्लॉबी मेश ग्रेडिएंट — जब तक अच्छा न लगे दोबारा बनाएँ, फिर डाउनलोड करें।",
+    "srcHash": "4dd17de7473be1ec7a20af3747b1f8b3e2b435a8da7db9617fcd969cbb5342d7",
+    "srcHashes": {
+      "desc": "4dd17de7473be1ec7a20af3747b1f8b3e2b435a8da7db9617fcd969cbb5342d7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pattern-generator": {
+    "desc": "सीमलेस पैटर्न — बिंदु, ग्रिड, रेखाएँ, क्रॉस और ज़िगज़ैग — टाइल या पूरी शीट के रूप में।",
+    "srcHash": "47d92b5aed5d47b9d85211c22be1cda87627efc7aa152902f1db249840af1dd6",
+    "srcHashes": {
+      "desc": "47d92b5aed5d47b9d85211c22be1cda87627efc7aa152902f1db249840af1dd6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "noise-texture-generator": {
+    "desc": "किसी भी आकार में फ़िल्म-ग्रेन और नॉइज़ टेक्सचर — मोनो या रंग, हल्का या भारी।",
+    "srcHash": "d4c6b0b1fe4b3460eb2520bfc2ff996e17d530cec4370bd4a7a0734efa137452",
+    "srcHashes": {
+      "desc": "d4c6b0b1fe4b3460eb2520bfc2ff996e17d530cec4370bd4a7a0734efa137452",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "gif-frames": {
+    "desc": "एनिमेटेड GIF को उसके अलग-अलग फ़्रेम में बाँटें — हर एक का पूर्वावलोकन करें, सभी को ZIP के रूप में डाउनलोड करें।",
+    "srcHash": "ae49f8d47f5774362c281567c24808207223206e653e2c19bcbda7ce5f74efb9",
+    "srcHashes": {
+      "desc": "ae49f8d47f5774362c281567c24808207223206e653e2c19bcbda7ce5f74efb9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "webcam-photo": {
+    "desc": "अपने कैमरे से यहाँ फ़ोटो लें — फ़िल्टर सहित, डिवाइस से कुछ भी बाहर नहीं जाता।",
+    "srcHash": "33a50b2a9fd9fd9bca067cc841dc2c239721c22e8a1d13e160230c2099a3b9a2",
+    "srcHashes": {
+      "desc": "33a50b2a9fd9fd9bca067cc841dc2c239721c22e8a1d13e160230c2099a3b9a2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-studio": {
+    "desc": "PDF के लिए एक वर्कबेंच: पेज पुनः क्रमित करें, घुमाएँ और हटाएँ, खाली पेज जोड़ें और मेटाडेटा सेट करें।",
+    "srcHash": "8f9db9e32b7e3a0717eddb28fcc4012195aeec74a969e543d2133a0488b994b6",
+    "srcHashes": {
+      "desc": "8f9db9e32b7e3a0717eddb28fcc4012195aeec74a969e543d2133a0488b994b6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-viewer": {
+    "desc": "यहाँ PDF पढ़ें — पेज दर पेज रेंडर, ज़ूम के साथ, बिना अपलोड और बिना प्लग-इन।",
+    "srcHash": "adb0256bfe8c0954a3317f23ded078c98be0621250c69029bf58ed92b3e28d42",
+    "srcHashes": {
+      "desc": "adb0256bfe8c0954a3317f23ded078c98be0621250c69029bf58ed92b3e28d42",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-reorder": {
+    "desc": "पेजों को ऊपर-नीचे ले जाएँ जब तक क्रम सही न हो, फिर पुनर्व्यवस्थित PDF सहेजें।",
+    "srcHash": "4e8341dba97c4c9bbae38f374a4780e6515761839b2b893ccf7b4f0e8e48138c",
+    "srcHashes": {
+      "desc": "4e8341dba97c4c9bbae38f374a4780e6515761839b2b893ccf7b4f0e8e48138c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-annotate": {
+    "desc": "किसी भी पेज पर नोट, हाइलाइट, बॉक्स और रेखाएँ जोड़ें, पॉइंट में स्थित।",
+    "srcHash": "ceaaf928b3868d08ea962142a20498f063e5916588ffa5fcdac353bf4ecfa0cc",
+    "srcHashes": {
+      "desc": "ceaaf928b3868d08ea962142a20498f063e5916588ffa5fcdac353bf4ecfa0cc",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-sign": {
+    "desc": "अपना हस्ताक्षर बनाएँ या नाम टाइप करें, उसे पेज पर रखें और हस्ताक्षरित PDF डाउनलोड करें।",
+    "srcHash": "815fdef0d2f9b335ffd8fbebf57dbdf0f72e20ef6b4feebf8c45b49463f4d162",
+    "srcHashes": {
+      "desc": "815fdef0d2f9b335ffd8fbebf57dbdf0f72e20ef6b4feebf8c45b49463f4d162",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-remove-metadata": {
+    "desc": "साझा करने से पहले PDF से शीर्षक, लेखक, विषय, कीवर्ड, निर्माता और उत्पादक हटाएँ।",
+    "srcHash": "eca49cb7ce66664d8683e904f1a0a592fc6ea841c58b8ea656920fbb96fe67a8",
+    "srcHashes": {
+      "desc": "eca49cb7ce66664d8683e904f1a0a592fc6ea841c58b8ea656920fbb96fe67a8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-size-analyzer": {
+    "desc": "देखें कि कौन से पेज सबसे भारी हैं — प्रति-पेज आकार, कुल योग और बाइट कहाँ जाते हैं।",
+    "srcHash": "a1cabd2a28b5e0d636068830afdeef95f3a14832697e72ba4c8552ab913bc94b",
+    "srcHashes": {
+      "desc": "a1cabd2a28b5e0d636068830afdeef95f3a14832697e72ba4c8552ab913bc94b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-screenshot": {
+    "desc": "अपनी चुनी हुई स्केल पर एक चुना हुआ पेज स्पष्ट PNG के रूप में रेंडर करें और डाउनलोड करें।",
+    "srcHash": "291a4b208ea3439f30f655ce525dcb80a367c174f647289aa496594aefb7356b",
+    "srcHashes": {
+      "desc": "291a4b208ea3439f30f655ce525dcb80a367c174f647289aa496594aefb7356b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-delete-blank": {
+    "desc": "बिना टेक्स्ट और बिना छवियों वाले पेज खोजें और उन्हें अपने आप हटाएँ।",
+    "srcHash": "86930ebfc1b8bd057a3958e3c3e2bf77661ac6672db0030070e55d7594c07050",
+    "srcHashes": {
+      "desc": "86930ebfc1b8bd057a3958e3c3e2bf77661ac6672db0030070e55d7594c07050",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-compare": {
+    "desc": "दो PDF की पेज दर पेज तुलना करें — टेक्स्ट अंतर हाइलाइट, पेज दर पेज निर्णय।",
+    "srcHash": "a9d97a84307f92f2c6a32cd1e247f02aaa7d74bb673e3c3883660d26340ea1e4",
+    "srcHashes": {
+      "desc": "a9d97a84307f92f2c6a32cd1e247f02aaa7d74bb673e3c3883660d26340ea1e4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-redact": {
+    "desc": "PDF की टेक्स्ट परत में किसी शब्द या वाक्यांश की हर उपस्थिति को काला करें।",
+    "srcHash": "15c0cf8728fa8b96b6ea0f2948c2a9ed63e199f892751719412b3ce51ef5a7f5",
+    "srcHashes": {
+      "desc": "15c0cf8728fa8b96b6ea0f2948c2a9ed63e199f892751719412b3ce51ef5a7f5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-flatten": {
+    "desc": "फ़ॉर्म फ़ील्ड को पेज में फ़्लैट करें ताकि भरे हुए मान संपादित न हो सकें या खो न जाएँ।",
+    "srcHash": "bc60cfe3b3709cd17cb85405593b7c7a18b505c10978750eedf1e859c8a5d4e5",
+    "srcHashes": {
+      "desc": "bc60cfe3b3709cd17cb85405593b7c7a18b505c10978750eedf1e859c8a5d4e5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-structure": {
+    "desc": "PDF की संरचना: हर पेज का आकार और रोटेशन, फ़ॉर्म फ़ील्ड और दस्तावेज़ डेटा।",
+    "srcHash": "49d7743b02891e55a7344e74f01fb4b2f6786a9ebbb0d5333b3b4b717ba8356b",
+    "srcHashes": {
+      "desc": "49d7743b02891e55a7344e74f01fb4b2f6786a9ebbb0d5333b3b4b717ba8356b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-page-counter": {
+    "desc": "एक PDF या पूरे बैच में पेज गिनें, चल रहे कुल योग के साथ।",
+    "srcHash": "90e8cc62f8e6be4974e0afedc893d9bb91fc89e60a476bfd0d84d5ecae5214fe",
+    "srcHashes": {
+      "desc": "90e8cc62f8e6be4974e0afedc893d9bb91fc89e60a476bfd0d84d5ecae5214fe",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-fonts": {
+    "desc": "PDF वास्तव में किन फ़ॉन्ट का उपयोग करता है, पेज दर पेज सूचीबद्ध करें।",
+    "srcHash": "f0f266d23da908932e7d8019df072e745c0f1f78b5adb7aadaa814109f517213",
+    "srcHashes": {
+      "desc": "f0f266d23da908932e7d8019df072e745c0f1f78b5adb7aadaa814109f517213",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-attachments": {
+    "desc": "PDF के अंदर एम्बेडेड फ़ाइलों की सूची बनाएँ और उनमें से कोई भी डाउनलोड करें।",
+    "srcHash": "d3ac700dc2d7a4d25c68e87976009459f96911b77187579fc1de9b037edbe6ce",
+    "srcHashes": {
+      "desc": "d3ac700dc2d7a4d25c68e87976009459f96911b77187579fc1de9b037edbe6ce",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-color-space": {
+    "desc": "PDF किन रंग स्थानों का उपयोग करता है — RGB, CMYK या Gray — उसके पेजों और छवियों से।",
+    "srcHash": "febea1314bdcf288c5b23288e48ef9c5e914fbaa051179efa5cced87cdf34cad",
+    "srcHashes": {
+      "desc": "febea1314bdcf288c5b23288e48ef9c5e914fbaa051179efa5cced87cdf34cad",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "docx-to-pdf": {
+    "desc": "Word .docx को साफ़ PDF में बदलें — हेडिंग, बोल्ड, इटैलिक और सूचियाँ साथ ले जाएँ।",
+    "srcHash": "3fe2e9533b0daa0e639056283f108e2e10b2f3578eaf072a716f0d20c29b1301",
+    "srcHashes": {
+      "desc": "3fe2e9533b0daa0e639056283f108e2e10b2f3578eaf072a716f0d20c29b1301",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pptx-to-pdf": {
+    "desc": "PowerPoint स्लाइड को PDF में बदलें — प्रति स्लाइड एक पेज, टेक्स्ट व्यवस्थित।",
+    "srcHash": "23f7f0830560a6ef566944fd4e65eb479b1600f6649fc75a32e31330498a5539",
+    "srcHashes": {
+      "desc": "23f7f0830560a6ef566944fd4e65eb479b1600f6649fc75a32e31330498a5539",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-word-counter": {
+    "desc": "PDF में शब्द और वर्ण गिनें, कुल और पेज दर पेज, पढ़ने के समय के साथ।",
+    "srcHash": "e132c1d0c005fd7443aee568dbb155f68c342774abe4ccbc89ff34ab3fca31b0",
+    "srcHashes": {
+      "desc": "e132c1d0c005fd7443aee568dbb155f68c342774abe4ccbc89ff34ab3fca31b0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-presentation": {
+    "desc": "PDF को एक समय में एक पेज प्रस्तुत करें, एरो-की नेविगेशन और साफ़ डार्क स्टेज के साथ।",
+    "srcHash": "62e61e844244d2c6e90f495a6154946f6a9f7b7eef49636b760deea6ff8666a1",
+    "srcHashes": {
+      "desc": "62e61e844244d2c6e90f495a6154946f6a9f7b7eef49636b760deea6ff8666a1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-unlock": {
+    "desc": "अनुमति-प्रतिबंधित PDF को उसके प्रतिबंधों के बिना फिर से सहेजें, ताकि वह स्वतंत्र रूप से खुले और प्रिंट हो।",
+    "srcHash": "3657f0a5c8d132ae3a2a80d95c8c2dfa0e8ebc845f4b57929dd231843e9edb2e",
+    "srcHashes": {
+      "desc": "3657f0a5c8d132ae3a2a80d95c8c2dfa0e8ebc845f4b57929dd231843e9edb2e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-n-up": {
+    "desc": "एक शीट पर कई पेज प्रिंट करें — 2, 4, 9 या 16 प्रति पेज, फ़िट करने के लिए स्केल किए हुए।",
+    "srcHash": "af5a373240ea6690864694c695585415fc72457aa8672111fb8ea6afdd9fa0b4",
+    "srcHashes": {
+      "desc": "af5a373240ea6690864694c695585415fc72457aa8672111fb8ea6afdd9fa0b4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-booklet": {
+    "desc": "दो तरफ़ा प्रिंटिंग और मोड़ने के लिए पेजों को बुकलेट क्रम में लगाएँ।",
+    "srcHash": "93ddbb53523926489b44f3b4dbc1b6dcc2199f8230255dbf467cea9aa7a32663",
+    "srcHashes": {
+      "desc": "93ddbb53523926489b44f3b4dbc1b6dcc2199f8230255dbf467cea9aa7a32663",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-interleave": {
+    "desc": "दो PDF को पेज दर पेज आपस में बुनें — आगे/पीछे स्कैन बैच का क्लासिक समाधान।",
+    "srcHash": "6d77a34442c96d908109a73336bfef95ed978edba695233e084601d5e8ccc02e",
+    "srcHashes": {
+      "desc": "6d77a34442c96d908109a73336bfef95ed978edba695233e084601d5e8ccc02e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "batch-rename": {
+    "desc": "एक साथ कई फ़ाइलों का नाम बदलें — खोजें व बदलें, प्रीफ़िक्स, क्रमांकन — पूर्वावलोकन के बाद ज़िप करें।",
+    "srcHash": "de3cf95feb7a76c3fefb4fcc660f77ba82dc71da9e868e04b57811c69ae8e408",
+    "srcHashes": {
+      "desc": "de3cf95feb7a76c3fefb4fcc660f77ba82dc71da9e868e04b57811c69ae8e408",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "decrypt-file": {
+    "desc": "Toolnest .enc फ़ाइल को उसके पासवर्ड से खोलें और मूल फ़ाइल वापस पाएँ।",
+    "srcHash": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
+    "srcHashes": {
+      "desc": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "duplicate-files": {
+    "desc": "फ़ाइलों के एक बैच को हैश करें और सटीक डुप्लिकेट को समूहित करें, बर्बाद जगह का कुल योग सहित।",
+    "srcHash": "1b7ab18e4f21cd834ee95d46de185ceda4735fb15b4be1175c4ecde21923c42e",
+    "srcHashes": {
+      "desc": "1b7ab18e4f21cd834ee95d46de185ceda4735fb15b4be1175c4ecde21923c42e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "encrypt-file": {
+    "desc": "किसी भी फ़ाइल को पासवर्ड (AES-256-GCM) से एन्क्रिप्ट करके .enc फ़ाइल बनाएँ — इसे यहाँ कभी भी डिक्रिप्ट करें।",
+    "srcHash": "5a2eb99f8ee47b4e9895293274e505026abf37e8da1a67aca12ebe542f62703c",
+    "srcHashes": {
+      "desc": "5a2eb99f8ee47b4e9895293274e505026abf37e8da1a67aca12ebe542f62703c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "file-compare": {
+    "desc": "क्या ये दो फ़ाइलें एक जैसी हैं? हैश, आकार और पहला अलग बाइट — साथ ही टेक्स्ट अंतर।",
+    "srcHash": "ecf32a0872b5bbf4cf6b88fa3923a1ede51af4e5b70bfdf830a092aae0ecea3d",
+    "srcHashes": {
+      "desc": "ecf32a0872b5bbf4cf6b88fa3923a1ede51af4e5b70bfdf830a092aae0ecea3d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "file-inspector": {
+    "desc": "किसी भी फ़ाइल की गहरी जाँच: बाइट से असली प्रकार, हैश, तारीख़ें और हेक्स पूर्वावलोकन।",
+    "srcHash": "d758f4be721d5656223b06770ede829ccd3a7cf3ccbc1f64501ccef353359a38",
+    "srcHashes": {
+      "desc": "d758f4be721d5656223b06770ede829ccd3a7cf3ccbc1f64501ccef353359a38",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "file-size-analyzer": {
+    "desc": "फ़ाइलों के एक बैच का विश्लेषण करें: कुल योग, सबसे बड़ी फ़ाइलें और प्रकार अनुसार विभाजन।",
+    "srcHash": "d9e0ce08b5bce13a6c3b3b0612c5cd8ea047dfe9b42af74b9ec1bbcd4bf74e4e",
+    "srcHashes": {
+      "desc": "d9e0ce08b5bce13a6c3b3b0612c5cd8ea047dfe9b42af74b9ec1bbcd4bf74e4e",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "zip-tool": {
+    "desc": "एक जगह ZIP बनाएँ, खोलें और संपादित करें: फ़ाइलें जोड़ें, प्रविष्टियाँ हटाएँ, फिर से डाउनलोड करें।",
+    "srcHash": "cebebd9393b6f7dc18b451f4528768a5ff68bcf83dd14364c6a4ecfc0e495924",
+    "srcHashes": {
+      "desc": "cebebd9393b6f7dc18b451f4528768a5ff68bcf83dd14364c6a4ecfc0e495924",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "palette-generator": {
+    "desc": "किसी भी आधार रंग से सामंजस्यपूर्ण रंग पैलेट बनाएँ — एनालॉगस, कॉम्प्लिमेंटरी, ट्रायडिक और बहुत कुछ।",
+    "srcHash": "b1de28c713772972943a9f92f69d0fd249763e34a67d9b8f1dffcef264f7da03",
+    "srcHashes": {
+      "desc": "b1de28c713772972943a9f92f69d0fd249763e34a67d9b8f1dffcef264f7da03",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "gradient-generator": {
+    "desc": "स्टॉप, कोण और कॉपी करने योग्य तैयार कोड के साथ लीनियर और रेडियल CSS ग्रेडिएंट डिज़ाइन करें।",
+    "srcHash": "9bede1f2e448e98b5b51b69c33d2863d5f4492d5ac70855ad755f62f650c6447",
+    "srcHashes": {
+      "desc": "9bede1f2e448e98b5b51b69c33d2863d5f4492d5ac70855ad755f62f650c6447",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "css-shadow": {
+    "desc": "ऑफ़सेट, ब्लर, स्प्रेड और रंग के साथ बॉक्स-शैडो तैयार करें — रीयल-टाइम पूर्वावलोकन और CSS।",
+    "srcHash": "2e6c33ac361d0c85dadca202c7fc710af25f9f705d71891802cb57f93dbc8fb8",
+    "srcHashes": {
+      "desc": "2e6c33ac361d0c85dadca202c7fc710af25f9f705d71891802cb57f93dbc8fb8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "border-radius": {
+    "desc": "हर कोना अलग से सेट करें, आकृतियों का पूर्वावलोकन करें और border-radius CSS कॉपी करें।",
+    "srcHash": "2ecb7639cd4b36c4c6da8d042c1b05b0034e0c9968df5d0ce0a934e83817aed2",
+    "srcHashes": {
+      "desc": "2ecb7639cd4b36c4c6da8d042c1b05b0034e0c9968df5d0ce0a934e83817aed2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "type-scale": {
+    "desc": "किसी भी आधार आकार और अनुपात से मॉड्यूलर टाइप स्केल — इंटरैक्टिव स्पेसिमन और CSS सहित।",
+    "srcHash": "a9b1477b15ac67a4398dcb590f7a9c3d8484a2acc563c6d471d1ef083d754c3c",
+    "srcHashes": {
+      "desc": "a9b1477b15ac67a4398dcb590f7a9c3d8484a2acc563c6d471d1ef083d754c3c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "font-pairing": {
+    "desc": "क्यूरेटेड हेडिंग + बॉडी जोड़ियाँ, इंटरैक्टिव स्पेसिमन के साथ जिसे आप अपने शब्दों से आज़मा सकते हैं।",
+    "srcHash": "459b7d374bbbf0ab3ab6998f91876b83b9f6155f7bd7d0c2412ee17ab8b5ed0b",
+    "srcHashes": {
+      "desc": "459b7d374bbbf0ab3ab6998f91876b83b9f6155f7bd7d0c2412ee17ab8b5ed0b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "font-inspector": {
+    "desc": "किसी भी फ़ॉन्ट स्टैक का रीयल-टाइम निरीक्षण करें: आकार, वज़न, लाइन-हाइट और उसे बनाने वाला CSS।",
+    "srcHash": "6a14aa915babb63f55f98c5f48e65e24af9c393f485b360b6c3721f40c26fad7",
+    "srcHashes": {
+      "desc": "6a14aa915babb63f55f98c5f48e65e24af9c393f485b360b6c3721f40c26fad7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "svg-tools": {
+    "desc": "एक जगह SVG संपादित करें: रंग बदलें, आकार बदलें, हल्के / गहरे पृष्ठभूमि पर पूर्वावलोकन करें और SVG या PNG डाउनलोड करें।",
+    "srcHash": "fce6ec311d6be1e4bfd2cf62497f45d2c5444fe7cd1e243e2945a3a80b3bf34c",
+    "srcHashes": {
+      "desc": "fce6ec311d6be1e4bfd2cf62497f45d2c5444fe7cd1e243e2945a3a80b3bf34c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "svg-optimizer": {
+    "desc": "SVG छोटा करें — कमेंट, मेटाडेटा और व्हाइटस्पेस हटाएँ — और बचाए गए बाइट देखें।",
+    "srcHash": "993a3e68f8c00aee39b7a0015519aa36c00a407140e02f5cd1810639950596d9",
+    "srcHashes": {
+      "desc": "993a3e68f8c00aee39b7a0015519aa36c00a407140e02f5cd1810639950596d9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "spacing-calculator": {
+    "desc": "टोकन और CSS वेरिएबल के साथ सुसंगत स्पेसिंग स्केल (4pt / 8pt सिस्टम) बनाएँ।",
+    "srcHash": "aab5e5dc62e353148bb0335a4ea524d8a02504f1ac06668ce7dc2ec4d77668c1",
+    "srcHashes": {
+      "desc": "aab5e5dc62e353148bb0335a4ea524d8a02504f1ac06668ce7dc2ec4d77668c1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "text-shadow-generator": {
+    "desc": "गहराई, आउटलाइन और रेट्रो प्रभावों के लिए टेक्स्ट-शैडो की परतें बनाएँ — रीयल-टाइम पूर्वावलोकन और CSS।",
+    "srcHash": "09cc4cf0a1f43cdcd1eaaca25657b88bd609905521e75059e07da264eccbe62d",
+    "srcHashes": {
+      "desc": "09cc4cf0a1f43cdcd1eaaca25657b88bd609905521e75059e07da264eccbe62d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "glassmorphism-generator": {
+    "desc": "फ़्रॉस्टेड-ग्लास कार्ड: ब्लर, पारदर्शिता, बॉर्डर और शैडो — ग्रेडिएंट पर पूर्वावलोकन करें, CSS कॉपी करें।",
+    "srcHash": "2b3b1afc9c272fb324e58431c2783281fe8c208c71664c92b945f2dfb180899b",
+    "srcHashes": {
+      "desc": "2b3b1afc9c272fb324e58431c2783281fe8c208c71664c92b945f2dfb180899b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "neumorphism-generator": {
+    "desc": "सतह रंग से सॉफ्ट-UI न्यूमॉर्फिक शैडो — दूरी, ब्लर और तीव्रता, CSS सहित।",
+    "srcHash": "53d2d182b12045dc94e57889b5aa8db832c8b3cd46dd7d3859c0429ea98dc60b",
+    "srcHashes": {
+      "desc": "53d2d182b12045dc94e57889b5aa8db832c8b3cd46dd7d3859c0429ea98dc60b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "neo-brutalism-generator": {
+    "desc": "बोल्ड बॉर्डर, कड़ी शैडो और तेज़ रंग — ब्रूटलिस्ट कार्ड या बटन डिज़ाइन करें और CSS कॉपी करें।",
+    "srcHash": "9e26a9b6933cf6aa538b36ad9660964ad7e7643be29f1714a5f65038b56b26ab",
+    "srcHashes": {
+      "desc": "9e26a9b6933cf6aa538b36ad9660964ad7e7643be29f1714a5f65038b56b26ab",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "css-button-generator": {
+    "desc": "बटन डिज़ाइन करें — पैडिंग, रेडियस, रंग, शैडो और हॉवर स्थिति — और प्रोडक्शन CSS कॉपी करें।",
+    "srcHash": "d87a65e71b0a5985bd7928d3337bed0ba8597377b421a997332785b0be6d2e9c",
+    "srcHashes": {
+      "desc": "d87a65e71b0a5985bd7928d3337bed0ba8597377b421a997332785b0be6d2e9c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "css-blob-generator": {
+    "desc": "border-radius मानों से ऑर्गेनिक ब्लॉब आकृतियाँ — रैंडमाइज़ करें, पूर्वावलोकन करें और CSS कॉपी करें।",
+    "srcHash": "52419a74e40f697551b4aaa896c29e972070b9b34fdda323d8de4a7d55afcf1d",
+    "srcHashes": {
+      "desc": "52419a74e40f697551b4aaa896c29e972070b9b34fdda323d8de4a7d55afcf1d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "responsive-font-calculator": {
+    "desc": "clamp() से फ़्लूइड फ़ॉन्ट आकार: विभिन्न व्यूपोर्ट चौड़ाइयों पर न्यूनतम / अधिकतम आकार, सूत्र सहित।",
+    "srcHash": "917c0051fdbcadc2a2fed56411abe93deea59e3e6b407faf3fa5fd8e8488f0ae",
+    "srcHashes": {
+      "desc": "917c0051fdbcadc2a2fed56411abe93deea59e3e6b407faf3fa5fd8e8488f0ae",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "invoice-generator": {
+    "desc": "लाइन आइटम, टैक्स और रीयल-टाइम कुल योग वाला प्रिंट करने योग्य इनवॉइस — स्टैंडअलोन HTML दस्तावेज़ के रूप में डाउनलोड करें।",
+    "srcHash": "bb1de92566ca7b03ebc5733fbc0e11aa09e5b975af0e63792fd732a7538ac288",
+    "srcHashes": {
+      "desc": "bb1de92566ca7b03ebc5733fbc0e11aa09e5b975af0e63792fd732a7538ac288",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "resume-builder": {
+    "desc": "साफ़-सुथरा, ATS-अनुकूल रिज़्यूमे बनाएँ और उसे टेक्स्ट-चयन योग्य PDF के रूप में डाउनलोड करें।",
+    "srcHash": "20832e3bd512138988c5484909463100ce49c609bc6292eff27e09671ac27d50",
+    "srcHashes": {
+      "desc": "20832e3bd512138988c5484909463100ce49c609bc6292eff27e09671ac27d50",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "receipt-generator": {
+    "desc": "आइटम, टैक्स और छुट्टे के साथ साफ़ दुकान-शैली की रसीद — स्टैंडअलोन HTML दस्तावेज़ के रूप में डाउनलोड करें।",
+    "srcHash": "8277b691952e04c23a61f0da7962bac2ce03236b2f1d6d91e4e6961918173ca3",
+    "srcHashes": {
+      "desc": "8277b691952e04c23a61f0da7962bac2ce03236b2f1d6d91e4e6961918173ca3",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "quote-generator": {
+    "desc": "आइटम, वैधता तिथि और शर्तों वाला पेशेवर कोटेशन — कुल योग रीयल-टाइम में गणना होते हैं — स्टैंडअलोन HTML दस्तावेज़ के रूप में डाउनलोड करें।",
+    "srcHash": "56160269fb5489c73fda3c9f8922643bb6734ddba2fabc2055560d2aa1b30547",
+    "srcHashes": {
+      "desc": "56160269fb5489c73fda3c9f8922643bb6734ddba2fabc2055560d2aa1b30547",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "expense-report": {
+    "desc": "तारीख़ वाले लाइन आइटम से खर्च रिपोर्ट, श्रेणी अनुसार समूहीकृत कुल योग सहित — स्टैंडअलोन HTML दस्तावेज़ के रूप में डाउनलोड करें।",
+    "srcHash": "5f56c18a15722a1f0498379600b6cd2b8815e2c423f10321c68c30a76cf6a5dd",
+    "srcHashes": {
+      "desc": "5f56c18a15722a1f0498379600b6cd2b8815e2c423f10321c68c30a76cf6a5dd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "packing-slip": {
+    "desc": "पार्सल के लिए पैकिंग स्लिप: प्रेषक, प्राप्तकर्ता, ऑर्डर संख्या और आइटम की मात्रा — स्टैंडअलोन HTML दस्तावेज़ के रूप में डाउनलोड करें।",
+    "srcHash": "a598c3ef1b23ffe48025127d81101755a150a5d212863323f6d19eae87c7be45",
+    "srcHashes": {
+      "desc": "a598c3ef1b23ffe48025127d81101755a150a5d212863323f6d19eae87c7be45",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "profit-margin": {
+    "desc": "लागत और मूल्य से मार्जिन, मार्कअप और लाभ — दोनों दिशाओं में, रीयल-टाइम में।",
+    "srcHash": "494393fa5267123e0f63f05fd9a626681b08eb6396bce88ac5ab4cb94209ea38",
+    "srcHashes": {
+      "desc": "494393fa5267123e0f63f05fd9a626681b08eb6396bce88ac5ab4cb94209ea38",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "break-even-calculator": {
+    "desc": "स्थिर और परिवर्तनीय लागतों को पूरा करने के लिए आवश्यक इकाइयाँ और राजस्व — योगदान मार्जिन सहित।",
+    "srcHash": "aa66bc13b156cc31609d0d7a3b28683dd6ba4f1bc585004d071b2fe70adb28e6",
+    "srcHashes": {
+      "desc": "aa66bc13b156cc31609d0d7a3b28683dd6ba4f1bc585004d071b2fe70adb28e6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "revenue-calculator": {
+    "desc": "मूल्य × इकाइयों से राजस्व, दैनिक / मासिक / वार्षिक अनुमानों और वृद्धि के साथ।",
+    "srcHash": "52926be9329d96c67001508e3d26d3e2c9dcc0da30cc12b62abc00a4327f422a",
+    "srcHashes": {
+      "desc": "52926be9329d96c67001508e3d26d3e2c9dcc0da30cc12b62abc00a4327f422a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "commission-calculator": {
+    "desc": "बिक्री राशि से फ़्लैट, टियर्ड और स्प्लिट कमीशन — हर टियर देखें।",
+    "srcHash": "d1ff62615a4e5468a546ad581aebf7e059323a8616fe8cba79e2de0451ebcc2f",
+    "srcHashes": {
+      "desc": "d1ff62615a4e5468a546ad581aebf7e059323a8616fe8cba79e2de0451ebcc2f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "invoice-hours": {
+    "desc": "समयबद्ध सत्रों को किसी भी प्रति-घंटा दर पर बिल योग्य घंटों और इनवॉइस कुल में बदलें।",
+    "srcHash": "532ce2632e7ee0988d751d5044d80b2fcd90698dd38001ec783adba9d0cc4cf9",
+    "srcHashes": {
+      "desc": "532ce2632e7ee0988d751d5044d80b2fcd90698dd38001ec783adba9d0cc4cf9",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "purchase-order": {
+    "desc": "आपूर्तिकर्ता, डिलीवरी विवरण, आइटम और कुल योग वाला परचेज़ ऑर्डर — स्टैंडअलोन HTML दस्तावेज़ के रूप में डाउनलोड करें।",
+    "srcHash": "eae3eec6993ceafcdb08d6c6781d08330d3d3426dd746156d841d75d40040a0b",
+    "srcHashes": {
+      "desc": "eae3eec6993ceafcdb08d6c6781d08330d3d3426dd746156d841d75d40040a0b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "proforma-invoice": {
+    "desc": "कोटेशन और कस्टम के लिए प्रोफ़ॉर्मा इनवॉइस — स्पष्ट रूप से चिह्नित कि यह टैक्स इनवॉइस नहीं है — स्टैंडअलोन HTML दस्तावेज़ के रूप में डाउनलोड करें।",
+    "srcHash": "f9369413388c47e6a17bbbe873c490111aeb6b3cfcb758477f34832c368d7d6f",
+    "srcHashes": {
+      "desc": "f9369413388c47e6a17bbbe873c490111aeb6b3cfcb758477f34832c368d7d6f",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "credit-note": {
+    "desc": "मूल इनवॉइस के विरुद्ध क्रेडिट नोट, कारण और क्रेडिट किए गए कुल योग सहित — स्टैंडअलोन HTML दस्तावेज़ के रूप में डाउनलोड करें।",
+    "srcHash": "186eb5e6a68a30a70e83ae5ee01427a23f3dd7361b74123c761147d0949bf6f1",
+    "srcHashes": {
+      "desc": "186eb5e6a68a30a70e83ae5ee01427a23f3dd7361b74123c761147d0949bf6f1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "social-image-maker": {
+    "desc": "किसी भी प्लेटफ़ॉर्म आकार में सोशल ग्राफ़िक डिज़ाइन करें — कैनवास पर पृष्ठभूमि छवि, हेडलाइन और रंग।",
+    "srcHash": "f6276625345ccafa0eef7f4ca35ae1967c9876430ba608d064eff8f783fe812c",
+    "srcHashes": {
+      "desc": "f6276625345ccafa0eef7f4ca35ae1967c9876430ba608d064eff8f783fe812c",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "profile-picture-maker": {
+    "desc": "प्रोफ़ाइल फ़ोटो को गोलाकार क्रॉप करें, रिंग और पृष्ठभूमि जोड़ें, वर्ग PNG एक्सपोर्ट करें।",
+    "srcHash": "12bf4c5cd252a9db98c50f9be5eace202a04c46dd443c60510bef928abbc36ef",
+    "srcHashes": {
+      "desc": "12bf4c5cd252a9db98c50f9be5eace202a04c46dd443c60510bef928abbc36ef",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "social-character-counter": {
+    "desc": "X, Instagram, LinkedIn, TikTok और YouTube की सीमाओं के विरुद्ध रीयल-टाइम वर्ण गिनती।",
+    "srcHash": "cdb7fc44669358948540c15dd07a776938b41c9962d41fd19b4923c7c44f5ac8",
+    "srcHashes": {
+      "desc": "cdb7fc44669358948540c15dd07a776938b41c9962d41fd19b4923c7c44f5ac8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "caption-formatter": {
+    "desc": "कैप्शन फ़ॉर्मेट करें: लाइन ब्रेक सुरक्षित, स्पेसिंग सुधारी हुई और कॉपी करने योग्य परिणाम।",
+    "srcHash": "abd68ee2795be1748702ba9d4480a08afc22eb9deb580e30647bd1c1c26b6870",
+    "srcHashes": {
+      "desc": "abd68ee2795be1748702ba9d4480a08afc22eb9deb580e30647bd1c1c26b6870",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "hashtag-formatter": {
+    "desc": "हैशटैग साफ़ करें, डुप्लिकेट हटाएँ, सॉर्ट करें और गिनें — सुलभता के लिए CamelCase विकल्प।",
+    "srcHash": "d14d816f32030396db91c80bbb32bb4a10cf579c4f9757c2f4fccfc4a350d69d",
+    "srcHashes": {
+      "desc": "d14d816f32030396db91c80bbb32bb4a10cf579c4f9757c2f4fccfc4a350d69d",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "thread-splitter": {
+    "desc": "लंबे टेक्स्ट को वर्ण सीमा में फिट होने वाले क्रमांकित पोस्ट में बाँटें, वाक्यों पर तोड़ते हुए।",
+    "srcHash": "6ded482d0aa1ac2288a2d92eb3447d69ddb30b91440336c87f0794322b79eeb1",
+    "srcHashes": {
+      "desc": "6ded482d0aa1ac2288a2d92eb3447d69ddb30b91440336c87f0794322b79eeb1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "passphrase-generator": {
+    "desc": "असली शब्द सूची से याद रखने योग्य पासफ़्रेज़, हर सेटिंग की एंट्रॉपी सहित।",
+    "srcHash": "b68ecd393acf6f3b478e5dfc36dd4817591d2d5a5402adba90ee13f730fdae36",
+    "srcHashes": {
+      "desc": "b68ecd393acf6f3b478e5dfc36dd4817591d2d5a5402adba90ee13f730fdae36",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pin-generator": {
+    "desc": "4 से 12 अंकों के रैंडम PIN, 1234 और 1111 जैसे स्पष्ट पैटर्न अस्वीकृत।",
+    "srcHash": "5a910914da84b25305f12c16ede8027960b1d6369ca190277133227b6db348cb",
+    "srcHashes": {
+      "desc": "5a910914da84b25305f12c16ede8027960b1d6369ca190277133227b6db348cb",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "jwt-inspect": {
+    "desc": "JWT डिकोड करें, उसके क्लेम और समाप्ति का ऑडिट करें, और HS256 / HS384 / HS512 हस्ताक्षर सत्यापित करें।",
+    "srcHash": "5ee1b59e7f678d9d12c0ec697fda7565971d0db3b57d7aaedb3f505a2df8f680",
+    "srcHashes": {
+      "desc": "5ee1b59e7f678d9d12c0ec697fda7565971d0db3b57d7aaedb3f505a2df8f680",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "audio-inspector": {
+    "desc": "किसी भी ऑडियो फ़ाइल के लिए अवधि, सैंपल दर, चैनल, पीक, RMS, क्लिपिंग और DC ऑफ़सेट।",
+    "srcHash": "e78215c008e2c77097da91fd69da3ccafedb494b422e563ea55b6fb2ae400af6",
+    "srcHashes": {
+      "desc": "e78215c008e2c77097da91fd69da3ccafedb494b422e563ea55b6fb2ae400af6",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "audio-waveform": {
+    "desc": "अपने ऑडियो को अपने रंगों में वेवफ़ॉर्म छवि के रूप में रेंडर करें और PNG डाउनलोड करें।",
+    "srcHash": "aeebb0666d68b1d648e360cfa49f1079d0e4c3722690b8b06a636e70135f552b",
+    "srcHashes": {
+      "desc": "aeebb0666d68b1d648e360cfa49f1079d0e4c3722690b8b06a636e70135f552b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "audio-spectrogram": {
+    "desc": "असली FFT से गणना किया गया आवृत्ति-समय स्पेक्ट्रोग्राम — PNG के रूप में डाउनलोड करें।",
+    "srcHash": "3f3d9907ecb3854b4cdfe13c7b3d472da39d26cbaf2be12422a5b25b13acb3a0",
+    "srcHashes": {
+      "desc": "3f3d9907ecb3854b4cdfe13c7b3d472da39d26cbaf2be12422a5b25b13acb3a0",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "audio-trimmer": {
+    "desc": "दो टाइमस्टैंप के बीच ऑडियो ट्रिम करें, वैकल्पिक फ़ेड के साथ, WAV के रूप में एक्सपोर्ट करें।",
+    "srcHash": "86686f719ed4425b189168b4307bea5dee5ad7d3fc9ab5c262a598d0559c85db",
+    "srcHashes": {
+      "desc": "86686f719ed4425b189168b4307bea5dee5ad7d3fc9ab5c262a598d0559c85db",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "audio-volume": {
+    "desc": "प्रतिशत या dB से वॉल्यूम बढ़ाएँ या घटाएँ, वैकल्पिक एंटी-क्लिप लिमिटर के साथ।",
+    "srcHash": "5e3a1ba134fdc55a5bdeb8273cb967677e7b4beea026c5c7d9f4f388b14c8856",
+    "srcHashes": {
+      "desc": "5e3a1ba134fdc55a5bdeb8273cb967677e7b4beea026c5c7d9f4f388b14c8856",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "audio-fade": {
+    "desc": "किसी भी ऑडियो फ़ाइल की शुरुआत और अंत में लीनियर, स्मूद या इक्वल-पावर फ़ेड जोड़ें।",
+    "srcHash": "ca62e99b26545bcefb881833916215b80182870843383f80cf65a2c60ef962f4",
+    "srcHashes": {
+      "desc": "ca62e99b26545bcefb881833916215b80182870843383f80cf65a2c60ef962f4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "audio-speed": {
+    "desc": "ऑडियो को तेज़ या धीमा रीसैंपल करें — टेप-शैली, इसलिए गति के साथ पिच भी बदलती है।",
+    "srcHash": "100835179ae30a9e4c90502a3fbe9ea308cea6f2c4f215241ed1ecd3c9989a91",
+    "srcHashes": {
+      "desc": "100835179ae30a9e4c90502a3fbe9ea308cea6f2c4f215241ed1ecd3c9989a91",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "audio-tempo": {
+    "desc": "टेम्पो 50% से 200% तक बदलें, जबकि पिच बिल्कुल वहीं रहती है जहाँ थी।",
+    "srcHash": "c5b12c1e93329ea95d8d52f657fb0d4ece1e8b88bb0e73fed6538fecf74ff072",
+    "srcHashes": {
+      "desc": "c5b12c1e93329ea95d8d52f657fb0d4ece1e8b88bb0e73fed6538fecf74ff072",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "audio-pitch": {
+    "desc": "अवधि वही रखते हुए पिच को दोनों दिशाओं में एक ऑक्टेव तक शिफ़्ट करें।",
+    "srcHash": "8c85a442654471a8a80e846e0a6391bd090ea300e7f688ce029bac28002c5e15",
+    "srcHashes": {
+      "desc": "8c85a442654471a8a80e846e0a6391bd090ea300e7f688ce029bac28002c5e15",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "reverse-audio": {
+    "desc": "कोई भी ऑडियो उल्टा चलाएँ — हर सैंपल शुरू से अंत तक पलटा हुआ, WAV के रूप में एक्सपोर्ट।",
+    "srcHash": "b63704cfc8fe0972324ed8299006ba942fe2aa3cad5263b8574857da926185d2",
+    "srcHashes": {
+      "desc": "b63704cfc8fe0972324ed8299006ba942fe2aa3cad5263b8574857da926185d2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "normalize-audio": {
+    "desc": "लक्ष्य स्तर तक पीक या RMS नॉर्मलाइज़ेशन, ताकि शांत रिकॉर्डिंग तेज़ वालों से मेल खाए।",
+    "srcHash": "4a19f13ff044e62f3d857f120e6cc073236598f723bff8054362409239a988b7",
+    "srcHashes": {
+      "desc": "4a19f13ff044e62f3d857f120e6cc073236598f723bff8054362409239a988b7",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "remove-silence": {
+    "desc": "भाषण से मौन अंतराल अपने आप खोजें और हटाएँ, थ्रेशोल्ड और पैडिंग के साथ।",
+    "srcHash": "f4740b0a2af72fe14b1ee7470d790899302bcb35ba8cc655ae58ce0f54e41583",
+    "srcHashes": {
+      "desc": "f4740b0a2af72fe14b1ee7470d790899302bcb35ba8cc655ae58ce0f54e41583",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "stereo-to-mono": {
+    "desc": "स्टीरियो को मोनो में डाउनमिक्स करें, एक चैनल रखें, या बायाँ और दायाँ बदलें।",
+    "srcHash": "e18659444a961c675f587347ad1c267383685b6efada181a667fbb99298edc93",
+    "srcHashes": {
+      "desc": "e18659444a961c675f587347ad1c267383685b6efada181a667fbb99298edc93",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "audio-converter": {
+    "desc": "MP3, OGG, M4A, FLAC और अधिक डिकोड करें, फिर अपनी दर पर साफ़ 16-बिट WAV एक्सपोर्ट करें।",
+    "srcHash": "b76b172218bc7458a6bcb3c952a730cf3e7740804baaeafe78bd0ed02c204cc2",
+    "srcHashes": {
+      "desc": "b76b172218bc7458a6bcb3c952a730cf3e7740804baaeafe78bd0ed02c204cc2",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "audio-joiner": {
+    "desc": "कई ऑडियो फ़ाइलों को वैकल्पिक अंतराल के साथ अंत से अंत तक जोड़ें, एक WAV के रूप में एक्सपोर्ट करें।",
+    "srcHash": "8753454ea09042bda92bb6eb93003951488d70273415770e96ab90dc55a35662",
+    "srcHashes": {
+      "desc": "8753454ea09042bda92bb6eb93003951488d70273415770e96ab90dc55a35662",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "extract-audio": {
+    "desc": "MP4 या WebM वीडियो से ऑडियो ट्रैक निकालें और WAV के रूप में सहेजें।",
+    "srcHash": "27bb02e7b10269a86e60c9f13f34880f3a22bd452dc34180b5b412339eb84cd8",
+    "srcHashes": {
+      "desc": "27bb02e7b10269a86e60c9f13f34880f3a22bd452dc34180b5b412339eb84cd8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "frequency-sweep": {
+    "desc": "स्पीकर, हेडफ़ोन और सुनने की जाँच के लिए 20 Hz–20 kHz स्वीप, लॉग या लीनियर।",
+    "srcHash": "0438652f87bf216b8c876cd76e6875604adaa4c9572614671775e28207d28741",
+    "srcHashes": {
+      "desc": "0438652f87bf216b8c876cd76e6875604adaa4c9572614671775e28207d28741",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "binaural-beats": {
+    "desc": "दो थोड़ी अलग टोन, एक प्रति कान — रीयल-टाइम प्लेबैक और स्टीरियो WAV एक्सपोर्ट।",
+    "srcHash": "6c673b8eda35ea8046bf63638300ad9983d61f0779929fb38a050bd348d16728",
+    "srcHashes": {
+      "desc": "6c673b8eda35ea8046bf63638300ad9983d61f0779929fb38a050bd348d16728",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "dtmf-generator": {
+    "desc": "फ़ोन कीपैड डुअल-टोन: पैड दबाएँ, सीक्वेंस चलाएँ, WAV डाउनलोड करें।",
+    "srcHash": "9ad0044c9a46fd1ce23dab67a2d2a8b7af8eb3609d83dacca2229b4d7df20d37",
+    "srcHashes": {
+      "desc": "9ad0044c9a46fd1ce23dab67a2d2a8b7af8eb3609d83dacca2229b4d7df20d37",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "video-inspector": {
+    "desc": "किसी भी वीडियो फ़ाइल के लिए अवधि, आयाम, आस्पेक्ट अनुपात और पोस्टर फ़्रेम।",
+    "srcHash": "2ef2e590357a5fd6a4a1f9ad9ad8d63499305f8b6c8e1bf5fe96d5fb10c1b447",
+    "srcHashes": {
+      "desc": "2ef2e590357a5fd6a4a1f9ad9ad8d63499305f8b6c8e1bf5fe96d5fb10c1b447",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "video-frames": {
+    "desc": "हर N सेकंड पर या समान रूप से फैलाकर स्थिर फ़्रेम निकालें — एक सहेजें या सभी को ZIP करें।",
+    "srcHash": "7fe50c653de5f9a7591757f34efc288f37f83f4cf6295fd5791c8c84843330db",
+    "srcHashes": {
+      "desc": "7fe50c653de5f9a7591757f34efc288f37f83f4cf6295fd5791c8c84843330db",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "video-to-gif": {
+    "desc": "12 सेकंड तक के वीडियो क्लिप को अपनी fps और चौड़ाई पर एनिमेटेड GIF में बदलें।",
+    "srcHash": "82d5d4804fc944add74c4b9311cc96699baa890f4609526af03c5287c5990770",
+    "srcHashes": {
+      "desc": "82d5d4804fc944add74c4b9311cc96699baa890f4609526af03c5287c5990770",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "video-trim": {
+    "desc": "वीडियो से एक खंड हटाएँ — ऑडियो सहित रीयल-टाइम में फिर से एन्कोड किया गया।",
+    "srcHash": "716c87d26d3a838769ba97bf40c2d36594f810e5a1f4de91b3aa296523a17e5a",
+    "srcHashes": {
+      "desc": "716c87d26d3a838769ba97bf40c2d36594f810e5a1f4de91b3aa296523a17e5a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "video-crop": {
+    "desc": "रीयल-टाइम पूर्वावलोकन ओवरले के साथ वीडियो को किसी भी क्षेत्र में क्रॉप करें, ऑडियो सहित फिर से एन्कोड करें।",
+    "srcHash": "19955a18ab0dac5cf295a8f49d754d581afd59aea59117af95e7670819968579",
+    "srcHashes": {
+      "desc": "19955a18ab0dac5cf295a8f49d754d581afd59aea59117af95e7670819968579",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "video-resize": {
+    "desc": "वीडियो को 720p, 480p या उससे छोटा करें, ऑडियो सहित रीयल-टाइम में फिर से एन्कोड करें।",
+    "srcHash": "67d5bfed05e5d3f46dd93c1c68a07c62d830f6387cf6a49f91f1eab10a56d579",
+    "srcHashes": {
+      "desc": "67d5bfed05e5d3f46dd93c1c68a07c62d830f6387cf6a49f91f1eab10a56d579",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "video-rotate": {
+    "desc": "वीडियो को 90°, 180° या 270° घुमाएँ और ऑडियो सहित फिर से एन्कोड करें।",
+    "srcHash": "581cb5bfb7e54def1e71ab3750b00d3fbeae6dae70ead4b36017c2ca6a8e95ce",
+    "srcHashes": {
+      "desc": "581cb5bfb7e54def1e71ab3750b00d3fbeae6dae70ead4b36017c2ca6a8e95ce",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "video-compress": {
+    "desc": "फ़ाइल छोटी करने के लिए कम बिटरेट और रिज़ॉल्यूशन पर फिर से एन्कोड करें, आकारों की तुलना सहित।",
+    "srcHash": "d7cb28078f438e437ce9e723b1923afff6a53d8da074ec53d031be653838c617",
+    "srcHashes": {
+      "desc": "d7cb28078f438e437ce9e723b1923afff6a53d8da074ec53d031be653838c617",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "video-speed": {
+    "desc": "वीडियो को 2× तक तेज़ या आधा धीमा करें — ऑडियो की पिच टेप की तरह बदलती है।",
+    "srcHash": "4122c1c8413230075a168d611d3f4798dfd99c8034c33fbf4c008ea73f335fef",
+    "srcHashes": {
+      "desc": "4122c1c8413230075a168d611d3f4798dfd99c8034c33fbf4c008ea73f335fef",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "mute-video": {
+    "desc": "वीडियो का ऑडियो ट्रैक पूरी तरह हटाएँ — सिर्फ़ शांत नहीं, संरचना से ही बिना आवाज़।",
+    "srcHash": "8eaa5d5d6bbf18558f36e1f997e4d5d81800e79cdc32ef4413750a3708f52043",
+    "srcHashes": {
+      "desc": "8eaa5d5d6bbf18558f36e1f997e4d5d81800e79cdc32ef4413750a3708f52043",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "video-converter": {
+    "desc": "जहाँ ब्राउज़र समर्थन करता है वहाँ वीडियो को MP4 में फिर से एन्कोड करें, अन्यथा WebM में।",
+    "srcHash": "327c402aa17fcac8ce34f456c7fd6dfcfa8c6b855e13c0da2c455b143848feab",
+    "srcHashes": {
+      "desc": "327c402aa17fcac8ce34f456c7fd6dfcfa8c6b855e13c0da2c455b143848feab",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "screen-recorder": {
+    "desc": "ब्राउज़र से टैब, विंडो या पूरी स्क्रीन रिकॉर्ड करें — कोई इंस्टॉल नहीं।",
+    "srcHash": "8dce397e618394030f1fa4b516851d3cd62fee0cc745366c8c954b8c728ea056",
+    "srcHashes": {
+      "desc": "8dce397e618394030f1fa4b516851d3cd62fee0cc745366c8c954b8c728ea056",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "webcam-recorder": {
+    "desc": "अपने वेबकैम और माइक्रोफ़ोन को ब्राउज़र में रिकॉर्ड करें और टेक डाउनलोड करें।",
+    "srcHash": "77b9da5ee6a8ee829c5bdf50431b1e693a4e4a2ac6240a9325aa12bb87d2d8c8",
+    "srcHashes": {
+      "desc": "77b9da5ee6a8ee829c5bdf50431b1e693a4e4a2ac6240a9325aa12bb87d2d8c8",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "voice-recorder": {
+    "desc": "रीयल-टाइम लेवल मीटर के साथ अपनी आवाज़ रिकॉर्ड करें और डाउनलोड करें — सब कुछ आपके डिवाइस पर ही रहता है।",
+    "srcHash": "fe487ec72190e29f9a35625187b6798fd12ea0ebeceaf66d94ce3fc4cc27c1b1",
+    "srcHashes": {
+      "desc": "fe487ec72190e29f9a35625187b6798fd12ea0ebeceaf66d94ce3fc4cc27c1b1",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-stamp": {
+    "desc": "PDF में कस्टम टेक्स्ट, पेज नंबर, हेडर, फ़ुटर, तारीख़ें या Bates नंबर जोड़ें।",
+    "srcHash": "ba864bd6fc8d476bfb6ace91842405eeb3c137d1584a1bcffeaf8ecf147af9f5",
+    "srcHashes": {
+      "desc": "ba864bd6fc8d476bfb6ace91842405eeb3c137d1584a1bcffeaf8ecf147af9f5",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "pdf-page-size": {
+    "desc": "PDF पेजों को क्रॉप, आकार बदलें या मार्जिन जोड़ें — मानक आकार या कस्टम आयाम।",
+    "srcHash": "4be9fce781e09f02af968630c10eb7232beb97c9fbd0230721c19963b2fc8801",
+    "srcHashes": {
+      "desc": "4be9fce781e09f02af968630c10eb7232beb97c9fbd0230721c19963b2fc8801",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "heic-to-jpg": {
+    "desc": "iPhone HEIC फ़ोटो को JPG या PNG में बदलें, बड़ी संख्या में। फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "srcHash": "f31a72b913421348f4e66099d4752cd26d5bd6df2c87a9c586c83abf87c46a5a",
+    "srcHashes": {
+      "desc": "f31a72b913421348f4e66099d4752cd26d5bd6df2c87a9c586c83abf87c46a5a",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "screenshot-mockup": {
+    "desc": "स्क्रीनशॉट को ब्राउज़र, macOS, Windows, फ़ोन या लैपटॉप मॉकअप में फ़्रेम करें।",
+    "srcHash": "49c2ad6003b15c4f49a9e09f34b95be8b8c492f87733644f5080546275ece1cd",
+    "srcHashes": {
+      "desc": "49c2ad6003b15c4f49a9e09f34b95be8b8c492f87733644f5080546275ece1cd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "extract-text": {
+    "desc": "किसी भी टेक्स्ट से URL, ईमेल, हैशटैग, मेंशन, नंबर या फ़ोन नंबर निकालें।",
+    "srcHash": "be44a473a4b212d6b4d84a33aaa9e72db18bf57107d3b4dc8fd1a9a07cb7849b",
+    "srcHashes": {
+      "desc": "be44a473a4b212d6b4d84a33aaa9e72db18bf57107d3b4dc8fd1a9a07cb7849b",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "http-request-generator": {
+    "desc": "cURL, fetch, Axios या HTTPie अनुरोध बनाएँ — या cURL को वापस कोड में बदलें।",
+    "srcHash": "6ebd1044bfa1ad9b7215b48534ab326d65a8badf54fd41dbaf9d6e6a06e71503",
+    "srcHashes": {
+      "desc": "6ebd1044bfa1ad9b7215b48534ab326d65a8badf54fd41dbaf9d6e6a06e71503",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "repetition-finder": {
+    "desc": "आवृत्तियों सहित दोहराए गए शब्द और वाक्यांश (1–4 शब्दों के n-gram) खोजें।",
+    "srcHash": "d143b0c7b13a1ebb87a62d054de7af21b9b2d511f5dbf5881a38839286824728",
+    "srcHashes": {
+      "desc": "d143b0c7b13a1ebb87a62d054de7af21b9b2d511f5dbf5881a38839286824728",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "timers": {
+    "desc": "स्टॉपवॉच, टाइमर, काउंटडाउन और Pomodoro — एक टूल में चार टाइमर।",
+    "srcHash": "17b299223722537ff1ff45b4af811a893a4f7b1f3f3e799fe83b6e066c62dff4",
+    "srcHashes": {
+      "desc": "17b299223722537ff1ff45b4af811a893a4f7b1f3f3e799fe83b6e066c62dff4",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "batch-studio": {
+    "desc": "एक साथ कई फ़ाइलों पर पूरी रेसिपी चलाएँ — आकार बदलें, संपीड़ित करें, वॉटरमार्क लगाएँ और ज़िप करें, या एक ही बार में PDF मिलाएँ।",
+    "srcHash": "6c57a30a0745c1fc88a3426e212b67869a8fcac64a0994e937794322fe3de5ec",
+    "srcHashes": {
+      "desc": "6c57a30a0745c1fc88a3426e212b67869a8fcac64a0994e937794322fe3de5ec",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  },
+  "marketing-rates": {
+    "desc": "कन्वर्ज़न दर, CTR, CPM, CPC और ROAS — कोई मेट्रिक चुनें और उसकी गणना करें।",
+    "srcHash": "8aa48ade08fbbcc79d2a867fd9eb4128c704ddd692cdd67fe4e36bfd3c208efd",
+    "srcHashes": {
+      "desc": "8aa48ade08fbbcc79d2a867fd9eb4128c704ddd692cdd67fe4e36bfd3c208efd",
+      "privacy": "72638e99cd76e9d03697dde4902455b1d64a99ef9052a20d28662fdf8d4e6b9b"
+    },
+    "privacy": "आपकी फ़ाइलें आपके डिवाइस से कभी बाहर नहीं जातीं।",
+    "engine": "llm-direct"
+  }
+}
