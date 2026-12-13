@@ -11,13 +11,17 @@ function panel(title){ var p=el("div","panel"); if(title){ var h=el("h3","",esc(
 
 function uiStamp(e, en){ if(en==null||en==="") return e; e.setAttribute("data-ui", en); e.textContent=(typeof uiText==="function")?uiText(en):en; return e; }
 function checkLabel(cb, label){ var l=el("label","ck"); l.appendChild(cb); l.appendChild(document.createTextNode(" ")); var sp=document.createElement("span"); uiStamp(sp,label); l.appendChild(sp); return l; }
-function field(label, control, hint){ var f=el("div","field"); var id="f"+Math.random().toString(36).slice(2,8); var l=el("label"); var sp=document.createElement("span"); uiStamp(sp,label); l.appendChild(sp); l.setAttribute("for",id); control.id=id; f.appendChild(l); f.appendChild(control); if(hint) f.appendChild(el("div","hint",esc(hint))); return f; }
+function field(label, control, hint){ var f=el("div","field"); var id="f"+Math.random().toString(36).slice(2,8); var l=el("label"); var sp=document.createElement("span"); uiStamp(sp,label); l.appendChild(sp); l.setAttribute("for",id); control.id=id; f.appendChild(l); f.appendChild(control); if(hint){ var h=el("div","hint"); uiStamp(h,hint); f.appendChild(h); } return f; }
 
-function textInput(ph, val){ var i=el("input","ti"); i.type="text"; i.placeholder=ph||""; if(val!=null) i.value=val; return i; }
+/* Stage (ب): stamp placeholder source so scale.js can rewrite the
+   attribute in place on UI-file arrival / language switch. The input
+   value is never touched. */
+function uiStampPh(e, ph){ if(ph){ e.setAttribute("data-ui-ph", ph); e.placeholder=(typeof uiText==="function")?uiText(ph):ph; } else e.placeholder=""; return e; }
+function textInput(ph, val){ var i=el("input","ti"); i.type="text"; uiStampPh(i,ph); if(val!=null) i.value=val; return i; }
 
 function numInput(val){ var i=el("input","ti"); i.type="number"; if(val!=null) i.value=val; return i; }
 
-function area(ph, plain){ var t=el("textarea","ta"+(plain?" plain":"")); t.placeholder=ph||""; t.spellcheck=false; return t; }
+function area(ph, plain){ var t=el("textarea","ta"+(plain?" plain":"")); uiStampPh(t,ph); t.spellcheck=false; return t; }
 
 function select(opts, val){ var s=el("select","ti"); opts.forEach(function(o){ var op=document.createElement("option"); op.value=o[0]; uiStamp(op,o[1]); if(o[0]===val) op.selected=true; s.appendChild(op); }); return s; }
 

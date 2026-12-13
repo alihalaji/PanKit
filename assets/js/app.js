@@ -26,7 +26,7 @@ function el(tag, cls, html){ var e=document.createElement(tag); if(cls) e.classN
   /* Inside-tool stage A: stamp plain-text headings/buttons/labels with their
      English source so scale.js can rewrite them in place on UI-file arrival
      or language switch (no builder re-run, no state loss). */
-  if((tag==="h3"||tag==="button"||tag==="label") && html!=null && !e.children.length && e.textContent.trim()){
+  if(((tag==="h3"||tag==="button"||tag==="label") || (cls && (" "+cls+" ").indexOf(" hint ")>=0)) && html!=null && !e.children.length && e.textContent.trim()){
     e.setAttribute("data-ui", e.textContent);
     if(typeof uiText==="function") e.textContent=uiText(e.textContent);
   }

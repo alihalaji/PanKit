@@ -1176,7 +1176,7 @@ function aliasResolver() {
     ((manifest.langs || []).length - 1) + " languages x tm/names/panels/ui JSON, manifest icons, fonts.css targets)");
 })();
 
-/* ---------- G15: inside-tool stage A UI coverage ---------- */
+/* ---------- G15: inside-tool stage A+B UI coverage ---------- */
 (function () {
   var src;
   try {
@@ -1191,9 +1191,10 @@ function aliasResolver() {
     try { panels = JSON.parse(fs.readFileSync(path.join(DIR, "data/i18n/panels/" + lang + ".json"), "utf8")); }
     catch (e) { bad.push(lang + " panels unreadable"); return; }
     var keys = Object.keys(ui);
-    if (keys.length !== src.strings.length)
-      bad.push(lang + " ui keys " + keys.length + " != source " + src.strings.length);
-    src.strings.forEach(function (k) {
+    var allKeys = src.strings.concat(src.stageB || []);
+    if (keys.length !== allKeys.length)
+      bad.push(lang + " ui keys " + keys.length + " != source " + allKeys.length);
+    allKeys.forEach(function (k) {
       if (!(k in ui) || typeof ui[k] !== "string" || !ui[k]) bad.push(lang + " ui missing: " + k);
       else if ((k.match(/\{…\}/g) || []).length !== (ui[k].match(/\{…\}/g) || []).length)
         bad.push(lang + " ui placeholder count: " + k);
@@ -1203,7 +1204,7 @@ function aliasResolver() {
     });
   });
   if (bad.length) fail("G15 inside-tool UI coverage: " + bad.slice(0, 8).join("; ") + (bad.length > 8 ? " (+" + (bad.length - 8) + " more)" : ""));
-  else pass("G15 inside-tool stage A: " + src.strings.length + " UI keys + " + src.panelGap.length +
+  else pass("G15 inside-tool stage A+B: " + (src.strings.length + (src.stageB || []).length) + " UI keys + " + src.panelGap.length +
     " panel-gap titles present in all " + langs.length + " languages");
 })();
 
