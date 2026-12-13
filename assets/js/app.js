@@ -22,7 +22,15 @@ function $(s, r){ return (r||document).querySelector(s); }
 
 function $all(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
 
-function el(tag, cls, html){ var e=document.createElement(tag); if(cls) e.className=cls; if(html!=null) e.innerHTML=html; return e; }
+function el(tag, cls, html){ var e=document.createElement(tag); if(cls) e.className=cls; if(html!=null) e.innerHTML=html;
+  /* Inside-tool stage A: stamp plain-text headings/buttons/labels with their
+     English source so scale.js can rewrite them in place on UI-file arrival
+     or language switch (no builder re-run, no state loss). */
+  if((tag==="h3"||tag==="button"||tag==="label") && html!=null && !e.children.length && e.textContent.trim()){
+    e.setAttribute("data-ui", e.textContent);
+    if(typeof uiText==="function") e.textContent=uiText(e.textContent);
+  }
+  return e; }
 
 function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]; }); }
 
