@@ -136,7 +136,7 @@ var HASHES_FILE = path.resolve(arg("--hashes", path.join(ROOT, "scripts/vendor-h
 
 var passes = [], failures = [], notes = [];
 function pass(m) { passes.push(m); }
-function fail(m) { failures.push(m); }
+function fail(m) { failures.push(m); if (process.env.GITHUB_ACTIONS) console.log("::error::" + String(m).replace(/%/g, "%25").replace(/\r/g, "%0D").replace(/\n/g, "%0A")); }
 function note(m) { notes.push(m); }
 function sha256File(p) { return crypto.createHash("sha256").update(fs.readFileSync(p)).digest("hex"); }
 function walk(dir, ext, out) {
