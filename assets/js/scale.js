@@ -84,7 +84,7 @@ function resolveRealTool(slug){
 
 /* Flagged languages (Phase 3, fix 2): bho/mai publish noindex with
    canonical to hi until a native speaker reviews. Source of truth is
-   data/i18n/tm-pilot2.json _languageFlags; the runtime loads only a
+   the TM slices' _languageFlags; the runtime loads only a
    per-language slice (which carries _languageFlags), so the flagged pair
    is hardcoded here — the same fallback scripts/prerender.js uses. Mirrors seoFor(): canonical AND JSON-LD
    url point at the hi page (same page; for a tool page, the hi version
@@ -99,8 +99,9 @@ var HOW_MAPPING = {"photo-editor":"images","image-compress":"images","ocr-text":
 var HOW_TEMPLATES_EN = {"text-in-text-out":["Paste your text.","Choose the options.","Copy the result."],"file-in-text-out":["Drag your file here, or choose a file.","Choose the options.","Copy the result or download it."],"inspect-analyze":["Drag your file here, or choose a file.","Wait for the analysis.","Read the results."],"generate-from-options":["Set the options.","Generate it and preview the result.","Copy it or download it."],"generate-from-content":["Enter your content and set the options.","Generate it and preview the result.","Copy it or download it."],"record":["Allow access when your browser asks.","Start recording, then stop it.","Download the result."],"take-photo":["Allow access when your browser asks.","Take the photo.","Download the image."],"calculator":["Enter your values.","Check the real-time totals.","Read the result."],"convert-to-pdf":["Add your content, or drag your file here.","Choose the options.","Download the PDF."],"file-in-file-out":["Drag your files here, or choose a file.","Choose the options.","Download the result."],"scan":["Allow camera access, or drag an image here.","Wait for the code to be decoded.","Copy the decoded text."],"text-in-image-out":["Paste your code or text.","Style it and preview the result.","Download the image."]};
 /* HOW-MAP:END */
 
-/* ---------- translation memory (Phase 3 fix round; split payloads) ----------
-   The canonical TM (data/i18n/tm-pilot2.json) holds the translated desc /
+/* ---------- translation memory (split payloads) ----------
+   The TM slices (data/i18n/tm/<lang>.json, assembled in memory at build
+   time) hold the translated desc /
    privacy line for every real tool in 21 languages (tm[slug][lang];
    aliases have no entries — they resolve to the real tool, exactly as
    the generator does), plus the translated how-steps as TEMPLATES
@@ -114,8 +115,8 @@ var HOW_TEMPLATES_EN = {"text-in-text-out":["Paste your text.","Choose the optio
    English sub-template steps (HOW_TEMPLATES_EN), and category-template
    tools keep the generic English steps.
    Browser: only the current language's slice is fetched —
-   data/i18n/tm/<lang>.json (scripts/split-tm.js, generated from the
-   canonical TM; the slice holds that language's tool entries, templates,
+   data/i18n/tm/<lang>.json (the source of truth; the slice holds that
+   language's tool entries, templates,
    privacyLines and _languageFlags). Slices are cached per language in
    __TMCache, so a language switch back to an already-loaded language
    fetches nothing; English fetches nothing at all. The full TM is never
@@ -232,31 +233,90 @@ function loadPanels(){
   }).catch(function(){ if(lang === curLang){ __PANELSState = "failed"; __PANELS = null; } });
 }
 
-/* Inside-tool UI strings, stage A (labels/buttons/options/stats/h3):
-   sibling of the panels pattern — data/i18n/ui/<lang>.json keyed by the
-   English source string, lazy per language, English fetches nothing.
+/* Inside-tool UI strings, split payload: stage A
+   (labels/buttons/options/stats/h3) lives in data/i18n/ui/<lang>.json
+   and loads on every non-English page; stages B+C (hints/placeholders/
+   messages) live in data/i18n/ui-tool/<lang>.json and load only when a
+   tool opens. Both are keyed by English source, merged in memory, lazy
+   per language, and English fetches neither.
    Helpers stamp data-ui=<English>; updateToolUI() rewrites in place on
    arrival / language switch (no builder re-run, tool state preserved).
    A MutationObserver catches rerendered stats, dynamic button states
    (Start/Pause/…), preset arrays and direct-DOM labels that bypass the
    helpers, stamping only exact/pattern matches against the loaded file. */
-var __UI = null, __UILang = null, __UICache = {}, __UIState = "idle", __UIPatterns = [];
+/* Stage (ج) plural design: a ui value may be an object of CLDR plural
+   forms {zero,one,two,few,many,other} instead of a string; its key
+   carries exactly one {n} count placeholder (other placeholders stay
+   {…}). English singular/plural/(s) variants are unified under the
+   plural key: the compiled regex allows the final s/es of each word to
+   be absent or written (s), so "1 file merged", "3 files merged" and
+   "3 file(s) merged" all match "{n} files merged". At runtime
+   Intl.PluralRules for the page language selects the form (ar all six
+   categories; ru/pl one/few/many/other; fr/es/pt one/many/other;
+   ja/zh/ko/vi/id other only; mai falls back to en-US rules in current
+   ICU — one/other — and its forms are written for that). Fallback:
+   selected form -> other -> English instance. The captured count text
+   is substituted verbatim (digits are never reformatted). */
+var __UI = null, __UILang = null, __UICache = {}, __UILoading = {}, __UIState = "idle", __UIPatterns = [], __UIPlurals = [], __UIPluralRules = null;
+function uiEscRe(s){ return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+function uiPluralLiteral(part){
+  return uiEscRe(part)
+    .replace(/([A-Za-z]*?(?:s|x|z|ch|sh))es(?=[^A-Za-z]|$)/g, "$1(?:es|e\\(s\\))?")
+    .replace(/([A-Za-z]{2,})s(?=[^A-Za-z]|$)/g, "$1(?:s|\\(s\\))?");
+}
 function uiCompilePatterns(){
-  __UIPatterns = [];
+  __UIPatterns = []; __UIPlurals = [];
+  __UIPluralRules = null;
   if(!__UI) return;
+  try{ __UIPluralRules = new Intl.PluralRules(bcp47Lang(curLang)); }catch(e){ __UIPluralRules = null; }
   Object.keys(__UI).forEach(function(k){
+    var v = __UI[k];
+    if(v && typeof v === "object"){
+      if(k.indexOf("{n}") < 0) return;
+      var segs = k.split(/(\{n\}|\{…\})/), re = "^", kinds = [];
+      segs.forEach(function(seg){
+        if(seg === "{n}"){ re += "([0-9][0-9.,]*)"; kinds.push("n"); }
+        else if(seg === "{…}"){ re += "(.+?)"; kinds.push("x"); }
+        else re += uiPluralLiteral(seg);
+      });
+      __UIPlurals.push({key:k, re:new RegExp(re + "$"), kinds:kinds});
+      return;
+    }
     if(k.indexOf("{…}") < 0) return;
-    var re = new RegExp("^" + k.split("{…}").map(function(part){
-      return part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
-    }).join("(.+?)") + "$");
-    __UIPatterns.push({key:k, re:re});
+    var re2 = new RegExp("^" + k.split("{…}").map(uiEscRe).join("(.+?)") + "$");
+    __UIPatterns.push({key:k, re:re2});
   });
+}
+function uiPluralText(en){
+  for(var i=0;i<__UIPlurals.length;i++){
+    var p = __UIPlurals[i], m = en.match(p.re);
+    if(!m) continue;
+    var forms = __UI[p.key], countText = "", args = [];
+    p.kinds.forEach(function(kind, idx){
+      if(kind === "n") countText = m[idx+1];
+      else args.push(m[idx+1]);
+    });
+    var count = parseFloat(String(countText).replace(/,/g, ""));
+    var cat = "other";
+    if(__UIPluralRules && isFinite(count)){
+      try{ cat = __UIPluralRules.select(count); }catch(e){ cat = "other"; }
+    }
+    var out = forms[cat] || forms.other;
+    if(!out) return en;
+    var ai = 0;
+    return out.replace(/\{n\}|\{…\}/g, function(tok){
+      return tok === "{n}" ? countText : (args[ai++] || "");
+    });
+  }
+  return null;
 }
 function uiText(en){
   if(!en || curLang === "en" || !__UI || __UILang !== curLang) return en;
-  if(__UI[en]) return __UI[en];
-  if(/ — $/.test(en) && __UI[en.replace(/ — $/,"")]) return __UI[en.replace(/ — $/,"")] + " — ";
-  if(/ —$/.test(en) && __UI[en.replace(/ —$/,"")]) return __UI[en.replace(/ —$/,"")] + " —";
+  if(typeof __UI[en] === "string") return __UI[en];
+  if(/ — $/.test(en) && typeof __UI[en.replace(/ — $/,"")] === "string") return __UI[en.replace(/ — $/,"")] + " — ";
+  if(/ —$/.test(en) && typeof __UI[en.replace(/ —$/,"")] === "string") return __UI[en.replace(/ —$/,"")] + " —";
+  var plural = uiPluralText(en);
+  if(plural != null) return plural;
   for(var i=0;i<__UIPatterns.length;i++){
     var m = en.match(__UIPatterns[i].re);
     if(m){
@@ -270,11 +330,35 @@ function uiKnown(en){
   if(!en || !__UI || __UILang !== curLang) return false;
   if(__UI[en]) return true;
   if(/ — ?$/.test(en) && __UI[en.replace(/ — ?$/,"")]) return true;
-  for(var i=0;i<__UIPatterns.length;i++) if(__UIPatterns[i].re.test(en)) return true;
+  for(var i=0;i<__UIPlurals.length;i++) if(__UIPlurals[i].re.test(en)) return true;
+  for(var j=0;j<__UIPatterns.length;j++) if(__UIPatterns[j].re.test(en)) return true;
   return false;
 }
 var __UIObserver = null, __UIQueued = false;
+/* Rewrite one stamped node. data-ui-last records the last text this
+   layer wrote, so a cached-language switch (de -> ar) can tell its own
+   previous translation from live dynamic content: own text is always
+   rewritable, a known new English source is adopted, anything else
+   (live counts, user content) is left alone. */
+function uiRewriteNode(n){
+  if(n.hasAttribute("data-panel-title")) return; /* panel titles are owned by updatePanelTitles() */
+  var en = n.getAttribute("data-ui");
+  var cur = n.textContent;
+  var last = n.getAttribute("data-ui-last");
+  if(curLang !== "en" && __UI && __UILang === curLang){
+    if(cur !== en && cur !== last && cur !== uiText(en) && uiKnown(cur)){
+      en = cur; n.setAttribute("data-ui", en);
+    }
+  }
+  if(cur !== en && cur !== last && cur !== uiText(en) && !uiKnown(cur) && __UI && __UILang === curLang && curLang !== "en") return;
+  if(curLang === "en" && cur !== en && cur !== last && !uiKnown(cur) && n.classList && n.classList.contains("hint")) return;
+  var want = (curLang === "en") ? en : uiText(en);
+  if(n.textContent !== want) n.textContent = want;
+  n.setAttribute("data-ui-last", want);
+}
 function updateToolUI(){
+  var toastEl = document.querySelector("#toast[data-ui]");
+  if(toastEl) uiRewriteNode(toastEl);
   var body = document.querySelector("#toolBody");
   if(!body) return;
   if(__UIObserver) __UIObserver.disconnect();
@@ -298,7 +382,7 @@ function updateToolUI(){
           if(v && uiKnown(v)) n.setAttribute(pair[1], v);
         });
       });
-      body.querySelectorAll("label,button,option,h3,th,.kv .k > span").forEach(function(n){
+      body.querySelectorAll("label,button,option,h3,th,td,b,.kv .k > span").forEach(function(n){
         if(n.hasAttribute("data-ui") || n.hasAttribute("data-panel-title")) return;
         if(n.tagName === "LABEL" && n.classList.contains("ck")){
           var tn = null;
@@ -316,38 +400,41 @@ function updateToolUI(){
         if(t && uiKnown(t.trim()) && t.trim() === t) n.setAttribute("data-ui", t);
         else if(t && uiKnown(t)) n.setAttribute("data-ui", t);
       });
+      /* Stage (ج): message boxes set directly (bypassing msg()) stamp on
+         exact/pattern match; leaf div/p/span/li stamp on exact static
+         match only (empty states, status lines) — pattern instances in
+         generic elements are wired at their call sites via uiSetText(),
+         so user output is never pattern-matched. Code/preview subtrees
+         are excluded. */
+      body.querySelectorAll(".msg").forEach(function(n){
+        if(n.hasAttribute("data-ui") || n.children.length) return;
+        var t = n.textContent;
+        if(t && uiKnown(t)) n.setAttribute("data-ui", t);
+      });
+      body.querySelectorAll("div,p,span,li").forEach(function(n){
+        if(n.hasAttribute("data-ui") || n.hasAttribute("data-panel-title") || n.children.length) return;
+        if(n.closest("pre,code,textarea,select,.md-preview")) return;
+        var t = n.textContent;
+        if(t && t.length <= 600 && typeof __UI[t] === "string") n.setAttribute("data-ui", t);
+      });
     }
-    body.querySelectorAll("[data-ui]").forEach(function(n){
-      if(n.hasAttribute("data-panel-title")) return; /* panel titles are owned by updatePanelTitles() */
-      var en = n.getAttribute("data-ui");
-      /* Dynamic state setters overwrite textContent with a new English
-         label (Start -> Pause): adopt it as the new source if known. */
-      var cur = n.textContent;
-      if(curLang !== "en" && __UI && __UILang === curLang){
-        if(cur !== en && cur !== uiText(en) && uiKnown(cur)){
-          en = cur; n.setAttribute("data-ui", en); cur = n.textContent;
-        }
-      }
-      /* Dynamic text (counts, status hints) that is neither the stamped
-         source nor its translation nor a known source is left alone —
-         never revert live content to the initial string. */
-      if(cur !== en && cur !== uiText(en) && !uiKnown(cur) && __UI && __UILang === curLang && curLang !== "en") return;
-      if(curLang === "en" && cur !== en && !uiKnown(cur) && n.classList && n.classList.contains("hint")) return;
-      var want = (curLang === "en") ? en : uiText(en);
-      if(n.textContent !== want) n.textContent = want;
-    });
+    body.querySelectorAll("[data-ui]").forEach(uiRewriteNode);
     /* Stage (ب) attribute rewrite: placeholder/title/aria-label. */
     [["placeholder","data-ui-ph"],["title","data-ui-title"],["aria-label","data-ui-aria"]].forEach(function(pair){
       body.querySelectorAll("["+pair[1]+"]").forEach(function(n){
         var en = n.getAttribute(pair[1]);
         var cur = n.getAttribute(pair[0]) || "";
+        var last = n.getAttribute(pair[1] + "-last");
         if(curLang !== "en" && __UI && __UILang === curLang &&
-           cur !== en && cur !== uiText(en) && uiKnown(cur)){
+           cur !== en && cur !== last && cur !== uiText(en) && uiKnown(cur)){
           en = cur; n.setAttribute(pair[1], en);
         }
         var want = (curLang === "en") ? en : uiText(en);
-        var prevTr = (__UI && __UI[en]) ? __UI[en] : null;
-        if(cur !== want && (cur === en || cur === uiText(en) || cur === prevTr || uiKnown(cur))) n.setAttribute(pair[0], want);
+        var prevTr = (__UI && typeof __UI[en] === "string") ? __UI[en] : null;
+        if(cur !== want && (cur === en || cur === last || cur === uiText(en) || cur === prevTr || uiKnown(cur))){
+          n.setAttribute(pair[0], want);
+          n.setAttribute(pair[1] + "-last", want);
+        }
       });
     });
   }finally{
@@ -358,21 +445,48 @@ function queueToolUI(){
   if(__UIQueued) return; __UIQueued = true;
   setTimeout(function(){ __UIQueued = false; updateToolUI(); }, 30);
 }
-function loadUI(){
+function uiToolIsOpen(){
+  if(typeof currentTool !== "undefined" && currentTool) return true;
+  var view = document.querySelector("#toolView");
+  return !!(view && !view.hidden);
+}
+function uiMerge(lang){
+  if(lang !== curLang) return;
+  var parts = __UICache[lang] || {};
+  __UI = (parts.base || parts.tool) ? Object.assign({}, parts.base || {}, parts.tool || {}) : null;
+  __UILang = lang;
+  __UIState = __UI ? "ready" : "idle";
+  uiCompilePatterns();
+  updateToolUI();
+}
+function loadUIPart(part){
   if(curLang === "en"){ updateToolUI(); return; }
   if(typeof fetch !== "function" || location.protocol === "file:") return;
   var lang = curLang;
-  if(__UICache[lang]){ __UI = __UICache[lang]; __UILang = lang; __UIState = "ready"; uiCompilePatterns(); updateToolUI(); return; }
-  if(__UIState === "loading" && __UILang === lang) return;
+  var parts = __UICache[lang] || (__UICache[lang] = {});
+  if(parts[part]){ uiMerge(lang); return; }
+  var loadKey = lang + ":" + part;
+  if(__UILoading[loadKey]) return;
   __UIState = "loading"; __UILang = lang;
-  fetch(tmBasePath() + "/data/i18n/ui/" + lang + ".json").then(function(r){
+  var dir = part === "tool" ? "ui-tool" : "ui";
+  __UILoading[loadKey] = fetch(tmBasePath() + "/data/i18n/" + dir + "/" + lang + ".json").then(function(r){
     if(!r.ok) throw new Error("UI HTTP " + r.status);
     return r.json();
   }).then(function(data){
-    __UICache[lang] = data;
-    if(lang !== curLang) return;
-    __UI = data; __UIState = "ready"; uiCompilePatterns(); updateToolUI();
-  }).catch(function(){ if(lang === curLang){ __UIState = "failed"; __UI = null; } });
+    parts[part] = data;
+    delete __UILoading[loadKey];
+    uiMerge(lang);
+  }).catch(function(){
+    delete __UILoading[loadKey];
+    if(lang === curLang && !parts.base && !parts.tool){ __UIState = "failed"; __UI = null; }
+  });
+}
+function loadToolUI(){ loadUIPart("tool"); }
+function loadUI(){
+  loadUIPart("base");
+  /* Direct tool landing and language switch inside an open tool need the
+     B+C part too; ordinary home/category/page views must not fetch it. */
+  if(uiToolIsOpen()) loadToolUI();
 }
 function tmEntry(slug, lang){
   if(!slug || !__TM || !lang || lang === "en") return null;

@@ -44,7 +44,7 @@ function readJson(rel) {
 function sha(s) { return crypto.createHash("sha256").update(s, "utf8").digest("hex"); }
 function deepEqual(a, b) { return JSON.stringify(a) === JSON.stringify(b); }
 
-var tm = readJson("data/i18n/tm-pilot2.json");
+var tm = require("./tm-assemble.js").assembleTM(ROOT);
 var mappingFile = readJson("data/i18n/how-mapping.json");
 var templatesFile = readJson("data/i18n/how-templates.json");
 

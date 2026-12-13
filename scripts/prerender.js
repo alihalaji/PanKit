@@ -29,7 +29,7 @@
      pages). --full generates all 11,442 sitemap URLs (bho/mai excluded
      per TM _languageFlags) + 110 page views + 12,696 pages total.
    - Descriptive text comes from the translation memory
-     (data/i18n/tm-pilot2.json): tool/alias #toolDesc + meta description
+     (assembled in memory from data/i18n/tm/<lang>.json slices): tool/alias #toolDesc + meta description
      from tm[realSlug][lang].desc (aliases resolve to the real tool — the
      TM has no alias entries; title/h1 stay alias-specific), how-steps
      from the tool's mapped template (data/i18n/how-mapping.json ->
@@ -44,7 +44,7 @@
      the vm as __NAMES; English keeps registry names). The parsed TM is also injected into the vm
      as __TM so the shared updateSEO() harvest produces TM meta
      descriptions; the runtime lazy-fetches only the current language's
-     per-language slice (data/i18n/tm/<lang>.json, scripts/split-tm.js)
+     per-language source slice (data/i18n/tm/<lang>.json)
      on language switch / non-English boot — the full TM is never
      fetched by the browser.
    - Content-hashed asset filenames (Phase 4.1): app JS/CSS, the 5
@@ -138,6 +138,7 @@ function StubEl(tag) {
 }
 StubEl.prototype.setAttribute = function (k, v) { this.attributes[k] = String(v); };
 StubEl.prototype.getAttribute = function (k) { return this.attributes.hasOwnProperty(k) ? this.attributes[k] : null; };
+StubEl.prototype.hasAttribute = function (k) { return this.attributes.hasOwnProperty(k); };
 StubEl.prototype.appendChild = function (c) { c.parent = this; this.children.push(c); return c; };
 StubEl.prototype.remove = function () {
   if (!this.parent) return;
@@ -250,22 +251,19 @@ function bcp47Lang(code) {
   return code === "pt" ? "pt-BR" : code === "zh" ? "zh-Hans" : code;
 }
 
-/* Translation memory (Phase 3 fix round): the canonical TM is a required
-   build input — every non-English page's desc / how-template steps /
-   privacy line comes from it. Fail loudly if it cannot be read rather than silently
-   emitting English pages (that silent fallback was the full-run NO-GO).
-   The parsed TM is injected into the vm as __TM so the shared
-   updateSEO() harvest produces TM meta descriptions. Language flags
-   (below) still come from the same file's _languageFlags.
-   If the TM ever moves to a different filename, update the path here
-   (and in scripts/verify-build.js G9). */
+/* Translation memory: the per-language slices are the source of truth.
+   scripts/tm-assemble.js builds the canonical TM object in memory; the
+   former monolithic tm-pilot2.json is not a repository/build input.
+   Fail loudly rather than silently emitting English pages. The assembled
+   TM is injected into the vm as __TM so shared updateSEO() harvests the
+   same meta descriptions as before. */
 var TM = (function () {
   try {
-    var tm = JSON.parse(read("data/i18n/tm-pilot2.json"));
+    var tm = require("./tm-assemble.js").assembleTM(ROOT);
     if (!tm || !tm._languageFlags) throw new Error("TM has no _languageFlags");
     return tm;
   } catch (e) {
-    console.error("FATAL: could not read data/i18n/tm-pilot2.json (" + e.message + ")");
+    console.error("FATAL: could not assemble TM from data/i18n/tm/*.json (" + e.message + ")");
     process.exit(2);
   }
 })();

@@ -3,7 +3,9 @@
  * Toolnest Phase 3 — automated translation checks (pilot).
  *
  * Usage: node scripts/check-translations.js [tm-file] [--json out.json]
- *   tm-file defaults to data/i18n/tm-pilot2.json (relative to repo root).
+ *   Without tm-file, the TM is assembled in memory from the
+ *   data/i18n/tm/<lang>.json source slices. An explicit tm-file may
+ *   still be supplied for a one-off comparison.
  *
  * Zero dependencies. Reads the TM plus the EN sources it must match:
  *   data/tools.json, data/i18n/how-templates.json, data/i18n/glossary.json
@@ -76,7 +78,7 @@ const crypto = require('crypto');
 
 const ROOT = path.resolve(__dirname, '..');
 const args = process.argv.slice(2);
-const tmPath = args.find(a => !a.startsWith('--')) || path.join(ROOT, 'data/i18n/tm-pilot2.json');
+const tmPath = args.find(a => !a.startsWith('--')) || null;
 const jsonOutIdx = args.indexOf('--json');
 const jsonOut = jsonOutIdx >= 0 ? args[jsonOutIdx + 1] : null;
 
@@ -265,7 +267,7 @@ const APPROVED_VARIANTS = {
 function sha(s) { return crypto.createHash('sha256').update(s, 'utf8').digest('hex'); }
 function load(p) { return JSON.parse(fs.readFileSync(p, 'utf8')); }
 
-const tm = load(tmPath);
+const tm = tmPath ? load(tmPath) : require('./tm-assemble.js').assembleTM(ROOT);
 const glossary = load(path.join(ROOT, 'data/i18n/glossary.json'));
 const templates = load(path.join(ROOT, 'data/i18n/how-templates.json'));
 const toolsData = load(path.join(ROOT, 'data/tools.json'));
@@ -583,7 +585,7 @@ for (const it of items) {
 }
 
 // (g) file-wide banned phrase (raw file text, any casing)
-const rawFile = fs.readFileSync(tmPath, 'utf8');
+const rawFile = tmPath ? fs.readFileSync(tmPath, 'utf8') : JSON.stringify(tm);
 const bannedInFile = rawFile.toLowerCase().includes(BANNED_PHRASE);
 const langs = Object.keys(perLang).sort();
 const totalStrings = items.length;
@@ -591,7 +593,7 @@ const totalStrings = items.length;
 // ---- report ----
 const lines = [];
 lines.push('Toolnest Phase 3 — translation automated checks');
-lines.push(`TM file: ${tmPath}`);
+lines.push(`TM source: ${tmPath || 'data/i18n/tm/<lang>.json slices (assembled in memory)'}`);
 lines.push(`Strings checked: ${totalStrings} (${langs.length} languages × ${totalStrings / langs.length} per language)`);
 lines.push(`Languages: ${langs.join(', ')}`);
 lines.push(`Length bands: zh 0.15–0.60; ja/ko 0.30–1.00; de/ta/kn/te 0.50–2.00; all others 0.40–1.75 (see script header for calibration)`);
@@ -650,7 +652,7 @@ console.log(report);
 
 if (jsonOut) {
   fs.writeFileSync(jsonOut, JSON.stringify({
-    tmFile: tmPath,
+    tmFile: tmPath || 'data/i18n/tm/<lang>.json slices (assembled in memory)',
     totalStrings,
     languages: langs,
     pendingLanguages: tm._meta.pendingLanguages || [],
