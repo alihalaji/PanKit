@@ -2091,7 +2091,7 @@
     "engine": "llm-direct"
   },
   "split-bill": {
-    "desc": "قسّم فاتورة بعدل مع الضريبة والإكرامية، لكل شخص.",
+    "desc": "قسّم فاتورة بعدل مع الضريبة والبقشيش، لكل شخص.",
     "srcHash": "92169d68e0361fc4afb77b7604e8827d445f50cdc476dc43fd9abaf0b11c7bd3",
     "srcHashes": {
       "desc": "92169d68e0361fc4afb77b7604e8827d445f50cdc476dc43fd9abaf0b11c7bd3",

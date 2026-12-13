@@ -65,7 +65,7 @@ BUILDERS["palette-generator"]=function(root){
   var out=outBox(); p.appendChild(el("h3","","Palette — CSS variables")); p.appendChild(out);
   var m=msgBox(); p.appendChild(m); root.appendChild(p);
   function render(){
-    cf.querySelector("label").textContent="Colours — "+count.value;
+    uiSetText(cf.querySelector("label"), "Colours — "+count.value);
     var rgb=p8HexRgb(base.value), hsl=p8RgbToHsl(rgb.r,rgb.g,rgb.b), n=parseInt(count.value,10), cols=[];
     function push(h,s,l){ cols.push(p8HslToHex(((h%360)+360)%360, Math.max(4,Math.min(96,s)), Math.max(6,Math.min(94,l)))); }
     if(mode.value==="mono"){ for(var i=0;i<n;i++) push(hsl.h, hsl.s, 12+ (76*(i/Math.max(1,n-1)))); }
@@ -297,15 +297,15 @@ BUILDERS["svg-optimizer"]=function(root){
     var o=svg.replace(/<!--[\s\S]*?-->/g,"").replace(/<\?xml[^>]*\?>/g,"").replace(/<metadata[\s\S]*?<\/metadata>/gi,"").replace(/\s+/g," ").replace(/> </g,"><").replace(/\s\/>/g,"/>").trim();
     var after=o.length; var saving=before? Math.round((1-after/Math.max(1,before))*100):0;
     stats.innerHTML=kvStats([[before+" B","Before"],[after+" B","After"],["−"+Math.max(0,saving)+"%","Saved"]]);
-    out.textContent=o; msg(m,"ok","Optimised: removed comments, XML declaration, metadata and excess whitespace. Copy or download from the result box — use Copy result in any text tool pattern: select the text above.");
+    out.textContent=o; msg(m,"ok","Optimised: removed comments, XML declaration, metadata and excess whitespace. Copy or download the result from the result box, or select the text above to copy it.");
   });
   var note=el("div","hint","Tip: the optimised markup is in the Result box above — select it to copy, or use the SVG Tools download."); root.appendChild(note);
 };
 
 BUILDERS["svg-inspector"]=function(root){
   p8SvgShell(root,"SVG inspector", function(svg, out, m, stats){
-    var doc; try{ doc=new DOMParser().parseFromString(svg,"image/svg+xml"); }catch(e){ out.textContent="Could not parse: "+e.message; return; }
-    var svgEl=doc.querySelector("svg"); if(!svgEl){ out.textContent="No <svg> root element found."; return; }
+    var doc; try{ doc=new DOMParser().parseFromString(svg,"image/svg+xml"); }catch(e){ uiSetText(out, "Could not parse: "+e.message); return; }
+    var svgEl=doc.querySelector("svg"); if(!svgEl){ uiSetText(out, "No <svg> root element found."); return; }
     var counts={}; Array.prototype.forEach.call(doc.querySelectorAll("*"), function(n){ counts[n.tagName]=(counts[n.tagName]||0)+1; });
     var lines=["viewBox:  "+(svgEl.getAttribute("viewBox")||"—"), "width:    "+(svgEl.getAttribute("width")||"—"), "height:   "+(svgEl.getAttribute("height")||"—"), "", "Elements:"];
     Object.keys(counts).sort().forEach(function(k){ lines.push("  <"+k+"> × "+counts[k]); });
