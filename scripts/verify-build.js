@@ -100,6 +100,17 @@
          names were word-dictionary compositions ("Add Caption to
          صورة", "Browser Info").
 
+     G14 Phase 4 hashed assets + precache integrity: manifest asset
+         map truthful (hashed + plain alias byte-identical, filename =
+         SHA-256 prefix); generated sw.js CORE/OPTIONAL/WARM lists
+         match the manifest and every entry exists in dist (a missing
+         precache URL fails the whole SW install); every JS/CSS ref
+         in generated HTML incl. 404.html is hashed/resolves/hash-
+         matches; every external script carries defer; 404.html zero
+         third-party resource refs; runtime-constructed paths
+         (dynamic vendor, tm/names/panels JSON, manifest icons,
+         fonts.css url() targets) exist in dist.
+
    Known non-gates in this round (reported, not failed):
      - (Was: JS files still lazy-load pdf.js / Tesseract from CDN at
        tool-use time. Fixed in Phase 3 round 2 — both engines now load
@@ -1015,6 +1026,154 @@ function aliasResolver() {
       " directory rows exact on " + dirPages + " tools pages (" +
       dirReal.length + " real tools each, English = real registry names)" +
       (strictTotal ? "; " + strictTotal + " Latin-script names identical to English with a non-cognate word (info)" : ""));
+})();
+
+/* ---------- G14: Phase 4 hashed assets + precache integrity ----------
+   cache.addAll() fails the whole SW install if any precached URL
+   404s, and hashed filenames are only safe if every reference was
+   rewritten — so prove: (a) manifest asset map is truthful (hashed
+   file exists, filename hash == content SHA-256 prefix, plain alias
+   byte-identical); (b) every SW CORE/OPTIONAL/WARM entry in the
+   generated dist/sw.js exists in dist and matches the manifest lists;
+   (c) every generated page AND 404.html references only hashed
+   JS/CSS, every external script carries defer, hashed refs resolve
+   and hash-match, and 404.html has zero third-party resource refs;
+   (d) runtime-constructed paths exist in dist: dynamic vendor engines,
+   i18n JSON slices for every non-English language, manifest icons,
+   fonts.css url() targets. */
+(function () {
+  var assets = manifest.assets || {};
+  var assetKeys = Object.keys(assets);
+  if (!assetKeys.length) {
+    fail("G14 manifest has no hashed assets (Phase 4 prerender required)");
+    return;
+  }
+  var bad = [];
+  assetKeys.forEach(function (rel) {
+    var a = assets[rel];
+    var hp = path.join(DIR, a.hashed), pp = path.join(DIR, rel);
+    if (!fs.existsSync(hp)) { bad.push("hashed missing: " + a.hashed); return; }
+    if (!fs.existsSync(pp)) { bad.push("plain alias missing: " + rel); return; }
+    var sha = sha256File(hp);
+    if (sha !== a.sha256) bad.push("manifest sha mismatch: " + rel);
+    if (a.hashed.indexOf("." + sha.slice(0, 12) + ".") === -1)
+      bad.push("filename hash != content hash: " + a.hashed);
+    if (sha256File(pp) !== sha) bad.push("plain alias differs from hashed: " + rel);
+    if (fs.statSync(hp).size !== a.bytes) bad.push("manifest bytes mismatch: " + rel);
+  });
+  if (bad.length) fail("G14 hashed asset map: " + bad.slice(0, 5).join("; "));
+  else pass("G14 hashed asset map truthful (" + assetKeys.length +
+    " assets: hashed file + plain alias byte-identical, filename = SHA-256 prefix)");
+
+  /* (b) generated sw.js lists */
+  var sw = "";
+  try { sw = fs.readFileSync(path.join(DIR, "sw.js"), "utf8"); }
+  catch (e) { fail("G14 dist/sw.js missing"); return; }
+  var swBad = [];
+  if (sw.indexOf('"toolnest-v6"') === -1) swBad.push("CACHE_VERSION is not toolnest-v6");
+  if (sw.indexOf("isHashedAsset") === -1) swBad.push("hashed-asset SWR branch missing");
+  ["core", "optional", "warm"].forEach(function (kind) {
+    var name = kind.toUpperCase();
+    var m = sw.match(new RegExp("var " + name + " = (\\[[\\s\\S]*?\\]);"));
+    if (!m) { swBad.push("sw.js " + name + " list unparseable"); return; }
+    var list;
+    try { list = JSON.parse(m[1]); } catch (e) { swBad.push("sw.js " + name + " JSON: " + e.message); return; }
+    var want = (manifest.precache || {})[kind] || [];
+    if (JSON.stringify(list) !== JSON.stringify(want))
+      swBad.push("sw.js " + name + " != manifest precache." + kind);
+    list.forEach(function (rel) {
+      var p = path.join(DIR, rel === "./" ? "index.html" : rel);
+      if (!fs.existsSync(p)) swBad.push(name + " entry missing in dist: " + rel);
+    });
+  });
+  var precache = manifest.precache || {};
+  if ((precache.optional || []).indexOf("assets/vendor/heic2any.min.js") === -1)
+    swBad.push("heic2any not in OPTIONAL precache");
+  if (swBad.length) fail("G14 service worker: " + swBad.slice(0, 5).join("; "));
+  else pass("G14 service worker v6: CORE " + precache.core.length + " + OPTIONAL " +
+    precache.optional.length + " (heic2any) + WARM " + precache.warm.length +
+    " entries all exist in dist and match the manifest");
+
+  /* (c) generated HTML + 404: hashed refs only, defer everywhere */
+  var htmlBad = [], deferBad = [], third404 = [];
+  var files = htmlFiles.concat([path.join(DIR, "404.html")]);
+  files.forEach(function (f) {
+    var html;
+    try { html = fs.readFileSync(f, "utf8"); }
+    catch (e) { htmlBad.push(rel(f) + ": unreadable"); return; }
+    var r = rel(f);
+    var scriptTags = html.match(/<script[^>]*\ssrc="[^"]*"[^>]*>/gi) || [];
+    scriptTags.forEach(function (tag) {
+      if (!/\sdefer[\s>]/.test(tag)) deferBad.push(r + ": no defer: " + tag.slice(0, 80));
+    });
+    var refs = [], m;
+    var re = /(?:src|href)="(\/[^"]*\.(?:js|css))"/g;
+    while ((m = re.exec(html)) !== null) refs.push(m[1]);
+    refs.forEach(function (ref) {
+      if (BASE && ref.indexOf(BASE + "/") !== 0) return;
+      var local = ref.slice((BASE || "").length).replace(/^\//, "");
+      if (!/\.[0-9a-f]{12}\.(js|css)$/.test(local)) {
+        htmlBad.push(r + ": unhashed JS/CSS ref " + ref);
+        return;
+      }
+      var p = path.join(DIR, local);
+      if (!fs.existsSync(p)) { htmlBad.push(r + ": hashed ref missing " + ref); return; }
+      var hm = local.match(/\.([0-9a-f]{12})\.(?:js|css)$/);
+      if (sha256File(p).slice(0, 12) !== hm[1])
+        htmlBad.push(r + ": ref hash != content " + ref);
+    });
+    if (r === "404.html") {
+      var res = html.match(/<script[^>]*src\s*=\s*"https?:[^"]*"/gi) || [];
+      (html.match(/<link[^>]*>/gi) || []).forEach(function (tag) {
+        if (/rel="(canonical|alternate)"/.test(tag)) return;
+        if (/href\s*=\s*"https?:/.test(tag)) res.push(tag);
+      });
+      if (res.length) third404.push(res.slice(0, 3).join(" | "));
+    }
+  });
+  if (htmlBad.length) fail("G14 hashed HTML refs: " + htmlBad.slice(0, 5).join("; "));
+  else pass("G14 every JS/CSS reference in " + files.length +
+    " HTML files (incl. 404.html) is content-hashed, resolves, and hash-matches");
+  if (deferBad.length) fail("G14 defer: " + deferBad.slice(0, 5).join("; "));
+  else pass("G14 every external script carries defer (order preserved)");
+  if (third404.length) fail("G14 404.html third-party resource refs: " + third404.join("; "));
+  else pass("G14 404.html zero third-party resource references");
+
+  /* (d) runtime-constructed paths */
+  var dynBad = [];
+  ["assets/vendor/pdf.min.js", "assets/vendor/pdf.worker.min.js",
+   "assets/vendor/tesseract.min.js", "assets/vendor/worker.min.js",
+   "assets/vendor/tesseract-core.wasm.js", "assets/vendor/tesseract-core.wasm",
+   "assets/vendor/heic2any.min.js"].forEach(function (rel2) {
+    if (!fs.existsSync(path.join(DIR, rel2))) dynBad.push("dynamic vendor missing: " + rel2);
+  });
+  (manifest.langs || []).filter(function (l) { return l !== "en"; })
+    .forEach(function (lang) {
+      ["tm", "names", "panels"].forEach(function (kind) {
+        var rel2 = "data/i18n/" + kind + "/" + lang + ".json";
+        if (!fs.existsSync(path.join(DIR, rel2))) dynBad.push("JSON slice missing: " + rel2);
+      });
+    });
+  try {
+    var man = JSON.parse(fs.readFileSync(path.join(DIR, "manifest.webmanifest"), "utf8"));
+    (man.icons || []).forEach(function (ic) {
+      if (!fs.existsSync(path.join(DIR, ic.src))) dynBad.push("manifest icon missing: " + ic.src);
+    });
+  } catch (e) { dynBad.push("manifest.webmanifest unreadable: " + e.message); }
+  var fontsCss = path.join(DIR, "assets/fonts/fonts.css");
+  if (fs.existsSync(fontsCss)) {
+    var css = fs.readFileSync(fontsCss, "utf8");
+    var um, ure = /url\(([^)]+)\)/g;
+    while ((um = ure.exec(css)) !== null) {
+      var target = um[1].replace(/["']/g, "");
+      if (/^https?:/.test(target)) dynBad.push("fonts.css third-party url: " + target);
+      else if (!fs.existsSync(path.join(DIR, "assets/fonts", target)))
+        dynBad.push("fonts.css target missing: " + target);
+    }
+  } else if (manifest.mode === "full") dynBad.push("assets/fonts/fonts.css missing in full build");
+  if (dynBad.length) fail("G14 runtime paths: " + dynBad.slice(0, 5).join("; "));
+  else pass("G14 runtime-constructed paths resolve (dynamic vendor, " +
+    ((manifest.langs || []).length - 1) + " languages x tm/names/panels JSON, manifest icons, fonts.css targets)");
 })();
 
 /* ---------- report ---------- */
