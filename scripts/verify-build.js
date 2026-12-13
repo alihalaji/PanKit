@@ -49,7 +49,7 @@
          tm.templates[templateId][lang].steps; "no-how" tools must have
          #toolSteps absent), and its #freeLine equals the TM privacy
          line (http-client: the privacyLines.httpClient line). Reads
-         the TM from data/i18n/tm-pilot2.json, the same file the
+         the TM assembled from data/i18n/tm/*.json, the same slices the
          generator uses. Any English text where the TM has a
          translation, or any of the four elements missing, fails.
      G12 semantic how correctness (2026-12-12 how-fix + refinement),
@@ -376,7 +376,7 @@ var htmlFiles = walk(DIR, ".html").filter(function (p) {
      excludedFromSitemap list, else the known flagged pair. */
   var flags = null;
   try {
-    var tm = JSON.parse(fs.readFileSync(path.join(ROOT, "data/i18n/tm-pilot2.json"), "utf8"));
+    var tm = require("./tm-assemble.js").assembleTM(ROOT);
     if (tm && tm._languageFlags) flags = tm._languageFlags;
   } catch (e) { /* fall through to the manifest / hardcoded fallbacks */ }
   var flaggedLangs, canonTo = {};
@@ -494,7 +494,7 @@ var htmlFiles = walk(DIR, ".html").filter(function (p) {
    elements; G12 (2026-12-12 how-fix) checks the how section is not
    only present and translated but semantically the right template.
    Both read the same files the generator reads:
-   data/i18n/tm-pilot2.json, data/i18n/how-mapping.json (slug ->
+   data/i18n/tm/*.json (assembled in memory), data/i18n/how-mapping.json (slug ->
    template ID | "no-how") and data/i18n/how-templates.json (English
    sub-template steps). Alias pages use the RESOLVED real tool's
    strings (the TM has no alias entries); title/h1 stay alias-specific
@@ -504,7 +504,7 @@ var htmlFiles = walk(DIR, ".html").filter(function (p) {
 var howModel = (function () {
   var model = { tm: null, mapping: null, subEn: null, error: null };
   try {
-    model.tm = JSON.parse(fs.readFileSync(path.join(ROOT, "data/i18n/tm-pilot2.json"), "utf8"));
+    model.tm = require("./tm-assemble.js").assembleTM(ROOT);
     var mappingFile = JSON.parse(fs.readFileSync(path.join(ROOT, "data/i18n/how-mapping.json"), "utf8"));
     var templatesFile = JSON.parse(fs.readFileSync(path.join(ROOT, "data/i18n/how-templates.json"), "utf8"));
     model.mapping = {};
@@ -1149,7 +1149,7 @@ function aliasResolver() {
   });
   (manifest.langs || []).filter(function (l) { return l !== "en"; })
     .forEach(function (lang) {
-      ["tm", "names", "panels", "ui"].forEach(function (kind) {
+      ["tm", "names", "panels", "ui", "ui-tool"].forEach(function (kind) {
         var rel2 = "data/i18n/" + kind + "/" + lang + ".json";
         if (!fs.existsSync(path.join(DIR, rel2))) dynBad.push("JSON slice missing: " + rel2);
       });
@@ -1173,10 +1173,10 @@ function aliasResolver() {
   } else if (manifest.mode === "full") dynBad.push("assets/fonts/fonts.css missing in full build");
   if (dynBad.length) fail("G14 runtime paths: " + dynBad.slice(0, 5).join("; "));
   else pass("G14 runtime-constructed paths resolve (dynamic vendor, " +
-    ((manifest.langs || []).length - 1) + " languages x tm/names/panels/ui JSON, manifest icons, fonts.css targets)");
+    ((manifest.langs || []).length - 1) + " languages x tm/names/panels/ui/ui-tool JSON, manifest icons, fonts.css targets)");
 })();
 
-/* ---------- G15: inside-tool stage A+B UI coverage ---------- */
+/* ---------- G15: inside-tool stage A+B+C UI coverage ---------- */
 (function () {
   var src;
   try {
@@ -1185,26 +1185,51 @@ function aliasResolver() {
   var langs = (manifest.langs || []).filter(function (l) { return l !== "en"; });
   var bad = [];
   langs.forEach(function (lang) {
-    var ui, panels;
-    try { ui = JSON.parse(fs.readFileSync(path.join(DIR, "data/i18n/ui/" + lang + ".json"), "utf8")); }
+    var uiBase, uiTool, panels;
+    try { uiBase = JSON.parse(fs.readFileSync(path.join(DIR, "data/i18n/ui/" + lang + ".json"), "utf8")); }
     catch (e) { bad.push(lang + " ui unreadable"); return; }
+    try { uiTool = JSON.parse(fs.readFileSync(path.join(DIR, "data/i18n/ui-tool/" + lang + ".json"), "utf8")); }
+    catch (e) { bad.push(lang + " ui-tool unreadable"); return; }
+    var ui = Object.assign({}, uiBase, uiTool);
     try { panels = JSON.parse(fs.readFileSync(path.join(DIR, "data/i18n/panels/" + lang + ".json"), "utf8")); }
     catch (e) { bad.push(lang + " panels unreadable"); return; }
     var keys = Object.keys(ui);
-    var allKeys = src.strings.concat(src.stageB || []);
+    var allKeys = src.strings.concat(src.stageB || [], src.stageC || []);
+    if (Object.keys(uiBase).length !== src.strings.length)
+      bad.push(lang + " ui keys " + Object.keys(uiBase).length + " != stage A " + src.strings.length);
+    if (Object.keys(uiTool).length !== (src.stageB || []).length + (src.stageC || []).length)
+      bad.push(lang + " ui-tool keys " + Object.keys(uiTool).length + " != stages B+C " +
+        ((src.stageB || []).length + (src.stageC || []).length));
     if (keys.length !== allKeys.length)
-      bad.push(lang + " ui keys " + keys.length + " != source " + allKeys.length);
+      bad.push(lang + " merged ui keys " + keys.length + " != source " + allKeys.length);
+    var cats = new Intl.PluralRules(lang === "pt" ? "pt-BR" : lang === "zh" ? "zh-Hans" : lang)
+      .resolvedOptions().pluralCategories;
+    var ph = function (t) { return (t.match(/\{n\}|\{…\}/g) || []).length; };
+    var stageCSet = {};
+    (src.stageC || []).forEach(function (k) { stageCSet[k] = 1; });
     allKeys.forEach(function (k) {
-      if (!(k in ui) || typeof ui[k] !== "string" || !ui[k]) bad.push(lang + " ui missing: " + k);
-      else if ((k.match(/\{…\}/g) || []).length !== (ui[k].match(/\{…\}/g) || []).length)
-        bad.push(lang + " ui placeholder count: " + k);
+      if (!(k in ui)) { bad.push(lang + " ui missing: " + k); return; }
+      var v = ui[k];
+      /* Plural objects only for stage-C keys: two stage A/B strings
+         contain a literal {n} (rename-pattern documentation). */
+      if (stageCSet[k] && k.indexOf("{n}") > -1) {
+        if (!v || typeof v !== "object") { bad.push(lang + " ui plural not object: " + k); return; }
+        if (Object.keys(v).sort().join(",") !== cats.slice().sort().join(","))
+          bad.push(lang + " ui plural cats: " + k);
+        cats.forEach(function (c) {
+          if (typeof v[c] !== "string" || !v[c] || ph(v[c]) !== ph(k) || v[c].indexOf("{n}") < 0)
+            bad.push(lang + " ui plural form " + c + ": " + k);
+        });
+      } else if (typeof v !== "string" || !v) bad.push(lang + " ui missing: " + k);
+      else if (ph(k) !== ph(v)) bad.push(lang + " ui placeholder count: " + k);
     });
     src.panelGap.forEach(function (k) {
       if (!(k in panels) || !panels[k]) bad.push(lang + " panel gap missing: " + k);
     });
   });
   if (bad.length) fail("G15 inside-tool UI coverage: " + bad.slice(0, 8).join("; ") + (bad.length > 8 ? " (+" + (bad.length - 8) + " more)" : ""));
-  else pass("G15 inside-tool stage A+B: " + (src.strings.length + (src.stageB || []).length) + " UI keys + " + src.panelGap.length +
+  else pass("G15 inside-tool stage A+B+C: " + (src.strings.length + (src.stageB || []).length + (src.stageC || []).length) + " UI keys split A/B+C (" +
+    (src.stageC || []).filter(function (k) { return k.indexOf("{n}") > -1; }).length + " plural, categories complete) + " + src.panelGap.length +
     " panel-gap titles present in all " + langs.length + " languages");
 })();
 

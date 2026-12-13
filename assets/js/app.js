@@ -38,7 +38,17 @@ function fmtBytes(n){ if(n==null||isNaN(n)) return "—"; if(n<1024) return n+" 
 
 var toastTimer=null;
 
-function toast(msg){ var t=$("#toast"); t.textContent=msg; t.classList.add("show"); clearTimeout(toastTimer); toastTimer=setTimeout(function(){ t.classList.remove("show"); },2400); }
+/* Stage (ج): toasts/messages translate at set-time via uiText() (scale.js,
+   loaded last — typeof-guarded) and stamp their English source so a
+   language switch rewrites them in place. Chrome toasts already localised
+   via L() never match a ui key, so they pass through untouched and are
+   not stamped. */
+function toast(msg){ var t=$("#toast");
+  if(typeof uiKnown==="function" && uiKnown(msg)){ t.setAttribute("data-ui", msg); }
+  else { t.removeAttribute("data-ui"); t.removeAttribute("data-ui-last"); }
+  t.textContent=(typeof uiText==="function")?uiText(msg):msg;
+  if(t.hasAttribute("data-ui")) t.setAttribute("data-ui-last", t.textContent);
+  t.classList.add("show"); clearTimeout(toastTimer); toastTimer=setTimeout(function(){ t.classList.remove("show"); },2400); }
 
 function copyText(txt, msg){
   function done(){ toast(msg||"Copied to clipboard"); }
@@ -50,7 +60,9 @@ function download(blob, name){ var a=document.createElement("a"); a.href=URL.cre
 
 function downloadText(text, name, type){ download(new Blob([text],{type:type||"text/plain;charset=utf-8"}), name); }
 
-function msg(box, kind, text){ box.className="msg "+kind; box.textContent=text; box.hidden=false; }
+function msg(box, kind, text){ box.className="msg "+kind; box.setAttribute("data-ui", text);
+  box.textContent=(typeof uiText==="function")?uiText(text):text;
+  box.setAttribute("data-ui-last", box.textContent); box.hidden=false; }
 
 function hideMsg(box){ box.hidden=true; }
 
@@ -443,6 +455,10 @@ function openTool(slug){
   syncToolFav();
   var body=$("#toolBody"); body.innerHTML="";
   BUILDERS[t.slug](body, preset);
+  /* Stages B+C UI strings are tool-only payload; stage A was loaded by
+     setLang/boot. Fetch/merge now and rewrite in place on arrival. */
+  if(typeof loadToolUI==="function") loadToolUI();
+  if(typeof updateToolUI==="function") updateToolUI();
   /* How-steps via the mapped template (scale.js howState/setToolSteps):
      no-how tools lose the section, English shows the sub-template or
      generic steps, non-English shows the TM template steps. While the
