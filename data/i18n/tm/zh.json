@@ -811,7 +811,7 @@
     "engine": "llm-direct"
   },
   "decrypt-text": {
-    "desc": "使用相同密码解密经 Toolnest Encrypt Text 加密的文本。",
+    "desc": "使用相同密码解密经 PanKit Encrypt Text 加密的文本。",
     "srcHash": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
     "srcHashes": {
       "desc": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
@@ -3101,7 +3101,7 @@
     "engine": "llm-direct"
   },
   "decrypt-file": {
-    "desc": "用密码打开 Toolnest .enc 文件，取回原始文件。",
+    "desc": "用密码打开 PanKit .enc 文件，取回原始文件。",
     "srcHash": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
     "srcHashes": {
       "desc": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",

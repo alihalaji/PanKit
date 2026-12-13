@@ -811,7 +811,7 @@
     "engine": "llm-direct"
   },
   "decrypt-text": {
-    "desc": "Toolnest Encrypt Text सँ एन्क्रिप्ट कएल पाठ केँ ओहि पासवर्ड सँ डिक्रिप्ट करू।",
+    "desc": "PanKit Encrypt Text सँ एन्क्रिप्ट कएल पाठ केँ ओहि पासवर्ड सँ डिक्रिप्ट करू।",
     "srcHash": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
     "srcHashes": {
       "desc": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
@@ -3101,7 +3101,7 @@
     "engine": "llm-direct"
   },
   "decrypt-file": {
-    "desc": "Toolnest .enc फाइल केँ ओकर पासवर्ड सँ खोलू आ मूल फाइल वापस पाउ।",
+    "desc": "PanKit .enc फाइल केँ ओकर पासवर्ड सँ खोलू आ मूल फाइल वापस पाउ।",
     "srcHash": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
     "srcHashes": {
       "desc": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",

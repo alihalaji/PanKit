@@ -811,7 +811,7 @@
     "engine": "llm-direct"
   },
   "decrypt-text": {
-    "desc": "Toolnest Encrypt Text மூலம் குறியாக்கப்பட்ட உரையை அதே கடவுச்சொல்லைப் பயன்படுத்தி மறைகுறியாக்கத்தை நீக்குக.",
+    "desc": "PanKit Encrypt Text மூலம் குறியாக்கப்பட்ட உரையை அதே கடவுச்சொல்லைப் பயன்படுத்தி மறைகுறியாக்கத்தை நீக்குக.",
     "srcHash": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
     "srcHashes": {
       "desc": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
@@ -3101,7 +3101,7 @@
     "engine": "llm-direct"
   },
   "decrypt-file": {
-    "desc": "Toolnest .enc கோப்பை அதன் கடவுச்சொல்லுடன் திறந்து அசல் கோப்பை மீண்டும் பெறுக.",
+    "desc": "PanKit .enc கோப்பை அதன் கடவுச்சொல்லுடன் திறந்து அசல் கோப்பை மீண்டும் பெறுக.",
     "srcHash": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
     "srcHashes": {
       "desc": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
