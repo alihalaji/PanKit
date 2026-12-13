@@ -51,9 +51,9 @@ function toast(msg){ var t=$("#toast");
   t.classList.add("show"); clearTimeout(toastTimer); toastTimer=setTimeout(function(){ t.classList.remove("show"); },2400); }
 
 function copyText(txt, msg){
-  function done(){ toast(msg||"Copied to clipboard"); }
+  function done(){ toast(msg||L("toastCopied")); }
   if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(done, function(){ fallback(); }); } else fallback();
-  function fallback(){ var ta=document.createElement("textarea"); ta.value=txt; ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta); ta.select(); try{ document.execCommand("copy"); done(); }catch(e){ toast("Copy failed — select and copy manually"); } document.body.removeChild(ta); }
+  function fallback(){ var ta=document.createElement("textarea"); ta.value=txt; ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta); ta.select(); try{ document.execCommand("copy"); done(); }catch(e){ toast(L("toastCopyFailed")); } document.body.removeChild(ta); }
 }
 
 function download(blob, name){ var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download=name; document.body.appendChild(a); a.click(); setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },600); }
@@ -187,7 +187,7 @@ function openSearchItem(item){
     rows.forEach(function(r,i){ r.classList.toggle("sel", i===sel); });
   });
   document.addEventListener("click", function(e){ if(!box.contains(e.target) && e.target!==input) box.hidden=true; });
-  $("#heroGo").addEventListener("click", function(){ var it=searchTools(input.value,1)[0]; if(it) openSearchItem(it); else toast("No match — try the directory below"); });
+  $("#heroGo").addEventListener("click", function(){ var it=searchTools(input.value,1)[0]; if(it) openSearchItem(it); else toast(L("toastNoMatch")); });
   $all(".quick-row button").forEach(function(b){ b.addEventListener("click", function(){ input.value=b.getAttribute("data-q"); render(); input.focus(); }); });
 })();
 

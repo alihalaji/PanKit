@@ -1149,7 +1149,7 @@ function aliasResolver() {
   });
   (manifest.langs || []).filter(function (l) { return l !== "en"; })
     .forEach(function (lang) {
-      ["tm", "names", "panels", "ui", "ui-tool"].forEach(function (kind) {
+      ["tm", "names", "panels", "ui"].forEach(function (kind) {
         var rel2 = "data/i18n/" + kind + "/" + lang + ".json";
         if (!fs.existsSync(path.join(DIR, rel2))) dynBad.push("JSON slice missing: " + rel2);
       });
@@ -1173,7 +1173,7 @@ function aliasResolver() {
   } else if (manifest.mode === "full") dynBad.push("assets/fonts/fonts.css missing in full build");
   if (dynBad.length) fail("G14 runtime paths: " + dynBad.slice(0, 5).join("; "));
   else pass("G14 runtime-constructed paths resolve (dynamic vendor, " +
-    ((manifest.langs || []).length - 1) + " languages x tm/names/panels/ui/ui-tool JSON, manifest icons, fonts.css targets)");
+    ((manifest.langs || []).length - 1) + " languages x tm/names/panels/ui JSON, manifest icons, fonts.css targets)");
 })();
 
 /* ---------- G15: inside-tool stage A+B+C UI coverage ---------- */
@@ -1185,21 +1185,13 @@ function aliasResolver() {
   var langs = (manifest.langs || []).filter(function (l) { return l !== "en"; });
   var bad = [];
   langs.forEach(function (lang) {
-    var uiBase, uiTool, panels;
-    try { uiBase = JSON.parse(fs.readFileSync(path.join(DIR, "data/i18n/ui/" + lang + ".json"), "utf8")); }
+    var ui, panels;
+    try { ui = JSON.parse(fs.readFileSync(path.join(DIR, "data/i18n/ui/" + lang + ".json"), "utf8")); }
     catch (e) { bad.push(lang + " ui unreadable"); return; }
-    try { uiTool = JSON.parse(fs.readFileSync(path.join(DIR, "data/i18n/ui-tool/" + lang + ".json"), "utf8")); }
-    catch (e) { bad.push(lang + " ui-tool unreadable"); return; }
-    var ui = Object.assign({}, uiBase, uiTool);
     try { panels = JSON.parse(fs.readFileSync(path.join(DIR, "data/i18n/panels/" + lang + ".json"), "utf8")); }
     catch (e) { bad.push(lang + " panels unreadable"); return; }
     var keys = Object.keys(ui);
     var allKeys = src.strings.concat(src.stageB || [], src.stageC || []);
-    if (Object.keys(uiBase).length !== src.strings.length)
-      bad.push(lang + " ui keys " + Object.keys(uiBase).length + " != stage A " + src.strings.length);
-    if (Object.keys(uiTool).length !== (src.stageB || []).length + (src.stageC || []).length)
-      bad.push(lang + " ui-tool keys " + Object.keys(uiTool).length + " != stages B+C " +
-        ((src.stageB || []).length + (src.stageC || []).length));
     if (keys.length !== allKeys.length)
       bad.push(lang + " merged ui keys " + keys.length + " != source " + allKeys.length);
     var cats = new Intl.PluralRules(lang === "pt" ? "pt-BR" : lang === "zh" ? "zh-Hans" : lang)
@@ -1228,7 +1220,7 @@ function aliasResolver() {
     });
   });
   if (bad.length) fail("G15 inside-tool UI coverage: " + bad.slice(0, 8).join("; ") + (bad.length > 8 ? " (+" + (bad.length - 8) + " more)" : ""));
-  else pass("G15 inside-tool stage A+B+C: " + (src.strings.length + (src.stageB || []).length + (src.stageC || []).length) + " UI keys split A/B+C (" +
+  else pass("G15 inside-tool stage A+B+C: " + (src.strings.length + (src.stageB || []).length + (src.stageC || []).length) + " UI keys in single tool-only file (" +
     (src.stageC || []).filter(function (k) { return k.indexOf("{n}") > -1; }).length + " plural, categories complete) + " + src.panelGap.length +
     " panel-gap titles present in all " + langs.length + " languages");
 })();

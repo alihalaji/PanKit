@@ -233,12 +233,11 @@ function loadPanels(){
   }).catch(function(){ if(lang === curLang){ __PANELSState = "failed"; __PANELS = null; } });
 }
 
-/* Inside-tool UI strings, split payload: stage A
-   (labels/buttons/options/stats/h3) lives in data/i18n/ui/<lang>.json
-   and loads on every non-English page; stages B+C (hints/placeholders/
-   messages) live in data/i18n/ui-tool/<lang>.json and load only when a
-   tool opens. Both are keyed by English source, merged in memory, lazy
-   per language, and English fetches neither.
+/* Inside-tool UI strings (stages A+B+C) live in one
+   data/i18n/ui/<lang>.json per language, keyed by English source and
+   loaded only when a tool opens; home/category/page views fetch no ui
+   file (home-needed toasts live in the chrome I18N dictionary), and
+   English fetches nothing.
    Helpers stamp data-ui=<English>; updateToolUI() rewrites in place on
    arrival / language switch (no builder re-run, tool state preserved).
    A MutationObserver catches rerendered stats, dynamic button states
@@ -450,43 +449,39 @@ function uiToolIsOpen(){
   var view = document.querySelector("#toolView");
   return !!(view && !view.hidden);
 }
-function uiMerge(lang){
-  if(lang !== curLang) return;
-  var parts = __UICache[lang] || {};
-  __UI = (parts.base || parts.tool) ? Object.assign({}, parts.base || {}, parts.tool || {}) : null;
-  __UILang = lang;
-  __UIState = __UI ? "ready" : "idle";
+function uiApplyCached(lang){
+  if(lang !== curLang || !__UICache[lang]) return false;
+  __UI = __UICache[lang]; __UILang = lang; __UIState = "ready";
   uiCompilePatterns();
   updateToolUI();
+  return true;
 }
-function loadUIPart(part){
+function loadToolUI(){
   if(curLang === "en"){ updateToolUI(); return; }
   if(typeof fetch !== "function" || location.protocol === "file:") return;
   var lang = curLang;
-  var parts = __UICache[lang] || (__UICache[lang] = {});
-  if(parts[part]){ uiMerge(lang); return; }
-  var loadKey = lang + ":" + part;
-  if(__UILoading[loadKey]) return;
+  if(uiApplyCached(lang)) return;
+  if(__UILoading[lang]) return;
   __UIState = "loading"; __UILang = lang;
-  var dir = part === "tool" ? "ui-tool" : "ui";
-  __UILoading[loadKey] = fetch(tmBasePath() + "/data/i18n/" + dir + "/" + lang + ".json").then(function(r){
+  __UILoading[lang] = fetch(tmBasePath() + "/data/i18n/ui/" + lang + ".json").then(function(r){
     if(!r.ok) throw new Error("UI HTTP " + r.status);
     return r.json();
   }).then(function(data){
-    parts[part] = data;
-    delete __UILoading[loadKey];
-    uiMerge(lang);
+    __UICache[lang] = data;
+    delete __UILoading[lang];
+    uiApplyCached(lang);
   }).catch(function(){
-    delete __UILoading[loadKey];
-    if(lang === curLang && !parts.base && !parts.tool){ __UIState = "failed"; __UI = null; }
+    delete __UILoading[lang];
+    if(lang === curLang && !__UICache[lang]){ __UIState = "failed"; __UI = null; }
   });
 }
-function loadToolUI(){ loadUIPart("tool"); }
 function loadUI(){
-  loadUIPart("base");
-  /* Direct tool landing and language switch inside an open tool need the
-     B+C part too; ordinary home/category/page views must not fetch it. */
-  if(uiToolIsOpen()) loadToolUI();
+  /* Single-file payload, tool-only: never fetch on home/category/page
+     views. A cached language may still be applied (no network) so a
+     visible stamped toast rewrites correctly after a home switch. */
+  if(curLang === "en"){ updateToolUI(); return; }
+  if(uiToolIsOpen()){ loadToolUI(); return; }
+  uiApplyCached(curLang);
 }
 function tmEntry(slug, lang){
   if(!slug || !__TM || !lang || lang === "en") return null;
