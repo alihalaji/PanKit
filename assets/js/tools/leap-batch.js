@@ -138,7 +138,7 @@ BUILDERS["batch-studio"]=function(root){
         var dn=btn("↓", false, function(){ if(i<q.length-1 && !running){ var t2=q[i+1]; q[i+1]=q[i]; q[i]=t2; renderList(); } }); dn.classList.add("sm");
         up.style.marginLeft="auto"; row.appendChild(up); row.appendChild(dn);
       }
-      var rm=document.createElement("button"); rm.type="button"; rm.textContent="Remove";
+      var rm=document.createElement("button"); rm.type="button"; uiStamp(rm,"Remove");
       rm.addEventListener("click", function(){ if(running) return; q.splice(i,1); renderList(); });
       row.appendChild(rm); list.appendChild(row);
     });
@@ -367,7 +367,7 @@ BUILDERS["batch-studio"]=function(root){
     var cells=[[res.done,"Files done"],[res.failed,"Failed"],[fmtBytes(res.outBytes),"Output size"],[secs+" s","Time"]];
     if(res.pages) cells.push([res.pages,"Pages merged"]);
     stats.hidden=false;
-    stats.innerHTML=cells.map(function(c){ return '<div class="k"><b>'+esc(String(c[0]))+'</b><span>'+esc(String(c[1]))+'</span></div>'; }).join("");
+    stats.innerHTML=kvStats(cells);
     if(res.done && !res.failed) msg(m,"ok",RECIPES[active].label+" finished — "+res.done+" file(s) in "+secs+" s, "+fmtBytes(res.outBytes)+" downloaded. Everything stayed on your device."+(res.noZip?" The ZIP library didn't load, so the files downloaded individually instead of one .zip.":""));
     else if(res.done) msg(m,"info",res.done+" file(s) done, "+res.failed+" failed — see the queue for details.");
     else msg(m,"err","Nothing could be processed — check the files and try again.");

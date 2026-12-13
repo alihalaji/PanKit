@@ -7,9 +7,11 @@
 
 
 /* ================= SHARED BUILDER HELPERS ================= */
-function panel(title){ var p=el("div","panel"); if(title){ var h=el("h3","",esc(typeof panelTitle==="function"?panelTitle(title):title)); h.setAttribute("data-panel-title",title); p.appendChild(h); } return p; }
+function panel(title){ var p=el("div","panel"); if(title){ var h=el("h3","",esc(typeof panelTitle==="function"?panelTitle(title):title)); h.removeAttribute("data-ui"); h.setAttribute("data-panel-title",title); p.appendChild(h); } return p; }
 
-function field(label, control, hint){ var f=el("div","field"); var id="f"+Math.random().toString(36).slice(2,8); var l=el("label","",esc(label)); l.setAttribute("for",id); control.id=id; f.appendChild(l); f.appendChild(control); if(hint) f.appendChild(el("div","hint",esc(hint))); return f; }
+function uiStamp(e, en){ if(en==null||en==="") return e; e.setAttribute("data-ui", en); e.textContent=(typeof uiText==="function")?uiText(en):en; return e; }
+function checkLabel(cb, label){ var l=el("label","ck"); l.appendChild(cb); l.appendChild(document.createTextNode(" ")); var sp=document.createElement("span"); uiStamp(sp,label); l.appendChild(sp); return l; }
+function field(label, control, hint){ var f=el("div","field"); var id="f"+Math.random().toString(36).slice(2,8); var l=el("label"); var sp=document.createElement("span"); uiStamp(sp,label); l.appendChild(sp); l.setAttribute("for",id); control.id=id; f.appendChild(l); f.appendChild(control); if(hint) f.appendChild(el("div","hint",esc(hint))); return f; }
 
 function textInput(ph, val){ var i=el("input","ti"); i.type="text"; i.placeholder=ph||""; if(val!=null) i.value=val; return i; }
 
@@ -17,13 +19,13 @@ function numInput(val){ var i=el("input","ti"); i.type="number"; if(val!=null) i
 
 function area(ph, plain){ var t=el("textarea","ta"+(plain?" plain":"")); t.placeholder=ph||""; t.spellcheck=false; return t; }
 
-function select(opts, val){ var s=el("select","ti"); opts.forEach(function(o){ var op=document.createElement("option"); op.value=o[0]; op.textContent=o[1]; if(o[0]===val) op.selected=true; s.appendChild(op); }); return s; }
+function select(opts, val){ var s=el("select","ti"); opts.forEach(function(o){ var op=document.createElement("option"); op.value=o[0]; uiStamp(op,o[1]); if(o[0]===val) op.selected=true; s.appendChild(op); }); return s; }
 
 function range(min,max,val,step){ var r=el("input","ti"); r.type="range"; r.min=min; r.max=max; r.value=val; r.step=step||1; return r; }
 
 function fileInput(accept, multiple){ var i=document.createElement("input"); i.type="file"; if(accept) i.accept=accept; if(multiple) i.multiple=true; return i; }
 
-function btn(label, primary, fn){ var b=el("button","btn"+(primary?" primary":"")); b.type="button"; b.textContent=label; if(fn) b.addEventListener("click", fn); return b; }
+function btn(label, primary, fn){ var b=el("button","btn"+(primary?" primary":"")); b.type="button"; uiStamp(b,label); if(fn) b.addEventListener("click", fn); return b; }
 
 function btnRow(){ return el("div","btn-row"); }
 
@@ -59,7 +61,7 @@ function imageToolShell(root, opts){
       state.img=img; state.file=file; state.url=url;
       canvas.style.display="block";
       info.hidden=false;
-      info.innerHTML='<div class="k"><b>'+img.naturalWidth+' × '+img.naturalHeight+'</b><span>Original dimensions</span></div><div class="k"><b>'+fmtBytes(file.size)+'</b><span>Original size · '+esc(file.type.replace("image/","").toUpperCase()||"—")+'</span></div>';
+      info.innerHTML='<div class="k"><b>'+img.naturalWidth+' × '+img.naturalHeight+'</b><span data-ui="Original dimensions">'+esc(typeof uiText==="function"?uiText("Original dimensions"):"Original dimensions")+'</span></div><div class="k"><b>'+fmtBytes(file.size)+'</b><span data-ui="Original size · '+esc(file.type.replace("image/","").toUpperCase()||"—")+'">'+esc(typeof uiText==="function"?uiText("Original size · "+(file.type.replace("image/","").toUpperCase()||"—")):"Original size · "+(file.type.replace("image/","").toUpperCase()||"—"))+'</span></div>';
       if(opts.onImage) opts.onImage(state, canvas);
     });
   }

@@ -231,6 +231,114 @@ function loadPanels(){
     updatePanelTitles();
   }).catch(function(){ if(lang === curLang){ __PANELSState = "failed"; __PANELS = null; } });
 }
+
+/* Inside-tool UI strings, stage A (labels/buttons/options/stats/h3):
+   sibling of the panels pattern — data/i18n/ui/<lang>.json keyed by the
+   English source string, lazy per language, English fetches nothing.
+   Helpers stamp data-ui=<English>; updateToolUI() rewrites in place on
+   arrival / language switch (no builder re-run, tool state preserved).
+   A MutationObserver catches rerendered stats, dynamic button states
+   (Start/Pause/…), preset arrays and direct-DOM labels that bypass the
+   helpers, stamping only exact/pattern matches against the loaded file. */
+var __UI = null, __UILang = null, __UICache = {}, __UIState = "idle", __UIPatterns = [];
+function uiCompilePatterns(){
+  __UIPatterns = [];
+  if(!__UI) return;
+  Object.keys(__UI).forEach(function(k){
+    if(k.indexOf("{…}") < 0) return;
+    var re = new RegExp("^" + k.split("{…}").map(function(part){
+      return part.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    }).join("(.+?)") + "$");
+    __UIPatterns.push({key:k, re:re});
+  });
+}
+function uiText(en){
+  if(!en || curLang === "en" || !__UI || __UILang !== curLang) return en;
+  if(__UI[en]) return __UI[en];
+  if(/ — $/.test(en) && __UI[en.replace(/ — $/,"")]) return __UI[en.replace(/ — $/,"")] + " — ";
+  if(/ —$/.test(en) && __UI[en.replace(/ —$/,"")]) return __UI[en.replace(/ —$/,"")] + " —";
+  for(var i=0;i<__UIPatterns.length;i++){
+    var m = en.match(__UIPatterns[i].re);
+    if(m){
+      var out = __UI[__UIPatterns[i].key], idx = 1;
+      return out.replace(/\{…\}/g, function(){ return m[idx++] || ""; });
+    }
+  }
+  return en;
+}
+function uiKnown(en){
+  if(!en || !__UI || __UILang !== curLang) return false;
+  if(__UI[en]) return true;
+  if(/ — ?$/.test(en) && __UI[en.replace(/ — ?$/,"")]) return true;
+  for(var i=0;i<__UIPatterns.length;i++) if(__UIPatterns[i].re.test(en)) return true;
+  return false;
+}
+var __UIObserver = null, __UIQueued = false;
+function updateToolUI(){
+  var body = document.querySelector("#toolBody");
+  if(!body) return;
+  if(__UIObserver) __UIObserver.disconnect();
+  try{
+    /* Stamp unstamped semantic elements whose text is a known source
+       string (preset arrays, direct DOM, rerendered templates). */
+    if(curLang !== "en" && __UI && __UILang === curLang){
+      body.querySelectorAll("label,button,option,h3,th,.kv .k > span").forEach(function(n){
+        if(n.hasAttribute("data-ui") || n.hasAttribute("data-panel-title")) return;
+        if(n.tagName === "LABEL" && n.classList.contains("ck")){
+          var tn = null;
+          n.childNodes.forEach(function(c){ if(c.nodeType === 3 && c.textContent.trim()) tn = c; });
+          if(tn && uiKnown(tn.textContent.trim())){
+            var sp = document.createElement("span");
+            sp.setAttribute("data-ui", tn.textContent.trim());
+            tn.parentNode.replaceChild(sp, tn);
+            n.insertBefore(document.createTextNode(" "), sp);
+          }
+          return;
+        }
+        if(n.children.length) return;
+        var t = n.textContent;
+        if(t && uiKnown(t.trim()) && t.trim() === t) n.setAttribute("data-ui", t);
+        else if(t && uiKnown(t)) n.setAttribute("data-ui", t);
+      });
+    }
+    body.querySelectorAll("[data-ui]").forEach(function(n){
+      if(n.hasAttribute("data-panel-title")) return; /* panel titles are owned by updatePanelTitles() */
+      var en = n.getAttribute("data-ui");
+      /* Dynamic state setters overwrite textContent with a new English
+         label (Start -> Pause): adopt it as the new source if known. */
+      if(curLang !== "en" && __UI && __UILang === curLang){
+        var cur = n.textContent;
+        if(cur !== en && cur !== uiText(en) && uiKnown(cur)){
+          en = cur; n.setAttribute("data-ui", en);
+        }
+      }
+      var want = (curLang === "en") ? en : uiText(en);
+      if(n.textContent !== want) n.textContent = want;
+    });
+  }finally{
+    if(__UIObserver) __UIObserver.observe(body, {childList:true, subtree:true, characterData:true});
+  }
+}
+function queueToolUI(){
+  if(__UIQueued) return; __UIQueued = true;
+  setTimeout(function(){ __UIQueued = false; updateToolUI(); }, 30);
+}
+function loadUI(){
+  if(curLang === "en"){ updateToolUI(); return; }
+  if(typeof fetch !== "function" || location.protocol === "file:") return;
+  var lang = curLang;
+  if(__UICache[lang]){ __UI = __UICache[lang]; __UILang = lang; __UIState = "ready"; uiCompilePatterns(); updateToolUI(); return; }
+  if(__UIState === "loading" && __UILang === lang) return;
+  __UIState = "loading"; __UILang = lang;
+  fetch(tmBasePath() + "/data/i18n/ui/" + lang + ".json").then(function(r){
+    if(!r.ok) throw new Error("UI HTTP " + r.status);
+    return r.json();
+  }).then(function(data){
+    __UICache[lang] = data;
+    if(lang !== curLang) return;
+    __UI = data; __UIState = "ready"; uiCompilePatterns(); updateToolUI();
+  }).catch(function(){ if(lang === curLang){ __UIState = "failed"; __UI = null; } });
+}
 function tmEntry(slug, lang){
   if(!slug || !__TM || !lang || lang === "en") return null;
   var real = resolveRealTool(slug);
@@ -490,6 +598,7 @@ function applyLocale(){
     });
   }
   if(typeof updatePanelTitles === "function") updatePanelTitles();
+  if(typeof updateToolUI === "function") updateToolUI();
   document.documentElement.lang = bcp47Lang(curLang);
   document.documentElement.dir = loc[3];
   setText("#brandSub", L("brandSub")); setText("#navLive", L("navLive")); setText("#navCats", L("navCats"));
@@ -562,7 +671,7 @@ function applyLocale(){
   if(currentCat && !$("#catView").hidden) openCat(currentCat);
 }
 
-function setLang(lang){ if(!LANGSET[lang]) lang = "en"; curLang = lang; if(lang !== "en"){ loadTM(); loadNames(); loadPanels(); } applyLocale(); updateSEO(); }
+function setLang(lang){ if(!LANGSET[lang]) lang = "en"; curLang = lang; if(lang !== "en"){ loadTM(); loadNames(); loadPanels(); loadUI(); } applyLocale(); updateSEO(); }
 
 
 /* ---------- sitemap explorer + downloads ---------- */
@@ -697,10 +806,15 @@ function syncNav(page){
   });
   var brand = document.querySelector(".brand");
   if(brand) brand.addEventListener("click", function(e){ e.preventDefault(); location.hash = homeHash(); });
+  var __tb = document.querySelector("#toolBody");
+  if(__tb && typeof MutationObserver === "function"){
+    __UIObserver = new MutationObserver(queueToolUI);
+    __UIObserver.observe(__tb, {childList:true, subtree:true, characterData:true});
+  }
   applyLocale();
   route();
   /* Non-English boot: the hash already carried the locale (the bridge
      seeded it before the app scripts ran), so route() did not go through
      setLang — start the TM + names fetches now. */
-  if(curLang !== "en"){ loadTM(); loadNames(); loadPanels(); }
+  if(curLang !== "en"){ loadTM(); loadNames(); loadPanels(); loadUI(); }
 })();

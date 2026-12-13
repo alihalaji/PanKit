@@ -116,7 +116,7 @@ function ctrlCheck(container,label,key,ctx,refresh,def){
   ctx.options[key]=!!def;
   var cb=el("input"); cb.type="checkbox"; cb.checked=!!def;
   cb.addEventListener("change", function(){ ctx.options[key]=cb.checked; refresh(); });
-  var l=el("label","ck"); l.appendChild(cb); l.appendChild(document.createTextNode(" "+label)); container.appendChild(l); return cb;
+  var l=checkLabel(cb,label); container.appendChild(l); return cb;
 }
 
 function ctrlText(container,label,key,ctx,refresh,def,ph){
@@ -152,7 +152,7 @@ function textTool(root,cfg){
       var result=cfg.transform(txt, ctx);
       var txtOut, htmlOut=null;
       if(result && typeof result==="object" && "text" in result){ txtOut=result.text; htmlOut=result.html; if(result.stats){ stats.hidden=false; stats.innerHTML=result.stats; } if(result.msg) msg(m,result.msgKind||"ok",result.msg); else hideMsg(m); }
-      else { txtOut=String(result==null?"":result); stats.hidden=false; stats.innerHTML='<div class="k"><b>'+txt.length+'</b><span>Input characters</span></div><div class="k"><b>'+txtOut.length+'</b><span>Output characters</span></div><div class="k"><b>'+(txt.trim()?txt.trim().split(/\s+/).length:0)+'</b><span>Input words</span></div><div class="k"><b>'+(txtOut?txtOut.split("\n").length:0)+'</b><span>Output lines</span></div>'; hideMsg(m); }
+      else { txtOut=String(result==null?"":result); stats.hidden=false; stats.innerHTML=kvStats([[txt.length,"Input characters"],[txtOut.length,"Output characters"],[txt.trim()?txt.trim().split(/\s+/).length:0,"Input words"],[txtOut?txtOut.split("\n").length:0,"Output lines"]]); hideMsg(m); }
       out.textContent=txtOut;
       if(previewDiv) previewDiv.innerHTML=htmlOut!=null?htmlOut:mdToHtml(txt);
     }catch(e){ msg(m,"err",e.message||String(e)); }
@@ -172,7 +172,7 @@ function textTool(root,cfg){
   return {input:input,out:out,run:run,ctx:ctx};
 }
 
-function kvStats(pairs){ return pairs.map(function(pr){ return '<div class="k"><b>'+esc(String(pr[0]))+'</b><span>'+esc(pr[1])+'</span></div>'; }).join(""); }
+function kvStats(pairs){ return pairs.map(function(pr){ var en=String(pr[1]); return '<div class="k"><b>'+esc(String(pr[0]))+'</b><span data-ui="'+esc(en)+'">'+esc(typeof uiText==="function"?uiText(en):en)+'</span></div>'; }).join(""); }
 
 function extractorTool(root, regexFn, sample, dedupeDefault){
   textTool(root,{title:"Extract from text", sample:sample, outputLabel:"Extracted — one per line",
@@ -466,7 +466,7 @@ function csvWorkbench(root, cfg){
     colSelects.forEach(function(rec){
       var prev=ctx.options[rec.key], s=rec.sel;
       s.innerHTML="";
-      if(rec.opts.allowNone){ var o0=document.createElement("option"); o0.value=""; o0.textContent="(none)"; s.appendChild(o0); }
+      if(rec.opts.allowNone){ var o0=document.createElement("option"); o0.value=""; uiStamp(o0,"(none)"); s.appendChild(o0); }
       currentHeaders.forEach(function(h,i){ var o=document.createElement("option"); o.value=String(i); o.textContent=(h===""? "Column "+(i+1) : h)+" · col "+(i+1); s.appendChild(o); });
       var def=rec.opts.defIndex!=null? String(rec.opts.defIndex) : (rec.opts.allowNone? "" : "0");
       var val=(prev!=null && prev!=="" && currentHeaders[+prev]!==undefined)? prev : def;
@@ -608,7 +608,7 @@ function mockTool(root, fixedFormat){
     var cb=el("input"); cb.type="checkbox";
     cb.checked=["id","full_name","email","company","city","amount"].indexOf(f[0])>-1;
     checks[f[0]]=cb;
-    var l=el("label","ck"); l.appendChild(cb); l.appendChild(document.createTextNode(" "+f[1])); grid.appendChild(l);
+    var l=checkLabel(cb,f[1]); grid.appendChild(l);
   });
   p.appendChild(field("Fields to include", grid));
   var count=numInput(10), seedIn=numInput(42);
@@ -1811,7 +1811,7 @@ function fxSelect(p, label, opts, val, state, key, draw){
 
 function fxCheck(p, label, val, state, key, draw){
   state[key]=val; var c=document.createElement("input"); c.type="checkbox"; c.checked=val;
-  var l=el("label","ck"); l.appendChild(c); l.appendChild(document.createTextNode(" "+label));
+  var l=checkLabel(c,label);
   c.addEventListener("change", function(){ state[key]=c.checked; draw(); });
   p.appendChild(l); return c;
 }
@@ -1851,7 +1851,7 @@ function p6Batch(root, cfg){
   var list=el("div","file-list"); p.appendChild(list);
   if(cfg.controls) cfg.controls(p, state);
   var m=msgBox(); p.appendChild(m);
-  function renderList(){ list.innerHTML=""; files.forEach(function(f,i){ var row=el("div","fl","<span>"+(i+1)+". <b>"+esc(f.name)+"</b> · "+fmtBytes(f.size)+"</span>"); var rm=document.createElement("button"); rm.type="button"; rm.textContent="Remove"; rm.addEventListener("click", function(){ files.splice(i,1); renderList(); }); row.appendChild(rm); list.appendChild(row); }); }
+  function renderList(){ list.innerHTML=""; files.forEach(function(f,i){ var row=el("div","fl","<span>"+(i+1)+". <b>"+esc(f.name)+"</b> · "+fmtBytes(f.size)+"</span>"); var rm=document.createElement("button"); rm.type="button"; uiStamp(rm,"Remove"); rm.addEventListener("click", function(){ files.splice(i,1); renderList(); }); row.appendChild(rm); list.appendChild(row); }); }
   fi.addEventListener("change", function(){ Array.prototype.forEach.call(fi.files, function(f){ files.push(f); }); fi.value=""; renderList(); });
   window.__acceptDropped=function(f){ files.push(f); renderList(); toast("Added “"+f.name+"”"); };
   var row=btnRow();
@@ -1999,7 +1999,7 @@ function p6Multi(root, cfg){
   row.appendChild(btn("Download result (PNG)", true, function(){ if(canvas.style.display==="none"){ msg(m,"err","Add at least two images first."); return; } p6Download(canvas, cfg.outName+".png", "image/png", 0.92, m); }));
   p.appendChild(row); root.appendChild(p);
   function draw(){ if(imgs.length<2){ canvas.style.display="none"; return; } try{ cfg.draw(canvas, imgs, state); canvas.style.display="block"; }catch(e){ msg(m,"err",e.message); } }
-  function renderList(){ list.innerHTML=""; files.forEach(function(f,i){ var r=el("div","fl","<span>"+(i+1)+". <b>"+esc(f.name)+"</b> · "+fmtBytes(f.size)+"</span>"); var rm=document.createElement("button"); rm.type="button"; rm.textContent="Remove"; rm.addEventListener("click", function(){ files.splice(i,1); imgs.splice(i,1); renderList(); draw(); }); r.appendChild(rm); list.appendChild(r); }); }
+  function renderList(){ list.innerHTML=""; files.forEach(function(f,i){ var r=el("div","fl","<span>"+(i+1)+". <b>"+esc(f.name)+"</b> · "+fmtBytes(f.size)+"</span>"); var rm=document.createElement("button"); rm.type="button"; uiStamp(rm,"Remove"); rm.addEventListener("click", function(){ files.splice(i,1); imgs.splice(i,1); renderList(); draw(); }); r.appendChild(rm); list.appendChild(r); }); }
   async function add(fs){ for(var i=0;i<fs.length;i++){ try{ var im=await p6Load(fs[i]); im.__name=fs[i].name; files.push(fs[i]); imgs.push(im); }catch(e){ toast(e.message); } } renderList(); draw(); }
   fi.addEventListener("change", function(){ add(Array.prototype.slice.call(fi.files)); fi.value=""; });
   window.__acceptDropped=function(f){ add([f]); };
@@ -2289,7 +2289,7 @@ function p7Ranges(str, max){
 
 function p7Check(parent, label, def){
   var cb=el("input"); cb.type="checkbox"; cb.checked=!!def;
-  var l=el("label","ck"); l.appendChild(cb); l.appendChild(document.createTextNode(" "+label));
+  var l=checkLabel(cb,label);
   parent.appendChild(l); return cb;
 }
 
@@ -2365,7 +2365,7 @@ async function p7RenderPage(pdf, pageNum, scale){
 
 function p7PageSelect(sel, n, cur){
   sel.innerHTML="";
-  for(var i=1;i<=n;i++){ var o=document.createElement("option"); o.value=i; o.textContent="Page "+i; sel.appendChild(o); }
+  for(var i=1;i<=n;i++){ var o=document.createElement("option"); o.value=i; uiStamp(o,"Page "+i); sel.appendChild(o); }
   if(cur && cur<=n) sel.value=cur;
 }
 
@@ -2394,7 +2394,7 @@ function p7Pdf(root, cfg){
     if(S.docs.length && S.docs[0]) cells.push([S.docs.length===1?S.docs[0].getPageCount():pages, S.docs.length===1?"Pages":"Pages in total"]);
     if(cfg.infoCells){ var extra=cfg.infoCells(S); if(extra) cells=cells.concat(extra); }
     info.hidden=false;
-    info.innerHTML=cells.map(function(c){ return '<div class="k"><b>'+esc(String(c[0]))+'</b><span>'+esc(String(c[1]))+'</span></div>'; }).join("");
+    info.innerHTML=kvStats(cells);
   }
   R.showInfo=showInfo;
   async function load(files){
@@ -2644,7 +2644,7 @@ function p7Files(root, cfg){
     list.innerHTML="";
     S.files.forEach(function(f, i){
       var row=el("div","fl","<span>"+(i+1)+". <b>"+esc(f.webkitRelativePath||f.name)+"</b> · "+fmtBytes(f.size)+"</span>");
-      var rm=document.createElement("button"); rm.type="button"; rm.textContent="Remove";
+      var rm=document.createElement("button"); rm.type="button"; uiStamp(rm,"Remove");
       rm.addEventListener("click", function(){ S.files.splice(i,1); renderList(); if(cfg.onChange) cfg.onChange(S,R); });
       row.appendChild(rm); list.appendChild(row);
     });
@@ -3197,14 +3197,14 @@ function p9RecordBtn(sh, label, optsFn){
     if(!sh.state.file){ msg(m,"err","Choose a video first."); return; }
     var opts;
     try{ opts=optsFn(); }catch(e){ msg(m,"err",e.message); return; }
-    b.disabled=true; b.textContent="● Recording in real time…";
+    b.disabled=true; uiStamp(b,"● Recording in real time…");
     msg(m,"info","Recording — the clip plays through once. Keep this tab visible.");
     try{
       var blob=await p9RecordClip(sh.video, opts);
       p9ShowVideo(sh.panel, blob, opts.name||("video."+p9MimeExt(blob.type)), opts.note||"");
       msg(m,"ok","Done — "+fmtBytes(blob.size)+".");
     }catch(e){ msg(m,"err",e.message); }
-    b.disabled=false; b.textContent=label;
+    b.disabled=false; uiStamp(b,label);
   });
   row.appendChild(b); sh.panel.appendChild(row);
   return m;
