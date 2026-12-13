@@ -84,3 +84,4 @@ The files under `data/` are the canonical data: the JavaScript data files carry 
 A couple of tools have limits, and they say so inside the tool itself — for example, PDF to Text reads the text layer of a PDF, so a scanned page may come back partial, and business documents download as a page you can print to PDF from your browser. Encrypt Text is simple XOR + Base64 obfuscation, not real encryption; audio exports are WAV only; and video re-encoding happens in real time, so converting takes as long as the video itself.
 
 If something does not work the way you expect, open an issue here and describe what you tried — what file, what tool, and what happened.
+
