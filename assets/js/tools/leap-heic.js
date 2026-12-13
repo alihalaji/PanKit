@@ -12,7 +12,10 @@
 "use strict";
 
 BUILDERS["heic-to-jpg"]=function(root){
-  var HEIC_LOCAL="assets/vendor/heic2any.min.js";
+  /* Absolute from the site base (Phase 4 fix): a relative path 404s on
+     a direct landing at /Toolnest/tools/heic-to-jpg/. siteBase() lives
+     in tools-shared.js, same pattern as pdf.js / Tesseract. */
+  var HEIC_LOCAL=(typeof siteBase==="function"?siteBase():"")+"/assets/vendor/heic2any.min.js";
   var heicLoad=null; /* cached Promise<true> — one load, ever */
 
   function loadScript(src){

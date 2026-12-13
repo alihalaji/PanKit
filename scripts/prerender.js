@@ -47,7 +47,14 @@
      per-language slice (data/i18n/tm/<lang>.json, scripts/split-tm.js)
      on language switch / non-English boot — the full TM is never
      fetched by the browser.
-   - No content-hashed asset filenames (Phase 4.1, plan §10 step 7).
+   - Content-hashed asset filenames (Phase 4.1): app JS/CSS, the 5
+     eager vendor libs and fonts.css are emitted as name.<sha256-12>.ext
+     in dist only (repo source keeps plain names, which are ALSO
+     published as compatibility aliases for old cached HTML / open
+     tabs). Generated HTML + the generated sw.js CORE/OPTIONAL/WARM
+     lists reference the hashed names; the SW serves hashed JS/CSS
+     stale-while-revalidate. JSON slices stay plain + network-first
+     (deploy coherence). All 28 scripts carry defer (order preserved).
    - Lazy CDN loads inside JS (pdf.js, Tesseract) are rewired to local
      vendor paths (Phase 3, fix 6): tools-shared.js p6LoadPdfJs and
      leap-ocr.js load from assets/vendor/ + assets/ocr/ (populated by
@@ -65,6 +72,7 @@
 var fs = require("fs");
 var path = require("path");
 var vm = require("vm");
+var crypto = require("crypto");
 
 var ROOT = path.resolve(__dirname, "..");
 
@@ -485,6 +493,63 @@ function mustReplace(html, from, to, what) {
   if (html.indexOf(from) === -1) throw new Error("shell marker missing: " + what + " :: " + from.slice(0, 80));
   return html.split(from).join(to);
 }
+
+/* ---------- Phase 4: content-hashed assets + trimmed precache ----------
+   ASSET_FILES are emitted in dist under name.<sha256-12>.ext AND under
+   their plain names (compatibility aliases: old cached HTML and open
+   tabs from the previous deploy keep working; hashed HTML never
+   references the plain names). Dynamic vendor engines (pdf.js,
+   Tesseract, heic2any, OCR data) and the i18n JSON slices stay plain:
+   their URLs are constructed at runtime / must stay deploy-coherent,
+   and the SW serves them network-first. ASSETS is populated after the
+   static tree + vendor copy, before any page is generated. */
+var APP_SCRIPTS = [
+  "assets/js/data.js", "assets/js/i18n.js", "assets/js/app.js",
+  "assets/js/shared.js", "assets/js/tools-shared.js",
+  "assets/js/tools/text.js", "assets/js/tools/data.js",
+  "assets/js/tools/developer.js", "assets/js/tools/utilities.js",
+  "assets/js/tools/images.js", "assets/js/tools/pdf.js",
+  "assets/js/tools/files.js", "assets/js/tools/design.js",
+  "assets/js/tools/business.js", "assets/js/tools/social.js",
+  "assets/js/tools/security.js", "assets/js/tools/media.js",
+  "assets/js/tools/leap-ocr.js", "assets/js/tools/leap-heic.js",
+  "assets/js/tools/leap-resume.js", "assets/js/tools/leap-batch.js",
+  "assets/js/lang-picker.js", "assets/js/scale.js"
+];
+var ASSET_FILES = ["assets/css/main.css", "assets/fonts/fonts.css"]
+  .concat(VENDOR_SCRIPTS.map(function (v) { return v[1]; }))
+  .concat(APP_SCRIPTS);
+var ASSETS = {}; /* plain path -> {hashed, sha256, bytes} */
+var PRECACHE = { core: [], optional: [], warm: [] };
+function hashedName(rel, hash12) {
+  return rel.replace(/(\.[^.]+)$/, "." + hash12 + "$1");
+}
+function assetRef(rel) {
+  return ASSETS[rel] ? ASSETS[rel].hashed : rel;
+}
+/* Rewrite plain asset refs (already BASE_PATH-absolute) to hashed. */
+function applyHashedRefs(html, base) {
+  Object.keys(ASSETS).sort(function (a, b) { return b.length - a.length; })
+    .forEach(function (rel) {
+      html = html.split('"' + base + "/" + rel + '"')
+        .join('"' + base + "/" + ASSETS[rel].hashed + '"');
+    });
+  return html;
+}
+/* Fonts + vendor swaps shared by buildPage and the 404 shell (the 404
+   page previously bypassed them and still referenced CDNs — Phase 4
+   fix; verify-build G14 now scans 404.html too). */
+function swapFontsAndVendor(html, base) {
+  html = mustReplace(html, '<link rel="preconnect" href="https://fonts.googleapis.com" />\n', "", "fonts preconnect 1");
+  html = mustReplace(html, '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />\n', "", "fonts preconnect 2");
+  html = mustReplace(html, '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />\n',
+    '<link rel="stylesheet" href="' + base + '/assets/fonts/fonts.css" />\n', "fonts stylesheet");
+  VENDOR_SCRIPTS.forEach(function (v) {
+    html = mustReplace(html, '<script defer src="' + v[0] + '"></script>',
+      '<script defer src="' + base + "/" + v[1] + '"></script>', "vendor script " + v[1]);
+  });
+  return html;
+}
 function pathFor(lang, page) { return ctx.pagePath(lang, page); }
 function urlFor(lang, page) { return SEO_BASE + pathFor(lang, page); }
 
@@ -641,18 +706,8 @@ function buildPage(page, lang, seo) {
   html = html.replace(/<meta name="description" content="[^"]*" \/>/,
     '<meta name="description" content="' + esc(seo.desc) + '" />');
 
-  /* fonts: drop Google Fonts, use the local fonts stylesheet (written by
-     fetch-vendor.js into assets/fonts/ in the full build). */
-  html = mustReplace(html, '<link rel="preconnect" href="https://fonts.googleapis.com" />\n', "", "fonts preconnect 1");
-  html = mustReplace(html, '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />\n', "", "fonts preconnect 2");
-  html = mustReplace(html, '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />\n',
-    '<link rel="stylesheet" href="' + base + '/assets/fonts/fonts.css" />\n', "fonts stylesheet");
-
-  /* 5 eager CDN libs -> local vendor paths */
-  VENDOR_SCRIPTS.forEach(function (v) {
-    html = mustReplace(html, '<script src="' + v[0] + '"></script>',
-      '<script src="' + base + "/" + v[1] + '"></script>', "vendor script " + v[1]);
-  });
+  /* fonts + 5 eager CDN libs -> local paths (shared with 404 shell) */
+  html = swapFontsAndVendor(html, base);
 
   /* No-third-party sentence (Support + Privacy bands) in the page
      language; runtime keeps it in sync on language switch. */
@@ -702,6 +757,9 @@ function buildPage(page, lang, seo) {
   html = html.split('href="assets/').join('href="' + base + '/assets/');
   html = html.split('src="assets/').join('src="' + base + '/assets/');
   html = html.split('href="manifest.webmanifest"').join('href="' + base + '/manifest.webmanifest"');
+
+  /* Phase 4.1: plain asset refs -> content-hashed filenames */
+  html = applyHashedRefs(html, base);
 
   /* internal #/ links -> path-form links (runtime click handlers still
      intercept them via data-route and navigate by hash, so no JS change).
@@ -919,6 +977,65 @@ if (VENDOR_DIR) {
   });
 }
 
+/* Phase 4.1/4.4/4.5: hash assets in dist, then emit the generated
+   sw.js precache lists from the same manifest. Plain copies stay as
+   compatibility aliases. Missing files (sample build without
+   --vendor-dir: vendor5/fonts.css/jszip) are skipped, never fatal —
+   the full CI build has them and verify-build G14 gates their
+   presence there via the manifest. */
+(function hashAssetsAndEmitSW() {
+  ASSET_FILES.forEach(function (rel) {
+    var p = path.join(OUT, rel);
+    if (!fs.existsSync(p)) { log("WARNING: asset missing, not hashed: " + rel); return; }
+    var buf = fs.readFileSync(p);
+    var sha = crypto.createHash("sha256").update(buf).digest("hex");
+    var hashed = hashedName(rel, sha.slice(0, 12));
+    fs.writeFileSync(path.join(OUT, hashed), buf);
+    ASSETS[rel] = { hashed: hashed, sha256: sha, bytes: buf.length };
+  });
+  log("hashed assets: " + Object.keys(ASSETS).length + " files (plain aliases retained)");
+
+  function refIfExists(rel) {
+    return fs.existsSync(path.join(OUT, rel)) ? assetRef(rel) : null;
+  }
+  function list(rels) {
+    return rels.map(refIfExists).filter(Boolean);
+  }
+  /* First-paint shell + HEIC builder + JSZip (HEIC batch ZIP). */
+  PRECACHE.core = ["./", "manifest.webmanifest",
+    "assets/icons/icon.svg", "assets/icons/icon-maskable.svg"]
+    .concat(list([
+      "assets/css/main.css", "assets/fonts/fonts.css",
+      "assets/js/data.js", "assets/js/i18n.js", "assets/js/app.js",
+      "assets/js/shared.js", "assets/js/tools/leap-heic.js",
+      "assets/js/lang-picker.js", "assets/js/scale.js",
+      "assets/vendor/jszip.min.js"
+    ]));
+  /* HEIC converter: precached, install-failure-isolated in sw.js. */
+  PRECACHE.optional = list(["assets/vendor/heic2any.min.js"]);
+  /* Warmed after registration: everything else the page loads eagerly. */
+  PRECACHE.warm = list(["assets/js/tools-shared.js"]
+    .concat(APP_SCRIPTS.filter(function (rel) {
+      return rel.indexOf("assets/js/tools/") === 0 &&
+        rel !== "assets/js/tools/leap-heic.js";
+    }))
+    .concat(VENDOR_SCRIPTS.map(function (v) { return v[1]; })
+      .filter(function (rel) { return rel !== "assets/vendor/jszip.min.js"; })));
+
+  var swPath = path.join(OUT, "sw.js");
+  var sw = fs.readFileSync(swPath, "utf8");
+  [["CORE", PRECACHE.core], ["OPTIONAL", PRECACHE.optional], ["WARM", PRECACHE.warm]]
+    .forEach(function (pair) {
+      var re = new RegExp("/\\*" + pair[0] + ":START\\*/[\\s\\S]*?/\\*" + pair[0] + ":END\\*/");
+      if (!re.test(sw)) throw new Error("sw.js marker missing: " + pair[0]);
+      sw = sw.replace(re, "/*" + pair[0] + ":START*/\nvar " + pair[0] + " = " +
+        JSON.stringify(pair[1], null, 2) + ";\n/*" + pair[0] + ":END*/");
+    });
+  fs.writeFileSync(swPath, sw, "utf8");
+  log("sw.js precache: core " + PRECACHE.core.length + ", optional " +
+    PRECACHE.optional.length + ", warm " + PRECACHE.warm.length);
+})();
+
 /* visible h1 text + shown view id, recorded in the manifest so
    verify-build can check the right h1 is the visible one. */
 function visibleH1(page, lang) {
@@ -949,6 +1066,10 @@ var manifest = {
      pages are still generated (noindex + canonical to hi); verify-build
      G9 checks that from this list and the TM. */
   excludedFromSitemap: Object.keys(LANG_FLAGS).filter(function (l) { return LANG_FLAGS[l].inSitemap === false; }),
+  /* Phase 4: plain -> hashed asset map + SW precache lists, so
+     verify-build G14 can prove every hashed reference and every
+     precache URL resolves in dist. */
+  assets: ASSETS, precache: PRECACHE,
   pages: [], aliases: [], sitemapUrls: []
 };
 var genT0 = Date.now();
@@ -1006,7 +1127,10 @@ fs.writeFileSync(path.join(OUT, "sitemap.xml"), indexParts.join("\n") + "\n", "u
 fs.writeFileSync(path.join(OUT, "robots.txt"),
   "User-agent: *\nAllow: /\n\nSitemap: " + SEO_BASE + "/sitemap.xml\n", "utf8");
 
-/* 404.html: en home shell + path-guessing bridge (no fixed PAGE_HASH). */
+/* 404.html: en home shell + path-guessing bridge (no fixed PAGE_HASH).
+   Phase 4 fix: it now gets the same fonts/vendor/hashed-asset
+   transforms as every generated page (it previously still referenced
+   CDN scripts + Google Fonts). */
 (function build404() {
   var seo = seoFor({ type: "home" }, "en");
   var html = SHELL;
@@ -1014,9 +1138,11 @@ fs.writeFileSync(path.join(OUT, "robots.txt"),
   html = html.replace(/<title>[^<]*<\/title>/, "<title>" + esc(seo.title) + "</title>");
   html = html.replace(/<meta name="description" content="[^"]*" \/>/,
     '<meta name="description" content="' + esc(seo.desc) + '" />');
+  html = swapFontsAndVendor(html, BASE_PATH);
   html = html.split('href="assets/').join('href="' + BASE_PATH + '/assets/');
   html = html.split('src="assets/').join('src="' + BASE_PATH + '/assets/');
   html = html.split('href="manifest.webmanifest"').join('href="' + BASE_PATH + '/manifest.webmanifest"');
+  html = applyHashedRefs(html, BASE_PATH);
   html = html.replace("</head>", '<link rel="canonical" href="' + seo.canonical + '" data-canon="1" />\n</head>');
   html = html.replace("<body>", "<body>\n" + guessBridgeScript());
   fs.writeFileSync(path.join(OUT, "404.html"), html, "utf8");
@@ -1028,6 +1154,20 @@ manifest.counts = {
   aliases: manifest.aliases.length,
   bytesTotal: manifest.pages.reduce(function (s, p) { return s + p.bytes; }, 0)
 };
+/* Phase 4 precache byte totals ("./" stores the generated home page). */
+function precacheBytes(list) {
+  return list.reduce(function (s, rel) {
+    var p = path.join(OUT, rel === "./" ? "index.html" : rel);
+    return s + (fs.existsSync(p) ? fs.statSync(p).size : 0);
+  }, 0);
+}
+manifest.precacheBytes = {
+  core: precacheBytes(PRECACHE.core),
+  optional: precacheBytes(PRECACHE.optional),
+  warm: precacheBytes(PRECACHE.warm)
+};
+log("precache bytes: core " + manifest.precacheBytes.core + ", optional " +
+  manifest.precacheBytes.optional + ", warm " + manifest.precacheBytes.warm);
 manifest.genMs = genMs;
 fs.writeFileSync(path.join(OUT, "build-manifest.json"), JSON.stringify(manifest, null, 2), "utf8");
 

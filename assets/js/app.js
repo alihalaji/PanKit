@@ -571,15 +571,43 @@ if(typeof BUILDERS!=="undefined") route();
 
 /* ================= PWA: installable + offline =================
    Registers sw.js (same-origin, so it works on static GitHub Pages).
-   The worker is network-first for HTML/JS/JSON/CSS, so a new deploy
-   reaches users on their next visit; offline, the cached shell serves.
+   The worker is network-first for HTML/JSON/plain JS/CSS and
+   stale-while-revalidate for content-hashed JS/CSS, so a new deploy
+   reaches users on their next visit and repeat visits are fast;
+   offline, the cached shell serves. After registration, ask the
+   worker (when idle) to warm its cache with the tool modules + eager
+   vendor libs that the trimmed precache no longer installs up front,
+   so a first visit followed by offline still opens tools.
    No-ops on file:// and in browsers without service workers. */
 (function(){
   if(!("serviceWorker" in navigator)) return;
   if(location.protocol!=="http:" && location.protocol!=="https:") return;
   var hadController=!!navigator.serviceWorker.controller;
+  /* Warm the runtime cache in the background (Phase 4 precache trim):
+     tool modules + vendor libs are already downloaded by this page, so
+     warming is normally an HTTP-cache hit; it only populates Cache
+     Storage for offline. Wait for serviceWorker.ready — at register()
+     time there may be no active worker yet, and an idle callback can
+     fire before activation, which would silently drop the message.
+     Idle-timed so it never competes with first paint or interaction.
+     Re-armed on controllerchange so a freshly updated worker warms
+     its own cache too. */
+  var warmSent=false;
+  function scheduleWarm(){
+    if(warmSent) return;
+    navigator.serviceWorker.ready.then(function(reg){
+      var send=function(){
+        if(warmSent) return;
+        var sw=(reg&&reg.active)||navigator.serviceWorker.controller;
+        if(sw){ warmSent=true; sw.postMessage({type:"WARM"}); }
+      };
+      if(window.requestIdleCallback) requestIdleCallback(send,{timeout:3000});
+      else setTimeout(send,1000);
+    }).catch(function(){});
+  }
   navigator.serviceWorker.addEventListener("controllerchange", function(){
     if(hadController) toast(L("toastUpdated"));
+    warmSent=false; scheduleWarm();
   });
   window.addEventListener("load", function(){
     /* Absolute registration (Phase 3, fix 3): a relative "sw.js" resolves
@@ -595,6 +623,20 @@ if(typeof BUILDERS!=="undefined") route();
          skipWaiting + clients.claim activate it, and the toast above
          prompts the reload that swaps the in-memory runtime. */
       if(reg && reg.update) reg.update().catch(function(){});
+      /* Belt and braces: if an updated worker is waiting (or arrives),
+         tell it to activate now instead of waiting for all tabs to
+         close. The worker also skipWaiting()s on install. */
+      var nudge=function(w){ if(w && navigator.serviceWorker.controller) w.postMessage({type:"SKIP_WAITING"}); };
+      if(reg){
+        nudge(reg.waiting);
+        reg.addEventListener("updatefound", function(){
+          var w=reg.installing;
+          if(w) w.addEventListener("statechange", function(){
+            if(w.state==="installed") nudge(w);
+          });
+        });
+      }
+      scheduleWarm();
     }).catch(function(){ /* offline-capable is best-effort */ });
   });
 })();
