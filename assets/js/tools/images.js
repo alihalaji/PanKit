@@ -1,4 +1,4 @@
-/* Toolnest — Images tools — 99 builders
+/* PanKit — Images tools — 99 builders
    Split from the single-file app. Code moved verbatim, not rewritten.
    Classic scripts, loaded in order by index.html; globals are shared.
 */

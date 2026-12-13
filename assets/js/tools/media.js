@@ -1,4 +1,4 @@
-/* Toolnest — Media tools — 35 builders
+/* PanKit — Media tools — 35 builders
    Split from the single-file app. Code moved verbatim, not rewritten.
    Classic scripts, loaded in order by index.html; globals are shared.
 */
@@ -857,7 +857,7 @@ BUILDERS["video-converter"]=function(root){
   var br=select([["12000000","12 Mbps — highest quality"],["8000000","8 Mbps — high"],["4000000","4 Mbps — balanced"]],"8000000");
   sh.panel.appendChild(field("Video bitrate", br));
   var sup=el("div","out");
-  sup.textContent="This browser can record: "+(p9PickMime()? p9PickMime().split(";")[0]+"  →  files will be ."+p9MimeExt(p9PickMime()) : "nothing — MediaRecorder isn't supported here")+". Browsers can't write AVI/MKV, and converting takes as long as the video itself (it plays through while recording).";
+  uiSetText(sup, "This browser can record: "+(p9PickMime()? p9PickMime().split(";")[0]+"  →  files will be ."+p9MimeExt(p9PickMime()) : "nothing — MediaRecorder isn't supported here")+". Browsers can't write AVI/MKV, and converting takes as long as the video itself (it plays through while recording).");
   sh.panel.appendChild(sup);
   p9RecordBtn(sh, "Convert & record", function(){
     var v=sh.video;

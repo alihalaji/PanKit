@@ -1,4 +1,4 @@
-/* Toolnest — Text tools — 50 builders
+/* PanKit — Text tools — 50 builders
    Split from the single-file app. Code moved verbatim, not rewritten.
    Classic scripts, loaded in order by index.html; globals are shared.
 */
@@ -110,7 +110,7 @@ var CASE_FNS={
 var CASE_LABELS=[["upper","UPPER"],["lower","lower"],["title","Title"],["sentence","Sentence"],["camel","camel"],["pascal","Pascal"],["snake","snake"],["kebab","kebab"],["constant","CONSTANT"],["dot","dot"],["path","path"],["alternating","alternating"]];
 
 BUILDERS["case-converter"]=function(root, preset){
-  var api=textTool(root,{title:"All cases at once", sample:"hello world from toolnest", transform:function(txt){ return "UPPERCASE:       "+txt.toUpperCase()+"\nlowercase:       "+txt.toLowerCase()+"\nTitle Case:      "+toTitle(txt)+"\nSentence case:   "+toSentenceCase(txt)+"\ncamelCase:       "+toCamel(txt)+"\nPascalCase:      "+toPascal(txt)+"\nsnake_case:      "+toSnake(txt)+"\nkebab-case:      "+toKebab(txt)+"\nCONSTANT_CASE:   "+toConstant(txt)+"\ndot.case:        "+toDot(txt)+"\npath/case:       "+toPathCase(txt)+"\naLtErNaTiNg:     "+txt.split("").map(function(ch,i){return i%2? ch.toUpperCase():ch.toLowerCase();}).join(""); }});
+  var api=textTool(root,{title:"All cases at once", sample:"hello world from pankit", transform:function(txt){ return "UPPERCASE:       "+txt.toUpperCase()+"\nlowercase:       "+txt.toLowerCase()+"\nTitle Case:      "+toTitle(txt)+"\nSentence case:   "+toSentenceCase(txt)+"\ncamelCase:       "+toCamel(txt)+"\nPascalCase:      "+toPascal(txt)+"\nsnake_case:      "+toSnake(txt)+"\nkebab-case:      "+toKebab(txt)+"\nCONSTANT_CASE:   "+toConstant(txt)+"\ndot.case:        "+toDot(txt)+"\npath/case:       "+toPathCase(txt)+"\naLtErNaTiNg:     "+txt.split("").map(function(ch,i){return i%2? ch.toUpperCase():ch.toLowerCase();}).join(""); }});
   var wrap=el("div");
   wrap.appendChild(el("h3","","Copy one case"));
   var row=btnRow(); wrap.appendChild(row);
@@ -224,7 +224,7 @@ BUILDERS["markdown-preview"]=function(root){ textTool(root,{title:"Markdown prev
 
 BUILDERS["markdown-to-html"]=function(root){ textTool(root,{title:"Markdown to HTML", sample:SAMPLE_MD, preview:true, outputLabel:"HTML", transform:function(txt){ return {text:mdToHtml(txt), html:mdToHtml(txt)}; }}); };
 
-BUILDERS["html-to-markdown"]=function(root){ textTool(root,{title:"HTML to Markdown", sample:"<h1>My Document</h1><p>Welcome to <strong>Toolnest</strong>. A <a href=\"https://example.com\">link</a>.</p><ul><li>Coffee</li><li>Oat milk</li></ul>", transform:function(txt){ return htmlToMd(txt); }}); };
+BUILDERS["html-to-markdown"]=function(root){ textTool(root,{title:"HTML to Markdown", sample:"<h1>My Document</h1><p>Welcome to <strong>PanKit</strong>. A <a href=\"https://example.com\">link</a>.</p><ul><li>Coffee</li><li>Oat milk</li></ul>", transform:function(txt){ return htmlToMd(txt); }}); };
 
 BUILDERS["markdown-toc"]=function(root){ textTool(root,{title:"Table of contents from headings", sample:SAMPLE_MD+"\n\n### Deep heading\n\n## Another section", transform:function(txt){ var lines=txt.split("\n"), toc=[]; lines.forEach(function(l){ var m=l.match(/^(#{1,6})\s+(.*)$/); if(m){ var lvl=m[1].length, title=m[2].trim(); toc.push("  ".repeat(lvl-1)+"- ["+title+"](#"+slugify(title)+")"); } }); return toc.length? toc.join("\n"):"No headings found — add lines starting with #."; }}); };
 
@@ -248,17 +248,17 @@ BUILDERS["lorem-ipsum"]=function(root){
   var row=btnRow(); row.appendChild(btn("Generate",true,gen)); row.appendChild(btn("Copy",false,function(){ if(out.textContent) copyText(out.textContent); })); row.appendChild(btn("Download .txt",false,function(){ if(out.textContent) downloadText(out.textContent,"lorem-ipsum.txt"); })); p.appendChild(row); root.appendChild(p); gen();
 };
 
-BUILDERS["bold-text-generator"]=function(root){ textTool(root,{title:"Bold Unicode text", sample:"Hello from Toolnest", transform:function(t){return toBold(t);}}); };
+BUILDERS["bold-text-generator"]=function(root){ textTool(root,{title:"Bold Unicode text", sample:"Hello from PanKit", transform:function(t){return toBold(t);}}); };
 
-BUILDERS["italic-text-generator"]=function(root){ textTool(root,{title:"Italic Unicode text", sample:"Hello from Toolnest", transform:function(t){return toItalic(t);}}); };
+BUILDERS["italic-text-generator"]=function(root){ textTool(root,{title:"Italic Unicode text", sample:"Hello from PanKit", transform:function(t){return toItalic(t);}}); };
 
-BUILDERS["cursive-text-generator"]=function(root){ textTool(root,{title:"Cursive Unicode text", sample:"Hello from Toolnest", transform:function(t){return toScript(t);}}); };
+BUILDERS["cursive-text-generator"]=function(root){ textTool(root,{title:"Cursive Unicode text", sample:"Hello from PanKit", transform:function(t){return toScript(t);}}); };
 
-BUILDERS["strikethrough-text"]=function(root){ textTool(root,{title:"Strikethrough text", sample:"Hello from Toolnest", transform:function(t){return toStrike(t);}}); };
+BUILDERS["strikethrough-text"]=function(root){ textTool(root,{title:"Strikethrough text", sample:"Hello from PanKit", transform:function(t){return toStrike(t);}}); };
 
-BUILDERS["upside-down-text"]=function(root){ textTool(root,{title:"Upside down text", sample:"Hello from Toolnest", transform:function(t){return toUpside(t);}}); };
+BUILDERS["upside-down-text"]=function(root){ textTool(root,{title:"Upside down text", sample:"Hello from PanKit", transform:function(t){return toUpside(t);}}); };
 
-BUILDERS["small-caps-text"]=function(root){ textTool(root,{title:"Small caps text", sample:"Hello from Toolnest", transform:function(t){return toSmallCaps(t);}}); };
+BUILDERS["small-caps-text"]=function(root){ textTool(root,{title:"Small caps text", sample:"Hello from PanKit", transform:function(t){return toSmallCaps(t);}}); };
 
 BUILDERS["bubble-text"]=function(root){ textTool(root,{title:"Bubble text", sample:"Hello 123", transform:function(t){return toBubble(t);}}); };
 
@@ -276,7 +276,7 @@ var FANCY_STYLES=[
 ];
 
 BUILDERS["fancy-text-generator"]=function(root, preset){
-  var api=textTool(root,{title:"Fancy text — all styles", sample:"Hello from Toolnest", transform:function(t){ return "Bold:        "+toBold(t)+"\nItalic:      "+toItalic(t)+"\nBold italic: "+mapRange(t,0x1D468,0x1D482,null)+"\nScript:      "+toScript(t)+"\nBubble:      "+toBubble(t)+"\nSmall caps:  "+toSmallCaps(t)+"\nStrike:      "+toStrike(t)+"\nUpside down: "+toUpside(t)+"\nMonospace:   "+mapRange(t,0x1D670,0x1D68A,0x1D7F6)+"\nDouble-struck: "+mapRange(t,0x1D538,0x1D552,0x1D7D8); }});
+  var api=textTool(root,{title:"Fancy text — all styles", sample:"Hello from PanKit", transform:function(t){ return "Bold:        "+toBold(t)+"\nItalic:      "+toItalic(t)+"\nBold italic: "+mapRange(t,0x1D468,0x1D482,null)+"\nScript:      "+toScript(t)+"\nBubble:      "+toBubble(t)+"\nSmall caps:  "+toSmallCaps(t)+"\nStrike:      "+toStrike(t)+"\nUpside down: "+toUpside(t)+"\nMonospace:   "+mapRange(t,0x1D670,0x1D68A,0x1D7F6)+"\nDouble-struck: "+mapRange(t,0x1D538,0x1D552,0x1D7D8); }});
   var wrap=el("div");
   wrap.appendChild(el("h3","","Copy one style"));
   var row=btnRow(); wrap.appendChild(row);
@@ -302,4 +302,4 @@ BUILDERS["text-redactor"]=function(root){ textTool(root,{title:"Redact sensitive
 
 BUILDERS["encrypt-text"]=function(root){ textTool(root,{title:"Encrypt text with a password", sample:"This is a secret message.", controls:function(c,ctx,r){ c.appendChild(el("div","hint","Simple obfuscation (XOR + Base64), not real encryption — do not use it for anything sensitive. For real protection use Encrypt File (AES-256).")); ctrlText(c,"Password (remember it — you need it to decrypt)","pwd",ctx,r,""); }, transform:function(txt,ctx){ if(!ctx.options.pwd) return {text:"", msg:"Enter a password above first.", msgKind:"info"}; if(!txt) return ""; return bytesToB64(xorBytes(txt,ctx.options.pwd)); }}); };
 
-BUILDERS["decrypt-text"]=function(root){ textTool(root,{title:"Decrypt Toolnest-encrypted text", sample:"", placeholder:"Paste the Base64 ciphertext from Encrypt Text…", controls:function(c,ctx,r){ c.appendChild(el("div","hint","Simple obfuscation (XOR + Base64), not real encryption — do not use it for anything sensitive. For real protection use Encrypt File (AES-256).")); ctrlText(c,"Password used to encrypt","pwd",ctx,r,""); }, transform:function(txt,ctx){ if(!ctx.options.pwd) return {text:"", msg:"Enter the password above first.", msgKind:"info"}; if(!txt.trim()) return ""; try{ var bytes=b64ToBytes(txt); var key=new TextEncoder().encode(ctx.options.pwd); var out=new Uint8Array(bytes.length); for(var i=0;i<bytes.length;i++) out[i]=bytes[i]^key[i%key.length]^(i%251); return new TextDecoder().decode(out); }catch(e){ return {text:"", msg:"Could not decrypt — check the password and that the full ciphertext was pasted.", msgKind:"err"}; } }}); };
+BUILDERS["decrypt-text"]=function(root){ textTool(root,{title:"Decrypt PanKit-encrypted text", sample:"", placeholder:"Paste the Base64 ciphertext from Encrypt Text…", controls:function(c,ctx,r){ c.appendChild(el("div","hint","Simple obfuscation (XOR + Base64), not real encryption — do not use it for anything sensitive. For real protection use Encrypt File (AES-256).")); ctrlText(c,"Password used to encrypt","pwd",ctx,r,""); }, transform:function(txt,ctx){ if(!ctx.options.pwd) return {text:"", msg:"Enter the password above first.", msgKind:"info"}; if(!txt.trim()) return ""; try{ var bytes=b64ToBytes(txt); var key=new TextEncoder().encode(ctx.options.pwd); var out=new Uint8Array(bytes.length); for(var i=0;i<bytes.length;i++) out[i]=bytes[i]^key[i%key.length]^(i%251); return new TextDecoder().decode(out); }catch(e){ return {text:"", msg:"Could not decrypt — check the password and that the full ciphertext was pasted.", msgKind:"err"}; } }}); };

@@ -1,4 +1,4 @@
-/* Toolnest — Tool engines — shared helpers used by the tool builders
+/* PanKit — Tool engines — shared helpers used by the tool builders
    (image canvas engine, PDF engine, audio/video engines, text/data helpers).
    Loaded before the per-category tool files.
    Split from the single-file app. Code moved verbatim, not rewritten.
@@ -188,14 +188,14 @@ function extractorTool(root, regexFn, sample, dedupeDefault){
 }
 
 function caseTool(root, fn, sample){
-  textTool(root,{title:"Convert case", sample:sample||"hello world from Toolnest — make this a variable name", transform:function(txt){ return fn(txt); }});
+  textTool(root,{title:"Convert case", sample:sample||"hello world from PanKit — make this a variable name", transform:function(txt){ return fn(txt); }});
 }
 
 var SAMPLE_TEXT="The quick brown fox jumps over the lazy dog.\nPack my box with five dozen liquor jugs!\n\nHow vexingly quick daft zebras jump.";
 
 var SAMPLE_LINES="banana\nApple\ncherry\napple\nBanana\n10 items\n2 items\nzebra";
 
-var SAMPLE_CONTACT="Hi team, reach Ada at ada@example.com or bob.smith@company.co.uk. Visit https://example.com/docs and www.toolnest.example for details. Call +44 20 7946 0958 or 07700 900461. Follow #BuildInPublic and @ada_dev — order 42 costs £19.99 (20% off).";
+var SAMPLE_CONTACT="Hi team, reach Ada at ada@example.com or bob.smith@company.co.uk. Visit https://example.com/docs and www.pankit.example for details. Call +44 20 7946 0958 or 07700 900461. Follow #BuildInPublic and @ada_dev — order 42 costs £19.99 (20% off).";
 
 
 /* ================= PHASE 2 (cont.): counters, markdown, fancy ================= */
@@ -209,7 +209,7 @@ function textStats(txt){
 
 
 /* Markdown suite */
-var SAMPLE_MD="# My Document\n\nWelcome to **Toolnest**. This is *markdown* with a [link](https://example.com).\n\n## Shopping list\n\n- Coffee\n- Oat milk\n- `code beans`\n\n> A wise quote.\n\n1. First step\n2. Second step";
+var SAMPLE_MD="# My Document\n\nWelcome to **PanKit**. This is *markdown* with a [link](https://example.com).\n\n## Shopping list\n\n- Coffee\n- Oat milk\n- `code beans`\n\n> A wise quote.\n\n1. First step\n2. Second step";
 
 
 /* Diff builders (two inputs) */
@@ -2080,14 +2080,14 @@ function p6PngChunks(buf){
 }
 
 /* Site base for local vendor paths (Phase 3, fix 6): the site lives at
-   /Toolnest/ on GitHub Pages and at / on a local root dev server, so a
+   /PanKit/ on GitHub Pages and at / on a local root dev server, so a
    relative "assets/…" URL breaks on prerendered pages at depth. Derive
    the base from the first path segment, mirroring the SW registration
    in app.js. On file:// fall back to a relative base. */
 function siteBase(){
   if(location.protocol==="file:") return ".";
   var seg=(location.pathname||"/").split("/").filter(Boolean);
-  return (seg.length && seg[0]==="Toolnest") ? "/Toolnest" : "";
+  return (seg.length && seg[0]==="PanKit") ? "/PanKit" : "";
 }
 
 function p6LoadPdfJs(cb){
@@ -2572,7 +2572,7 @@ function p7Detect(bytes, name){
   if(at(0,[0x4D,0x5A])) return {type:"Windows executable (PE)", ext:"exe"};
   if(at(0,[0x7F,0x45,0x4C,0x46])) return {type:"ELF executable (Linux)", ext:""};
   if(str(0,15)==="SQLite format 3") return {type:"SQLite database", ext:"db"};
-  if(str(0,6)==="TNENC1") return {type:"Toolnest encrypted file", ext:"enc"};
+  if(str(0,6)==="TNENC1") return {type:"PanKit encrypted file", ext:"enc"};
   var head=str(0, Math.min(512, bytes.length)).trim().toLowerCase();
   if(head.indexOf("<svg")>-1 && head.indexOf("<svg")<200) return {type:"SVG image (text)", ext:"svg"};
   if(head.indexOf("<!doctype html")===0 || head.indexOf("<html")===0) return {type:"HTML document (text)", ext:"html"};
@@ -2590,7 +2590,7 @@ function p7ExtOf(name){ var m=String(name||"").match(/\.([A-Za-z0-9]+)$/); retur
 
 /* AES-256-GCM container: "TNENC1" + uint32 header length + header JSON + salt(16) + iv(12) + ciphertext */
 async function p7EncryptBytes(data, name, type, password, perms){
-  var header={tool:"Toolnest", v:1, name:name, type:type||"", size:data.length, created:new Date().toISOString()};
+  var header={tool:"PanKit", v:1, name:name, type:type||"", size:data.length, created:new Date().toISOString()};
   if(perms) header.perms=perms;
   var hj=new TextEncoder().encode(JSON.stringify(header));
   var salt=crypto.getRandomValues(new Uint8Array(16)), iv=crypto.getRandomValues(new Uint8Array(12));
@@ -2609,7 +2609,7 @@ async function p7EncryptBytes(data, name, type, password, perms){
 
 async function p7DecryptBytes(bytes, password){
   if(!(bytes[0]===84&&bytes[1]===78&&bytes[2]===69&&bytes[3]===78&&bytes[4]===67&&bytes[5]===49))
-    throw new Error("That isn't a Toolnest .enc file — it doesn't start with the TNENC1 marker.");
+    throw new Error("That isn't a PanKit .enc file — it doesn't start with the TNENC1 marker.");
   var dv=new DataView(bytes.buffer, bytes.byteOffset, bytes.byteLength);
   var hlen=dv.getUint32(6), o=10;
   var header;
@@ -2745,7 +2745,7 @@ function p8Doc(root, cfg){
   function render(){ var t=totals(); stats.hidden=false; stats.innerHTML=kvStats([[p8Money(t.sub,cur.value),"Subtotal"],[p8Money(t.tax,cur.value),"Tax"],[p8Money(t.total,cur.value),"Total due"],[t.items.length,"Line items"]]); prev.innerHTML=docHtml(t); }
   [fromIn,toIn,numIn,dateIn,items,cur,tax,disc,ship,notes].concat(extraIn?[extraIn]:[]).forEach(function(i){ i.addEventListener("input",render); i.addEventListener("change",render); });
   var row=btnRow();
-  row.appendChild(btn("Download document (HTML)",true,function(){ var t=totals(); var full="<!doctype html><html><head><meta charset='utf-8'><title>"+esc(cfg.docName)+" "+esc(numIn.value)+"</title></head><body style='max-width:760px;margin:32px auto;padding:0 20px;font-family:system-ui,sans-serif;color:#1b1712'>"+docHtml(t)+"<p style='color:#999;font-size:12px;margin-top:28px'>Created with Toolnest — open in a browser and print / save as PDF.</p></body></html>"; downloadText(full, (cfg.slugName||"document")+"-"+(numIn.value||"1")+".html","text/html;charset=utf-8"); msg(m,"ok","Downloaded — open it and print or save as PDF from your browser."); }));
+  row.appendChild(btn("Download document (HTML)",true,function(){ var t=totals(); var full="<!doctype html><html><head><meta charset='utf-8'><title>"+esc(cfg.docName)+" "+esc(numIn.value)+"</title></head><body style='max-width:760px;margin:32px auto;padding:0 20px;font-family:system-ui,sans-serif;color:#1b1712'>"+docHtml(t)+"<p style='color:#999;font-size:12px;margin-top:28px'>Created with PanKit — open in a browser and print / save as PDF.</p></body></html>"; downloadText(full, (cfg.slugName||"document")+"-"+(numIn.value||"1")+".html","text/html;charset=utf-8"); msg(m,"ok","Downloaded — open it and print or save as PDF from your browser."); }));
   row.appendChild(btn("Copy totals summary",false,function(){ var t=totals(); copyText(cfg.docName+" "+numIn.value+" — Total "+p8Money(t.total,cur.value)+" (subtotal "+p8Money(t.sub,cur.value)+", tax "+p8Money(t.tax,cur.value)+")"); }));
   p.appendChild(row); render();
   return {render:render};

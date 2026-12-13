@@ -1,4 +1,4 @@
-/* Toolnest — HEIC to JPG/PNG (batch) — leap cycle
+/* PanKit — HEIC to JPG/PNG (batch) — leap cycle
    Converts iPhone HEIC/HEIF photos to JPG or PNG, entirely in the browser.
    Uses heic2any (WASM build of libheif), lazy-loaded only on first use —
    never on page load. The library is self-hosted at
@@ -13,7 +13,7 @@
 
 BUILDERS["heic-to-jpg"]=function(root){
   /* Absolute from the site base (Phase 4 fix): a relative path 404s on
-     a direct landing at /Toolnest/tools/heic-to-jpg/. siteBase() lives
+     a direct landing at /PanKit/tools/heic-to-jpg/. siteBase() lives
      in tools-shared.js, same pattern as pdf.js / Tesseract. */
   var HEIC_LOCAL=(typeof siteBase==="function"?siteBase():"")+"/assets/vendor/heic2any.min.js";
   var heicLoad=null; /* cached Promise<true> — one load, ever */
@@ -152,8 +152,8 @@ BUILDERS["heic-to-jpg"]=function(root){
     if(!total){ overall.style.display="none"; overallTxt.textContent=""; return; }
     overall.style.display="block";
     overallBar.style.width=Math.round(done/total*100)+"%";
-    overallTxt.textContent=done+" of "+total+" converted";
-    if(done>=total) overallTxt.textContent=total+" converted — download each file, or all of them as one .zip.";
+    uiSetText(overallTxt, done+" of "+total+" converted");
+    if(done>=total) uiSetText(overallTxt, total+" converted — download each file, or all of them as one .zip.");
   }
 
   function clearAll(){

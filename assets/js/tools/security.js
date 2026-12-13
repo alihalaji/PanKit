@@ -1,4 +1,4 @@
-/* Toolnest — Security tools — 8 builders
+/* PanKit — Security tools — 8 builders
    Split from the single-file app. Code moved verbatim, not rewritten.
    Classic scripts, loaded in order by index.html; globals are shared.
 */
@@ -298,7 +298,7 @@ BUILDERS["exif-remover"]=function(root){
         kv.hidden=false;
         kv.innerHTML=kvStats([[fmtBytes(file.size),"Before"],[fmtBytes(cleanBlob.size),"After"],[res.removed.length? res.removed.join(" · ") : "Nothing found","Removed"],[fmtBytes(file.size-cleanBlob.size),"Bytes saved"]]);
         out.hidden=false;
-        out.textContent=res.removed.length? "Removed:\n"+res.removed.map(function(r){ return "  • "+r; }).join("\n")+"\n\nImage data was copied byte-for-byte — no re-encoding, no quality loss." : "No metadata blocks found — this file was already clean. The download is an identical copy.";
+        uiSetText(out, res.removed.length? "Removed:\n"+res.removed.map(function(r){ return "  • "+r; }).join("\n")+"\n\nImage data was copied byte-for-byte — no re-encoding, no quality loss." : "No metadata blocks found — this file was already clean. The download is an identical copy.");
         dlBtn.disabled=false;
         msg(m,"ok","Cleaned copy ready — the original file on your disk is untouched.");
       } else {

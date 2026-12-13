@@ -1,4 +1,4 @@
-/* Toolnest — OCR — Image & Scanned PDF to Text (+ Searchable PDF)
+/* PanKit — OCR — Image & Scanned PDF to Text (+ Searchable PDF)
    One builder: BUILDERS["ocr-text"].
    Lazy-loads Tesseract.js v5 (WASM) from this site ONLY on first use of
    this tool — nothing is fetched at page load and nothing ever leaves

@@ -1,4 +1,4 @@
-/* Toolnest — Files tools — 12 builders
+/* PanKit — Files tools — 12 builders
    Split from the single-file app. Code moved verbatim, not rewritten.
    Classic scripts, loaded in order by index.html; globals are shared.
 */
@@ -11,7 +11,7 @@ BUILDERS["zip-create"]=function(root){
   var fi=fileInput("", true);
   p.appendChild(field("Choose files", fi));
   var list=el("div","file-list"); p.appendChild(list);
-  var nameIn=textInput("Archive name", "toolnest-files");
+  var nameIn=textInput("Archive name", "pankit-files");
   p.appendChild(field("Archive name (.zip added for you)", nameIn));
   var m=msgBox(); p.appendChild(m);
   var files=[];
@@ -34,7 +34,7 @@ BUILDERS["zip-create"]=function(root){
       var zip=new JSZip();
       files.forEach(function(f){ zip.file(f.name, f); });
       var blob=await zip.generateAsync({type:"blob", compression:"DEFLATE"});
-      download(blob, (nameIn.value.trim()||"toolnest-files")+".zip");
+      download(blob, (nameIn.value.trim()||"pankit-files")+".zip");
       msg(m,"ok","Created ZIP — "+files.length+" files, "+fmtBytes(blob.size)+".");
     }catch(e){ msg(m,"err","ZIP failed: "+e.message); }
   }));
@@ -47,7 +47,7 @@ BUILDERS["encrypt-file"]=function(root, preset){
   var showPerms=!!(preset && preset.permissions===true);
   var pwIn, pw2In, allowPrint, allowCopy, allowEdit;
   p7Files(root,{ title:"Encrypt a file with a password", single:true,
-    hint:"AES-256-GCM with a key derived from your password (PBKDF2, 150,000 rounds). The result is a .enc file only Toolnest's Decrypt File can open — lose the password and the file is gone for good.",
+    hint:"AES-256-GCM with a key derived from your password (PBKDF2, 150,000 rounds). The result is a .enc file only PanKit's Decrypt File can open — lose the password and the file is gone for good.",
     fileLabel:"Choose the file to encrypt",
     controls:function(c, S, R){
       pwIn=el("input","ti"); pwIn.type="password"; pwIn.autocomplete="new-password";
@@ -76,7 +76,7 @@ BUILDERS["encrypt-file"]=function(root, preset){
       var perms=showPerms? {print:allowPrint.checked, copy:allowCopy.checked, edit:allowEdit.checked} : null;
       var enc=await p7EncryptBytes(data, f.name, f.type||(isPdf? "application/pdf" : ""), pwIn.value, perms);
       download(new Blob([enc]), f.name+".enc");
-      R.out.textContent="Encrypted “"+f.name+"” ("+fmtBytes(f.size)+") → “"+f.name+".enc” ("+fmtBytes(enc.length)+").\nAlgorithm: AES-256-GCM · Key: PBKDF2-SHA256, 150,000 iterations, random salt & IV.\nOpen it with Toolnest → Decrypt File."+(perms? "\nPermissions recorded: printing "+(perms.print?"allowed":"not allowed")+" · copying "+(perms.copy?"allowed":"not allowed")+" · editing "+(perms.edit?"allowed":"not allowed") : "");
+      uiSetText(R.out, "Encrypted “"+f.name+"” ("+fmtBytes(f.size)+") → “"+f.name+".enc” ("+fmtBytes(enc.length)+").\nAlgorithm: AES-256-GCM · Key: PBKDF2-SHA256, 150,000 iterations, random salt & IV.\nOpen it with PanKit → Decrypt File."+(perms? "\nPermissions recorded: printing "+(perms.print?"allowed":"not allowed")+" · copying "+(perms.copy?"allowed":"not allowed")+" · editing "+(perms.edit?"allowed":"not allowed") : ""));
       msg(R.m,"ok","Encrypted and downloaded.");
     }});
 };
@@ -84,7 +84,7 @@ BUILDERS["encrypt-file"]=function(root, preset){
 BUILDERS["decrypt-file"]=function(root, preset){
   var changeMode=!!(preset && preset.mode==="change-password");
   var pwIn, modeSel, newPwWrap, newPwIn, newPw2In;
-  p7Files(root,{ title:"Decrypt a Toolnest .enc file",
+  p7Files(root,{ title:"Decrypt a PanKit .enc file",
     hint:"Enter the password used to encrypt it. AES-GCM checks the password as it decrypts — a wrong one fails cleanly instead of producing garbage.",
     fileLabel:"Choose the .enc file",
     controls:function(c){
@@ -111,7 +111,7 @@ BUILDERS["decrypt-file"]=function(root, preset){
       var dec=await p7DecryptBytes(bytes, pwIn.value);
       var enc=await p7EncryptBytes(dec.data, dec.header.name, dec.header.type||"application/octet-stream", newPwIn.value, dec.header.perms||null);
       download(new Blob([enc]), (dec.header.name||"file")+".enc");
-      R.out.textContent="Password changed for “"+(dec.header.name||"file")+"” — the new .enc is downloaded.\nThe old password no longer opens it.";
+      uiSetText(R.out, "Password changed for “"+(dec.header.name||"file")+"” — the new .enc is downloaded.\nThe old password no longer opens it.");
       msg(R.m,"ok","Password changed — the new .enc is downloaded.");
     }}],
     runLabel:"Decrypt & download original",
@@ -535,7 +535,7 @@ BUILDERS["zip-tool"]=function(root, preset){
       viewSel=select([["edit","Edit archive — add / remove entries"],["browse","Browse entries — preview & download"]], browseView? "browse":"edit");
       c.appendChild(field("View", viewSel));
       viewSel.addEventListener("change", renderEntries);
-      nameIn=textInput("Archive name", "toolnest-archive");
+      nameIn=textInput("Archive name", "pankit-archive");
       c.appendChild(field("Archive name (.zip added for you)", nameIn));
     },
     runLabel:"Build & download ZIP",
@@ -545,7 +545,7 @@ BUILDERS["zip-tool"]=function(root, preset){
       var zip=new JSZip();
       entries.forEach(function(e){ zip.file(e.name, e.blob); });
       var zb=await zip.generateAsync({type:"blob", compression:"DEFLATE"});
-      download(zb, (nameIn.value.trim()||"toolnest-archive")+".zip");
+      download(zb, (nameIn.value.trim()||"pankit-archive")+".zip");
       msg(R.m,"ok","Built ZIP with "+entries.length+" entries ("+fmtBytes(zb.size)+").");
     }});
   function renderEntries(){

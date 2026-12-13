@@ -1,4 +1,4 @@
-/* Toolnest — Business tools — 21 builders
+/* PanKit — Business tools — 21 builders
    Split from the single-file app. Code moved verbatim, not rewritten.
    Classic scripts, loaded in order by index.html; globals are shared.
 */

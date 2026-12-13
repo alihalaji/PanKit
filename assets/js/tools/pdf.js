@@ -1,4 +1,4 @@
-/* Toolnest — PDF tools — 58 builders
+/* PanKit — PDF tools — 58 builders
    Split from the single-file app. Code moved verbatim, not rewritten.
    Classic scripts, loaded in order by index.html; globals are shared.
 */
@@ -140,7 +140,7 @@ BUILDERS["pdf-compress"]=function(root){
       var src=await PDFLib.PDFDocument.load(await readBuf(file), {ignoreEncryption:true});
       var out=await PDFLib.PDFDocument.create();
       var pages=await out.copyPages(src, src.getPageIndices()); pages.forEach(function(pg){ out.addPage(pg); });
-      if(strip.checked){ out.setTitle(""); out.setAuthor(""); out.setProducer("Toolnest"); out.setCreator("Toolnest"); }
+      if(strip.checked){ out.setTitle(""); out.setAuthor(""); out.setProducer("PanKit"); out.setCreator("PanKit"); }
       var bytes=await out.save({useObjectStreams:true});
       stats.hidden=false;
       var saving=Math.round((1-bytes.length/file.size)*100);
@@ -160,7 +160,7 @@ BUILDERS["pdf-editor"]=function(root){
   var info=el("div","kv"); info.hidden=true; p.appendChild(info);
   var grid=el("div","grid2"); var l=el("div"), r=el("div");
   var pageSel=select([["1","Page 1"]],"1");
-  var txt=textInput("Text to add", "Hello from Toolnest");
+  var txt=textInput("Text to add", "Hello from PanKit");
   var xIn=numInput(50), yIn=numInput(50), sizeIn=numInput(18);
   l.appendChild(field("Add text to page", pageSel));
   l.appendChild(field("Text", txt));
@@ -701,11 +701,11 @@ BUILDERS["pdf-delete-blank"]=function(root){
         for(var j=0;j<d.length;j+=16){ if(d[j]<235 || d[j+1]<235 || d[j+2]<235) nonWhite++; }
         if(nonWhite < totalPx/4*0.002) blank.push(i-1);
       }
-      if(!blank.length){ msg(R.m,"ok","No blank pages found — nothing to remove."); R.out.textContent="Scanned "+n+" pages: none were blank."; return; }
+      if(!blank.length){ msg(R.m,"ok","No blank pages found — nothing to remove."); uiSetText(R.out, "Scanned "+n+" pages: none were blank."); return; }
       if(blank.length===n){ msg(R.m,"err","Every page looks blank — refusing to delete them all."); return; }
       var keep=[]; for(var k=0;k<n;k++) if(blank.indexOf(k)===-1) keep.push(k);
       var out=await p7CopyOut(await p7Fresh(S), keep);
-      R.out.textContent="Removed blank page(s): "+blank.map(function(x){ return x+1; }).join(", ")+"\nKept "+keep.length+" of "+n+" pages.";
+      uiSetText(R.out, "Removed blank page(s): "+blank.map(function(x){ return x+1; }).join(", ")+"\nKept "+keep.length+" of "+n+" pages.");
       await p7SaveDoc(out, p7Base(S.files[0].name)+"-no-blanks.pdf", R.m, "Removed "+blank.length+" blank page(s)");
     }});
 };
@@ -1119,7 +1119,7 @@ BUILDERS["pdf-page-counter"]=function(root){
     runLabel:"Recount",
     run:async function(S,R){
       var total=0; S.docs.forEach(function(d){ if(d) total+=d.getPageCount(); });
-      R.out.textContent=S.files.map(function(f, i){ return f.name+" — "+(S.docs[i]? S.docs[i].getPageCount()+" pages" : "unreadable"); }).join("\n")+"\n\nTotal: "+total+" pages across "+S.files.length+" file(s).";
+      uiSetText(R.out, S.files.map(function(f, i){ return f.name+" — "+(S.docs[i]? S.docs[i].getPageCount()+" pages" : "unreadable"); }).join("\n")+"\n\nTotal: "+total+" pages across "+S.files.length+" file(s).");
       msg(R.m,"ok", total+" pages in total.");
     }});
 };
@@ -1544,7 +1544,7 @@ BUILDERS["pdf-presentation"]=function(root){
     var cv=await p7RenderPage(pdfDoc, cur, Math.max(0.4, scale));
     cv.className="preview"; cv.style.maxWidth="100%"; cv.style.height="auto";
     holder.innerHTML=""; holder.appendChild(cv);
-    counter.textContent="Slide "+cur+" / "+pdfDoc.numPages;
+    uiSetText(counter, "Slide "+cur+" / "+pdfDoc.numPages);
   }
   stage.addEventListener("click", function(){ stage.focus && stage.focus(); });
   stage.tabIndex=0;
@@ -1922,7 +1922,7 @@ BUILDERS["pptx-to-pdf"]=function(root){
 BUILDERS["pdf-protect"]=function(root){
   var fi, pw, pw2;
   var R=p7Pdf(root,{ title:"Password-protect a PDF",
-    hint:"Browsers can't write natively encrypted PDFs, so this wraps your PDF in a strongly encrypted .enc file (AES-256-GCM, password-derived key). Anyone with the password restores the exact PDF with Toolnest's Decrypt File — and without it, the file is unreadable noise.",
+    hint:"Browsers can't write natively encrypted PDFs, so this wraps your PDF in a strongly encrypted .enc file (AES-256-GCM, password-derived key). Anyone with the password restores the exact PDF with PanKit's Decrypt File — and without it, the file is unreadable noise.",
     out:false,
     controls:function(c){
       pw=el("input","ti"); pw.type="password"; pw.autocomplete="new-password";
@@ -1945,7 +1945,7 @@ BUILDERS["pdf-protect"]=function(root){
 BUILDERS["pdf-restrict"]=function(root){
   var pw, allowPrint, allowCopy, allowEdit;
   p7Pdf(root,{ title:"Restrict a PDF",
-    hint:"Native PDF permission flags are only advice to readers — most tools ignore them. This tool instead encrypts the PDF into a .enc file that records your choices; Toolnest's Decrypt File shows them to whoever opens it with the password, so the restriction travels with the file.",
+    hint:"Native PDF permission flags are only advice to readers — most tools ignore them. This tool instead encrypts the PDF into a .enc file that records your choices; PanKit's Decrypt File shows them to whoever opens it with the password, so the restriction travels with the file.",
     out:false,
     controls:function(c){
       pw=el("input","ti"); pw.type="password"; pw.autocomplete="new-password";

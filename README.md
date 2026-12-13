@@ -1,8 +1,8 @@
-# Toolnest
+# PanKit
 
 Less busywork. More possibility.
 
-Toolnest is a small, everyday toolkit that lives in your browser. 375 free tools for images, PDFs, data, code, text, design, files, business, social, security and media — everything in one place, so you can get a small task done and move on with your day.
+PanKit is a small, everyday toolkit that lives in your browser. 375 free tools for images, PDFs, data, code, text, design, files, business, social, security and media — everything in one place, so you can get a small task done and move on with your day.
 
 No sign-up. No uploads. Just get it done.
 
@@ -12,7 +12,7 @@ The catalogue used to list 547 separate tools; many were one-button variants of 
 
 Open `index.html` in any modern browser and start typing what you need to do — "compress image", "merge PDFs", "format JSON" — or press Cmd/Ctrl+K to search all 375 tools.
 
-You can also drop a file anywhere on the page. Toolnest looks at the file and points you to the tools that work with it. Your files stay on your device the whole time; nothing you process is sent anywhere.
+You can also drop a file anywhere on the page. PanKit looks at the file and points you to the tools that work with it. Your files stay on your device the whole time; nothing you process is sent anywhere.
 
 ## What you can do here
 
@@ -34,7 +34,7 @@ There is a full directory of all 375 tools on the All tools page, grouped into 1
 
 ## Languages
 
-Toolnest is available in 22 languages, including Arabic, English, Spanish, French, German, Hindi, Japanese, Portuguese, Russian, Turkish and Urdu. Arabic and Urdu read right-to-left.
+PanKit is available in 22 languages, including Arabic, English, Spanish, French, German, Hindi, Japanese, Portuguese, Russian, Turkish and Urdu. Arabic and Urdu read right-to-left.
 
 You can switch language from the menu at the top of the page.
 
@@ -54,7 +54,7 @@ To put it online with GitHub Pages:
 2. Under "Build and deployment", choose **GitHub Actions** as the source.
 3. Push to `main` (or `staging`) — the deploy workflow prerenders the
    full site, verifies it, and publishes it.
-4. The site is live at <https://alihalaji.github.io/Toolnest/>.
+4. The site is live at <https://alihalaji.github.io/PanKit/>.
 
 ## Project layout
 

@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": 1,
-    "purpose": "Toolnest Phase 3 translation glossary (Option B: one-time machine translation + translation memory). A translation script loads this file mechanically: neverTranslate terms must appear unchanged in every target language; approved[term][lang].text is the fixed translation to use; entries with provisional=true are best-effort and MUST be reviewed by a human before the full run.",
+    "purpose": "PanKit Phase 3 translation glossary (Option B: one-time machine translation + translation memory). A translation script loads this file mechanically: neverTranslate terms must appear unchanged in every target language; approved[term][lang].text is the fixed translation to use; entries with provisional=true are best-effort and MUST be reviewed by a human before the full run.",
     "languages": [
       "ar",
       "bho",
@@ -116,7 +116,8 @@
     "XML",
     "XOR",
     "YAML",
-    "ZIP"
+    "ZIP",
+    "PanKit"
   ],
   "neverTranslateNotes": {
     "AES-256": "Algorithm name — keep exactly, including the hyphen and number.",

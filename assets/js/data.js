@@ -1,4 +1,4 @@
-/* Toolnest — Data — categories, tool catalogue, directory, phases
+/* PanKit — Data — categories, tool catalogue, directory, phases
    Split from the single-file app. Code moved verbatim, not rewritten.
    Classic scripts, loaded in order by index.html; globals are shared.
 */
@@ -150,7 +150,7 @@ var TOOLS = [
  {slug:"markdown-to-pdf", name:"Markdown to PDF", cat:"pdf", icon:"pdf", desc:"Render markdown as a formatted PDF — headings sized, lists indented, code mono.", kw:"markdown to pdf md pdf export"},
  {slug:"text-redactor", name:"Text Redactor", cat:"text", icon:"check", desc:"Redact emails, phones, URLs, card numbers and names from text before sharing.", kw:"redact text remove pii privacy censor blackout"},
  {slug:"encrypt-text", name:"Encrypt Text", cat:"text", icon:"key", desc:"Encrypt text with a password (XOR stream + Base64) — decrypt with the same password.", kw:"encrypt text password cipher encode secret"},
- {slug:"decrypt-text", name:"Decrypt Text", cat:"text", icon:"key", desc:"Decrypt text encrypted with Toolnest Encrypt Text, using the same password.", kw:"decrypt text password cipher decode secret"},
+ {slug:"decrypt-text", name:"Decrypt Text", cat:"text", icon:"key", desc:"Decrypt text encrypted with PanKit Encrypt Text, using the same password.", kw:"decrypt text password cipher decode secret"},
  /* ---- Phase 3: Data suite (34) ---- */
  {slug:"csv-analyzer", name:"CSV Analyzer", cat:"data", icon:"table", desc:"Profile every column — types, missing values, uniques, numeric ranges and top values.", kw:"csv analyzer profile column statistics types missing unique"},
  {slug:"csv-chart", name:"CSV Chart", cat:"data", icon:"table", desc:"Turn CSV columns into a bar, line or pie chart (SVG) you can download.", kw:"csv chart graph bar line pie svg visualize"},
@@ -495,7 +495,7 @@ var TOOLS = [
  {slug:"pdf-extract-odd-even", name:"Extract Odd / Even Pages", cat:"pdf", icon:"split", desc:"Pull just the odd pages or just the even pages — made for single-sided scans.", kw:"odd even pages extract pdf duplex scan", aliasOf:"pdf-studio", preset:{action:"odd-even"}},
  {slug:"pdf-unlock", name:"Unlock PDF", cat:"pdf", icon:"key", desc:"Re-save a permission-restricted PDF without its restrictions, so it opens and prints freely.", kw:"unlock pdf remove restrictions password permissions"},
  {slug:"pdf-protect", name:"Protect PDF", cat:"pdf", icon:"key", desc:"Password-protect a PDF with AES-256 encryption as a .enc file only Decrypt File can open.", kw:"protect pdf password encrypt lock secure", aliasOf:"encrypt-file", preset:{mode:"encrypt",preset:"pdf"}},
- {slug:"pdf-change-password", name:"Change PDF Password", cat:"pdf", icon:"key", desc:"Change the password on a Toolnest-protected PDF (.enc) — old password in, new one out.", kw:"change password pdf protected enc re-encrypt", aliasOf:"decrypt-file", preset:{mode:"change-password"}},
+ {slug:"pdf-change-password", name:"Change PDF Password", cat:"pdf", icon:"key", desc:"Change the password on a PanKit-protected PDF (.enc) — old password in, new one out.", kw:"change password pdf protected enc re-encrypt", aliasOf:"decrypt-file", preset:{mode:"change-password"}},
  {slug:"pdf-restrict", name:"Restrict PDF", cat:"pdf", icon:"key", desc:"Wrap a PDF in an encrypted file that records your printing / copying / editing choices.", kw:"restrict pdf permissions printing copying editing", aliasOf:"encrypt-file", preset:{mode:"encrypt",preset:"pdf",permissions:true}},
  {slug:"pdf-n-up", name:"PDF N-Up", cat:"pdf", icon:"resize", desc:"Print several pages on one sheet — 2, 4, 9 or 16 per page, scaled to fit.", kw:"n-up pdf impose multiple pages per sheet print"},
  {slug:"pdf-booklet", name:"PDF Booklet", cat:"pdf", icon:"pdf", desc:"Impose pages into booklet order for double-sided printing and folding.", kw:"booklet pdf impose fold print saddle stitch"},
@@ -504,7 +504,7 @@ var TOOLS = [
  {slug:"pdf-margins", name:"PDF Margins", cat:"pdf", icon:"resize", desc:"Add breathing room: grow every page by a margin on each side for print or binding.", kw:"pdf margins add padding border grow page", aliasOf:"pdf-page-size", preset:{mode:"margins"}},
  {slug:"pdf-interleave", name:"Interleave PDFs", cat:"pdf", icon:"merge", desc:"Weave two PDFs together page by page — the classic fix for front/back scan batches.", kw:"interleave pdf merge alternate pages collate scans"},
  {slug:"batch-rename", name:"Batch Rename Files", cat:"files", icon:"edit", desc:"Rename many files at once — find & replace, prefixes, numbering — previewed, then zipped.", kw:"batch rename files bulk pattern numbering"},
- {slug:"decrypt-file", name:"Decrypt File", cat:"files", icon:"key", desc:"Open a Toolnest .enc file with its password and get the original file back.", kw:"decrypt file enc unlock password aes"},
+ {slug:"decrypt-file", name:"Decrypt File", cat:"files", icon:"key", desc:"Open a PanKit .enc file with its password and get the original file back.", kw:"decrypt file enc unlock password aes"},
  {slug:"duplicate-files", name:"Find Duplicate Files", cat:"files", icon:"diff", desc:"Hash a batch of files and group the exact duplicates, with the wasted space totalled.", kw:"duplicate files finder copies hash identical"},
  {slug:"encrypt-file", name:"Encrypt File", cat:"files", icon:"key", desc:"Encrypt any file with a password (AES-256-GCM) into a .enc file — decrypt it here any time.", kw:"encrypt file password aes secure lock"},
  {slug:"file-compare", name:"Compare Files", cat:"files", icon:"diff", desc:"Are these two files identical? Hashes, sizes and the first differing byte — plus a text diff.", kw:"compare files identical difference hash diff"},
