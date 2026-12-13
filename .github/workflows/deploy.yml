@@ -57,7 +57,7 @@ jobs:
         run: node scripts/prerender.js --full --out dist --vendor-dir vendor-out
         env:
           # GitHub Pages project site: pages live under /Toolnest.
-          PRERENDER_BASE_PATH: /Toolnest
+          PRERENDER_BASE_PATH: /${{ github.event.repository.name }}
 
       # Build gates: page count, every sitemap URL has a file, zero
       # third-party references, JSON-LD parses, hreflang count, alias
