@@ -282,6 +282,22 @@ function updateToolUI(){
     /* Stamp unstamped semantic elements whose text is a known source
        string (preset arrays, direct DOM, rerendered templates). */
     if(curLang !== "en" && __UI && __UILang === curLang){
+      /* Stage (ب): stamp hint text + placeholder/title/aria-label
+         attributes whose value is a known source string. Attribute
+         values that are user data never match a known source exactly,
+         and input values are never touched. */
+      body.querySelectorAll(".hint").forEach(function(n){
+        if(n.hasAttribute("data-ui") || n.children.length) return;
+        var t = n.textContent;
+        if(t && uiKnown(t)) n.setAttribute("data-ui", t);
+      });
+      [["placeholder","data-ui-ph"],["title","data-ui-title"],["aria-label","data-ui-aria"]].forEach(function(pair){
+        body.querySelectorAll("["+pair[0]+"]").forEach(function(n){
+          if(n.hasAttribute(pair[1])) return;
+          var v = n.getAttribute(pair[0]);
+          if(v && uiKnown(v)) n.setAttribute(pair[1], v);
+        });
+      });
       body.querySelectorAll("label,button,option,h3,th,.kv .k > span").forEach(function(n){
         if(n.hasAttribute("data-ui") || n.hasAttribute("data-panel-title")) return;
         if(n.tagName === "LABEL" && n.classList.contains("ck")){
@@ -306,17 +322,36 @@ function updateToolUI(){
       var en = n.getAttribute("data-ui");
       /* Dynamic state setters overwrite textContent with a new English
          label (Start -> Pause): adopt it as the new source if known. */
+      var cur = n.textContent;
       if(curLang !== "en" && __UI && __UILang === curLang){
-        var cur = n.textContent;
         if(cur !== en && cur !== uiText(en) && uiKnown(cur)){
-          en = cur; n.setAttribute("data-ui", en);
+          en = cur; n.setAttribute("data-ui", en); cur = n.textContent;
         }
       }
+      /* Dynamic text (counts, status hints) that is neither the stamped
+         source nor its translation nor a known source is left alone —
+         never revert live content to the initial string. */
+      if(cur !== en && cur !== uiText(en) && !uiKnown(cur) && __UI && __UILang === curLang && curLang !== "en") return;
+      if(curLang === "en" && cur !== en && !uiKnown(cur) && n.classList && n.classList.contains("hint")) return;
       var want = (curLang === "en") ? en : uiText(en);
       if(n.textContent !== want) n.textContent = want;
     });
+    /* Stage (ب) attribute rewrite: placeholder/title/aria-label. */
+    [["placeholder","data-ui-ph"],["title","data-ui-title"],["aria-label","data-ui-aria"]].forEach(function(pair){
+      body.querySelectorAll("["+pair[1]+"]").forEach(function(n){
+        var en = n.getAttribute(pair[1]);
+        var cur = n.getAttribute(pair[0]) || "";
+        if(curLang !== "en" && __UI && __UILang === curLang &&
+           cur !== en && cur !== uiText(en) && uiKnown(cur)){
+          en = cur; n.setAttribute(pair[1], en);
+        }
+        var want = (curLang === "en") ? en : uiText(en);
+        var prevTr = (__UI && __UI[en]) ? __UI[en] : null;
+        if(cur !== want && (cur === en || cur === uiText(en) || cur === prevTr || uiKnown(cur))) n.setAttribute(pair[0], want);
+      });
+    });
   }finally{
-    if(__UIObserver) __UIObserver.observe(body, {childList:true, subtree:true, characterData:true});
+    if(__UIObserver) __UIObserver.observe(body, {childList:true, subtree:true, characterData:true, attributes:true, attributeFilter:["placeholder","title","aria-label"]});
   }
 }
 function queueToolUI(){
@@ -809,7 +844,7 @@ function syncNav(page){
   var __tb = document.querySelector("#toolBody");
   if(__tb && typeof MutationObserver === "function"){
     __UIObserver = new MutationObserver(queueToolUI);
-    __UIObserver.observe(__tb, {childList:true, subtree:true, characterData:true});
+    __UIObserver.observe(__tb, {childList:true, subtree:true, characterData:true, attributes:true, attributeFilter:["placeholder","title","aria-label"]});
   }
   applyLocale();
   route();

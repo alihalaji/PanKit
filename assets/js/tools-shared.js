@@ -958,7 +958,8 @@ function vPlayground(root, cfg){
   if(cfg.extra) cfg.extra(p);
   var frame=document.createElement("iframe"); frame.className="preview"; frame.style.width="100%"; frame.style.height=(cfg.height||320)+"px"; frame.style.border="1px solid var(--line)"; frame.style.borderRadius="12px"; frame.style.background="#fff";
   frame.setAttribute("sandbox", cfg.sandbox||"allow-scripts");
-  frame.title=cfg.title+" preview";
+  frame.setAttribute("data-ui-title", cfg.title+" preview");
+  frame.title=(typeof uiText==="function")?uiText(cfg.title+" preview"):cfg.title+" preview";
   p.appendChild(el("h3","","Live preview")); p.appendChild(frame);
   var consoleOut=null;
   if(cfg.console){ p.appendChild(el("h3","","Console")); consoleOut=outBox(); consoleOut.style.minHeight="90px"; p.appendChild(consoleOut); }

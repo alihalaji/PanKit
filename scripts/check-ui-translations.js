@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Inside-tool stage A coverage: every source string in scripts/ui-source.json
+/* Inside-tool stage A+B coverage: every source string in scripts/ui-source.json
    must exist (non-empty, same {…} placeholder count) in every
    data/i18n/ui/<lang>.json, and every panel-gap title in panels/<lang>.json. */
 "use strict";
@@ -9,7 +9,7 @@ const src = JSON.parse(fs.readFileSync(path.join(__dirname, "ui-source.json"), "
 const langs = ["ar","bho","bn","de","es","fr","hi","id","ja","kn","ko","mai","nl","pl","pt","ru","ta","te","ur","vi","zh"];
 let bad = 0;
 for (const lang of langs) {
-  for (const [kind, keys] of [["ui", src.strings], ["panels", src.panelGap]]) {
+  for (const [kind, keys] of [["ui", src.strings.concat(src.stageB || [])], ["panels", src.panelGap]]) {
     const file = path.join(root, "data/i18n", kind, lang + ".json");
     let data;
     try { data = JSON.parse(fs.readFileSync(file, "utf8")); }
@@ -26,5 +26,5 @@ for (const lang of langs) {
   }
 }
 if (bad) { console.log("\n" + bad + " problem(s)"); process.exit(1); }
-console.log("PASS inside-tool stage A: " + src.strings.length + " UI keys + " + src.panelGap.length +
+console.log("PASS inside-tool stage A+B: " + (src.strings.length + (src.stageB || []).length) + " UI keys + " + src.panelGap.length +
   " panel-gap titles x " + langs.length + " languages");
