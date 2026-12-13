@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Toolnest — registry consistency check (Phase 2, item 2.5).
+/* PanKit — registry consistency check (Phase 2, item 2.5).
    Zero dependencies. Run: node scripts/check-registry.js
    Exit 0 on pass; non-zero with a failure list on fail.
    Checks:

@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-/* Toolnest — prerender generator (Phase 3 prototype, structure testing only).
+/* PanKit — prerender generator (Phase 3 prototype, structure testing only).
    Node, zero external dependencies. Run:
-     node scripts/prerender.js [--out DIR] [--base-path /Toolnest]
+     node scripts/prerender.js [--out DIR] [--base-path /PanKit]
        [--sample | --full] [--langs en,es,ar] [--vendor-dir DIR]
-   Defaults: --out /tmp/prerender-out, --base-path /Toolnest, --sample,
+   Defaults: --out /tmp/prerender-out, --base-path /PanKit, --sample,
    --langs en,es,ar, no vendor dir.
 
    What it does:
@@ -83,7 +83,7 @@ function arg(name, def) {
   return i > -1 && argv[i + 1] ? argv[i + 1] : def;
 }
 var OUT = path.resolve(arg("--out", "/tmp/prerender-out"));
-var BASE_PATH = arg("--base-path", process.env.PRERENDER_BASE_PATH || "/Toolnest").replace(/\/$/, "") || "";
+var BASE_PATH = arg("--base-path", process.env.PRERENDER_BASE_PATH || "/PanKit").replace(/\/$/, "") || "";
 var MODE = argv.indexOf("--full") > -1 ? "full" : "sample";
 var LANGS = (arg("--langs", "en,es,ar") || "en").split(",").map(function (s) { return s.trim(); }).filter(Boolean);
 var VENDOR_DIR = arg("--vendor-dir", null);
@@ -238,7 +238,7 @@ var TOOLS = ctx.TOOLS, TOOLMAP = ctx.TOOLMAP, DIRECTORY = ctx.DIRECTORY,
     CAT_ORDER = ctx.CAT_ORDER, CATS = ctx.CATS, LOCALES = ctx.LOCALES,
     CAT_LISTINGS = ctx.CAT_LISTINGS, ICONS = ctx.ICONS, DIRMAP = ctx.DIRMAP,
     REAL_TOOL_COUNT = ctx.REAL_TOOL_COUNT;
-var SEO_BASE = ctx.SEO_BASE;
+var SEO_BASE = "https://alihalaji.github.io" + (BASE_PATH || "/PanKit"); ctx.SEO_BASE = SEO_BASE;
 var LANG_CODES = LOCALES.map(function (l) { return l[0]; });
 var LANGSET = ctx.LANGSET;
 
@@ -628,9 +628,9 @@ function bridgeScript(page, lang) {
        path (via history.replaceState, no extra history entry) so the SPA
        router, which reads the hash, opens this page. Skipped on file://. */
   var pageHash = hashForPage(page, lang);
-  return '<script>\n/* Toolnest prerender bridge (prototype): path-first routing + legacy #/ redirect. */\n' +
+  return '<script>\n/* PanKit prerender bridge (prototype): path-first routing + legacy #/ redirect. */\n' +
     '(function(){\n' +
-    /* BASE is "" at root and "/Toolnest" on GitHub Pages — never "/" — so
+    /* BASE is "" at root and "/PanKit" on GitHub Pages — never "/" — so
        the join BASE+"/"+... yields "/tools/..." at root, not the
        protocol-relative "//tools/..." the old BASE || "/" produced
        (that broke fresh legacy-hash loads and tool-page reloads on any
@@ -658,7 +658,7 @@ function bridgeScript(page, lang) {
 }
 function guessBridgeScript() {
   /* 404.html variant: no fixed PAGE_HASH — guess the hash from the path. */
-  return '<script>\n/* Toolnest prerender bridge (404): guess the route from the path. */\n' +
+  return '<script>\n/* PanKit prerender bridge (404): guess the route from the path. */\n' +
     '(function(){\n' +
     /* Same normalisation as bridgeScript: BASE is "" at root, never "/". */
     '  var BASE=' + JSON.stringify(BASE_PATH) + ';\n' +
@@ -703,6 +703,8 @@ function buildPage(page, lang, seo) {
   html = html.replace(/<title>[^<]*<\/title>/, "<title>" + esc(seo.title) + "</title>");
   html = html.replace(/<meta name="description" content="[^"]*" \/>/,
     '<meta name="description" content="' + esc(seo.desc) + '" />');
+  html = html.split('content="https://alihalaji.github.io/PanKit/assets/og.png"')
+    .join('content="' + SEO_BASE + '/assets/og.png"');
 
   /* fonts + 5 eager CDN libs -> local paths (shared with 404 shell) */
   html = swapFontsAndVendor(html, base);
@@ -787,6 +789,10 @@ function buildPage(page, lang, seo) {
      so the live DOM holds exactly one canonical + one JSON-LD script
      after hydration instead of two identical copies. */
   head += '<link rel="canonical" href="' + seo.canonical + '" data-canon="1" />\n';
+  head += '<meta property="og:title" content="' + esc(seo.title) + '" />\n';
+  head += '<meta property="og:description" content="' + esc(seo.desc) + '" />\n';
+  head += '<meta property="og:url" content="' + seo.canonical + '" />\n';
+  head += '<meta property="og:image" content="' + SEO_BASE + '/assets/og.png" />\n';
   head += '<script type="application/ld+json" id="ldjson">' + JSON.stringify(seo.jsonLd) + "</script>\n";
   html = html.replace("</head>", head + "</head>");
 
@@ -960,8 +966,27 @@ function copyTree(src, dst, skip) {
 }
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
-copyTree(ROOT, OUT, [".git", "scripts", ".github", "dist", "vendor-out", "node_modules", ".DS_Store"]);
+copyTree(ROOT, OUT, [".git", "scripts", ".github", "dist", "vendor-out", "node_modules", ".DS_Store", "assets-src"]);
+/* Binary brand assets (loading GIF, PNG/ICO icons, OG image) cannot be
+   committed through the UTF-8-only push connector, so they live in the
+   repo as base64 text under assets-src/ mirroring their dist path
+   (assets-src/assets/loading.gif.b64 -> dist/assets/loading.gif) and
+   are decoded here at build time. */
+(function decodeBinaryAssets(dir, rel) {
+  if (!fs.existsSync(dir)) return;
+  fs.readdirSync(dir).forEach(function (name) {
+    var p = path.join(dir, name), r = rel ? rel + "/" + name : name;
+    if (fs.statSync(p).isDirectory()) return decodeBinaryAssets(p, r);
+    if (!/\.b64$/.test(name)) return;
+    var out = path.join(OUT, r.replace(/\.b64$/, ""));
+    fs.mkdirSync(path.dirname(out), { recursive: true });
+    fs.writeFileSync(out, Buffer.from(fs.readFileSync(p, "utf8").replace(/\s+/g, ""), "base64"));
+    log("binary asset decoded: " + r.replace(/\.b64$/, ""));
+  });
+})(path.join(ROOT, "assets-src"), "");
 log("static tree copied to " + OUT);
+var iconSizes = require("./make-icons.js").generateIcons(ROOT, OUT);
+log("brand icons generated: " + JSON.stringify(iconSizes));
 
 if (VENDOR_DIR) {
   var vSrc = path.resolve(VENDOR_DIR);
@@ -1001,7 +1026,8 @@ if (VENDOR_DIR) {
   }
   /* First-paint shell + HEIC builder + JSZip (HEIC batch ZIP). */
   PRECACHE.core = ["./", "manifest.webmanifest",
-    "assets/icons/icon.svg", "assets/icons/icon-maskable.svg"]
+    "assets/icons/icon.svg", "assets/icons/icon-maskable.svg",
+    "assets/icons/favicon.svg", "assets/loading.gif"]
     .concat(list([
       "assets/css/main.css", "assets/fonts/fonts.css",
       "assets/js/data.js", "assets/js/i18n.js", "assets/js/app.js",
@@ -1136,6 +1162,8 @@ fs.writeFileSync(path.join(OUT, "robots.txt"),
   html = html.replace(/<title>[^<]*<\/title>/, "<title>" + esc(seo.title) + "</title>");
   html = html.replace(/<meta name="description" content="[^"]*" \/>/,
     '<meta name="description" content="' + esc(seo.desc) + '" />');
+  html = html.split('content="https://alihalaji.github.io/PanKit/assets/og.png"')
+    .join('content="' + SEO_BASE + '/assets/og.png"');
   html = swapFontsAndVendor(html, BASE_PATH);
   html = html.split('href="assets/').join('href="' + BASE_PATH + '/assets/');
   html = html.split('src="assets/').join('src="' + BASE_PATH + '/assets/');

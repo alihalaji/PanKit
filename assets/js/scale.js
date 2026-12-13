@@ -1,4 +1,4 @@
-/* Toolnest — Scale runtime — localised titles/meta/hreflang/JSON-LD, sitemap &
+/* PanKit — Scale runtime — localised titles/meta/hreflang/JSON-LD, sitemap &
    robots downloads, language routes. Runs last.
    Split from the single-file app. Code moved verbatim, not rewritten.
    Classic scripts, loaded in order by index.html; globals are shared.
@@ -7,7 +7,18 @@
 
 
 /* ================= PHASE 10: SCALE RUNTIME ================= */
-var SEO_BASE = "https://alihalaji.github.io/Toolnest";
+/* Canonical origin: derived from the live path on GitHub Pages so the
+   same build is correct under /Toolnest/ (pre-rename) and /PanKit/
+   (post-rename); prerender overrides this from PRERENDER_BASE_PATH. */
+var SEO_BASE = (function(){
+  try{
+    if(/\.github\.io$/.test(location.hostname)){
+      var seg=(location.pathname||"/").split("/").filter(Boolean);
+      if(seg.length) return location.origin+"/"+seg[0];
+    }
+  }catch(e){}
+  return "https://alihalaji.github.io/PanKit";
+})();
 
 /* BCP 47 page language (Phase 3, locale identity): the URL locale stays
    the bare code (pt/zh — paths and hreflang are unchanged), but the
@@ -138,7 +149,7 @@ var __TMLang = null; /* language of the slice currently in __TM (null = full TM,
 var __TMCache = {}; /* lang -> parsed slice */
 function tmBasePath(){
   var seg = (location.pathname || "/").split("/").filter(Boolean);
-  return (seg.length && seg[0] === "Toolnest") ? "/Toolnest" : "";
+  return (seg.length && (seg[0] === "PanKit" || seg[0] === "Toolnest")) ? "/" + seg[0] : "";
 }
 function loadTM(){
   if(curLang === "en") return; /* English has no TM entries: fetch nothing */
@@ -577,7 +588,7 @@ function updateSEO(){
   var title, desc;
   if(page.type==="tool"){
     var t = TOOLMAP[page.id];
-    title = locName(t) + " — Toolnest";
+    title = locName(t) + " — PanKit";
     /* http-client: desc alone, no freeLine appended. The normal line would
        be wrong here — this tool DOES send the requests you write; its
        honest line is the special one shown on the page (#freeLine, set in
@@ -606,13 +617,13 @@ function updateSEO(){
       desc = null;
     }
   } else if(page.type==="cat"){
-    title = locCat(page.id) + " — Toolnest · " + REAL_TOOL_COUNT + " " + L("toolsWord");
+    title = locCat(page.id) + " — PanKit · " + REAL_TOOL_COUNT + " " + L("toolsWord");
     desc = CATS[page.id].desc + " " + DIRECTORY.filter(function(d){ return d[1].indexOf(page.id)>-1 && !(TOOLMAP[d[0]] && TOOLMAP[d[0]].aliasOf); }).length + " " + L("catTools");
   } else if(page.type==="page"){
-    title = page.id.charAt(0).toUpperCase() + page.id.slice(1) + " — Toolnest";
+    title = page.id.charAt(0).toUpperCase() + page.id.slice(1) + " — PanKit";
     desc = L("lede").replace(/<[^>]+>/g,"").slice(0,300);
   } else {
-    title = "Toolnest — " + REAL_TOOL_COUNT + " " + L("toolsWord") + " · " + loc[2] + " · " + totalURLCount().toLocaleString("en-US") + " " + L("urlsWord");
+    title = "PanKit — " + REAL_TOOL_COUNT + " " + L("toolsWord") + " · " + loc[2] + " · " + totalURLCount().toLocaleString("en-US") + " " + L("urlsWord");
     desc = L("lede").replace(/<[^>]+>/g,"").slice(0,300);
   }
   /* Names pending on a tool page: the static <title> and JSON-LD already
@@ -656,7 +667,7 @@ function updateSEO(){
     } else if(page.type==="cat"){
       obj = {"@context":"https://schema.org","@type":"ItemList","name":locCat(page.id),"url":SEO_BASE+pagePath(canonLang,canonPage),"inLanguage":curLang,"numberOfItems":DIRECTORY.filter(function(d){ return d[1].indexOf(page.id)>-1 && !(TOOLMAP[d[0]] && TOOLMAP[d[0]].aliasOf); }).length};
     } else {
-      obj = {"@context":"https://schema.org","@type":"WebSite","name":"Toolnest","url":SEO_BASE+pagePath(canonLang,canonPage),"inLanguage":curLang,"description":desc};
+      obj = {"@context":"https://schema.org","@type":"WebSite","name":"PanKit","url":SEO_BASE+pagePath(canonLang,canonPage),"inLanguage":curLang,"description":desc};
     }
     ld.textContent = JSON.stringify(obj);
     head.appendChild(ld);

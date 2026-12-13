@@ -1,4 +1,4 @@
-/* Toolnest — Shared builder helpers — panels, fields, file inputs, buttons,
+/* PanKit — Shared builder helpers — panels, fields, file inputs, buttons,
    image/PDF shells, CSV helpers. Loaded before the tool files.
    Split from the single-file app. Code moved verbatim, not rewritten.
    Classic scripts, loaded in order by index.html; globals are shared.
@@ -9,7 +9,10 @@
 /* ================= SHARED BUILDER HELPERS ================= */
 function panel(title){ var p=el("div","panel"); if(title){ var h=el("h3","",esc(typeof panelTitle==="function"?panelTitle(title):title)); h.removeAttribute("data-ui"); h.setAttribute("data-panel-title",title); p.appendChild(h); } return p; }
 
-function uiStamp(e, en){ if(en==null||en==="") return e; e.setAttribute("data-ui", en); e.textContent=(typeof uiText==="function")?uiText(en):en; return e; }
+function uiStamp(e, en){ if(en==null||en==="") return e; e.setAttribute("data-ui", en); e.textContent=(typeof uiText==="function")?uiText(en):en; e.setAttribute("data-ui-last", e.textContent); return e; }
+/* Stage (ج): direct status/empty-state setters stamp + translate in one
+   call, so dynamic message instances rewrite on language switch. */
+function uiSetText(e, en){ if(en==null) en=""; e.setAttribute("data-ui", en); e.textContent=(typeof uiText==="function")?uiText(en):en; e.setAttribute("data-ui-last", e.textContent); return e; }
 function checkLabel(cb, label){ var l=el("label","ck"); l.appendChild(cb); l.appendChild(document.createTextNode(" ")); var sp=document.createElement("span"); uiStamp(sp,label); l.appendChild(sp); return l; }
 function field(label, control, hint){ var f=el("div","field"); var id="f"+Math.random().toString(36).slice(2,8); var l=el("label"); var sp=document.createElement("span"); uiStamp(sp,label); l.appendChild(sp); l.setAttribute("for",id); control.id=id; f.appendChild(l); f.appendChild(control); if(hint){ var h=el("div","hint"); uiStamp(h,hint); f.appendChild(h); } return f; }
 

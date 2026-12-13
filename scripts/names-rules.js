@@ -1,4 +1,4 @@
-/* Toolnest — shared tool-name rules (2026-12-12 names build).
+/* PanKit — shared tool-name rules (2026-12-12 names build).
    Single source for the Latin-keep list and the G13 name checks, used by
    scripts/check-names.js (source files) and scripts/verify-build.js
    (generated pages). User-approved 2026-12-12:

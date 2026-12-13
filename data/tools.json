@@ -960,7 +960,7 @@
       "name": "Decrypt Text",
       "cat": "text",
       "icon": "key",
-      "desc": "Decrypt text encrypted with Toolnest Encrypt Text, using the same password.",
+      "desc": "Decrypt text encrypted with PanKit Encrypt Text, using the same password.",
       "kw": "decrypt text password cipher decode secret"
     },
     {
@@ -4142,7 +4142,7 @@
       "name": "Change PDF Password",
       "cat": "pdf",
       "icon": "key",
-      "desc": "Change the password on a Toolnest-protected PDF (.enc) — old password in, new one out.",
+      "desc": "Change the password on a PanKit-protected PDF (.enc) — old password in, new one out.",
       "kw": "change password pdf protected enc re-encrypt",
       "aliasOf": "decrypt-file",
       "preset": {
@@ -4236,7 +4236,7 @@
       "name": "Decrypt File",
       "cat": "files",
       "icon": "key",
-      "desc": "Open a Toolnest .enc file with its password and get the original file back.",
+      "desc": "Open a PanKit .enc file with its password and get the original file back.",
       "kw": "decrypt file enc unlock password aes"
     },
     {

@@ -811,7 +811,7 @@
     "engine": "llm-direct"
   },
   "decrypt-text": {
-    "desc": "ಅದೇ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸಿ, Toolnest Encrypt Text ನೊಂದಿಗೆ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ಪಠ್ಯವನ್ನು ಡಿಕ್ರಿಪ್ಟ್ ಮಾಡಿ.",
+    "desc": "ಅದೇ ಪಾಸ್‌ವರ್ಡ್ ಬಳಸಿ, PanKit Encrypt Text ನೊಂದಿಗೆ ಎನ್‌ಕ್ರಿಪ್ಟ್ ಮಾಡಿದ ಪಠ್ಯವನ್ನು ಡಿಕ್ರಿಪ್ಟ್ ಮಾಡಿ.",
     "srcHash": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
     "srcHashes": {
       "desc": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
@@ -3101,7 +3101,7 @@
     "engine": "llm-direct"
   },
   "decrypt-file": {
-    "desc": "Toolnest .enc ಫೈಲ್ ಅನ್ನು ಅದರ ಪಾಸ್‌ವರ್ಡ್‌ನೊಂದಿಗೆ ತೆರೆಯಿರಿ ಮತ್ತು ಮೂಲ ಫೈಲ್ ಅನ್ನು ಮರಳಿ ಪಡೆಯಿರಿ.",
+    "desc": "PanKit .enc ಫೈಲ್ ಅನ್ನು ಅದರ ಪಾಸ್‌ವರ್ಡ್‌ನೊಂದಿಗೆ ತೆರೆಯಿರಿ ಮತ್ತು ಮೂಲ ಫೈಲ್ ಅನ್ನು ಮರಳಿ ಪಡೆಯಿರಿ.",
     "srcHash": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
     "srcHashes": {
       "desc": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",

@@ -811,7 +811,7 @@
     "engine": "llm-direct"
   },
   "decrypt-text": {
-    "desc": "Descifra texto cifrado con Encrypt Text de Toolnest, usando la misma contraseña.",
+    "desc": "Descifra texto cifrado con Encrypt Text de PanKit, usando la misma contraseña.",
     "srcHash": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
     "srcHashes": {
       "desc": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
@@ -3101,7 +3101,7 @@
     "engine": "llm-direct"
   },
   "decrypt-file": {
-    "desc": "Abre un archivo .enc de Toolnest con su contraseña y recupera el archivo original.",
+    "desc": "Abre un archivo .enc de PanKit con su contraseña y recupera el archivo original.",
     "srcHash": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
     "srcHashes": {
       "desc": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",

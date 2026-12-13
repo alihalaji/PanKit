@@ -598,7 +598,7 @@ html[dir="rtl"] .cat-card::after{right:auto;left:14px;transform:scaleX(-1)}
 .topbar{background:color-mix(in srgb,var(--bg) 88%,transparent);border-bottom:0}
 .topbar-in{height:64px;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center}
 .brand{justify-self:start;min-width:0}
-.brand-name{text-transform:lowercase;font-size:22px}
+.brand-name{font-size:22px}
 .nav{position:static;transform:none;justify-self:center;margin:0;gap:2px}
 .nav a{display:inline-flex;align-items:center;gap:7px;font-size:14.5px;font-weight:500;color:var(--ink);white-space:nowrap}
 .nav a svg{width:16px;height:16px;color:var(--ink2)}
@@ -854,3 +854,18 @@ html[dir="rtl"] .mm-arrow{transform:scaleX(-1)}
    un-hid it on small screens and crowded the topbar until the search icon
    overlapped the brand. This rule comes last, so it wins. */
 @media(max-width:560px){ .lang-btn{display:none} }
+
+/* PanKit loading screen (once per session; see index.html head script) */
+#pkLoad{display:none}
+html.pk-loading #pkLoad{position:fixed;inset:0;z-index:999;background:#fff;display:grid;place-items:center;transition:opacity .35s ease}
+html[data-theme="dark"].pk-loading #pkLoad{background:#000}
+#pkLoad img{width:min(260px,72vw);height:auto;display:block}
+html[data-theme="dark"] #pkLoad img{filter:invert(1)}
+#pkLoad.pk-done{opacity:0;pointer-events:none}
+@media (prefers-reduced-motion: reduce){ #pkLoad{display:none!important} }
+.brand-symbol{height:26px;width:auto;flex:none;display:block}
+
+/* PanKit blade greys per theme (symbol.svg inline in header) */
+:root{--pankit-blade-1:#313640;--pankit-blade-2:#5e6673;--pankit-blade-3:#a4acb7}
+html[data-theme="dark"]{--pankit-blade-1:#95a4b9;--pankit-blade-2:#ccd4e1;--pankit-blade-3:#f0f3f8}
+@media (prefers-color-scheme:dark){html:not([data-theme="light"]){--pankit-blade-1:#95a4b9;--pankit-blade-2:#ccd4e1;--pankit-blade-3:#f0f3f8}}

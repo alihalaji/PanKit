@@ -1,4 +1,4 @@
-/* Toolnest — Batch Studio — run a whole recipe over many files at once
+/* PanKit — Batch Studio — run a whole recipe over many files at once
    Two launch recipes: Photo Pack (resize + compress + watermark + rename,
    zipped) and PDF Pack (merge in order + page numbers + watermark).
    Reuses the image canvas engine (p6Load/p6Canvas), the PDF helpers

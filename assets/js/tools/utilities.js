@@ -1,4 +1,4 @@
-/* Toolnest — Utilities tools — 84 builders
+/* PanKit — Utilities tools — 84 builders
    Split from the single-file app. Code moved verbatim, not rewritten.
    Classic scripts, loaded in order by index.html; globals are shared.
 */
@@ -15,7 +15,7 @@ BUILDERS["qr-generator"]=function(root, preset){
   var textWrap=el("div"); root.appendChild(textWrap);
   var qrWrap=el("div"); qrWrap.style.display="none"; root.appendChild(qrWrap);
   var p=panel("Make a QR code");
-  var input=textInput("Text or link — e.g. https://example.com", "https://jellykit-rebuild.example/toolnest");
+  var input=textInput("Text or link — e.g. https://example.com", "https://jellykit-rebuild.example/pankit");
   var size=select([["256","256 px"],["512","512 px"],["1024","1024 px"]],"512");
   var fg=el("input","ti"); fg.type="color"; fg.value="#141210";
   var bg=el("input","ti"); bg.type="color"; bg.value="#ffffff";
@@ -100,9 +100,9 @@ BUILDERS["unit-converter"]=function(root, preset){
       res=v*U[f]/U[t];
       if(cat==="Data"){
         var bytes=v*U[f];
-        note.textContent="1 "+f+" = "+(U[f]/U[t]).toPrecision(6)+" "+t+" · base unit: byte. Download time for "+uFmt(bytes,0)+" bytes: 10 Mbps ≈ "+fmtDlTime(bytes*8/10e6)+", 100 Mbps ≈ "+fmtDlTime(bytes*8/100e6)+", 1 Gbps ≈ "+fmtDlTime(bytes*8/1e9)+".";
+        uiSetText(note, "1 "+f+" = "+(U[f]/U[t]).toPrecision(6)+" "+t+" · base unit: byte. Download time for "+uFmt(bytes,0)+" bytes: 10 Mbps ≈ "+fmtDlTime(bytes*8/10e6)+", 100 Mbps ≈ "+fmtDlTime(bytes*8/100e6)+", 1 Gbps ≈ "+fmtDlTime(bytes*8/1e9)+".");
       } else {
-        note.textContent="1 "+f+" = "+(U[f]/U[t]).toPrecision(6)+" "+t+" · base unit: "+UNITS[cat].base+".";
+        uiSetText(note, "1 "+f+" = "+(U[f]/U[t]).toPrecision(6)+" "+t+" · base unit: "+UNITS[cat].base+".");
       }
     }
     out.textContent=v+" "+f+"  =  "+(Math.abs(res)>=1e12||(Math.abs(res)<1e-6&&res!==0)? res.toExponential(5) : +res.toFixed(8))+" "+t;
@@ -824,7 +824,7 @@ BUILDERS["working-days"]=function(root){
     hol.value.split(/\n/).forEach(function(x){ var s=x.trim(); if(/^\d{4}-\d{2}-\d{2}$/.test(s)) holSet[s]=1; });
     var total=Math.round((d2-d1)/864e5), work=0, wknd=0, holCount=0, cur=new Date(d1);
     for(var i=0;i<total;i++){ cur.setDate(cur.getDate()+1); var dw=cur.getDay(); if(dw===0||dw===6) wknd++; else if(holSet[uDateStr(cur)]) holCount++; else work++; }
-    out.textContent=work+" working days";
+    uiSetText(out, work+" working days");
     detail.textContent="Total days in span: "+total+"\nWeekend days: "+wknd+"\nWeekday holidays excluded: "+holCount+"\nWorking days: "+work+"\nWorking hours (8 h days): "+(work*8)+"\n\nCounting excludes the start date and includes the end date — the usual payroll convention.";
   }
   [a,b,hol].forEach(function(i){ i.addEventListener("input", run); i.addEventListener("change", run); });
@@ -1066,7 +1066,7 @@ BUILDERS["countdown-timer"]=function(root){
     var t=new Date(dt.value);
     if(isNaN(t.getTime())){ disp.textContent="Pick a target date & time"; detail.textContent=""; return; }
     var diff=t-new Date();
-    if(diff<=0){ disp.textContent="★ "+(label.value||"The moment")+" — it's here!"; detail.textContent="The target passed "+uRelText(t, new Date())+"."; hideMsg(m); return; }
+    if(diff<=0){ uiSetText(disp, "★ "+(label.value||"The moment")+" — it's here!"); uiSetText(detail, "The target passed "+uRelText(t, new Date())+"."); hideMsg(m); return; }
     var sec=Math.floor(diff/1000), d=Math.floor(sec/86400), h=Math.floor(sec%86400/3600), mi=Math.floor(sec%3600/60), s=sec%60;
     disp.textContent=d+"d : "+String(h).padStart(2,"0")+"h : "+String(mi).padStart(2,"0")+"m : "+String(s).padStart(2,"0")+"s";
     detail.textContent=(label.value? label.value+" — " : "")+uRelText(t, new Date())+"\nTotal: "+uFmt(sec,0)+" seconds · "+uFmt(sec/60,1)+" minutes · "+uFmt(sec/3600,2)+" hours · "+uFmt(sec/86400,3)+" days · "+uFmt(sec/604800,3)+" weeks\nTarget: "+t.toLocaleString();
@@ -1090,7 +1090,7 @@ BUILDERS["pomodoro-timer"]=function(root){
   function phaseMinutes(){ return mode==="work"? (+workIn.value||25) : mode==="short"? (+shortIn.value||5) : (+longIn.value||15); }
   function phaseName(){ return mode==="work"? "Focus" : mode==="short"? "Short break" : "Long break"; }
   function setPhase(next){ mode=next; remainMs=phaseMinutes()*60000; render(); }
-  function render(){ disp.textContent=uFmtClock(remainMs); phase.textContent=phaseName()+" · session "+(done+1)+" of "+( +cyclesIn.value||4)+" completed after this one"+(done? " · "+done+" done so far" : ""); }
+  function render(){ disp.textContent=uFmtClock(remainMs); uiSetText(phase, phaseName()+" · session "+(done+1)+" of "+( +cyclesIn.value||4)+" completed after this one"+(done? " · "+done+" done so far" : "")); }
   function advance(){
     uBeep(mode==="work"? 1174:880, 400, 0); uBeep(mode==="work"? 1174:880, 400, 500);
     if(mode==="work"){ done++; setPhase(done%((+cyclesIn.value||4))===0? "long" : "short"); msg(m,"ok","Focus session complete — take a break."); }
@@ -1232,7 +1232,7 @@ BUILDERS["qr-scanner"]=function(root){
 
 BUILDERS["barcode-generator"]=function(root, preset){
   var formats=[["CODE128","Code 128 — text, numbers & symbols"],["CODE39","Code 39 — uppercase, numbers, - . $ / + %"],["EAN13","EAN-13 — retail (12–13 digits)"],["EAN8","EAN-8 — small retail (7–8 digits)"],["UPC","UPC-A — US retail (11–12 digits)"],["ITF14","ITF-14 — shipping cartons (13–14 digits)"],["MSI","MSI — inventory numbers"],["pharmacode","Pharmacode — pharma (3–131070)"]];
-  var def="TOOLNEST-2026";
+  var def="PANKIT-2026";
   /* Alias presets (ean-barcode / upc-barcode): uBarcodeTool defaults to the
      first format in the list, so move the preset format first. */
   var want=(preset&&preset.format)||null;
@@ -1292,7 +1292,7 @@ BUILDERS["random-color"]=function(root){
       var sw=el("button"); sw.type="button"; sw.style.border="1px solid var(--line2)"; sw.style.borderRadius="12px"; sw.style.overflow="hidden"; sw.style.padding="0"; sw.style.background="var(--surface)"; sw.style.textAlign="left"; sw.style.cursor="pointer";
       var block=el("div"); block.style.height="64px"; block.style.background=hex;
       var lab=el("div"); lab.style.padding="8px 10px"; lab.style.fontSize="12px"; lab.style.lineHeight="1.5";
-      lab.innerHTML="<b class='mono'>"+hex+"</b><br/>rgb("+rC+", "+gC+", "+bC+")<br/>lightness "+Math.round(ll*100)+"%";
+      var lightEn="lightness "+Math.round(ll*100)+"%"; lab.innerHTML="<b class='mono'>"+hex+"</b><br/>rgb("+rC+", "+gC+", "+bC+")<br/><span data-ui=\""+esc(lightEn)+"\">"+esc(typeof uiText==="function"?uiText(lightEn):lightEn)+"</span>";
       sw.appendChild(block); sw.appendChild(lab);
       (function(hx){ sw.addEventListener("click", function(){ copyText(hx, "Copied "+hx); }); })(hex);
       grid.appendChild(sw);
@@ -1336,7 +1336,7 @@ BUILDERS["random-picker"]=function(root){
     var n=Math.max(1, Math.min(items.length, parseInt(cnt.value,10)||1));
     var pool=items.slice();
     for(var i=pool.length-1;i>0;i--){ var j=uRandInt(0,i); var t=pool[i]; pool[i]=pool[j]; pool[j]=t; }
-    out.textContent="Picked: "+pool.slice(0,n).join("  ·  ");
+    uiSetText(out, "Picked: "+pool.slice(0,n).join("  ·  "));
   }));
   row.appendChild(btn("Shuffle all", false, function(){
     var items=input.value.split(/\n/).map(function(x){ return x.trim(); }).filter(Boolean);

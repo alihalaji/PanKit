@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Toolnest Phase 3 — automated translation checks (pilot).
+ * PanKit Phase 3 — automated translation checks (pilot).
  *
  * Usage: node scripts/check-translations.js [tm-file] [--json out.json]
  *   Without tm-file, the TM is assembled in memory from the
@@ -592,7 +592,7 @@ const totalStrings = items.length;
 
 // ---- report ----
 const lines = [];
-lines.push('Toolnest Phase 3 — translation automated checks');
+lines.push('PanKit Phase 3 — translation automated checks');
 lines.push(`TM source: ${tmPath || 'data/i18n/tm/<lang>.json slices (assembled in memory)'}`);
 lines.push(`Strings checked: ${totalStrings} (${langs.length} languages × ${totalStrings / langs.length} per language)`);
 lines.push(`Languages: ${langs.join(', ')}`);

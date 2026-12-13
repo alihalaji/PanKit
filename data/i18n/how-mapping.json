@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": 1,
-    "purpose": "Toolnest how-steps mapping (2026-12-12 fix): every real tool maps to exactly one how-template ID (a category template from how-templates.json categories, a sub-template from how-templates.json subTemplates) or \"no-how\" (no How section is rendered). No implicit fallback: scripts/check-how-mapping.js fails if any tool is unmapped, any value is an unknown template, or any template is missing in any of the 21 TM languages. Aliases resolve to the real tool. English: category-template tools keep the generic English steps; sub-template tools show the English sub-template steps; no-how tools show no section.",
+    "purpose": "PanKit how-steps mapping (2026-12-12 fix): every real tool maps to exactly one how-template ID (a category template from how-templates.json categories, a sub-template from how-templates.json subTemplates) or \"no-how\" (no How section is rendered). No implicit fallback: scripts/check-how-mapping.js fails if any tool is unmapped, any value is an unknown template, or any template is missing in any of the 21 TM languages. Aliases resolve to the real tool. English: category-template tools keep the generic English steps; sub-template tools show the English sub-template steps; no-how tools show no section.",
     "counts": {
       "tools": 375,
       "categoryTemplate": 297,

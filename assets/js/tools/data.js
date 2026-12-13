@@ -1,4 +1,4 @@
-/* Toolnest — Data tools — 38 builders
+/* PanKit — Data tools — 38 builders
    Split from the single-file app. Code moved verbatim, not rewritten.
    Classic scripts, loaded in order by index.html; globals are shared.
 */
@@ -177,7 +177,7 @@ BUILDERS["json-validator"]=function(root){
 /* ---------- JSON tools ---------- */
 BUILDERS["json-studio"]=function(root, preset){
   var p=panel("JSON Studio — format, validate, explore & compare");
-  var SAMPLE_STUDIO='{"store":{"name":"Toolnest Books","location":"London","books":[{"title":"The Pragmatic Programmer","author":"Andrew Hunt","price":42.5,"inStock":true},{"title":"Clean Code","author":"Robert C. Martin","price":38,"inStock":true},{"title":"Structure and Interpretation of Computer Programs","author":"Harold Abelson","price":55.99,"inStock":false}],"tags":["programming","bestsellers"],"owner":{"name":"Ada","since":2019,"active":true},"meta":{"total":3,"currency":"GBP"}}}';
+  var SAMPLE_STUDIO='{"store":{"name":"PanKit Books","location":"London","books":[{"title":"The Pragmatic Programmer","author":"Andrew Hunt","price":42.5,"inStock":true},{"title":"Clean Code","author":"Robert C. Martin","price":38,"inStock":true},{"title":"Structure and Interpretation of Computer Programs","author":"Harold Abelson","price":55.99,"inStock":false}],"tags":["programming","bestsellers"],"owner":{"name":"Ada","since":2019,"active":true},"meta":{"total":3,"currency":"GBP"}}}';
   var fi=fileInput(".json,application/json");
   var input=area("Paste JSON here…"); input.value=SAMPLE_STUDIO;
   p.appendChild(field("Open a JSON file", fi));
@@ -192,7 +192,7 @@ BUILDERS["json-studio"]=function(root, preset){
   var errBox=msgBox(); p.appendChild(errBox);
   var row=btnRow();
   var doc=null, parseErr=null, currentView="raw";
-  var qpQuery="$.store.books[*].title", diffBText='{"store":{"name":"Toolnest Books","location":"Oxford","books":[{"title":"The Pragmatic Programmer","author":"Andrew Hunt","price":42.5,"inStock":true},{"title":"Clean Code","author":"Robert C. Martin","price":39,"inStock":true},{"title":"Structure and Interpretation of Computer Programs","author":"Harold Abelson","price":55.99,"inStock":false}],"tags":["programming","bestsellers"],"owner":{"name":"Ada","since":2019,"active":true},"meta":{"total":4,"currency":"GBP"}}}';
+  var qpQuery="$.store.books[*].title", diffBText='{"store":{"name":"PanKit Books","location":"Oxford","books":[{"title":"The Pragmatic Programmer","author":"Andrew Hunt","price":42.5,"inStock":true},{"title":"Clean Code","author":"Robert C. Martin","price":39,"inStock":true},{"title":"Structure and Interpretation of Computer Programs","author":"Harold Abelson","price":55.99,"inStock":false}],"tags":["programming","bestsellers"],"owner":{"name":"Ada","since":2019,"active":true},"meta":{"total":4,"currency":"GBP"}}}';
   var tblChoice=0, tblSortKey=null, tblSortAsc=true;
   var exp={text:"", name:"", type:"text/plain;charset=utf-8"};
 

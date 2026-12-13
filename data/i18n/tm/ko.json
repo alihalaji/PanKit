@@ -811,7 +811,7 @@
     "engine": "llm-direct"
   },
   "decrypt-text": {
-    "desc": "Toolnest Encrypt Text로 암호화한 텍스트를 같은 비밀번호로 복호화하세요.",
+    "desc": "PanKit Encrypt Text로 암호화한 텍스트를 같은 비밀번호로 복호화하세요.",
     "srcHash": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
     "srcHashes": {
       "desc": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
@@ -3101,7 +3101,7 @@
     "engine": "llm-direct"
   },
   "decrypt-file": {
-    "desc": "Toolnest .enc 파일을 비밀번호로 열고 원본 파일을 되찾으세요.",
+    "desc": "PanKit .enc 파일을 비밀번호로 열고 원본 파일을 되찾으세요.",
     "srcHash": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
     "srcHashes": {
       "desc": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",

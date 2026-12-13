@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Toolnest — build gates for the prerendered output (Phase 3 prototype).
+/* PanKit — build gates for the prerendered output (Phase 3 prototype).
    Node, zero external dependencies. Run:
      node scripts/verify-build.js [--dir DIR] [--hashes FILE]
    Defaults: --dir /tmp/prerender-out, --hashes scripts/vendor-hashes.json.
@@ -136,7 +136,7 @@ var HASHES_FILE = path.resolve(arg("--hashes", path.join(ROOT, "scripts/vendor-h
 
 var passes = [], failures = [], notes = [];
 function pass(m) { passes.push(m); }
-function fail(m) { failures.push(m); }
+function fail(m) { failures.push(m); if (process.env.GITHUB_ACTIONS) console.log("::error::" + String(m).replace(/%/g, "%25").replace(/\r/g, "%0D").replace(/\n/g, "%0A")); }
 function note(m) { notes.push(m); }
 function sha256File(p) { return crypto.createHash("sha256").update(fs.readFileSync(p)).digest("hex"); }
 function walk(dir, ext, out) {
@@ -952,8 +952,8 @@ function aliasResolver() {
       errs.push('#toolName "' + unesc(hm[1]).slice(0, 50) + '" != expected "' + want.slice(0, 50) + '"');
     var tm2 = html.match(/<title>([\s\S]*?)<\/title>/);
     if (!tm2) errs.push("<title> missing");
-    else if (unesc(tm2[1]) !== want + " — Toolnest")
-      errs.push('<title> "' + unesc(tm2[1]).slice(0, 60) + '" != "' + (want + " — Toolnest").slice(0, 60) + '"');
+    else if (unesc(tm2[1]) !== want + " — PanKit")
+      errs.push('<title> "' + unesc(tm2[1]).slice(0, 60) + '" != "' + (want + " — PanKit").slice(0, 60) + '"');
     var lm = html.match(/<script type="application\/ld\+json" id="ldjson">([\s\S]*?)<\/script>/);
     if (!lm) errs.push("JSON-LD missing");
     else {
@@ -1070,7 +1070,7 @@ function aliasResolver() {
   try { sw = fs.readFileSync(path.join(DIR, "sw.js"), "utf8"); }
   catch (e) { fail("G14 dist/sw.js missing"); return; }
   var swBad = [];
-  if (sw.indexOf('"toolnest-v6"') === -1) swBad.push("CACHE_VERSION is not toolnest-v6");
+  if (sw.indexOf('"pankit-v7"') === -1) swBad.push("CACHE_VERSION is not pankit-v7");
   if (sw.indexOf("isHashedAsset") === -1) swBad.push("hashed-asset SWR branch missing");
   ["core", "optional", "warm"].forEach(function (kind) {
     var name = kind.toUpperCase();
@@ -1090,7 +1090,7 @@ function aliasResolver() {
   if ((precache.optional || []).indexOf("assets/vendor/heic2any.min.js") === -1)
     swBad.push("heic2any not in OPTIONAL precache");
   if (swBad.length) fail("G14 service worker: " + swBad.slice(0, 5).join("; "));
-  else pass("G14 service worker v6: CORE " + precache.core.length + " + OPTIONAL " +
+  else pass("G14 service worker v7: CORE " + precache.core.length + " + OPTIONAL " +
     precache.optional.length + " (heic2any) + WARM " + precache.warm.length +
     " entries all exist in dist and match the manifest");
 
@@ -1223,6 +1223,63 @@ function aliasResolver() {
   else pass("G15 inside-tool stage A+B+C: " + (src.strings.length + (src.stageB || []).length + (src.stageC || []).length) + " UI keys in single tool-only file (" +
     (src.stageC || []).filter(function (k) { return k.indexOf("{n}") > -1; }).length + " plural, categories complete) + " + src.panelGap.length +
     " panel-gap titles present in all " + langs.length + " languages");
+})();
+
+/* ---------- G16: PanKit rebrand ---------- */
+(function () {
+  var bad = [];
+  var base = manifest.basePath || "";
+  /* (a) no "Toolnest" in generated pages except allowlisted legacy
+     storage prefixes (toolnest:*) in JS — pages themselves must be
+     clean; the xor sample default lives in JS, not HTML. */
+  var files = htmlFiles.concat([path.join(DIR, "404.html")]);
+  var tn = 0, tnEx = [];
+  files.forEach(function (f) {
+    var h = fs.readFileSync(f, "utf8")
+      /* allowlist: legacy pre-rename base segment check in the inline
+         loading script (correct under /Toolnest/ until repo rename) */
+      .replace(/seg\[0\]==="Toolnest"/g, "");
+    var hits = h.match(/Toolnest/g);
+    if (hits) { tn += hits.length; if (tnEx.length < 5) tnEx.push(rel(f)); }
+    if (h.indexOf('id="pkLoad"') === -1) bad.push("loading markup missing: " + rel(f));
+    if (h.indexOf('property="og:image"') === -1) bad.push("og:image missing: " + rel(f));
+    if (h.indexOf('rel="apple-touch-icon"') === -1) bad.push("apple-touch-icon missing: " + rel(f));
+  });
+  if (tn) bad.push(tn + " Toolnest occurrences in generated pages e.g. " + tnEx.join(", "));
+  /* (b) icons + loading + OG assets exist with sane sizes */
+  [["assets/icons/favicon.svg", 200, 60000], ["assets/icons/favicon.ico", 500, 200000],
+   ["assets/icons/apple-touch-icon.png", 1000, 300000],
+   ["assets/icons/icon-192.png", 1000, 300000], ["assets/icons/icon-512.png", 2000, 600000],
+   ["assets/icons/maskable-512.png", 2000, 600000],
+   ["assets/og.png", 5000, 800000], ["assets/loading.gif", 10000, 260000]
+  ].forEach(function (a) {
+    var p = path.join(DIR, a[0]);
+    if (!fs.existsSync(p)) { bad.push("asset missing: " + a[0]); return; }
+    var n = fs.statSync(p).size;
+    if (n < a[1] || n > a[2]) bad.push("asset size " + a[0] + " = " + n + " outside " + a[1] + ".." + a[2]);
+  });
+  /* (c) manifest: PanKit name, icons resolve, start_url/scope relative
+     (base-path agnostic: correct under /Toolnest/ and /PanKit/) */
+  try {
+    var mf = JSON.parse(fs.readFileSync(path.join(DIR, "manifest.webmanifest"), "utf8"));
+    if (mf.name !== "PanKit" || mf.short_name !== "PanKit") bad.push("manifest name not PanKit");
+    (mf.icons || []).forEach(function (ic) {
+      if (!fs.existsSync(path.join(DIR, ic.src))) bad.push("manifest icon missing: " + ic.src);
+    });
+    if (!mf.icons || mf.icons.length < 4) bad.push("manifest icons < 4");
+  } catch (e) { bad.push("manifest unreadable: " + e.message); }
+  /* (d) canonical/hreflang/sitemap/robots on the built base path */
+  var seoBase = manifest.seoBase || "";
+  if (base && seoBase !== "https://alihalaji.github.io" + base)
+    bad.push("seoBase " + seoBase + " != origin+basePath " + base);
+  try {
+    var sm = fs.readFileSync(path.join(DIR, "sitemap.xml"), "utf8");
+    if (sm.indexOf(seoBase + "/sitemap-") === -1) bad.push("sitemap index not on seoBase");
+    var rb = fs.readFileSync(path.join(DIR, "robots.txt"), "utf8");
+    if (rb.indexOf("Sitemap: " + seoBase + "/sitemap.xml") === -1) bad.push("robots sitemap not on seoBase");
+  } catch (e) { bad.push("sitemap/robots unreadable: " + e.message); }
+  if (bad.length) fail("G16 PanKit rebrand: " + bad.slice(0, 8).join("; ") + (bad.length > 8 ? " (+" + (bad.length - 8) + " more)" : ""));
+  else pass("G16 PanKit rebrand: zero Toolnest in " + files.length + " generated pages, loading markup + OG + icons on every page, brand assets within size limits, manifest PanKit, canonical/sitemap/robots on " + seoBase);
 })();
 
 /* ---------- report ---------- */

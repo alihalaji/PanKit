@@ -1,4 +1,4 @@
-/* Toolnest — Apple-style language picker — one shared picker for the topbar
+/* PanKit — Apple-style language picker — one shared picker for the topbar
    button and the mobile-menu language row. Replaces the two native <select>s.
    Desktop: a frosted-glass floating menu anchored under the trigger.
    Small screens (<=640px): an iOS-style bottom sheet with drag handle + Cancel.

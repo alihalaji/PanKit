@@ -1,4 +1,4 @@
-/* Toolnest — Résumé Builder (ATS-friendly)
+/* PanKit — Résumé Builder (ATS-friendly)
    Structured form + live preview in 4 single-column templates + real-text
    PDF export via pdf-lib (embedded standard fonts, so ATS parsers can read
    the text layer — the résumé is never rendered as an image).

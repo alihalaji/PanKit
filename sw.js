@@ -1,4 +1,4 @@
-/* Toolnest service worker — installable + offline (Phase 4).
+/* PanKit service worker — installable + offline (Phase 4).
    Bump CACHE_VERSION on any deploy that changes the app shell; the
    versioned cache is wiped on activate, so old files can never linger.
    The prerender build rewrites the CORE / OPTIONAL / WARM lists below
@@ -32,7 +32,7 @@
    warmed in the background after registration (WARM list, app.js sends
    a WARM message when idle) so a first visit followed by offline still
    opens tools. Warming failures are swallowed — never install-blocking. */
-var CACHE_VERSION = "toolnest-v6";
+var CACHE_VERSION = "pankit-v7";
 /*CORE:START*/
 var CORE = [
   "./",

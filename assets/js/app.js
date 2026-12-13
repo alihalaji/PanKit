@@ -1,4 +1,4 @@
-/* Toolnest — App core — DOM helpers, search, command palette, favourites/recents,
+/* PanKit — App core — DOM helpers, search, command palette, favourites/recents,
    directory, drop zone, routing. Runs at load, as in the single-file app.
    Split from the single-file app. Code moved verbatim, not rewritten.
    Classic scripts, loaded in order by index.html; globals are shared.
@@ -636,11 +636,11 @@ if(typeof BUILDERS!=="undefined") route();
   window.addEventListener("load", function(){
     /* Absolute registration (Phase 3, fix 3): a relative "sw.js" resolves
        against the page URL and 404s on prerendered pages at depth
-       (e.g. /Toolnest/tools/pdf-merge/). The site lives at /Toolnest/ on
+       (e.g. /PanKit/tools/pdf-merge/). The site lives at /PanKit/ on
        GitHub Pages and at / on a local root dev server; derive the base
        from the first path segment so both work. */
     var seg=(location.pathname||"/").split("/").filter(Boolean);
-    var base=(seg.length && seg[0]==="Toolnest") ? "/Toolnest" : "";
+    var base=(seg.length && (seg[0]==="PanKit" || seg[0]==="Toolnest")) ? "/"+seg[0] : "";
     navigator.serviceWorker.register(base+"/sw.js").then(function(reg){
       /* Ask for an update check now instead of waiting for the browser's
          next navigation check: after a deploy, the new worker installs,

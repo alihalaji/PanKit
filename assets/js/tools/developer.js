@@ -1,4 +1,4 @@
-/* Toolnest — Developer tools — 109 builders
+/* PanKit — Developer tools — 109 builders
    Split from the single-file app. Code moved verbatim, not rewritten.
    Classic scripts, loaded in order by index.html; globals are shared.
 */
@@ -96,7 +96,7 @@ BUILDERS["diff-checker"]=function(root){
 BUILDERS["base64"]=function(root, preset){
   var decodeMode=preset && preset.mode==="decode";
   var p=panel("Encode & decode Base64");
-  var input=area("Type or paste text…"); input.value=decodeMode?"SGVsbG8sIFdvcmxkIQ==":"Hello from Toolnest — everything stays in your browser.";
+  var input=area("Type or paste text…"); input.value=decodeMode?"SGVsbG8sIFdvcmxkIQ==":"Hello from PanKit — everything stays in your browser.";
   var urlSafe=el("input"); urlSafe.type="checkbox";
   var ul=el("label","ck"); ul.appendChild(urlSafe); ul.appendChild(document.createTextNode(" URL-safe alphabet (− and _ instead of + and /)"));
   p.appendChild(field("Text", input)); p.appendChild(ul);
@@ -231,7 +231,7 @@ BUILDERS["dot-case"]=function(root){ caseTool(root,toDot); };
 
 BUILDERS["path-case"]=function(root){ caseTool(root,toPathCase); };
 
-BUILDERS["lowercase"]=function(root){ caseTool(root,function(s){return s.toLowerCase();},"HELLO WORLD From Toolnest"); };
+BUILDERS["lowercase"]=function(root){ caseTool(root,function(s){return s.toLowerCase();},"HELLO WORLD From PanKit"); };
 
 BUILDERS["uppercase"]=function(root){ caseTool(root,function(s){return s.toUpperCase();}); };
 
@@ -748,7 +748,7 @@ BUILDERS["curl-converter"]=function(root){
 
 BUILDERS["http-client"]=function(root){
   var p=panel("Send an HTTP request");
-  p.appendChild(el("div","hint","This is the one tool that sends data: your request goes to the URL you enter. Everything else on Toolnest runs locally."));
+  p.appendChild(el("div","hint","This is the one tool that sends data: your request goes to the URL you enter. Everything else on PanKit runs locally."));
   var method=select([["GET","GET"],["POST","POST"],["PUT","PUT"],["PATCH","PATCH"],["DELETE","DELETE"],["HEAD","HEAD"],["OPTIONS","OPTIONS"]],"GET");
   var url=textInput("https://…","https://jsonplaceholder.typicode.com/todos/1");
   var headers=area("One header per line: Name: value"); headers.value="Accept: application/json";
@@ -773,7 +773,7 @@ BUILDERS["http-client"]=function(root){
       });
     }).catch(function(e){
       stats.hidden=true; out.textContent="";
-      msg(m,"err","Request failed ("+e.message+"). Browsers block many APIs that don't send CORS headers — that's the most common cause. The request never touches Toolnest; it goes straight from your browser to the URL.");
+      msg(m,"err","Request failed ("+e.message+"). Browsers block many APIs that don't send CORS headers — that's the most common cause. The request never touches PanKit; it goes straight from your browser to the URL.");
     });
   }
   var row=btnRow(); row.appendChild(btn("Send request", true, send)); p.appendChild(row); p.appendChild(m); root.appendChild(p);
@@ -980,7 +980,7 @@ BUILDERS["ssh-key-generator"]=function(root){
             var jwk=r[0];
             var blob=vConcatBytes([vSshString(vBytes("ssh-rsa")), vSshMpint(vBytesFromB64(jwk.e,true)), vSshMpint(vBytesFromB64(jwk.n,true))]);
             return crypto.subtle.digest("SHA-256", blob).then(function(h){
-              return {pub:"ssh-rsa "+vB64FromBytes(blob)+" toolnest", priv:vPem("PRIVATE KEY", r[1]), extra:"Fingerprint: SHA256:"+vB64FromBytes(new Uint8Array(h)).replace(/=+$/,"")+"\n\nNote: the private key is in PKCS#8 PEM format. OpenSSH reads it directly; convert with ssh-keygen -p -m PEM if your setup insists on the OpenSSH format."};
+              return {pub:"ssh-rsa "+vB64FromBytes(blob)+" pankit", priv:vPem("PRIVATE KEY", r[1]), extra:"Fingerprint: SHA256:"+vB64FromBytes(new Uint8Array(h)).replace(/=+$/,"")+"\n\nNote: the private key is in PKCS#8 PEM format. OpenSSH reads it directly; convert with ssh-keygen -p -m PEM if your setup insists on the OpenSSH format."};
             });
           });
         });
@@ -992,7 +992,7 @@ BUILDERS["ssh-key-generator"]=function(root){
           var point=new Uint8Array(65); point[0]=4; point.set(x,1); point.set(y,33);
           var blob=vConcatBytes([vSshString(vBytes("ecdsa-sha2-nistp256")), vSshString(vBytes("nistp256")), vSshString(point)]);
           return crypto.subtle.digest("SHA-256", blob).then(function(h){
-            return {pub:"ecdsa-sha2-nistp256 "+vB64FromBytes(blob)+" toolnest", priv:vPem("PRIVATE KEY", r[1]), extra:"Fingerprint: SHA256:"+vB64FromBytes(new Uint8Array(h)).replace(/=+$/,"")+"\n\nNote: the private key is in PKCS#8 PEM format. OpenSSH reads it directly; convert with ssh-keygen -p -m PEM if your setup insists on the OpenSSH format."};
+            return {pub:"ecdsa-sha2-nistp256 "+vB64FromBytes(blob)+" pankit", priv:vPem("PRIVATE KEY", r[1]), extra:"Fingerprint: SHA256:"+vB64FromBytes(new Uint8Array(h)).replace(/=+$/,"")+"\n\nNote: the private key is in PKCS#8 PEM format. OpenSSH reads it directly; convert with ssh-keygen -p -m PEM if your setup insists on the OpenSSH format."};
           });
         });
       });
@@ -1093,7 +1093,7 @@ BUILDERS["keyboard-tester"]=function(root){
     out.textContent=["key:       "+JSON.stringify(e.key),"code:      "+e.code,"keyCode:   "+e.keyCode+" (deprecated, but still asked for)","which:     "+e.which,"","Modifiers: "+[e.ctrlKey&&"Ctrl",e.shiftKey&&"Shift",e.altKey&&"Alt",e.metaKey&&"Meta"].filter(Boolean).join(" + ")||"none","Repeat:    "+(e.repeat? "yes (held down)":"no")].join("\n").replace("Modifiers: \n","Modifiers: none\n");
     history.unshift(e.key===" "? "␣":e.key); if(history.length>40) history.pop();
     hist.textContent=history.join("  ");
-    cap.textContent="Last key: "+(e.key===" "? "Space":e.key)+" ("+e.code+") — press another…";
+    uiSetText(cap, "Last key: "+(e.key===" "? "Space":e.key)+" ("+e.code+") — press another…");
   });
   cap.addEventListener("click", function(){ cap.focus(); });
 };
@@ -1254,7 +1254,7 @@ BUILDERS["og-image-maker"]=function(root){
   var p=panel("Open Graph image — 1200 × 630");
   var title=textInput("Big headline","How the 375 tools get built");
   var sub=textInput("Supporting line","A phased, clean-room rebuild — everything runs in the browser.");
-  var foot=textInput("Site / author line","toolnest.example");
+  var foot=textInput("Site / author line","pankit.example");
   var bg=document.createElement("input"); bg.type="color"; bg.value="#111827";
   var bg2=document.createElement("input"); bg2.type="color"; bg2.value="#3730a3";
   var fg=document.createElement("input"); fg.type="color"; fg.value="#ffffff";

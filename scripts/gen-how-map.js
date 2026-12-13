@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Toolnest — generate the embedded how-steps map in assets/js/scale.js.
+/* PanKit — generate the embedded how-steps map in assets/js/scale.js.
    Node, zero dependencies. Run: node scripts/gen-how-map.js
    (run after any change to data/i18n/how-mapping.json or the
    subTemplates in data/i18n/how-templates.json, before pushing;

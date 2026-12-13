@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Toolnest — per-language TM source-slice consistency check.
+/* PanKit — per-language TM source-slice consistency check.
    The slices in data/i18n/tm/<lang>.json are the source of truth; the
    canonical TM object is assembled from them in memory by
    scripts/tm-assemble.js. The former monolithic tm-pilot2.json must not
