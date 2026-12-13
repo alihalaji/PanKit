@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Toolnest — tool-names source check (2026-12-12 names build).
+/* PanKit — tool-names source check (2026-12-12 names build).
    Validates data/i18n/names/<lang>.json for all 21 non-English
    languages: every one of the 559 catalogue slugs present (no extras),
    srcHash == sha256(English name), name non-empty, Latin rules

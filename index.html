@@ -4,11 +4,19 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="Toolnest — 375 free browser tools in 22 languages (English + 21 translations): 12,586 tool, category and home URLs. Images, PDFs, data, code, text, security, audio and video. No sign-up. Your files never leave your device." />
-<link rel="icon" href="data:," />
+<meta name="description" content="PanKit — 375 free browser tools in 22 languages (English + 21 translations): 12,586 tool, category and home URLs. Images, PDFs, data, code, text, security, audio and video. No sign-up. Your files never leave your device." />
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="assets/icons/favicon.ico" sizes="16x16 32x32 48x48" />
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
+<meta property="og:site_name" content="PanKit" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="PanKit — 375 tools in 22 languages" />
+<meta property="og:description" content="375 free browser tools in 22 languages. No sign-up. Your files never leave your device." />
+<meta property="og:image" content="https://alihalaji.github.io/PanKit/assets/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
 <meta name="theme-color" content="#ffffff" />
   <link rel="manifest" href="manifest.webmanifest" />
-  <title>Toolnest — 375 tools in 22 languages · 12,586 URLs</title>
+  <title>PanKit — 375 tools in 22 languages · 12,586 URLs</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -22,14 +30,50 @@
       t==="dark"||t==="light" ? t
       : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
   }catch(e){} })();</script>
+  <script>/* PanKit loading screen: once per session, never for
+     reduced-motion, never without JS (overlay only shows via this
+     class), hard cap 3s even if the app scripts fail. */
+  (function(){
+    try{
+      if(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      if(sessionStorage.getItem("pankit:loaded")) return;
+      sessionStorage.setItem("pankit:loaded","1");
+    }catch(e){ return; }
+    var seg=(location.pathname||"/").split("/").filter(Boolean);
+    var base=(seg.length && (seg[0]==="PanKit" || seg[0]==="Toolnest")) ? "/"+seg[0] : "";
+    window.__pkLoadBase=base;
+    document.documentElement.classList.add("pk-loading");
+    var l=document.createElement("link");
+    l.rel="preload"; l.as="image"; l.href=base+"/assets/loading.gif";
+    document.head.appendChild(l);
+    var t0=Date.now();
+    window.__pkLoadHide=function(){
+      var el=document.getElementById("pkLoad");
+      if(!el || el.classList.contains("pk-done")) return;
+      el.classList.add("pk-done");
+      setTimeout(function(){ el.remove(); document.documentElement.classList.remove("pk-loading"); },400);
+    };
+    window.addEventListener("load",function(){ window.__pkLoadHide(); });
+    setTimeout(function(){ window.__pkLoadHide(); },3000);
+  })();</script>
   <link rel="stylesheet" href="assets/css/main.css" />
 </head>
 <body>
+<div id="pkLoad" aria-hidden="true"><img id="pkLoadImg" alt="" width="200" height="240" /></div>
+<noscript><style>#pkLoad{display:none!important}</style></noscript>
+<script>/* set GIF src only when the loading screen will show */
+(function(){ var i=document.getElementById("pkLoadImg");
+  if(i && document.documentElement.classList.contains("pk-loading"))
+    i.src=(window.__pkLoadBase||"")+"/assets/loading.gif"; })();</script>
 <header class="topbar">
   <div class="wrap topbar-in">
-    <a class="brand" href="#/" aria-label="Toolnest home" data-i18n-aria="ariaHome">
-      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-      <span class="brand-name">Toolnest .<small id="brandSub" data-i18n="brandSub">PHASE 10 · 375 TOOLS · 22 LANGUAGES</small></span>
+    <a class="brand" href="#/" aria-label="PanKit home" data-i18n-aria="ariaHome">
+      <svg class="brand-symbol" viewBox="0 0 260 292" aria-hidden="true" focusable="false">PanKit</title>
+<path style="fill:var(--pankit-blade-3,#a4acb7)" d="M134.3 211.5C134.3 211.5 175.2 172.9 195.6 152.5C216.0 132.1 256.8 89.3 256.8 89.3C256.8 89.3 259.2 99.8 259.6 105.2C260.0 110.7 259.6 117.2 259.1 121.8C258.6 126.2 257.6 129.1 256.8 132.2C255.9 135.4 255.2 137.6 254.0 140.5C252.9 143.4 251.7 146.3 250.1 149.5C248.4 152.7 246.9 155.7 244.3 159.8C241.7 163.8 238.2 168.8 234.3 173.8C230.5 178.7 236.3 173.5 221.1 189.2C205.9 205.0 156.5 254.8 143.2 268.1C130.0 281.4 141.6 269.0 141.6 269.0C141.6 269.0 143.0 260.9 143.1 256.8C143.2 252.6 143.5 251.8 142.1 244.2C140.6 236.7 134.3 211.5 134.3 211.5Z"/>
+<path style="fill:var(--pankit-blade-2,#5e6673)" d="M124.4 172.2C125.5 166.4 136.0 151.2 145.9 128.8C155.9 106.3 178.4 51.1 184.1 37.8C189.8 24.4 185.2 36.8 185.2 36.8C185.2 36.8 191.1 41.5 193.6 44.0C196.2 46.5 198.4 49.1 200.5 52.0C202.6 54.9 204.7 58.0 206.2 61.5C207.7 65.0 209.0 69.0 209.6 72.8C210.2 76.5 210.1 80.5 209.9 83.8C209.6 87.0 210.1 86.5 208.0 92.5C206.0 98.5 201.1 111.4 197.4 119.8C193.8 128.1 189.9 136.1 186.2 142.8C182.4 149.4 179.6 153.9 175.0 159.8C170.4 165.7 165.6 170.7 158.6 178.0C151.6 185.3 133.0 203.5 133.0 203.5C133.0 203.5 133.4 207.2 132.0 202.0C130.5 196.8 123.3 178.1 124.4 172.2Z"/>
+<path style="fill:var(--pankit-blade-1,#313640)" d="M105.1 116.0C106.0 108.3 108.8 88.6 110.6 71.0C112.4 53.4 115.8 10.3 115.8 10.3C115.8 10.3 135.6 23.3 140.8 26.7C145.9 30.2 144.8 29.6 146.4 31.0C147.9 32.4 149.2 33.7 150.3 35.2C151.4 36.8 152.4 38.6 153.0 40.2C153.7 41.9 154.3 41.6 154.3 45.2C154.4 48.9 154.2 54.0 153.4 62.2C152.5 70.5 150.7 85.1 149.1 94.8C147.4 104.4 145.7 112.9 143.5 120.2C141.4 127.6 139.7 131.4 136.3 138.8C132.9 146.1 123.0 164.4 123.0 164.4C123.0 164.4 123.8 169.3 122.2 163.5C120.7 157.7 115.2 134.6 113.3 127.8C111.3 120.9 111.8 124.2 110.5 122.5C109.2 120.8 106.3 118.2 105.5 117.2C104.7 116.3 104.3 123.7 105.1 116.0Z"/>
+<path fill="currentColor" fill-rule="evenodd" d="M0.1 49.8C-0.1 47.2 -0.1 45.2 0.1 42.8C0.4 40.3 0.8 37.5 1.5 35.0C2.1 32.5 2.9 30.0 4.1 27.5C5.2 25.0 7.1 21.8 8.5 19.8C9.8 17.7 10.3 17.1 12.0 15.4C13.7 13.7 15.9 11.3 18.5 9.5C21.1 7.6 25.0 5.4 27.5 4.2C30.0 2.9 31.5 2.5 33.8 1.9C36.0 1.3 38.5 0.7 41.2 0.4C44.0 0.1 47.5 -0.1 50.5 0.1C53.5 0.4 56.6 0.9 59.5 1.7C62.4 2.5 65.2 3.5 68.0 4.8C70.8 6.2 73.8 8.1 76.2 9.9C78.7 11.7 80.7 13.7 82.6 15.8C84.5 17.8 86.3 20.3 87.5 22.2C88.7 24.1 89.1 24.7 90.1 27.0C91.0 29.3 92.4 32.5 93.1 36.0C93.8 39.5 94.8 46.2 94.3 47.8C93.9 49.3 88.5 55.0 86.4 58.5C84.3 62.0 82.8 65.2 81.6 69.0C80.5 72.8 79.6 77.5 79.4 81.2C79.2 85.0 79.7 87.9 80.4 91.2C81.2 94.6 82.5 98.5 83.8 101.5C85.1 104.5 86.4 106.6 88.2 109.0C90.0 111.4 91.8 113.6 94.4 116.0C97.0 118.4 101.7 121.4 103.8 123.4C105.8 125.4 101.2 107.4 106.9 128.0C112.6 148.6 132.7 226.3 137.9 246.8C143.1 267.2 138.2 248.7 138.1 250.8C138.0 252.8 138.0 256.0 137.0 259.2C136.1 262.5 134.0 267.6 132.5 270.5C131.0 273.4 129.6 274.9 128.1 276.8C126.6 278.6 125.9 279.6 123.4 281.5C120.8 283.4 115.9 286.6 113.0 288.1C110.1 289.6 108.9 289.9 106.2 290.5C103.6 291.2 100.2 291.9 97.2 292.1C94.3 292.3 91.6 292.3 88.5 291.8C85.4 291.4 81.8 290.6 78.8 289.5C75.7 288.4 72.7 287.0 70.0 285.3C67.3 283.6 64.5 281.3 62.4 279.2C60.3 277.2 58.9 275.3 57.5 273.2C56.0 271.2 54.9 269.8 53.7 266.8C52.4 263.8 54.3 272.7 50.0 255.2C45.6 237.8 35.9 195.1 27.8 162.2C19.7 129.4 6.1 77.0 1.5 58.2C-3.1 39.5 0.3 52.3 0.1 49.8ZM82.4 254.2C82.3 252.9 82.3 251.4 82.7 250.0C83.1 248.6 84.0 246.9 84.9 245.8C85.8 244.6 86.7 243.8 88.0 243.1C89.3 242.3 91.2 241.6 92.8 241.4C94.3 241.2 95.9 241.2 97.5 241.7C99.1 242.2 101.2 243.4 102.5 244.4C103.8 245.4 104.4 246.5 105.1 247.8C105.7 249.0 106.2 250.5 106.4 252.0C106.5 253.5 106.5 255.0 106.0 256.5C105.6 258.0 104.9 259.5 103.8 260.8C102.8 262.0 101.3 263.2 99.9 264.0C98.4 264.8 96.9 265.3 95.2 265.4C93.6 265.5 91.8 265.2 90.2 264.6C88.7 264.1 87.2 263.2 86.0 262.1C84.8 261.0 83.8 259.3 83.2 258.0C82.6 256.7 82.5 255.6 82.4 254.2Z"/></svg>
+      <span class="brand-name">PanKit .<small id="brandSub" data-i18n="brandSub">PHASE 10 · 375 TOOLS · 22 LANGUAGES</small></span>
     </a>
     <nav class="nav" aria-label="Sections" data-i18n-aria="ariaSections">
       <a href="#/" data-route="discover" id="navLive" data-i18n="navLive">Discover</a>
@@ -39,7 +83,7 @@
     </nav>
     <div class="top-actions">
       <a class="how-link" href="#/how" data-route="how" id="navRoad" data-i18n="navRoad">How it works</a>
-      <a class="support-link" href="#/how" data-route="how"><span data-i18n="supportLink">Support Toolnest</span> <span aria-hidden="true">↗</span></a>
+      <a class="support-link" href="#/how" data-route="how"><span data-i18n="supportLink">Support PanKit</span> <span aria-hidden="true">↗</span></a>
       <button class="search-btn" id="openPalette" type="button" aria-label="Search all tools" data-i18n-aria="ariaSearchAll">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
         <span class="sb-label" id="sbLabel" data-i18n="searchLabel">Search 375 tools</span><kbd>⌘K</kbd>
@@ -66,7 +110,7 @@
   <div class="mm-backdrop" data-mm-close aria-hidden="true"></div>
   <div class="mm-sheet">
     <div class="mm-head">
-      <span class="mm-brand">Toolnest .</span>
+      <span class="mm-brand">PanKit .</span>
       <button class="icon-btn mm-close" id="menuClose" type="button" aria-label="Close menu" data-i18n-aria="ariaCloseMenu">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg>
       </button>
@@ -85,7 +129,7 @@
         <span class="mm-arrow" aria-hidden="true">→</span>
       </button>
       <button class="btn mm-theme" id="menuThemeToggle" type="button" data-i18n="darkMode">Dark mode</button>
-      <a class="mm-support" href="#/how" data-route="how"><span data-i18n="supportLink">Support Toolnest</span> <span aria-hidden="true">↗</span></a>
+      <a class="mm-support" href="#/how" data-route="how"><span data-i18n="supportLink">Support PanKit</span> <span aria-hidden="true">↗</span></a>
     </div>
   </div>
 </div>
@@ -186,7 +230,7 @@
             <div class="feat-preview fp-code">
               <span class="fp-label light">JSON &nbsp;/&nbsp; <span data-i18n="featFormatted">Formatted</span></span>
               <pre aria-hidden="true">{
-  <span class="ck">"tool"</span>: <span class="cs">"toolnest"</span>,
+  <span class="ck">"tool"</span>: <span class="cs">"pankit"</span>,
   <span class="ck">"free"</span>: <span class="cb">true</span>,
   <span class="ck">"local"</span>: <span class="cb">true</span>
 }</pre>
@@ -220,7 +264,7 @@
         <div class="priv-left">
           <span class="eyebrow" data-i18n="privEyebrow">Private by design</span>
           <h2 data-i18n-html="privH2">Your files. Your device.<br/>Nobody else’s business.</h2>
-          <a class="txt-link" href="#/how" data-route="how"><span data-i18n="privLearn">Learn how Toolnest protects your privacy</span> <span aria-hidden="true">↗</span></a>
+          <a class="txt-link" href="#/how" data-route="how"><span data-i18n="privLearn">Learn how PanKit protects your privacy</span> <span aria-hidden="true">↗</span></a>
         </div>
         <ul class="priv-list">
           <li><span class="priv-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m4.5 12.5 5 5 10-11"/></svg></span><div><b data-i18n="priv1t">No uploads. Ever.</b><p data-i18n="priv1d">Files are processed right in your browser.</p></div></li>
@@ -259,7 +303,7 @@
 
     <section class="blk" id="languages">
       <div class="sec-head">
-        <h2 id="langT" data-i18n="langT">Toolnest in 22 languages</h2>
+        <h2 id="langT" data-i18n="langT">PanKit in 22 languages</h2>
         <p id="langD" data-i18n="langD">English plus 21 full translations. Switching language translates the interface, category and tool names, and search — and moves every page to its own language URL. Arabic and Urdu switch the layout to right-to-left.</p>
       </div>
       <div class="lang-grid" id="langGrid"></div>
@@ -283,7 +327,7 @@
           <button class="btn" id="dlRobots" data-i18n="dlRobots" type="button">Download robots.txt</button>
           <button class="btn" id="cpHreflang" data-i18n="cpHreflang" type="button">Copy hreflang tags for this page</button>
         </div>
-        <p class="hint" id="smNote" style="margin-top:10px" data-i18n="smNote">The sitemap is generated in your browser from the live tool registry — the same 559 slugs (375 tools + 184 aliases), 12 categories and 22 locales the site itself uses. URLs use the live site address https://alihalaji.github.io/Toolnest.</p>
+        <p class="hint" id="smNote" style="margin-top:10px" data-i18n="smNote">The sitemap is generated in your browser from the live tool registry — the same 559 slugs (375 tools + 184 aliases), 12 categories and 22 locales the site itself uses. URLs use the live site address https://alihalaji.github.io/PanKit.</p>
       </div>
       <div class="sm-tools">
         <input type="search" id="smSearch" placeholder="Filter URLs — try “pdf-merge” or “/ja/”…" aria-label="Filter sitemap URLs" data-i18n-aria="ariaSmSearch" />
@@ -299,7 +343,7 @@
     <div class="wrap">
       <div class="f-top">
         <div class="f-brand">
-          <span class="f-logo">Toolnest .</span>
+          <span class="f-logo">PanKit .</span>
           <p data-i18n="footTag">A little toolkit. A lot of possibilities.</p>
         </div>
         <nav class="f-links" aria-label="Footer" data-i18n-aria="ariaFooter">
@@ -311,7 +355,7 @@
         </nav>
       </div>
       <div class="f-bottom">
-        <span data-i18n="footMade">Made with care by Toolnest.</span>
+        <span data-i18n="footMade">Made with care by PanKit.</span>
         <span data-i18n="footFree">Free tools. Your files never leave your device.</span>
       </div>
     </div>
@@ -368,13 +412,13 @@
       <p data-i18n="howIntro">Your files. Your device. Nobody else’s business. There is no upload endpoint and no account system — Every tool processes your files in this tab, on your device. The one exception is the HTTP Client, which sends the requests you write.</p>
     </div>
     <div class="how-steps">
-      <div class="how-step"><span class="hs-num">01</span><b><span data-i18n="how1t">Open a tool</span></b><p><span data-i18n="how1d">Search, browse a category, or drop a file on the home page and let Toolnest suggest the right tools for it.</span></p></div>
+      <div class="how-step"><span class="hs-num">01</span><b><span data-i18n="how1t">Open a tool</span></b><p><span data-i18n="how1d">Search, browse a category, or drop a file on the home page and let PanKit suggest the right tools for it.</span></p></div>
       <div class="how-step"><span class="hs-num">02</span><b><span data-i18n="how2t">Work locally</span></b><p><span data-i18n="how2d">Your file is read by your browser and processed on your device. Your files are never sent anywhere — close the tab and they are gone.</span></p></div>
       <div class="how-step"><span class="hs-num">03</span><b><span data-i18n="how3t">Take the result</span></b><p><span data-i18n="how3d">Copy it or download it. No watermark, no sign-up wall, no copy kept on any server — there isn’t one.</span></p></div>
     </div>
     <div class="support-band" id="footerPrivacy">
-      <h2 data-i18n="supportH2">Support Toolnest</h2>
-      <p><span data-i18n="supportP1">Toolnest is free, with no accounts and no tracking by us.</span> <span class="no-third-party">No third-party requests: libraries and fonts are served from this site.</span> <span data-i18n="supportP2">Favorites, recents and your theme choice are saved on this device only.</span> <span data-i18n="supportP3">If a tool misbehaves, reopen it and try again — everything runs locally.</span></p>
+      <h2 data-i18n="supportH2">Support PanKit</h2>
+      <p><span data-i18n="supportP1">PanKit is free, with no accounts and no tracking by us.</span> <span class="no-third-party">No third-party requests: libraries and fonts are served from this site.</span> <span data-i18n="supportP2">Favorites, recents and your theme choice are saved on this device only.</span> <span data-i18n="supportP3">If a tool misbehaves, reopen it and try again — everything runs locally.</span></p>
     </div>
   </div>
 </div>
@@ -386,7 +430,7 @@
     <div class="page-head">
       <span class="eyebrow" data-i18n="privEyebrow">Private by design</span>
       <h1 data-i18n="privPageH1">Privacy.</h1>
-      <p data-i18n="privPageIntro">Toolnest has no accounts, no tracking by us, and no uploads. Your files stay on your device — with one exception, spelled out below.</p>
+      <p data-i18n="privPageIntro">PanKit has no accounts, no tracking by us, and no uploads. Your files stay on your device — with one exception, spelled out below.</p>
     </div>
     <div class="how-steps">
       <div class="how-step"><span class="hs-num">01</span><b><span data-i18n="privStep1t">No accounts</span></b><p><span data-i18n="privStep1d">There is nothing to sign up for and no profile to keep. Open a tool and get straight to work.</span></p></div>
@@ -407,12 +451,12 @@
     <div class="page-head">
       <span class="eyebrow" data-i18n="contactEyebrow">Get in touch</span>
       <h1 data-i18n="contactH1">Contact.</h1>
-      <p data-i18n="contactIntro">Toolnest has no support email — the GitHub repository is the contact point.</p>
+      <p data-i18n="contactIntro">PanKit has no support email — the GitHub repository is the contact point.</p>
     </div>
     <div class="how-steps">
-      <div class="how-step"><span class="hs-num">01</span><b><span data-i18n="contact1t">Report a bug</span></b><p><span data-i18n="contact1d">Found something broken? Open an issue on GitHub and describe what happened — which tool, which browser, and what you expected.</span> <a class="txt-link" href="https://github.com/alihalaji/Toolnest/issues" target="_blank" rel="noopener"><span data-i18n="openIssue">Open an issue</span> <span aria-hidden="true">↗</span></a></p></div>
-      <div class="how-step"><span class="hs-num">02</span><b><span data-i18n="contact2t">Request a feature</span></b><p><span data-i18n="contact2d">Have an idea for a tool or an improvement? Open an issue on GitHub and tell us what you’d like to see.</span> <a class="txt-link" href="https://github.com/alihalaji/Toolnest/issues" target="_blank" rel="noopener"><span data-i18n="openIssue">Open an issue</span> <span aria-hidden="true">↗</span></a></p></div>
-      <div class="how-step"><span class="hs-num">03</span><b><span data-i18n="contact3t">Browse the code</span></b><p><span data-i18n="contact3d">Toolnest is open source. The full code, history and issues live on GitHub.</span> <a class="txt-link" href="https://github.com/alihalaji/Toolnest" target="_blank" rel="noopener">github.com/alihalaji/Toolnest <span aria-hidden="true">↗</span></a></p></div>
+      <div class="how-step"><span class="hs-num">01</span><b><span data-i18n="contact1t">Report a bug</span></b><p><span data-i18n="contact1d">Found something broken? Open an issue on GitHub and describe what happened — which tool, which browser, and what you expected.</span> <a class="txt-link" href="https://github.com/alihalaji/PanKit/issues" target="_blank" rel="noopener"><span data-i18n="openIssue">Open an issue</span> <span aria-hidden="true">↗</span></a></p></div>
+      <div class="how-step"><span class="hs-num">02</span><b><span data-i18n="contact2t">Request a feature</span></b><p><span data-i18n="contact2d">Have an idea for a tool or an improvement? Open an issue on GitHub and tell us what you’d like to see.</span> <a class="txt-link" href="https://github.com/alihalaji/PanKit/issues" target="_blank" rel="noopener"><span data-i18n="openIssue">Open an issue</span> <span aria-hidden="true">↗</span></a></p></div>
+      <div class="how-step"><span class="hs-num">03</span><b><span data-i18n="contact3t">Browse the code</span></b><p><span data-i18n="contact3d">PanKit is open source. The full code, history and issues live on GitHub.</span> <a class="txt-link" href="https://github.com/alihalaji/PanKit" target="_blank" rel="noopener">github.com/alihalaji/PanKit <span aria-hidden="true">↗</span></a></p></div>
     </div>
   </div>
 </div>

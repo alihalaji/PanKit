@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Toolnest — how-steps mapping check (2026-12-12 how-fix).
+/* PanKit — how-steps mapping check (2026-12-12 how-fix).
    Node, zero dependencies. Run: node scripts/check-how-mapping.js
    (run before push, like scripts/check-registry.js).
    Exit 0 on pass; non-zero with a failure list on fail.
