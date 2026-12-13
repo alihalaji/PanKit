@@ -811,7 +811,7 @@
     "engine": "llm-direct"
   },
   "decrypt-text": {
-    "desc": "একই পাসওয়ার্ড দিয়ে Toolnest Encrypt Text দিয়ে এনক্রিপ্ট করা টেক্সট ডিক্রিপ্ট করুন।",
+    "desc": "একই পাসওয়ার্ড দিয়ে PanKit Encrypt Text দিয়ে এনক্রিপ্ট করা টেক্সট ডিক্রিপ্ট করুন।",
     "srcHash": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
     "srcHashes": {
       "desc": "701e591a84e0d63cabf4519d591a03f2440f52ce0adef81750fba16b198adbba",
@@ -3101,7 +3101,7 @@
     "engine": "llm-direct"
   },
   "decrypt-file": {
-    "desc": "এর পাসওয়ার্ড দিয়ে একটি Toolnest .enc ফাইল খুলুন ও আসল ফাইলটি ফিরে পান।",
+    "desc": "এর পাসওয়ার্ড দিয়ে একটি PanKit .enc ফাইল খুলুন ও আসল ফাইলটি ফিরে পান।",
     "srcHash": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
     "srcHashes": {
       "desc": "b866dec1c4afca18709ba2a6294b93f77a3afd66a8e05d46e2fefb6a8850770e",
