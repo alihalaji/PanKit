@@ -322,7 +322,11 @@ var htmlFiles = walk(DIR, ".html").filter(function (p) {
     var re = /(?:src|href)="(\/[^"]*)"/g;
     while ((m = re.exec(html)) !== null) refs.push(m[1]);
     refs.forEach(function (ref) {
-      if (BASE && ref.indexOf(BASE + "/") !== 0) return; /* outside base: external or anchor */
+      /* Internal absolute refs must stay under the base path: href="/how/"
+         escapes the project site (Support re-click blank-page bug). */
+      if (BASE && ref !== BASE && ref.indexOf(BASE + "/") !== 0 && ref.indexOf("//") !== 0) {
+        localMissing.push(r + ": ref escapes base " + ref); return;
+      }
       var local = ref.slice((BASE || "").length).replace(/^\//, "");
       if (!local) return;
       if (!fs.existsSync(path.join(DIR, local))) localMissing.push(r + ": missing " + ref);
@@ -1246,6 +1250,14 @@ function aliasResolver() {
     if (h.indexOf('name="twitter:image"') === -1) bad.push("twitter:image missing: " + rel(f));
     if (h.indexOf('loading.gif') !== -1) bad.push("legacy loading.gif referenced: " + rel(f));
     if (h.indexOf('rel="apple-touch-icon"') === -1) bad.push("apple-touch-icon missing: " + rel(f));
+    ["og:title","og:description","og:image"].forEach(function(k){
+      var n=(h.match(new RegExp('property="'+k+'"',"g"))||[]).length;
+      if(n!==1) bad.push(k+" count "+n+" != 1: "+rel(f));
+    });
+    ["twitter:title","twitter:description","twitter:image"].forEach(function(k){
+      var n=(h.match(new RegExp('name="'+k+'"',"g"))||[]).length;
+      if(n!==1) bad.push(k+" count "+n+" != 1: "+rel(f));
+    });
   });
   if (tn) bad.push(tn + " Toolnest occurrences in generated pages e.g. " + tnEx.join(", "));
   /* (b) icons + loading + OG assets exist with sane sizes */
