@@ -154,7 +154,10 @@
     else if(e.key === "ArrowUp"){ e.preventDefault(); focusStep(-1); }
     else if(e.key === "Home"){ e.preventDefault(); if(items[0]) items[0].focus(); }
     else if(e.key === "End"){ e.preventDefault(); if(items.length) items[items.length - 1].focus(); }
-    else if(e.key === "Escape"){ e.preventDefault(); closeLangPicker(); }
+    /* Phase 5 (5.1): stopPropagation so the document Esc handlers
+       (palette/menu in app.js) don't close the layer underneath in
+       the same press — one Esc, one layer. */
+    else if(e.key === "Escape"){ e.preventDefault(); e.stopPropagation(); closeLangPicker(); }
     else if(e.key === "Tab"){ closeLangPicker(); }
   });
   document.addEventListener("keydown", function(e){

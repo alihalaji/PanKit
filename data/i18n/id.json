@@ -208,6 +208,7 @@
     "toastDark": "Mode gelap aktif",
     "toastLight": "Mode terang aktif",
     "toastUpdated": "PanKit telah diperbarui — muat ulang untuk versi terbaru",
+    "toastReload": "Muat ulang",
     "toastNoMatch": "Tidak ada kecocokan — coba direktori di bawah",
     "toastCopied": "Disalin ke papan klip",
     "toastCopyFailed": "Penyalinan gagal — pilih dan salin secara manual",

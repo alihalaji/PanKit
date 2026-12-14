@@ -208,6 +208,7 @@
     "toastDark": "Włączono tryb ciemny",
     "toastLight": "Włączono tryb jasny",
     "toastUpdated": "PanKit został zaktualizowany — odśwież, aby zobaczyć najnowszą wersję",
+    "toastReload": "Odśwież",
     "toastNoMatch": "Brak dopasowania — zajrzyj do katalogu poniżej",
     "toastCopied": "Skopiowano do schowka",
     "toastCopyFailed": "Kopiowanie nie powiodło się — zaznacz i skopiuj ręcznie",
