@@ -32,7 +32,10 @@
   }catch(e){} })();</script>
   <script>/* PanKit loading screen: once per session, never for
      reduced-motion, never without JS (overlay only shows via this
-     class), hard cap 3s even if the app scripts fail. */
+     class). Shown a full 3s on first session (user decision
+     2026-12-14: the site loads too fast to see it), then fades when
+     the app is ready; any click/tap/key dismisses immediately;
+     6s hard cap so it can never stick if the app scripts fail. */
   (function(){
     try{
       if(window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -46,15 +49,26 @@
     var l=document.createElement("link");
     l.rel="preload"; l.as="image"; l.href=base+"/assets/loading.gif";
     document.head.appendChild(l);
-    var t0=Date.now();
-    window.__pkLoadHide=function(){
+    var t0=Date.now(), ready=false, gone=false;
+    function hide(){
+      if(gone) return; gone=true;
+      window.removeEventListener("pointerdown",hide,true);
+      window.removeEventListener("keydown",hide,true);
       var el=document.getElementById("pkLoad");
       if(!el || el.classList.contains("pk-done")) return;
       el.classList.add("pk-done");
       setTimeout(function(){ el.remove(); document.documentElement.classList.remove("pk-loading"); },400);
-    };
-    window.addEventListener("load",function(){ window.__pkLoadHide(); });
-    setTimeout(function(){ window.__pkLoadHide(); },3000);
+    }
+    window.__pkLoadHide=hide;
+    function maybeHide(){
+      if(!ready) return;
+      var wait=3000-(Date.now()-t0);
+      if(wait<=0) hide(); else setTimeout(hide,wait);
+    }
+    window.addEventListener("load",function(){ ready=true; maybeHide(); });
+    window.addEventListener("pointerdown",hide,true);
+    window.addEventListener("keydown",hide,true);
+    setTimeout(hide,6000);
   })();</script>
   <link rel="stylesheet" href="assets/css/main.css" />
 </head>
