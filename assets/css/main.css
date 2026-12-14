@@ -866,7 +866,7 @@ html[dir="rtl"] .mm-arrow{transform:scaleX(-1)}
 #pkLoad{display:none}
 html.pk-loading #pkLoad{position:fixed;inset:0;z-index:999;background:#fff;display:grid;place-items:center;transition:opacity .35s ease}
 html[data-theme="dark"].pk-loading #pkLoad{background:#000}
-#pkLoad img{width:min(260px,72vw);height:auto;display:block}
+#pkLoad img{width:min(220px,46vw);height:auto;display:block}
 #pkLoad.pk-done{opacity:0;pointer-events:none}
 @media (prefers-reduced-motion: reduce){ #pkLoad{display:none!important} }
 .brand-symbol{height:26px;width:auto;flex:none;display:block}
