@@ -967,11 +967,10 @@ function copyTree(src, dst, skip) {
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 copyTree(ROOT, OUT, [".git", "scripts", ".github", "dist", "vendor-out", "node_modules", ".DS_Store", "assets-src"]);
-/* Binary brand assets (loading GIF, PNG/ICO icons, OG image) cannot be
-   committed through the UTF-8-only push connector, so they live in the
-   repo as base64 text under assets-src/ mirroring their dist path
-   (assets-src/assets/loading.gif.b64 -> dist/assets/loading.gif) and
-   are decoded here at build time. */
+/* Binary brand assets (PNG/ICO icons, OG/social images) are generated
+   at build time by scripts/make-icons.js from committed SVGs, since
+   binaries cannot be committed through the UTF-8-only push connector.
+   Any legacy base64 assets under assets-src/ are still decoded here. */
 (function decodeBinaryAssets(dir, rel) {
   if (!fs.existsSync(dir)) return;
   fs.readdirSync(dir).forEach(function (name) {
@@ -1027,7 +1026,7 @@ if (VENDOR_DIR) {
   /* First-paint shell + HEIC builder + JSZip (HEIC batch ZIP). */
   PRECACHE.core = ["./", "manifest.webmanifest",
     "assets/icons/icon.svg", "assets/icons/icon-maskable.svg",
-    "assets/icons/favicon.svg", "assets/loading.gif"]
+    "assets/icons/favicon.svg", "assets/loading.svg", "assets/loading-dark.svg"]
     .concat(list([
       "assets/css/main.css", "assets/fonts/fonts.css",
       "assets/js/data.js", "assets/js/i18n.js", "assets/js/app.js",
