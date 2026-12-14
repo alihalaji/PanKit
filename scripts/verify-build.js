@@ -1070,7 +1070,7 @@ function aliasResolver() {
   try { sw = fs.readFileSync(path.join(DIR, "sw.js"), "utf8"); }
   catch (e) { fail("G14 dist/sw.js missing"); return; }
   var swBad = [];
-  if (sw.indexOf('"pankit-v7"') === -1) swBad.push("CACHE_VERSION is not pankit-v7");
+  if (sw.indexOf('"pankit-v8"') === -1) swBad.push("CACHE_VERSION is not pankit-v8");
   if (sw.indexOf("isHashedAsset") === -1) swBad.push("hashed-asset SWR branch missing");
   ["core", "optional", "warm"].forEach(function (kind) {
     var name = kind.toUpperCase();
@@ -1243,6 +1243,8 @@ function aliasResolver() {
     if (hits) { tn += hits.length; if (tnEx.length < 5) tnEx.push(rel(f)); }
     if (h.indexOf('id="pkLoad"') === -1) bad.push("loading markup missing: " + rel(f));
     if (h.indexOf('property="og:image"') === -1) bad.push("og:image missing: " + rel(f));
+    if (h.indexOf('name="twitter:image"') === -1) bad.push("twitter:image missing: " + rel(f));
+    if (h.indexOf('loading.gif') !== -1) bad.push("legacy loading.gif referenced: " + rel(f));
     if (h.indexOf('rel="apple-touch-icon"') === -1) bad.push("apple-touch-icon missing: " + rel(f));
   });
   if (tn) bad.push(tn + " Toolnest occurrences in generated pages e.g. " + tnEx.join(", "));
@@ -1251,7 +1253,10 @@ function aliasResolver() {
    ["assets/icons/apple-touch-icon.png", 1000, 300000],
    ["assets/icons/icon-192.png", 1000, 300000], ["assets/icons/icon-512.png", 2000, 600000],
    ["assets/icons/maskable-512.png", 2000, 600000],
-   ["assets/og.png", 5000, 800000], ["assets/loading.gif", 10000, 260000]
+   ["assets/icons/favicon-dark.ico", 500, 200000],
+   ["assets/og.png", 5000, 800000], ["assets/og-dark.png", 5000, 800000],
+   ["assets/social-square.png", 5000, 800000], ["assets/social-square-dark.png", 5000, 800000],
+   ["assets/loading.svg", 1000, 60000], ["assets/loading-dark.svg", 1000, 60000]
   ].forEach(function (a) {
     var p = path.join(DIR, a[0]);
     if (!fs.existsSync(p)) { bad.push("asset missing: " + a[0]); return; }

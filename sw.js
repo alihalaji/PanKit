@@ -32,7 +32,7 @@
    warmed in the background after registration (WARM list, app.js sends
    a WARM message when idle) so a first visit followed by offline still
    opens tools. Warming failures are swallowed — never install-blocking. */
-var CACHE_VERSION = "pankit-v7";
+var CACHE_VERSION = "pankit-v8";
 /*CORE:START*/
 var CORE = [
   "./",

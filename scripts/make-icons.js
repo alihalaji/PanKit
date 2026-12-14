@@ -5,45 +5,86 @@
 'use strict';
 const fs = require('fs'), zlib = require('zlib'), path = require('path');
 
+function parseTransform(str) {
+  // affine [a,b,c,d,e,f]: x' = a*x + c*y + e, y' = b*x + d*y + f
+  let m = [1, 0, 0, 1, 0, 0];
+  if (!str) return m;
+  const re = /(translate|scale)\(([^)]+)\)/g; let t;
+  while ((t = re.exec(str))) {
+    const v = t[2].split(/[\s,]+/).filter(Boolean).map(Number);
+    const n = t[1] === 'translate' ? [1, 0, 0, 1, v[0] || 0, v[1] || 0]
+                                   : [v[0], 0, 0, v.length > 1 ? v[1] : v[0], 0, 0];
+    m = [m[0]*n[0] + m[2]*n[1], m[1]*n[0] + m[3]*n[1],
+         m[0]*n[2] + m[2]*n[3], m[1]*n[2] + m[3]*n[3],
+         m[0]*n[4] + m[2]*n[5] + m[4], m[1]*n[4] + m[3]*n[5] + m[5]];
+  }
+  return m;
+}
+function compose(m, n) {
+  return [m[0]*n[0] + m[2]*n[1], m[1]*n[0] + m[3]*n[1],
+          m[0]*n[2] + m[2]*n[3], m[1]*n[2] + m[3]*n[3],
+          m[0]*n[4] + m[2]*n[5] + m[4], m[1]*n[4] + m[3]*n[5] + m[5]];
+}
+
 function parseSvg(file, theme) {
   const svg = fs.readFileSync(file, 'utf8');
   const vb = svg.match(/viewBox="([\d. -]+)"/)[1].split(/\s+/).map(Number);
   const shapes = [];
-  // walk tags keeping current group translate
-  let tx = 0, ty = 0;
-  const tagRe = /<g transform="translate\(([\d. -]+)\)">|<\/g>|<path ([^>]+)\/>/g;
+  const stack = [[1, 0, 0, 1, 0, 0]];
+  const tagRe = /<g(?:\s[^>]*)?>|<\/g>|<path ([^>]+)\/>/g;
   let m;
   while ((m = tagRe.exec(svg))) {
-    if (m[1]) { [tx, ty] = m[1].split(/\s+/).map(Number); continue; }
-    if (m[0] === '</g>') { tx = ty = 0; continue; }
-    const attrs = m[2];
+    if (m[0] === '</g>') { if (stack.length > 1) stack.pop(); continue; }
+    if (m[0].startsWith('<g')) {
+      const tr = (m[0].match(/transform="([^"]+)"/) || [])[1];
+      stack.push(compose(stack[stack.length - 1], parseTransform(tr)));
+      continue;
+    }
+    const attrs = m[1];
     const d = attrs.match(/d="([^"]+)"/)[1];
     let fill = (attrs.match(/fill="([^"]+)"/) || [])[1];
     const style = (attrs.match(/style="fill:var\(--pankit-blade-(\d),([^)]+)\)"/) || []);
     if (style.length) fill = theme.blades[+style[1] - 1] || style[2];
+    const varFill = (fill || '').match(/^var\(--pankit-blade-(\d),([^)]+)\)$/);
+    if (varFill) fill = theme.blades[+varFill[1] - 1] || varFill[2];
     if (fill === 'currentColor') fill = theme.handle;
-    shapes.push({ d, fill, tx, ty });
+    const tr = (attrs.match(/transform="([^"]+)"/) || [])[1];
+    shapes.push({ d, fill, m: compose(stack[stack.length - 1], parseTransform(tr)) });
   }
   return { vb, shapes };
 }
 
-function flatten(d, tx, ty) {
-  const toks = d.match(/[MCZ]|-?\d*\.?\d+/g);
-  const polys = []; let poly = null, cur = null, i = 0;
+function flatten(d, m) {
+  const toks = d.match(/[MLHVCQZmlhvcqz]|-?\d*\.?\d+(?:e-?\d+)?/g);
+  const polys = []; let poly = null, cur = null, start = null, i = 0;
   const num = () => parseFloat(toks[i++]);
+  const pt = (x, y) => [m[0]*x + m[2]*y + m[4], m[1]*x + m[3]*y + m[5]];
   while (i < toks.length) {
-    const t = toks[i++];
-    if (t === 'M') { cur = [num() + tx, num() + ty]; poly = [cur]; polys.push(poly); }
+    let t = toks[i];
+    if (/^-?[\d.]/.test(t)) t = 'L'; else i++;
+    if (t === 'M') { cur = [num(), num()]; start = cur; poly = [pt(cur[0], cur[1])]; polys.push(poly); }
+    else if (t === 'L') { cur = [num(), num()]; poly.push(pt(cur[0], cur[1])); }
+    else if (t === 'H') { cur = [num(), cur[1]]; poly.push(pt(cur[0], cur[1])); }
+    else if (t === 'V') { cur = [cur[0], num()]; poly.push(pt(cur[0], cur[1])); }
     else if (t === 'C') {
-      const p0 = cur, p1 = [num() + tx, num() + ty], p2 = [num() + tx, num() + ty], p3 = [num() + tx, num() + ty];
+      const p0 = cur, p1 = [num(), num()], p2 = [num(), num()], p3 = [num(), num()];
       const N = 20;
       for (let k = 1; k <= N; k++) {
         const u = k / N, v = 1 - u;
-        poly.push([v*v*v*p0[0] + 3*v*v*u*p1[0] + 3*v*u*u*p2[0] + u*u*u*p3[0],
-                   v*v*v*p0[1] + 3*v*v*u*p1[1] + 3*v*u*u*p2[1] + u*u*u*p3[1]]);
+        poly.push(pt(v*v*v*p0[0] + 3*v*v*u*p1[0] + 3*v*u*u*p2[0] + u*u*u*p3[0],
+                     v*v*v*p0[1] + 3*v*v*u*p1[1] + 3*v*u*u*p2[1] + u*u*u*p3[1]));
       }
       cur = p3;
-    } else if (t === 'Z') { /* closed implicitly */ }
+    } else if (t === 'Q') {
+      const p0 = cur, p1 = [num(), num()], p2 = [num(), num()];
+      const N = 16;
+      for (let k = 1; k <= N; k++) {
+        const u = k / N, v = 1 - u;
+        poly.push(pt(v*v*p0[0] + 2*v*u*p1[0] + u*u*p2[0],
+                     v*v*p0[1] + 2*v*u*p1[1] + u*u*p2[1]));
+      }
+      cur = p2;
+    } else if (t === 'Z' || t === 'z') { cur = start; }
   }
   return polys;
 }
@@ -81,7 +122,7 @@ function render(shapes, vb, W, H, bg, fitH) {
     }
   };
   if (bg) { const c = hex(bg); for (let i = 0; i < w * h; i++) { buf[i*4]=c[0]/255; buf[i*4+1]=c[1]/255; buf[i*4+2]=c[2]/255; buf[i*4+3]=1; } }
-  for (const s of shapes) paint(flatten(s.d, s.tx, s.ty), hex(s.fill));
+  for (const s of shapes) paint(flatten(s.d, s.m), hex(s.fill));
   // box downsample
   const out = Buffer.alloc(W * H * 4);
   for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
@@ -142,8 +183,7 @@ function generateIcons(root, out) {
   const iconsDir = path.join(out, 'assets', 'icons');
   fs.mkdirSync(iconsDir, { recursive: true });
   const symbol = parseSvg(path.join(root, 'assets', 'icons', 'symbol.svg'), DARK);
-  const logoLight = parseSvg(path.join(root, 'assets', 'icons', 'logo-outlined.svg'), LIGHT);
-  const jobs = [
+    const jobs = [
     ['apple-touch-icon.png', symbol, 180, 180, DARK.bg, 0.84],
     ['icon-192.png', symbol, 192, 192, DARK.bg, 0.84],
     ['icon-512.png', symbol, 512, 512, DARK.bg, 0.84],
@@ -155,15 +195,36 @@ function generateIcons(root, out) {
     fs.writeFileSync(path.join(iconsDir, name), png);
     sizes[name] = png.length;
   }
-  const og = encodePng(render(logoLight.shapes, logoLight.vb, 1200, 630, LIGHT.bg, 0.86), 1200, 630);
-  fs.writeFileSync(path.join(out, 'assets', 'og.png'), og);
-  sizes['og.png'] = og.length;
-  const icoPngs = [16, 32, 48].map(size => ({
-    size, data: encodePng(render(symbol.shapes, symbol.vb, size, size, DARK.bg, 0.92), size, size)
-  }));
-  const ico = encodeIco(icoPngs);
-  fs.writeFileSync(path.join(iconsDir, 'favicon.ico'), ico);
-  sizes['favicon.ico'] = ico.length;
+  /* Social share cards (1200x630 OG/Twitter + 1080 square), light and
+     dark, rasterized from the committed card SVGs (logo + outlined
+     tagline). Platforms do not theme-switch og:image, so the light
+     card stays the wired default; dark/square are published for
+     manual posting. */
+  const cardLight = parseSvg(path.join(root, 'assets', 'icons', 'social-card.svg'), LIGHT);
+  const cardDark = parseSvg(path.join(root, 'assets', 'icons', 'social-card.svg'), DARK);
+  const sqLight = parseSvg(path.join(root, 'assets', 'icons', 'social-square.svg'), LIGHT);
+  const sqDark = parseSvg(path.join(root, 'assets', 'icons', 'social-square.svg'), DARK);
+  [['og.png', cardLight, 1200, 630, LIGHT.bg],
+   ['og-dark.png', cardDark, 1200, 630, DARK.bg],
+   ['social-square.png', sqLight, 1080, 1080, LIGHT.bg],
+   ['social-square-dark.png', sqDark, 1080, 1080, DARK.bg]
+  ].forEach(([name, src, W, H, bg]) => {
+    const png = encodePng(render(src.shapes, src.vb, W, H, bg, 1), W, H);
+    fs.writeFileSync(path.join(out, 'assets', name), png);
+    sizes[name] = png.length;
+  });
+  /* Favicon ICO: transparent, symbol only (no tile). Light/dark pair
+     wired with media queries in index.html; apple-touch/manifest
+     icons keep the dark tile by platform convention. */
+  const symbolLight = parseSvg(path.join(root, 'assets', 'icons', 'symbol.svg'), LIGHT);
+  [['favicon.ico', symbolLight], ['favicon-dark.ico', symbol]].forEach(([name, src]) => {
+    const icoPngs = [16, 32, 48].map(size => ({
+      size, data: encodePng(render(src.shapes, src.vb, size, size, null, 0.96), size, size)
+    }));
+    const ico = encodeIco(icoPngs);
+    fs.writeFileSync(path.join(iconsDir, name), ico);
+    sizes[name] = ico.length;
+  });
   return sizes;
 }
 module.exports = { generateIcons };

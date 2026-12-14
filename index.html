@@ -6,14 +6,23 @@
 <meta name="color-scheme" content="light dark" />
 <meta name="description" content="PanKit — 375 free browser tools in 22 languages (English + 21 translations): 12,586 tool, category and home URLs. Images, PDFs, data, code, text, security, audio and video. No sign-up. Your files never leave your device." />
 <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
-<link rel="icon" href="assets/icons/favicon.ico" sizes="16x16 32x32 48x48" />
+<link rel="icon" href="assets/icons/favicon.ico" sizes="16x16 32x32 48x48" media="(prefers-color-scheme: light)" />
+<link rel="icon" href="assets/icons/favicon-dark.ico" sizes="16x16 32x32 48x48" media="(prefers-color-scheme: dark)" />
 <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
 <meta property="og:site_name" content="PanKit" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="PanKit — 375 tools in 22 languages" />
 <meta property="og:description" content="375 free browser tools in 22 languages. No sign-up. Your files never leave your device." />
 <meta property="og:image" content="https://alihalaji.github.io/PanKit/assets/og.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="PanKit — Less busywork. More possibility. 375 free browser tools in 22 languages." />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="PanKit — 375 tools in 22 languages" />
+<meta name="twitter:description" content="375 free browser tools in 22 languages. No sign-up. Your files never leave your device." />
+<meta name="twitter:image" content="https://alihalaji.github.io/PanKit/assets/og.png" />
+<meta name="twitter:image:alt" content="PanKit — Less busywork. More possibility. 375 free browser tools in 22 languages." />
 <meta name="theme-color" content="#ffffff" />
   <link rel="manifest" href="manifest.webmanifest" />
   <title>PanKit — 375 tools in 22 languages · 12,586 URLs</title>
@@ -47,7 +56,7 @@
     window.__pkLoadBase=base;
     document.documentElement.classList.add("pk-loading");
     var l=document.createElement("link");
-    l.rel="preload"; l.as="image"; l.href=base+"/assets/loading.gif";
+    l.rel="preload"; l.as="image"; l.type="image/svg+xml"; l.href=base+(document.documentElement.getAttribute("data-theme")==="dark"?"/assets/loading-dark.svg":"/assets/loading.svg");
     document.head.appendChild(l);
     var t0=Date.now(), ready=false, gone=false;
     function hide(){
@@ -73,12 +82,12 @@
   <link rel="stylesheet" href="assets/css/main.css" />
 </head>
 <body>
-<div id="pkLoad" aria-hidden="true"><img id="pkLoadImg" alt="" width="200" height="240" /></div>
+<div id="pkLoad" aria-hidden="true"><img id="pkLoadImg" alt="" width="272" height="396" /></div>
 <noscript><style>#pkLoad{display:none!important}</style></noscript>
-<script>/* set GIF src only when the loading screen will show */
+<script>/* set animated-SVG src only when the loading screen will show */
 (function(){ var i=document.getElementById("pkLoadImg");
   if(i && document.documentElement.classList.contains("pk-loading"))
-    i.src=(window.__pkLoadBase||"")+"/assets/loading.gif"; })();</script>
+    i.src=(window.__pkLoadBase||"")+(document.documentElement.getAttribute("data-theme")==="dark"?"/assets/loading-dark.svg":"/assets/loading.svg"); })();</script>
 <header class="topbar">
   <div class="wrap topbar-in">
     <a class="brand" href="#/" aria-label="PanKit home" data-i18n-aria="ariaHome">
