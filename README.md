@@ -85,3 +85,16 @@ A couple of tools have limits, and they say so inside the tool itself — for ex
 
 If something does not work the way you expect, open an issue here and describe what you tried — what file, what tool, and what happened.
 
+## Checking a build before you push
+
+The deploy workflow prerenders the site and verifies the output on every push, but the same checks run locally first — that is the pre-push checklist:
+
+```sh
+node scripts/check-registry.js                       # catalogue consistency (559 entries, 375 real tools)
+node scripts/prerender.js --full --out dist --vendor-dir vendor-out
+node scripts/verify-build.js --dir dist              # build gates G1–G16
+node scripts/mount-sweep.cjs --dir dist              # opens all 375 tools in headless Chromium
+```
+
+The mount sweep serves the built folder locally and opens every tool, failing if any tool throws, renders empty, shows the wrong name, or makes a request to another origin. It needs Playwright (`npm i playwright`, then `npx playwright install chromium`) and takes under a minute; `--aliases` also mounts the 184 old-link aliases, and `--pages` navigates each prerendered tool page instead (slower, stronger). All flags are documented in the script header. It is a local gate for now: the workflow already runs the registry and build gates on every push, and a browser install in CI is not worth it while tool changes are reviewed in batches that run this sweep before pushing.
+

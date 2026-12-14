@@ -208,6 +208,7 @@
     "toastDark": "Modo escuro ativado",
     "toastLight": "Modo claro ativado",
     "toastUpdated": "A PanKit foi atualizada — recarregue para ver a versão mais recente",
+    "toastReload": "Recarregar",
     "toastNoMatch": "Sem correspondência — experimente o diretório abaixo",
     "toastCopied": "Copiado para a área de transferência",
     "toastCopyFailed": "A cópia falhou — selecione e copie manualmente",

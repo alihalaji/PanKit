@@ -632,7 +632,10 @@ var TOOLMAP = {};
  TOOLS.forEach(function(t){ TOOLMAP[t.slug]=t; });
 
 /* Real (non-alias) tools after the consolidation: 375. Aliases keep
-   their slugs as routes into the surviving workbenches. */
+   their slugs as routes into the surviving workbenches. They also
+   keep their BUILDERS definitions deliberately — workbenches call
+   them as sub-components; do not delete as orphans (see the BUILDERS
+   registry comment in shared.js). */
 var REAL_TOOL_COUNT = TOOLS.filter(function(t){ return !t.aliasOf; }).length;
 
 

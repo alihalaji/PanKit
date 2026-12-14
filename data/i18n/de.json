@@ -208,6 +208,7 @@
     "toastDark": "Dunkelmodus an",
     "toastLight": "Hellmodus an",
     "toastUpdated": "PanKit wurde aktualisiert — Seite neu laden für die neueste Version",
+    "toastReload": "Neu laden",
     "toastNoMatch": "Kein Treffer — im Verzeichnis unten suchen",
     "toastCopied": "In Zwischenablage kopiert",
     "toastCopyFailed": "Kopieren fehlgeschlagen — manuell auswählen und kopieren",

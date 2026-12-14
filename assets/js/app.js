@@ -43,12 +43,22 @@ var toastTimer=null;
    language switch rewrites them in place. Chrome toasts already localised
    via L() never match a ui key, so they pass through untouched and are
    not stamped. */
-function toast(msg){ var t=$("#toast");
+function toast(msg, action){ var t=$("#toast");
   if(typeof uiKnown==="function" && uiKnown(msg)){ t.setAttribute("data-ui", msg); }
   else { t.removeAttribute("data-ui"); t.removeAttribute("data-ui-last"); }
-  t.textContent=(typeof uiText==="function")?uiText(msg):msg;
-  if(t.hasAttribute("data-ui")) t.setAttribute("data-ui-last", t.textContent);
-  t.classList.add("show"); clearTimeout(toastTimer); toastTimer=setTimeout(function(){ t.classList.remove("show"); },2400); }
+  var text=(typeof uiText==="function")?uiText(msg):msg;
+  t.textContent="";
+  var span=document.createElement("span"); span.textContent=text; t.appendChild(span);
+  if(action && action.label){
+    var btn=document.createElement("button"); btn.type="button"; btn.className="toast-btn";
+    btn.textContent=action.label;
+    btn.addEventListener("click", function(){ if(action.fn) action.fn(); });
+    t.appendChild(btn); t.classList.add("action");
+  } else t.classList.remove("action");
+  if(t.hasAttribute("data-ui")) t.setAttribute("data-ui-last", text);
+  t.classList.add("show"); clearTimeout(toastTimer);
+  toastTimer=setTimeout(function(){ t.classList.remove("show"); t.classList.remove("action"); },
+    (action && action.duration) || 2400); }
 
 function copyText(txt, msg){
   function done(){ toast(msg||L("toastCopied")); }
@@ -183,7 +193,9 @@ function openSearchItem(item){
     if(e.key==="ArrowDown"){ e.preventDefault(); sel=Math.min(sel+1, rows.length-1); }
     else if(e.key==="ArrowUp"){ e.preventDefault(); sel=Math.max(sel-1, 0); }
     else if(e.key==="Enter"){ e.preventDefault(); if(items[sel]||items[0]) openSearchItem(items[sel]||items[0]); return; }
-    else if(e.key==="Escape"){ box.hidden=true; return; } else return;
+    /* Phase 5 (5.1): Esc closes ONE layer — stop here so the document
+       Esc handlers (palette/menu/lang picker) don't also fire. */
+    else if(e.key==="Escape"){ box.hidden=true; e.stopPropagation(); return; } else return;
     rows.forEach(function(r,i){ r.classList.toggle("sel", i===sel); });
   });
   document.addEventListener("click", function(e){ if(!box.contains(e.target) && e.target!==input) box.hidden=true; });
@@ -223,7 +235,18 @@ $("#palette").addEventListener("click", function(e){ if(e.target===this) closePa
 
 document.addEventListener("keydown", function(e){
   if((e.metaKey||e.ctrlKey) && e.key.toLowerCase()==="k"){ e.preventDefault(); $("#palette").hidden ? openPalette() : closePalette(); }
-  if(e.key==="Escape" && !$("#palette").hidden) closePalette();
+  /* Phase 5 (5.1): Esc closes ONE layer at a time, topmost first
+     (lang picker z130 > palette z100 > mobile menu z90 > hero results).
+     If the lang picker is open it owns this Esc (its handler is in
+     lang-picker.js, registered after this one) — don't close the
+     palette underneath it. When the palette does close, stop the
+     event so the mobile-menu handler below doesn't close it too. */
+  if(e.key==="Escape" && !$("#palette").hidden){
+    var lp=$("#langPicker");
+    if(lp && !lp.hidden) return;
+    closePalette();
+    e.stopImmediatePropagation();
+  }
 });
 
 
@@ -559,7 +582,15 @@ if(typeof BUILDERS!=="undefined") route();
   $all(".mm-nav a, .mm-support", menu).forEach(function(a){ a.addEventListener("click", closeMenu); });
   var mt=$("#menuThemeToggle");
   if(mt) mt.addEventListener("click", function(){ $("#themeToggle").click(); closeMenu(); });
-  document.addEventListener("keydown", function(e){ if(e.key==="Escape" && !menu.hidden) closeMenu(); });
+  /* Phase 5 (5.1): the menu is the lowest overlay layer — if the lang
+     picker or palette is open above it, that layer owns this Esc and
+     the menu stays open for the next one. */
+  document.addEventListener("keydown", function(e){
+    if(e.key!=="Escape" || menu.hidden) return;
+    var lp=$("#langPicker"), pal=$("#palette");
+    if((lp && !lp.hidden) || (pal && !pal.hidden)) return;
+    closeMenu();
+  });
   window.addEventListener("hashchange", closeMenu);
 })();
 
@@ -630,7 +661,8 @@ if(typeof BUILDERS!=="undefined") route();
     }).catch(function(){});
   }
   navigator.serviceWorker.addEventListener("controllerchange", function(){
-    if(hadController) toast(L("toastUpdated"));
+    if(hadController) toast(L("toastUpdated"), { label:L("toastReload"), duration:8000,
+      fn:function(){ location.reload(); } });
     warmSent=false; scheduleWarm();
   });
   window.addEventListener("load", function(){

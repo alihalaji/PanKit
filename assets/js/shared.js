@@ -82,6 +82,18 @@ function drawCover(ctx, img, w, h, filter){
 }
 
 
+/* BUILDERS registry — populated by the tool files loaded after this one.
+   Phase 5 (5.6): alias slugs (aliasOf in data.js) keep their own
+   BUILDERS definitions DELIBERATELY — do not delete them as orphans.
+   Alias routes resolve to a surviving workbench with a preset, but
+   workbenches also call alias builders directly as sub-components
+   (e.g. timers -> stopwatch/timer/countdown-timer/pomodoro-timer,
+   marketing-rates -> markup/conversion-rate/ctr/cpm/cpc/roas,
+   qr-generator -> wifi-qr/vcard-qr, design/utilities hosts ->
+   dpi/viewport calculators, html-playground -> css-playground).
+   Deleting an "unused" alias builder breaks those composite tools
+   even though its own route never invokes it. check-registry.js
+   guards the slug/builder/alias counts — keep it green. */
 var BUILDERS = {};
 
 

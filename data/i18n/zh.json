@@ -208,6 +208,7 @@
     "toastDark": "深色模式已开启",
     "toastLight": "浅色模式已开启",
     "toastUpdated": "PanKit 已更新——重新加载以使用最新版本",
+    "toastReload": "重新加载",
     "toastNoMatch": "无匹配——请尝试下方的目录",
     "toastCopied": "已复制到剪贴板",
     "toastCopyFailed": "复制失败——请手动选择并复制",

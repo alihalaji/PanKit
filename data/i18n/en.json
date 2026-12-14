@@ -208,6 +208,7 @@
     "toastDark": "Dark mode on",
     "toastLight": "Light mode on",
     "toastUpdated": "PanKit updated — reload for the newest version",
+    "toastReload": "Reload",
     "toastNoMatch": "No match — try the directory below",
     "toastCopied": "Copied to clipboard",
     "toastCopyFailed": "Copy failed — select and copy manually",

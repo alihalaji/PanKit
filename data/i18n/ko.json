@@ -208,6 +208,7 @@
     "toastDark": "다크 모드 켜짐",
     "toastLight": "라이트 모드 켜짐",
     "toastUpdated": "PanKit가 업데이트되었습니다 — 최신 버전으로 새로고침하세요",
+    "toastReload": "새로고침",
     "toastNoMatch": "일치하는 항목 없음 — 아래 디렉터리를 확인하세요",
     "toastCopied": "클립보드에 복사됨",
     "toastCopyFailed": "복사 실패 — 직접 선택해 복사하세요",
