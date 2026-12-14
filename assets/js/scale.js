@@ -621,10 +621,10 @@ function updateSEO(){
     desc = CATS[page.id].desc + " " + DIRECTORY.filter(function(d){ return d[1].indexOf(page.id)>-1 && !(TOOLMAP[d[0]] && TOOLMAP[d[0]].aliasOf); }).length + " " + L("catTools");
   } else if(page.type==="page"){
     title = page.id.charAt(0).toUpperCase() + page.id.slice(1) + " — PanKit";
-    desc = L("lede").replace(/<[^>]+>/g,"").slice(0,300);
+    desc = L("lede").replace(/<[^>]+>/g,"").split(/(?<=[.!?؟])\s+|(?<=[。।])\s*/)[0].slice(0,300); /* first sentence only: lede tail carries internal phase/URL-count wording, not for meta */
   } else {
-    title = "PanKit — " + REAL_TOOL_COUNT + " " + L("toolsWord") + " · " + loc[2] + " · " + totalURLCount().toLocaleString("en-US") + " " + L("urlsWord");
-    desc = L("lede").replace(/<[^>]+>/g,"").slice(0,300);
+    title = "PanKit — " + REAL_TOOL_COUNT + " " + L("toolsWord") + " · " + LOCALES.length + " " + L("langsWord");
+    desc = L("lede").replace(/<[^>]+>/g,"").split(/(?<=[.!?؟])\s+|(?<=[。।])\s*/)[0].slice(0,300); /* first sentence only: lede tail carries internal phase/URL-count wording, not for meta */
   }
   /* Names pending on a tool page: the static <title> and JSON-LD already
      carry the correct local name — leave both untouched rather than
@@ -935,7 +935,12 @@ function syncNav(page){
     a.addEventListener("click", function(e){
       var r = a.getAttribute("data-route");
       var target = r==="discover" ? homeHash() : "#/" + langPrefix() + r;
-      if((location.hash||"#/") !== target){ e.preventDefault(); location.hash = target; }
+      /* Always intercept: the prerendered href is path-form, so letting a
+         re-click on the current route fall through navigates away from
+         the hash app (blank page). Same target = stay, scroll to top. */
+      e.preventDefault();
+      if((location.hash||"#/") !== target) location.hash = target;
+      else { route(); window.scrollTo(0,0); }
     });
   });
   SM_URLS = allURLs();

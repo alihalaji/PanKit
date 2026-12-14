@@ -550,9 +550,12 @@ function swapFontsAndVendor(html, base) {
 }
 function pathFor(lang, page) { return ctx.pagePath(lang, page); }
 function urlFor(lang, page) { return SEO_BASE + pathFor(lang, page); }
+/* href form: pagePath is base-relative, so internal links must carry
+   BASE_PATH or they escape the project site (e.g. /how/ vs /PanKit/how/). */
+function hrefFor(lang, page) { return (BASE_PATH || "") + pathFor(lang, page); }
 
 function toolCardStatic(t, lang) {
-  var p = pathFor(lang, { type: "tool", id: t.slug });
+  var p = hrefFor(lang, { type: "tool", id: t.slug });
   return '<a class="tcard" href="' + esc(p) + '" role="link" aria-label="' + esc(ctx.nameOverride(t.slug) || t.name) + ' — open tool">' +
     '<div class="tc-top"><span class="tc-icon" style="background:' + CATS[t.cat].tint + '">' + (ICONS[t.icon] || "") + '</span></div>' +
     '<h3>' + esc(ctx.locName(t)) + '</h3><p>' + esc(tmDescFor(t.slug, lang) || t.desc) + '</p>' +
@@ -693,7 +696,7 @@ function buildPage(page, lang, seo) {
   var html = SHELL;
   var dir = LANGSET[lang][3] || "ltr";
   var base = BASE_PATH || "";
-  var homePath = pathFor(lang, { type: "home" });
+  var homePath = hrefFor(lang, { type: "home" });
 
   /* <html> lang/dir — full BCP 47 tag (pt -> pt-BR, zh -> zh-Hans);
      URL paths and hreflang stay on the bare locale code. */
@@ -765,12 +768,12 @@ function buildPage(page, lang, seo) {
      intercept them via data-route and navigate by hash, so no JS change).
      Longest hrefs first: "#/" is a prefix of "#/tools" etc. */
   var routeLinks = {
-    "#/": homePath, "#/tools": pathFor(lang, { type: "page", id: "tools" }),
-    "#/recent": pathFor(lang, { type: "page", id: "recent" }),
-    "#/favorites": pathFor(lang, { type: "page", id: "favorites" }),
-    "#/how": pathFor(lang, { type: "page", id: "how" }),
-    "#/languages": pathFor(lang, { type: "page", id: "languages" }),
-    "#/privacy": "/privacy/", "#/contact": "/contact/"
+    "#/": homePath, "#/tools": hrefFor(lang, { type: "page", id: "tools" }),
+    "#/recent": hrefFor(lang, { type: "page", id: "recent" }),
+    "#/favorites": hrefFor(lang, { type: "page", id: "favorites" }),
+    "#/how": hrefFor(lang, { type: "page", id: "how" }),
+    "#/languages": hrefFor(lang, { type: "page", id: "languages" }),
+    "#/privacy": base + "/privacy/", "#/contact": base + "/contact/"
   };
   Object.keys(routeLinks).sort(function (a, b) { return b.length - a.length; }).forEach(function (h) {
     html = html.split('href="' + h + '"').join('href="' + routeLinks[h] + '"');
@@ -789,10 +792,17 @@ function buildPage(page, lang, seo) {
      so the live DOM holds exactly one canonical + one JSON-LD script
      after hydration instead of two identical copies. */
   head += '<link rel="canonical" href="' + seo.canonical + '" data-canon="1" />\n';
+  /* Single localized OG/Twitter set: strip the shell's generic English
+     og:/twitter: title/description/image first (platforms take the first
+     occurrence, so duplicates made Arabic shares show English). */
+  html = html.replace(/<meta (?:property="og:(?:title|description|image)"|name="twitter:(?:title|description|image)")[^>]*>\n/g, "");
   head += '<meta property="og:title" content="' + esc(seo.title) + '" />\n';
   head += '<meta property="og:description" content="' + esc(seo.desc) + '" />\n';
   head += '<meta property="og:url" content="' + seo.canonical + '" />\n';
   head += '<meta property="og:image" content="' + SEO_BASE + '/assets/og.png" />\n';
+  head += '<meta name="twitter:title" content="' + esc(seo.title) + '" />\n';
+  head += '<meta name="twitter:description" content="' + esc(seo.desc) + '" />\n';
+  head += '<meta name="twitter:image" content="' + SEO_BASE + '/assets/og.png" />\n';
   head += '<script type="application/ld+json" id="ldjson">' + JSON.stringify(seo.jsonLd) + "</script>\n";
   html = html.replace("</head>", head + "</head>");
 
@@ -871,7 +881,7 @@ function buildPage(page, lang, seo) {
       "$1" + esc(ctx.L("searchPh")) + "$2");
     /* static bento (same markup renderBento10() produces, as real links) */
     var bento = CAT_ORDER.map(function (key) {
-      return '<a class="cat-card" href="' + esc(pathFor(lang, { type: "cat", id: key })) + '" aria-label="' +
+      return '<a class="cat-card" href="' + esc(hrefFor(lang, { type: "cat", id: key })) + '" aria-label="' +
         esc(ctx.locCat(key)) + " — " + CAT_LISTINGS[key] + " " + esc(ctx.L("toolsWord")) + '">' +
         '<span class="cat-ic" aria-hidden="true">' + (ICONS[{ images: "image", pdf: "pdf", data: "table", developer: "braces", text: "type", design: "palette", files: "zip", utilities: "sliders", business: "diff", social: "swap", security: "key", media: "convert" }[key]] || "") + "</span>" +
         '<span class="cc-text"><h3>' + esc(ctx.locCat(key)) + "</h3>" +
@@ -897,7 +907,7 @@ function buildPage(page, lang, seo) {
       var rows = DIRECTORY.filter(function (d) { return !(TOOLMAP[d[0]] && TOOLMAP[d[0]].aliasOf); })
         .map(function (d) {
           var primary = d[1][0] || "utilities";
-          return '<a class="dir-row" href="' + esc(pathFor(lang, { type: "tool", id: d[0] })) + '">' +
+          return '<a class="dir-row" href="' + esc(hrefFor(lang, { type: "tool", id: d[0] })) + '">' +
             '<span class="cat-dot" style="background:' + (CATS[primary] ? CATS[primary].color : "var(--ink3)") + '"></span>' +
             '<span class="dr-name">' + esc(ctx.locTitle(d[0])) + "</span>" +
             '<span class="chip">' + esc(ctx.locCat(primary)) + "</span>" +
@@ -920,7 +930,7 @@ function buildPage(page, lang, seo) {
       html = html.replace(langSec, "").replace(seoSec, "");
       var grid = LANG_CODES.map(function (code) {
         var l = LANGSET[code];
-        return '<a class="lang-card' + (code === lang ? " on" : "") + '" href="' + esc(pathFor(code, { type: "home" })) + '">' +
+        return '<a class="lang-card' + (code === lang ? " on" : "") + '" href="' + esc(hrefFor(code, { type: "home" })) + '">' +
           "<b>" + esc(l[2]) + "</b><span>" + esc(l[1]) + " · " + esc(code.toUpperCase()) + "</span>" +
           '<span class="lc-meta"><span class="chip">' + l[4] + " " + esc(ctx.L("urlsWord")) + "</span>" +
           (l[3] === "rtl" ? '<span class="chip">RTL</span>' : "") +
